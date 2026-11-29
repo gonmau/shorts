@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 17:45:24 (KST) · 기록 2390건 · 소재 771개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 17:46:40 (KST) · 기록 2391건 · 소재 772개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -31,7 +31,7 @@
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 115 | 0 | 2분 58초 |
 | promote_ready | 225 | 0 | 52초 |
-| rap_short | 45 | 0 | 17분 2초 |
+| rap_short | 46 | 0 | 17분 11초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 17:46 | PC | rap_short | rap_short.py make --index 649 | ✅ | 9초 |  |
 | 17:43 | PC | rap_short | rap_short.py make --index 649 | ✅ | 12초 |  |
 | 17:41 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
 | 17:36 | PC | generate_tts | generate_tts.py --index 769 | ✅ | 7초 |  |
