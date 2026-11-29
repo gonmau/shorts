@@ -4016,6 +4016,9 @@ with TR:
     import rap_short as _RS
     _styles = ["auto", *_RS.STYLES, *[f"file:{p.name}" for p in _RS.bgm_files()]]
     rap_style = st.selectbox("🥁 비트 스타일", _styles, key="rap_style", help="auto = 소재마다 다른 비트(같은 소재는 항상 같음). bgm/ 폴더에 mp3·wav를 넣으면 file:이름 으로 고를 수 있어요")
+    rap_engine = st.selectbox("🗣 음성 엔진", ["supertonic (기본)", "edge (줄 끝·숫자 억양 조절)", "edge · 현수(다국어)", "edge · 선희(여)"], key="rap_engine", help="Edge는 인터넷 연결이 필요하고, 줄 끝(라임) 단어와 숫자의 음높이를 올려 억양을 줍니다. 무료")
+    os.environ["RAP_TTS"] = "edge" if rap_engine.startswith("edge") else "supertonic"
+    os.environ["TTS_EDGE_VOICE"] = {"edge · 현수(다국어)": "ko-KR-HyunsuMultilingualNeural", "edge · 선희(여)": "ko-KR-SunHiNeural"}.get(rap_engine, "ko-KR-InJoonNeural")
     rap_flow = st.radio("랩 방식", ["word (단어별 끊어 읽기, 추천)", "line (문장 단위 박자 맞춤)"], horizontal=True, key="rap_flow")
     rap_upload = st.checkbox("끝나면 유튜브에 비공개 업로드", False, key="rap_up")
     rap_once = st.checkbox("가사 확인 없이 한 번에 끝까지 진행", False, key="rap_once", help="끄면(기본) ①가사만 만들고 멈춰서 가사를 보고 고친 뒤 ②영상 만들기를 누릅니다")

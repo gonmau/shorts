@@ -14,6 +14,16 @@ on:
       source:
         description: "랩으로 만들 원본 소재 번호 (예: 649)"
         required: true
+      engine:
+        description: "음성 엔진 (supertonic=기본 / edge=Edge TTS, 줄 끝·숫자 억양 조절)"
+        type: choice
+        options: [supertonic, edge]
+        default: supertonic
+      edge_voice:
+        description: "Edge 목소리 (engine=edge 일 때)"
+        type: choice
+        options: [ko-KR-InJoonNeural, ko-KR-HyunsuMultilingualNeural, ko-KR-SunHiNeural]
+        default: ko-KR-InJoonNeural
       speed:
         description: "말 속도 (예: +8% / 비우면 +8%)"
         default: "+8%"
@@ -98,11 +108,15 @@ jobs:
         if: ${{ github.event.inputs.flow != 'line' }}
         env:
           SUPERTONIC_VOICE_KO: ${{ github.event.inputs.voice || vars.RAP_VOICE || 'M3' }}
+          RAP_TTS: ${{ github.event.inputs.engine || 'supertonic' }}
+          TTS_EDGE_VOICE: ${{ github.event.inputs.edge_voice || 'ko-KR-InJoonNeural' }}
         run: python rap_short.py flow --index "$NEW" --bpm "$BPM"
       - name: 음성(TTS) - 문장 단위
         if: ${{ github.event.inputs.flow == 'line' }}
         env:
           SUPERTONIC_VOICE_KO: ${{ github.event.inputs.voice || vars.RAP_VOICE || 'M3' }}
+          RAP_TTS: ${{ github.event.inputs.engine || 'supertonic' }}
+          TTS_EDGE_VOICE: ${{ github.event.inputs.edge_voice || 'ko-KR-InJoonNeural' }}
         run: |
           python generate_tts.py --index "$NEW"
           python rap_short.py align --index "$NEW" --bpm "$BPM"
