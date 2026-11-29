@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 18:46:02 (KST) · 기록 2437건 · 소재 776개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 19:01:13 (KST) · 기록 2445건 · 소재 776개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -13,7 +13,7 @@
 | apply_review | 225 | 0 | 1분 0초 |
 | approve | 73 | 0 | 17초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 117 | 0 | 18시간 38분 |
+| build_video | 118 | 0 | 18시간 44분 |
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -22,22 +22,22 @@
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
 | export_review | 82 | 0 | 18초 |
-| fetch_images | 243 | 9 | 2시간 56분 |
+| fetch_images | 244 | 9 | 2시간 57분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
 | generate_script | 278 | 0 | 2시간 39분 |
-| generate_tts | 134 | 0 | 40분 58초 |
+| generate_tts | 135 | 0 | 41분 1초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 115 | 0 | 2분 58초 |
+| make_thumbnail | 116 | 0 | 2분 59초 |
 | promote_ready | 225 | 0 | 52초 |
-| rap_short | 83 | 2 | 29분 55초 |
+| rap_short | 86 | 2 | 30분 2초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
 | trend_research | 4 | 3 | 2분 58초 |
 | update_description | 7 | 1 | 22초 |
-| upload_to_youtube | 47 | 0 | 46분 13초 |
+| upload_to_youtube | 48 | 0 | 46분 22초 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
 | 쇼츠 | 129 | 6 | 12시간 17분 |
@@ -49,6 +49,14 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 18:54 | PC | upload_to_youtube | upload_to_youtube.py --indexes 775 | ✅ | 9초 |  |
+| 18:53 | PC | rap_short | rap_short.py beat --index 775 --bpm 92 --style boombap | ✅ | 4초 |  |
+| 18:53 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 775 | ✅ | 1초 |  |
+| 18:53 | PC | build_video | build_video.py --index 775 --channel gonmauY --handle @gonmauY | ✅ | 5분 27초 |  |
+| 18:48 | PC | rap_short | rap_short.py align --index 775 --bpm 92 | ✅ | 1초 |  |
+| 18:48 | PC | generate_tts | generate_tts.py --index 775 | ✅ | 2초 |  |
+| 18:48 | PC | rap_short | rap_short.py fill-gaps --index 775 | ✅ | 0초 |  |
+| 18:48 | PC | fetch_images | fetch_images.py --index 775 | ✅ | 34초 |  |
 | 18:44 | PC | rap_short | rap_short.py preview --index 775 --bpm 92 --style boombap | ✅ | 2초 |  |
 | 18:44 | PC | rap_short | rap_short.py align --index 775 --bpm 92 | ✅ | 2초 |  |
 | 18:44 | PC | generate_tts | generate_tts.py --index 775 | ✅ | 8초 |  |
