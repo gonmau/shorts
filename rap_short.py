@@ -307,8 +307,8 @@ def tts_text(text):
     def tok(w):
         core = re.sub(r"[^0-9A-Za-z가-힣%.,]", "", w)
         low = core.lower().strip(".,")
-        if low == "yo": return w.replace(core, "요" + re.sub(r"[^,.!?]", "", core))
-        if low == "yeah": return w.replace(core, "예" + re.sub(r"[^,.!?]", "", core))
+        if low == "yo": return w.replace(core, "요오" + re.sub(r"[^,.!?]", "", core))
+        if low == "yeah": return w.replace(core, "예에" + re.sub(r"[^,.!?]", "", core))
         return spell_nums(w) if re.search(r"\d", w) else w
     return " ".join(tok(w) for w in str(text).split(" "))
 
@@ -439,9 +439,11 @@ def flow(a):
         raw = work / f"w{len(cache):03d}.wav"; synth_word(w, raw, *acc)
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-55dB,areverse,apad=pad_dur=0.04,aresample=%d" % sr,
                               "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
-        x = np.frombuffer(pcm, dtype=np.float32).copy(); cache[(w, acc)] = x; return x
+        x = np.frombuffer(pcm, dtype=np.float32).copy()
+        if len(x) < 0.09 * sr: print(f"  ⚠ 단어 음성이 거의 비었음(무음 처리됨): {w!r} {len(x)/sr:.2f}초")
+        cache[(w, acc)] = x; return x
     for line in lines:
-        words = [re.sub(r"[,!?.…~\"'“”]+", "", w) for w in line.split()]; words = [("요" if w.lower() == "yo" else ("예" if w.lower() == "yeah" else w)) for w in words if w]
+        words = [re.sub(r"[,!?.…~\"'“”]+", "", w) for w in line.split()]; words = [("요오" if w.lower() == "yo" else ("예에" if w.lower() == "yeah" else w)) for w in words if w]
         isnum = [bool(re.search(r"\d", w)) for w in words]
         xs = [word_audio(spell_nums(w), ACCENT(i, len(words), isnum[i])) for i, w in enumerate(words)]; d = [max(0.12, len(x) / sr) * (1.35 if n else 1.0) for x, n in zip(xs, isnum)]; nat = sum(d)      # 숫자는 칸을 더 넓게 (Edge 일 때는 줄 끝·숫자에 피치/음량/속도 강약 적용)
         k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))        # 한 줄이 몇 마디(bar)를 쓸지: 말 속도가 가장 덜 변하는 쪽
