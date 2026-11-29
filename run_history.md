@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 17:02:42 (KST) · 기록 2374건 · 소재 769개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 17:03:49 (KST) · 기록 2377건 · 소재 769개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -10,7 +10,7 @@
 | DB커밋 | 129 | 0 | 0초 |
 | ai_images | 9 | 5 | 3분 0초 |
 | ai_prompts | 7 | 0 | 6초 |
-| apply_review | 221 | 0 | 58초 |
+| apply_review | 222 | 0 | 59초 |
 | approve | 73 | 0 | 17초 |
 | audience | 3 | 0 | 10분 47초 |
 | build_video | 117 | 0 | 18시간 38분 |
@@ -25,12 +25,12 @@
 | fetch_images | 243 | 9 | 2시간 56분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
 | generate_script | 278 | 0 | 2시간 39분 |
-| generate_tts | 125 | 0 | 40분 11초 |
+| generate_tts | 126 | 0 | 40분 14초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 115 | 0 | 2분 58초 |
-| promote_ready | 221 | 0 | 51초 |
+| promote_ready | 222 | 0 | 51초 |
 | rap_short | 43 | 0 | 16분 39초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
@@ -49,6 +49,9 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 17:03 | PC | generate_tts | generate_tts.py --index 768 | ✅ | 2초 |  |
+| 17:03 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
+| 17:03 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
 | 17:02 | PC | generate_tts | generate_tts.py --index 768 | ✅ | 2초 |  |
 | 17:02 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
 | 17:02 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
