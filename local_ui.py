@@ -4080,11 +4080,21 @@ with TR:
                 else: chain([("generate_tts.py", "--index", str(int(_rn))), ("rap_short.py", "align", "--index", str(int(_rn)), "--bpm", _bpm)])
             if p2.button("🥁 비트 입혀 듣기", key="rap_pv_beat", help="이미 만든 음성에 비트 스타일을 입힌 mp3를 만듭니다. 스타일만 바꿔 다시 눌러 비교하세요"):
                 chain([("rap_short.py", "preview", "--index", str(int(_rn)), "--bpm", _bpm, "--style", rap_style)])
+            q1, q2 = st.columns(2)
+            _allsty = list(_RS.STYLES)
+            def _voice_chain():
+                return ([_voice_step] if _voice_step else [("generate_tts.py", "--index", str(int(_rn))), ("rap_short.py", "align", "--index", str(int(_rn)), "--bpm", _bpm)])
+            if q1.button("🎧 음성 + 선택한 비트 한 번에", key="rap_pv_both", help="음성을 만들고 바로 위에서 고른 비트 스타일을 입혀 줍니다"):
+                TTS_CFG["voice"] = rap_voice; TTS_CFG["rate"] = 8; TTS_CFG["edge"] = _edge_v
+                chain(_voice_chain() + [("rap_short.py", "preview", "--index", str(int(_rn)), "--bpm", _bpm, "--style", rap_style if rap_style != "auto" else "boombap")])
+            if q2.button("🎛 음성 + 비트 4종 전부 (비교용)", key="rap_pv_all", help="boombap·trap·lofi·dark 를 모두 입힌 미리듣기를 한 번에 만들어 나란히 비교합니다"):
+                TTS_CFG["voice"] = rap_voice; TTS_CFG["rate"] = 8; TTS_CFG["edge"] = _edge_v
+                chain(_voice_chain() + [("rap_short.py", "preview", "--index", str(int(_rn)), "--bpm", _bpm, "--style", _s_) for _s_ in _allsty])
             _ap = _it.get("audio_path_v2")
             _pvs = sorted(Path(_ap).parent.glob(Path(_ap).stem + "_preview_*.mp3"), key=lambda p: p.stat().st_mtime, reverse=True) if _ap and Path(_ap).exists() else []
             if _ap and Path(_ap).exists():
                 st.caption(f"🗣 랩 음성 (비트 없음) · 만든 시각 {time.strftime('%H:%M:%S', time.localtime(Path(_ap).stat().st_mtime))}"); st.audio(Path(_ap).read_bytes(), format="audio/mp3")
-            for _p in _pvs[:3]:
+            for _p in _pvs[:5]:
                 st.caption(f"🥁 {_p.stem.split('_preview_')[-1]} · {time.strftime('%H:%M:%S', time.localtime(_p.stat().st_mtime))}"); st.audio(_p.read_bytes(), format="audio/mp3")
             if p3.button("🗑 미리듣기 파일 지우기", key="rap_pv_clear"):
                 for _p in _pvs: _p.unlink(missing_ok=True)
