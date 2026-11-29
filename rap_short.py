@@ -80,6 +80,19 @@ def check(orig, rap):
     ratio, badp = rhyme_report(rap)
     return "", soft, ratio, badp
 
+def fix_numbers(orig, rap):
+    """모델이 계속 빠뜨리는 큰 숫자(연도·금액 등)는 원문 표기 그대로(예: 2024년) 줄 앞에 붙여 넣는다. 재시도로 해결 안 되는 경우를 막는 마지막 보정."""
+    if len(orig) != len(rap): return rap
+    out = []
+    for o, r in zip(orig, rap):
+        for n in numbers(o):
+            nn = n.replace(",", "").rstrip(".")
+            if len(nn) > 1 and nn not in r.replace(",", ""):
+                m = re.search(re.escape(n) + r"[가-힣%]{0,2}", o); tok = (m.group(0) if m else nn).rstrip(".")
+                r = re.sub(r"^(Yo,\s*)?", lambda mm: (mm.group(1) or "") + tok + " ", r, count=1)
+        out.append(r)
+    return out
+
 def valid(orig, rap):
     hard, soft, ratio, bad = check(orig, rap)
     if hard: return hard
@@ -125,6 +138,7 @@ def make(a):
         arr = G.extract_json(t)
         if not isinstance(arr, list): return None
         arr = [re.sub(r"^\d+[\.\)]\s*", "", str(x)).strip() for x in arr]
+        arr = fix_numbers(sents, arr)
         hard, soft, ratio, badp = check(sents, arr); cands.append((hard, soft, ratio, badp, arr))
         return arr          # 일단 받아 두고 아래에서 판단
     def best():
