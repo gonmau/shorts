@@ -403,7 +403,7 @@ def flow(a):
     for line in lines:
         words = [re.sub(r"[,!?.…~\"'“”]+", "", w) for w in line.split()]; words = [("요" if w.lower() == "yo" else ("예" if w.lower() == "yeah" else w)) for w in words if w]
         isnum = [bool(re.search(r"\d", w)) for w in words]
-        xs = [word_audio(spell_nums(w), ACCENT(i, len(words), isnum[i])) for i, w in enumerate(words)]   # Edge 일 때만 반영: 줄 끝(라임) 단어와 숫자를 높여 억양; d = [max(0.12, len(x) / sr) * (1.35 if n else 1.0) for x, n in zip(xs, isnum)]; nat = sum(d)      # 숫자는 칸을 더 넓게
+        xs = [word_audio(spell_nums(w), ACCENT(i, len(words), isnum[i])) for i, w in enumerate(words)]; d = [max(0.12, len(x) / sr) * (1.35 if n else 1.0) for x, n in zip(xs, isnum)]; nat = sum(d)      # 숫자는 칸을 더 넓게 (Edge 일 때는 줄 끝·숫자에 피치/음량/속도 강약 적용)
         k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))        # 한 줄이 몇 마디(bar)를 쓸지: 말 속도가 가장 덜 변하는 쪽
         while k < 4 and nat / (k * bar * 0.93) > 1.25: k += 1                                 # 평균 25% 넘게 빨라져야 하면 한 마디 더 줘서 음절이 뭉개지지 않게
         span = k * bar * 0.93; f = span / nat; cum, ons = 0.0, []
