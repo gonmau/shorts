@@ -90651,5 +90651,206 @@
     "timing_path_v2": "audio\\0771_rap_v2_timing.json",
     "status_tts_v2": "done",
     "tts_voice_v2": "supertonic-rapflow"
+  },
+  {
+    "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
+    "hook": "돼지 한 마리를 쏜 뒤, 미국과 영국의 군대가 맞붙었습니다!",
+    "body": "1859년, 미국과 영국은 샌후안 제도의 영유권을 놓고 팽팽하게 대립하고 있었습니다. 그러던 중 미국인 농부 라이먼 커틀러의 감자밭에 영국 회사 소유의 돼지가 들어왔습니다.",
+    "twist": "돼지 한 마리의 죽음으로 미군 64명과 영국 군함 3척이 대치했습니다. 무려 12년간 군대를 주둔시킨 끝에 독일 황제의 중재로 미국 영토가 됐습니다. 놀랍게도 이른바 돼지 전쟁의 유일한 사망자는 돼지 한 마리였습니다.",
+    "caveat": "1859년 사건이라 실제 전투는 없었고, 이후 평화롭게 해결됐어.",
+    "country": "미국,영국",
+    "theme": "영토/국경",
+    "wiki_title": "Pig War (1859)",
+    "source_url": "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+    "source_excerpt": "The Pig War was a confrontation in 1859 between the United States and the United Kingdom over the British–U.S. border in the San Juan Islands, between Vancouver Island (present-day Canada) and the Washington Territory (present-day State of Washington). The Pig War, so called because it was triggered by the shooting of a pig, is also called the Pig Episode, the Pig and Potato War, the San Juan Boundary Dispute, and the Northwestern Boundary Dispute. Despite being referred to as a \"war\", there were no human casualties on either side, only a pig.",
+    "verify_note": "Pig War (1859)",
+    "confidence": "source",
+    "created_at": "2026-11-13T14:14:29.244030+00:00",
+    "status": "scripted",
+    "need": "curiosity",
+    "emotion": "surprise",
+    "narration": "Yo, 돼지 한 마리 쏘고 미영 군대 맞섰지 전쟁.\n1859년 샌후안 섬 두 나라 영유권 두고 전쟁.\n라이먼 커틀러 감자밭에 영국 돼지 슬쩍 들어섰네 전쟁.\n농부 총 쏴 돼지 잡고 미군 64명 상륙, 영국 함선 3척 전쟁.\n양쪽 서로 물러서지 않아도 전투는 안 나와 주둔.\n그 뒤 12년 내내 양국 군대 같이 섬에 주둔.\n1872년 독일 빌헬름 1세 중재해 섬 미국 영토, 미국.\n결국 사망자는 돼지 한 마리, 그게 전부 미국.",
+    "title_line1": "돼지 한 마리가 전쟁을 일으켰다",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*돼지 한 마리*의 총격"
+      },
+      {
+        "s": 2,
+        "text": "*영토 분쟁* 중이었다"
+      },
+      {
+        "s": 3,
+        "text": "*감자밭*에 들어온 돼지"
+      },
+      {
+        "s": 4,
+        "text": "*미군 64명* vs *영국 군함 3척*"
+      },
+      {
+        "s": 5,
+        "text": "*12년간* 군사 대치"
+      },
+      {
+        "s": 6,
+        "text": "*독일 황제*의 중재"
+      },
+      {
+        "s": 7,
+        "text": "사망자는 *돼지 한 마리*"
+      }
+    ],
+    "image_queries": [
+      "pig being shot",
+      "San Juan Islands",
+      "pig in potato field",
+      "American soldiers landing",
+      "military standoff",
+      "19th century diplomatic meeting",
+      "dead pig",
+      "pig war monument",
+      "Pig War (1859)",
+      "United Kingdom landmark"
+    ],
+    "scene_count": 10,
+    "infographic": {
+      "on": true,
+      "kind": "bignum",
+      "title": "돼지 전쟁 숫자",
+      "s": 6,
+      "dur": 5.0,
+      "unit": "마리",
+      "rows": [
+        {
+          "label": "사망자",
+          "value": null,
+          "text": "1마리"
+        }
+      ],
+      "none": false
+    },
+    "narration_original": "돼지 한 마리를 쏜 뒤, 미국과 영국의 군대가 맞붙었습니다! 1859년, 미국과 영국은 샌후안 제도의 영유권을 놓고 팽팽하게 대립하고 있었습니다. 그러던 중 미국인 농부 라이먼 커틀러의 감자밭에 영국 회사 소유의 돼지가 들어왔습니다. 화가 난 농부가 돼지를 총으로 쏴 죽이자, 미군 64명이 섬에 상륙했고 영국은 군함 3척을 보냈습니다. 양측은 서로 물러서지 않았지만, 다행히 전투는 벌어지지 않았습니다. 이후 무려 12년간 양국 군대가 섬에 함께 주둔했죠. 결국 1872년, 독일 황제 빌헬름 1세의 중재로 섬은 미국 영토가 됐습니다. 놀랍게도 돼지 전쟁의 유일한 사망자는 돼지 한 마리였습니다.",
+    "fact_verifiability": "user",
+    "fact_risk": "user-reviewed",
+    "fact_applied": true,
+    "redo_ts": 1795734770.450383,
+    "hashtags": [
+      "라이먼커틀러",
+      "돼지전쟁",
+      "빌헬름1세",
+      "독일황제"
+    ],
+    "ai_prompts": [
+      "A 19th‑century battlefield on a foggy island, American and British soldiers in period uniforms facing each other, a smoking rifle barrel aimed at a lone pig on the ground, low angle view.",
+      "A panoramic view of San Juan Island in 1859, misty shoreline with American and British flags on opposite cliffs, tense clouds overhead, wide aerial perspective.",
+      "Close‑up of a rugged 1850s coastline, American and British naval officers in period dress standing on opposite rocks, stormy sea behind them, side‑profile shot.",
+      "A humble 1850s potato field on the island, a British‑owned pig wandering among rows, a weary American farmer in period clothing watching, seen from a high angle over the crops.",
+      "An angry farmer in 1850s attire firing a muzzle‑loading rifle at a pig, smoke rising, 64 American troops landing on a beach in the background, three British warships on the horizon, dynamic low‑angle shot.",
+      "A dramatic scene of the same farmer’s shot, the pig collapsing, American soldiers disembarking onto sand, British frigates with billowing sails approaching, captured from a worm’s‑eye perspective.",
+      "Two groups of 1850s soldiers—American and British—standing rigidly on opposite sides of a narrow beach, neither advancing, tense standoff under overcast sky, shot from a mid‑height frontal angle.",
+      "A quiet island camp in the late 1860s, American tents and British red‑coated barracks side by side, soldiers from both nations sharing a fire, viewed from a distant hilltop.",
+      "A formal 1872 diplomatic scene on the island shore, a German emperor’s emblem on a flagpole, American and British officers shaking hands, the island’s silhouette in the background, captured from a side‑view perspective.",
+      "A solitary pig lying dead on a grassy patch of the island, surrounded by fallen leaves, sunrise casting soft light, no humans visible, close‑up ground‑level shot."
+    ],
+    "ai_prompts_done": [
+      "A 19th‑century battlefield on a foggy island, American and British soldiers in period uniforms facing each other, a smoking rifle barrel aimed at a lone pig on the ground, low angle view.",
+      "A panoramic view of San Juan Island in 1859, misty shoreline with American and British flags on opposite cliffs, tense clouds overhead, wide aerial perspective.",
+      "Close‑up of a rugged 1850s coastline, American and British naval officers in period dress standing on opposite rocks, stormy sea behind them, side‑profile shot.",
+      "A humble 1850s potato field on the island, a British‑owned pig wandering among rows, a weary American farmer in period clothing watching, seen from a high angle over the crops.",
+      "An angry farmer in 1850s attire firing a muzzle‑loading rifle at a pig, smoke rising, 64 American troops landing on a beach in the background, three British warships on the horizon, dynamic low‑angle shot.",
+      "A dramatic scene of the same farmer’s shot, the pig collapsing, American soldiers disembarking onto sand, British frigates with billowing sails approaching, captured from a worm’s‑eye perspective.",
+      "Two groups of 1850s soldiers—American and British—standing rigidly on opposite sides of a narrow beach, neither advancing, tense standoff under overcast sky, shot from a mid‑height frontal angle.",
+      "A quiet island camp in the late 1860s, American tents and British red‑coated barracks side by side, soldiers from both nations sharing a fire, viewed from a distant hilltop.",
+      "A formal 1872 diplomatic scene on the island shore, a German emperor’s emblem on a flagpole, American and British officers shaking hands, the island’s silhouette in the background, captured from a side‑view perspective.",
+      "A solitary pig lying dead on a grassy patch of the island, surrounded by fallen leaves, sunrise casting soft light, no humans visible, close‑up ground‑level shot."
+    ],
+    "rap": true,
+    "rap_of": 649,
+    "review_ok": true,
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "commons",
+        "user": "Nicxon.Piaso",
+        "license": "CC BY-SA 4.0",
+        "title": "Kids chasing Pigs.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kids_chasing_Pigs.jpg",
+        "id": "c:101301153"
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "Nature-Pix",
+        "page": "https://pixabay.com/photos/bald-eagle-bird-animal-nature-4313491/",
+        "id": 4313491
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "MrGajowy3",
+        "page": "https://pixabay.com/photos/flowers-potatoes-white-flowers-8064007/",
+        "id": 8064007
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "Hreisho",
+        "page": "https://pixabay.com/photos/cemetery-cross-war-normandy-2595875/",
+        "id": 2595875
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "euranet_plus",
+        "license": "CC BY-SA 2.0",
+        "title": "English part - Citizens’ Corner debate on Europe’s icy standoff with Russia (30321386151).",
+        "page": "https://commons.wikimedia.org/wiki/File:English_part_-_Citizens%E2%80%99_Corner_debate_on_Europe%E2%80%99s_icy_standoff_with_Russia_(30321386151).jpg",
+        "id": "c:52400042"
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "2211438",
+        "page": "https://pixabay.com/photos/old-paper-german-writing-vintage-1347332/",
+        "id": 1347332
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Anna Frodesiak",
+        "license": "CC0",
+        "title": "Dead pig floating in water.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dead_pig_floating_in_water.jpg",
+        "id": "c:26385254"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/washington-monument-sunset-twilight-1628558/",
+        "id": 1628558
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "Julius_Silver",
+        "page": "https://pixabay.com/photos/london-landmark-tower-bridge-3078109/",
+        "id": 3078109
+      }
+    ],
+    "image_queries_done": [
+      "pig being shot",
+      "San Juan Islands",
+      "pig in potato field",
+      "American soldiers landing",
+      "military standoff",
+      "19th century diplomatic meeting",
+      "dead pig",
+      "pig war monument",
+      "Pig War (1859)",
+      "United Kingdom landmark"
+    ]
   }
 ]
