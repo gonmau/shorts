@@ -2369,3 +2369,6 @@
 {"id": "1795938999316-86a286", "time": "2026-11-29 16:56:39", "channel": "KO", "source": "PC", "kind": "promote_ready", "title": "promote_ready.py --start 0", "status": "success", "secs": 0.3, "detail": ""}
 {"id": "1795938999765-5872ae", "time": "2026-11-29 16:56:39", "channel": "KO", "source": "PC", "kind": "apply_review", "title": "apply_review.py", "status": "success", "secs": 0.4, "detail": ""}
 {"id": "1795939009488-58d3e1", "time": "2026-11-29 16:56:49", "channel": "KO", "source": "PC", "kind": "generate_tts", "title": "generate_tts.py --index 768", "status": "success", "secs": 9.7, "detail": ""}
+{"id": "1795939350073-20213f", "time": "2026-11-29 17:02:30", "channel": "KO", "source": "PC", "kind": "promote_ready", "title": "promote_ready.py --start 0", "status": "success", "secs": 0.3, "detail": ""}
+{"id": "1795939350374-806696", "time": "2026-11-29 17:02:30", "channel": "KO", "source": "PC", "kind": "apply_review", "title": "apply_review.py", "status": "success", "secs": 0.3, "detail": ""}
+{"id": "1795939352982-552577", "time": "2026-11-29 17:02:32", "channel": "KO", "source": "PC", "kind": "generate_tts", "title": "generate_tts.py --index 768", "status": "success", "secs": 2.6, "detail": ""}
