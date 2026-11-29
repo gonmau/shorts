@@ -334,6 +334,8 @@ def spell_nums(w):
         return sino(n) + unit
     return re.sub(r"(\d[\d,]*\.?\d*)([가-힣%]*)", lambda m: rep(m).replace("%", "퍼센트"), w)
 
+_USED = {}
+
 def _edge_word(word, out_wav, pitch=0):
     import os, asyncio, edge_tts
     mp3 = str(out_wav) + ".mp3"
@@ -346,15 +348,16 @@ def synth_word(word, out_wav, pitch=0):
     import os
     if os.environ.get("RAP_TTS", "").lower() == "edge":
         try:
-            _edge_word(word, out_wav, pitch); return
+            _edge_word(word, out_wav, pitch); _USED["edge"] = _USED.get("edge", 0) + 1; return
         except Exception as e0:
-            print(f"  Edge 실패({str(e0)[:60]}) -> Supertonic로 대체")
+            _USED["fallback"] = _USED.get("fallback", 0) + 1
+            if _USED["fallback"] == 1: print(f"  ⚠ Edge 실패({type(e0).__name__}: {str(e0)[:80]}) -> Supertonic로 대체")
     try:
         from tts_fallback import supertonic_sentence
-        supertonic_sentence(word, out_wav, "ko", 1.0); return
+        supertonic_sentence(word, out_wav, "ko", 1.0); _USED["supertonic"] = _USED.get("supertonic", 0) + 1; return
     except Exception as e1:
         try:
-            _edge_word(word, out_wav, pitch); return
+            _edge_word(word, out_wav, pitch); _USED["edge"] = _USED.get("edge", 0) + 1; return
         except Exception as e2:
             raise RuntimeError(f"단어 음성 실패: {word} / {str(e1)[:60]} / {str(e2)[:60]}")
 
@@ -373,6 +376,8 @@ def flow(a):
     ap = Path(it.get("audio_path_v2") or (Path("audio") / f"{a.index:04d}_rap_v2.mp3")); tp = Path(it.get("timing_path_v2") or ap.with_name(ap.stem + "_timing.json"))
     ap.parent.mkdir(parents=True, exist_ok=True); work = ap.parent / f"_rapflow_{a.index}"; shutil.rmtree(work, ignore_errors=True); work.mkdir()
     cache, out_lines, timing, pos = {}, [], [], 0.0
+    import os as _os; _USED.clear()
+    print(f"음성 설정: 엔진={_os.environ.get('RAP_TTS') or 'supertonic'} · Supertonic 목소리={_os.environ.get('SUPERTONIC_VOICE_KO') or '기본'} · Edge 목소리={_os.environ.get('TTS_EDGE_VOICE') or '기본'}")
     def word_audio(w, pitch=0):
         if (w, pitch) in cache: return cache[(w, pitch)]
         raw = work / f"w{len(cache):03d}.wav"; synth_word(w, raw, pitch)
@@ -408,7 +413,7 @@ def flow(a):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-b:a", "192k", str(ap)], input=y.tobytes(), check=True)
     json.dump({"voice": "supertonic-rapflow", "rate": "+0%", "volume": "+0%", "pitch": "+0Hz", "sentences": timing, "rap_bpm": a.bpm}, open(tp, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     it["audio_path_v2"] = str(ap); it["timing_path_v2"] = str(tp); it["status_tts_v2"] = "done"; it["tts_voice_v2"] = "supertonic-rapflow"; G.save_db(db)
-    shutil.rmtree(work, ignore_errors=True); print(f"랩 플로우 음성 완료({a.bpm}bpm): {len(lines)}줄, 총 {pos:.1f}초, 단어 {len(cache)}종")
+    shutil.rmtree(work, ignore_errors=True); print(f"랩 플로우 음성 완료({a.bpm}bpm): {len(lines)}줄, 총 {pos:.1f}초, 단어 {len(cache)}종\n실제 사용 엔진(단어 수): {dict(_USED)}")
 
 def fill_gaps(a):
     """이미지를 못 받은 장면(한도 초과·너무 작은 사진 등)을 가장 가까운 장면 이미지로 채운다. 색 카드로 영상을 만들지 않으면서 build_video의 '이미지 누락' 중단을 막는다."""
