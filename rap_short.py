@@ -460,11 +460,16 @@ def beat(a):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", vp, "-vn", "-ac", "2", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout
     v = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2); dur = len(v) / sr; rms = float(np.sqrt((v ** 2).mean())) or 0.1
     sty = pick_style(getattr(a, "style", "auto"), a.index); print(f"비트 스타일: {sty}")
-    b = beat_track(dur, sr, a.bpm, rms, sty)[:, None]; mix = np.clip(v + b, -1, 1).astype(np.float32)
+    b = _fit(beat_track(dur, sr, a.bpm, rms, sty), len(v))[:, None]; mix = np.clip(v + b, -1, 1).astype(np.float32)
     out = str(Path(vp).with_name(Path(vp).stem + "_rap.mp4"))
     with tempfile.NamedTemporaryFile(suffix=".raw", delete=False) as f: f.write(mix.tobytes()); tmp = f.name
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vp, "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", tmp, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
     os.unlink(tmp); it["video_path_beatless"] = vp; it["video_path_v6"] = out; G.save_db(db); print(f"비트 입힘({sty}, {a.bpm}bpm): {out}")
+
+def _fit(b, n):
+    """비트 길이를 음성 샘플 수(n)에 정확히 맞춘다 (int(dur*sr) 반올림 오차 1샘플 방지)."""
+    import numpy as np
+    return np.pad(b, (0, max(0, n - len(b))))[:n]
 
 def preview(a):
     """영상 없이 랩 음성(+비트)만 mp3 로 만들어 미리 듣는다. 비트 스타일/BPM 비교용."""
@@ -477,7 +482,7 @@ def preview(a):
     v = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2); dur = len(v) / sr; rms = float(np.sqrt((v ** 2).mean())) or 0.1
     sty = pick_style(getattr(a, "style", "auto"), a.index)
     out = Path(ap).with_name(f"{Path(ap).stem}_preview_{sty.replace(':', '_')}.mp3")
-    mix = v if sty == "none" else np.clip(v + beat_track(dur, sr, a.bpm, rms, sty)[:, None], -1, 1).astype(np.float32)
+    mix = v if sty == "none" else np.clip(v + _fit(beat_track(dur, sr, a.bpm, rms, sty), len(v))[:, None], -1, 1).astype(np.float32)
     with tempfile.NamedTemporaryFile(suffix=".raw", delete=False) as f: f.write(mix.tobytes()); tmp = f.name
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", tmp, "-b:a", "192k", str(out)], check=True); os.unlink(tmp)
     print(f"미리듣기 파일({sty}, {a.bpm}bpm): {out}")
