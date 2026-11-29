@@ -91436,5 +91436,410 @@
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0775_모로코.mp4",
     "youtube_id": "sNXFddpHuU4",
     "uploaded_at": "2026-11-29T18:54:02.954145+09:00"
+  },
+  {
+    "topic": "남중국해 해상 무역 규모",
+    "hook": "남중국해 주변 주요 해협 8곳을 통과한 무역, 2024년 약 6조 4천억 달러!",
+    "body": "남중국해는 인도양과 태평양을 연결하며 중국, 일본, 한국을 비롯한 동아시아 경제권의 핵심 해상 물류 통로다. 말라카 해협과 대만 해협을 포함한 8개 주요 해협은 세계 무역의 중요한 길목이다.",
+    "twist": "한국 역시 이 바닷길에 크게 의존한다. 2024년 한국 무역의 22%가 대만 해협, 13%가 말라카 해협을 통과했다.",
+    "caveat": "연간 무역액 $3.36 trillion은 위키피디아 발췌문에 근거했으며, 구체 연도는 명시되지 않았다.",
+    "country": "싱가포르",
+    "theme": "영토/국경",
+    "wiki_title": "Territorial disputes in the South China Sea",
+    "source_url": "https://en.wikipedia.org/wiki/Territorial_disputes_in_the_South_China_Sea",
+    "verify_note": "Territorial disputes in the South China Sea",
+    "confidence": "source",
+    "created_at": "2026-11-08T07:43:57.133758+00:00",
+    "status": "video_done",
+    "narration": "Yo, 2024년 남중국해 8개 해협 통과 무역, 6조4천억 달러 통로.\n2024년 전 세계 물류 흐름, 인도양‑태평양 잇는 핵심 통로, No way.\n말라카·대만 해협, 각각 2조4천억 넘는 물동량 요충.\n그 물결 타고 중동 에너지, 유럽 상품 동아시아로 흐르는 요충.\n우리나라도 예외 없어, 2024년 무역 22% 대만 해협 무역.\n말라카 해협 지나면 한국 전체 무역 13% 차지, 바로 무역.\n석유·가스 수입도 여기 의존, 해협이 우리 에너지 생명.\n그게 바로 우리 삶을 이어주는 생명.",
+    "title_line1": "남중국해",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "6조 4천억 달러"
+      },
+      {
+        "s": 2,
+        "text": "인도양과 태평양 연결"
+      },
+      {
+        "s": 3,
+        "text": "8개 주요 해협"
+      },
+      {
+        "s": 6,
+        "text": "말라카 해협 13%"
+      },
+      {
+        "s": 7,
+        "text": "일상의 생명선"
+      }
+    ],
+    "image_queries": [
+      "South China Sea cargo ships",
+      "Indian Ocean Pacific connection map",
+      "Malacca Strait shipping lane",
+      "Energy tankers crossing South China Sea",
+      "South China Sea Korean cargo ships",
+      "Malacca Strait container ships",
+      "Oil tanker at sea",
+      "South China Sea global trade route",
+      "Territorial disputes in the",
+      "Singapore landmark"
+    ],
+    "scene_count": 10,
+    "highlight_style": {
+      "effect": "타자기",
+      "scale": 0.9,
+      "font": "",
+      "x": 50,
+      "y": null,
+      "color_hl": "#FFE200",
+      "color_base": "#FFFFFF",
+      "stroke": "#000000"
+    },
+    "narration_original": "남중국해 주변 주요 해협 8곳을 통과한 무역, 2024년 약 6조 4천억 달러! 이곳은 인도양과 태평양을 연결하며 세계 해상 물류의 핵심 통로 역할을 합니다. 특히 말라카 해협과 대만 해협은 각각 2조 4천억 달러가 넘는 상품이 오가는 세계적인 물류 요충지입니다. 중동의 에너지와 유럽의 상품도 이 바닷길을 거쳐 동아시아로 이동합니다. 우리나라도 예외가 아닙니다.2024년 한국 무역의 약 22%가 대만 해협을 통과했습니다. 말라카 해협을 통과한 무역도 한국 전체 무역의 약 13%에 달했습니다. 특히 이 해협들은 석유와 천연가스 같은 에너지 수입에도 중요한 역할을 합니다. 결국 남중국해의 바닷길은 단순한 항로가 아니라 세계 경제와 우리 일상을 연결하는 생명선인 셈입니다.",
+    "fact_verifiability": "user",
+    "fact_risk": "user-reviewed",
+    "fact_applied": true,
+    "image_check": [
+      {
+        "verdict": "ok",
+        "clip": 0.2355,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "97427bbff71e",
+        "at": "2026-11-08 17:59",
+        "scene": 1,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2347,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "8e802762e772",
+        "at": "2026-11-08 17:59",
+        "scene": 2,
+        "rejected_ids": [
+          600497,
+          695164,
+          9755525,
+          "c:202535323",
+          "c:50112731",
+          "c:67207070"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2569,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "c6c32fdc279f",
+        "at": "2026-11-08 17:59",
+        "scene": 3,
+        "rejected_ids": [
+          10038606,
+          "c:202535323"
+        ]
+      },
+      {
+        "verdict": "bad",
+        "clip": 0.2033,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "34fc2f017e37",
+        "at": "2026-11-08 17:59",
+        "scene": 4,
+        "rejected_ids": [
+          10038606,
+          9762992,
+          9983074,
+          9985148,
+          "c:202535323",
+          "c:50112731",
+          "c:67207068",
+          "c:67207070"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2299,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "28c1cf92b466",
+        "at": "2026-11-08 17:59",
+        "scene": 5,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.3119,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "3436d62c7ed4",
+        "at": "2026-11-08 17:59",
+        "scene": 6,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.29,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "b9dcdc21eed8",
+        "at": "2026-11-08 17:59",
+        "scene": 7,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "bad",
+        "clip": 0.1976,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "ee2d95670178",
+        "at": "2026-11-08 17:59",
+        "scene": 8,
+        "rejected_ids": [
+          241665,
+          9983074,
+          9985148,
+          "c:194218375",
+          "c:194218383",
+          "c:51008393"
+        ]
+      }
+    ],
+    "redo_ts": 1794129620.8772047,
+    "overlays": [
+      {
+        "text": "세계 해상 물류 핵심",
+        "start": 6.8,
+        "dur": 4.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#8A5CFF",
+        "stroke": "#000000",
+        "bold": true,
+        "font": "",
+        "effect": "페이드",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "말라카 해협, 대만 해협",
+        "start": 12.3,
+        "dur": 4.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#5CD6FF",
+        "stroke": "#000000",
+        "bold": true,
+        "font": "",
+        "effect": "슬라이드업",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "중동, 유럽의 동아시아 바닷길",
+        "start": 20.0,
+        "dur": 5.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#5CD6FF",
+        "stroke": "#000000",
+        "bold": true,
+        "font": "",
+        "effect": "슬라이드업",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "대만해협, 한국 무역 22%",
+        "start": 25.5,
+        "dur": 4.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FFE200",
+        "stroke": "#000000",
+        "bold": true,
+        "font": "",
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "말라카해협, 한국 무역 13%",
+        "start": 32.9,
+        "dur": 4.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FFE200",
+        "stroke": "#000000",
+        "bold": true,
+        "font": "",
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "에너지 수입 통로",
+        "start": 38.6,
+        "dur": 3.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#5CD6FF",
+        "stroke": "#000000",
+        "bold": true,
+        "font": "",
+        "effect": "팝",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "우리 일상의 생명선",
+        "start": 44.2,
+        "dur": 5.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FF3B30",
+        "stroke": "#000000",
+        "bold": true,
+        "font": "",
+        "effect": "깜빡임",
+        "bg": "#FFFFFF"
+      }
+    ],
+    "need": "practical",
+    "emotion": "curiosity",
+    "rap": true,
+    "rap_of": 583,
+    "review_ok": true,
+    "ai_prompts": [
+      "Aerial view of bustling cargo ships navigating the eight narrow straits of the South China Sea, with visible trade routes highlighted in glowing lines, modern day, sunrise lighting.",
+      "Close-up from the deck of a container vessel cruising through a tight South China Sea channel, waves splashing, cargo cranes in the distance, 2024 setting.",
+      "Wide-angle satellite-style illustration of global logistics, showing the Indian Ocean connecting to the Pacific via a bright corridor of shipping lanes, contemporary era, dusk sky.",
+      "Low-angle perspective from the water surface looking up at massive container ships crossing the Indo‑Pacific gateway, with distant storm clouds, 2024 modern vessels.",
+      "Panoramic view of the busy Malacca and Taiwan Straits, dense traffic of tankers and container ships, illuminated by night lights, present day.",
+      "Dynamic shot from above of oil tankers riding large waves, heading from the Middle East toward Europe and East Asia, with swirling sea foam, 2024.",
+      "Medium shot of a Korean flag-painted cargo ship entering the Taiwan Strait, surrounded by other vessels, clear sky, contemporary trade scene.",
+      "Bird's‑eye view of the Malacca Strait with a swarm of ships, a highlighted segment showing 13% of South Korea's trade volume, modern day.",
+      "Side view of a bustling port at the mouth of the Malacca Strait, cranes loading containers, with a subtle overlay indicating 13% of Korean trade, present era.",
+      "Underwater perspective showing a pipeline of oil and gas flowing beneath the strait, with silhouettes of ships above, emphasizing the lifeline for energy, 2024."
+    ],
+    "ai_prompts_done": [
+      "Aerial view of bustling cargo ships navigating the eight narrow straits of the South China Sea, with visible trade routes highlighted in glowing lines, modern day, sunrise lighting.",
+      "Close-up from the deck of a container vessel cruising through a tight South China Sea channel, waves splashing, cargo cranes in the distance, 2024 setting.",
+      "Wide-angle satellite-style illustration of global logistics, showing the Indian Ocean connecting to the Pacific via a bright corridor of shipping lanes, contemporary era, dusk sky.",
+      "Low-angle perspective from the water surface looking up at massive container ships crossing the Indo‑Pacific gateway, with distant storm clouds, 2024 modern vessels.",
+      "Panoramic view of the busy Malacca and Taiwan Straits, dense traffic of tankers and container ships, illuminated by night lights, present day.",
+      "Dynamic shot from above of oil tankers riding large waves, heading from the Middle East toward Europe and East Asia, with swirling sea foam, 2024.",
+      "Medium shot of a Korean flag-painted cargo ship entering the Taiwan Strait, surrounded by other vessels, clear sky, contemporary trade scene.",
+      "Bird's‑eye view of the Malacca Strait with a swarm of ships, a highlighted segment showing 13% of South Korea's trade volume, modern day.",
+      "Side view of a bustling port at the mouth of the Malacca Strait, cranes loading containers, with a subtle overlay indicating 13% of Korean trade, present era.",
+      "Underwater perspective showing a pipeline of oil and gas flowing beneath the strait, with silhouettes of ships above, emphasizing the lifeline for energy, 2024."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aerial view of bustling cargo ships navigating the eight narrow straits of the S"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close-up from the deck of a container vessel cruising through a tight South Chin"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide-angle satellite-style illustration of global logistics, showing the Indian "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Low-angle perspective from the water surface looking up at massive container shi"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Panoramic view of the busy Malacca and Taiwan Straits, dense traffic of tankers "
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dynamic shot from above of oil tankers riding large waves, heading from the Midd"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Medium shot of a Korean flag-painted cargo ship entering the Taiwan Strait, surr"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Bird's‑eye view of the Malacca Strait with a swarm of ships, a highlighted segme"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Side view of a bustling port at the mouth of the Malacca Strait, cranes loading "
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Underwater perspective showing a pipeline of oil and gas flowing beneath the str"
+      }
+    ],
+    "image_queries_done": [
+      "South China Sea cargo ships",
+      "Indian Ocean Pacific connection map",
+      "Malacca Strait shipping lane",
+      "Energy tankers crossing South China Sea",
+      "South China Sea Korean cargo ships",
+      "Malacca Strait container ships",
+      "Oil tanker at sea",
+      "South China Sea global trade route",
+      "Territorial disputes in the",
+      "Singapore landmark"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0776_싱가포르_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0776_싱가포르_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0776_싱가포르.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0776_싱가포르_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0776_싱가포르.mp4",
+    "youtube_id": "_4wo6mNYzNA",
+    "uploaded_at": "2026-11-29T21:18:40.175105+09:00"
   }
 ]
