@@ -88651,6 +88651,237 @@
     "uploaded_at": "2026-11-28T15:19:07.268480+09:00"
   },
   {
+    "topic": "베트남(Vietnam) 반부패 캠페인으로 드러난 반천발(Vạn Thịnh Phát) 사기 사건",
+    "hook": "270억 달러 규모 사기, 누가 주도했을까?",
+    "body": "반천발 그룹(Vạn Thịnh Phát Group)과 그 지도자 트루옹 미 란(Trương Mỹ Lan)은 사이공 공동주식상업은행(SC Bank)을 목표로 거대한 사기 조직을 꾸몄다.",
+    "twist": "이 사건은 베트남 역사상 최대 규모의 금융 사기 재판으로 기록됐다.",
+    "caveat": "호치민시 인민법원(Ho Chi Minh City People's Court) 기록에 근거한다.",
+    "country": "베트남",
+    "theme": "법/제도",
+    "wiki_title": "Vạn Thịnh Phát fraud case",
+    "source_url": "https://en.wikipedia.org/wiki/V%E1%BA%A1n_Th%E1%BB%8Bnh_Ph%C3%A1t_fraud_case",
+    "verify_note": "Vạn Thịnh Phát fraud case",
+    "confidence": "source",
+    "created_at": "2026-11-07T00:20:19.401700+00:00",
+    "status": "video_done",
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-17",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 7,
+      "reason": "반천발 사기 사건은 베트남 고유 사건이며, 금액·주체·법원 기록 등 구체적 수치와 절차가 제시돼 매우 구체적이지만, 공개된 자료가 제한적이라 완전 검증은 어려움.",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+      ]
+    },
+    "curate_why": "광대한 영토·숫자",
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "The Vạn Thịnh Phát case, officially referred to by the People's Court of Ho Chi Minh City, Vietnam as the Trương Mỹ Lan and Accomplices case, was a major economic corruption scandal involving the Vạn Thịnh Phát Group joint-stock company. Under the leadership of billionaire Trương Mỹ Lan for over a decade, Vạn Thịnh Phát orchestrated a large-scale fraud scheme targeting the Sai Gon Joint Stock Commercial Bank (SCB).\nThe Vạn Thịnh Phát scandal was exposed during the anti-corruption Blazing Furnace campaign initiated by General Secretary Nguyễn Phú Trọng. The total damage from the case was estimated at ₫677 trillion (approximately US$27 billion), with fraudulent disbursements reaching ₫1 quadrillion (approximately US$44 billion) through SCB loan documents. This made it one of the largest economic scandals in Vietnam's history, surpassing the 1 Malaysia Development Berhad scandal in Malaysia and making it the largest corruption case in Southeast Asia. Many senior officials, including high-ranking leaders, were implicated, and a total of 86 individuals were charged.\nAccording to the People's Court of Ho Chi Minh City, the trial of the Vạn Thịnh Phát case was to be conducted in two phases: the first focused on investigation, prosecution, and asset recovery; the second phase addressed issues related to fraudulent corporate bonds. \nThe first-phase trial took place from March 5 to April 11, 2024, with the participation of 200 lawyers and 86 defendants, seven of whom were absent. Trương Mỹ Lan was sentenced to death; four accomplices received life sentences, while the remaining defendants were sentenced to prison terms ranging from three years of suspended sentence to 20 years. Trương Mỹ Lan's husband and niece were respectively sentenced to 9 and 17 years in prison.\n== Background ==\nTrương Mỹ Lan, born on October 13, 1956, is a Vietnamese businesswoman of Chinese descent. She was born in Saigon, Republic of Vietnam (now Ho Chi Minh City, Vietnam). Before becoming the owner of a major corporation in Vietnam, she sold cosmetics at Bến Thành Market, Ho Chi Minh City, with financial support from her mother. In 1992, she married Hong Kong businessman Eric Chu Nap-kee (Chu Lập Cơ). Together, they founded Vạn Thịnh Phát Group, initially focusing on trade, business, restaurants, and hotels in the aftermath of the Đổi Mới reforms.\nIn 2007, Vạn Thịnh Phát established two subsidiaries: Vạn Thịnh Phát Investment Group and An Đông Investment. After gaining control of Saigon Commercial Bank (SCB) through shareholdings, SCB became one of the largest commercial banks in Vietnam by asset size. Simultaneously, Vạn Thịnh Phát grew into one of Vietnam’s wealthiest real estate companies, developing a range of high-end projects, including luxury residential buildings, office towers, hotels, and shopping centers.\nTimes Square Investment JSC, a subsidiary of Vạn Thịnh Phát, owns a prime property with frontages on Nguyễn Huệ Walking Street and the Union Square Saigon (formerly named as Vincom Center A), a complex of shopping and Mandarin Oriental hotel, which was the place of the former Eden Passage Mall that features four frontages. The Times Square Investment building (located at 22–36 Nguyễn Huệ, District 1) is chaired by Eric Chu. This building was used as collateral for loans at Saigon Commercial Bank (SCB), while the SCB headquarters is located at Bitexco Office Building, 19–25 Nguyễn Huệ. Despite controlling significant assets, little information is publicly available about Trương Mỹ Lan or her family.\n=== Burning Furnace campaign ===\nCorruption in Vietnam expanded during the tenure of Prime Minister Nguyễn Tấn Dũng. In 2016, the Communist Party of Vietnam launched the anti-corruption campaign known as the Blazing Furnace, initiated by General Secretary Ngu",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "677조 원(≈ 27 억 달러) 규모의 사기가 어떻게 일어났는지 궁금하시죠?",
+      "sentences": 5,
+      "ground_done": true
+    },
+    "narration": "Yo, 270억 달러, 677조 동 사기, 궁금하지 라네.\n베트남 호치민 법원, 트루옹 미란, SC은행서 빼돌렸라네.\n횡령·사기액 125억 달러, 총 피해 270억 달러다네.\n2024년 4월, 법원은 트루옹 미란에게 사형 선고했다네.\n이 사건, 베트남 사기 재판 최대 기록, 끝이네.",
+    "title_line1": "베트남 대규모 사기",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "270억 달러 *사기* 궁금?"
+      },
+      {
+        "s": 2,
+        "text": "*허위 대출* 125억 달러"
+      },
+      {
+        "s": 3,
+        "text": "법원의 *사형* 선고"
+      }
+    ],
+    "image_queries": [
+      "Vietnam bank building",
+      "Ho Chi Minh City skyline",
+      "Vietnam courthouse",
+      "Vietnam prison cell",
+      "Vietnam courtroom interior",
+      "Vạn Thịnh Phát fraud",
+      "Vietnam landmark",
+      "Vietnam culture",
+      "Vietnam street",
+      "Vietnam people"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "반천발사기",
+      "트루옹미란",
+      "SCBank",
+      "호치민인민법원",
+      "베트남반부패"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "bignum",
+      "title": "사기 규모",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "$",
+      "rows": [
+        {
+          "label": "총액",
+          "value": null,
+          "text": "270억 달러"
+        },
+        {
+          "label": "동액",
+          "value": null,
+          "text": "677조 동"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "677 trillion fraud paperwork, documentary scene",
+      "stack of bank loan documents on a desk, no text, documentary scene",
+      "flame furnace operation raid, documentary scene",
+      "Vietnam prison cell, documentary scene",
+      "Vietnam courtroom interior, documentary scene",
+      "Vạn Thịnh Phát fraud, documentary scene",
+      "Vietnam landmark, documentary scene",
+      "Vietnam culture scene",
+      "Vietnam street, documentary scene",
+      "Vietnam people, documentary scene"
+    ],
+    "ai_prompts_done": [
+      "677 trillion fraud paperwork, documentary scene",
+      "stack of bank loan documents on a desk, no text, documentary scene",
+      "flame furnace operation raid, documentary scene",
+      "Vietnam prison cell, documentary scene",
+      "Vietnam courtroom interior, documentary scene",
+      "Vạn Thịnh Phát fraud, documentary scene",
+      "Vietnam landmark, documentary scene",
+      "Vietnam culture scene",
+      "Vietnam street, documentary scene",
+      "Vietnam people, documentary scene"
+    ],
+    "redo_ts": 1795352175.740879,
+    "narration_original": "약 270억 달러, 677조 동 규모의 사기가 어떻게 일어났는지 궁금하시죠? 베트남 호치민시 인민법원은 반천발 그룹 회장 트루옹 미 란이 사이공 공동주식상업은행(SC Bank)에서 허위 대출로 거액을 빼돌렸다고 판단했습니다. 보도에 따르면 횡령·사기액은 약 125억 달러, 법원이 본 총 피해 추정액은 약 270억 달러에 이릅니다. 2024년 4월, 법원은 트루옹 미 란에게 사형을 선고했습니다. 하나의 은행을 둘러싼 사기가 베트남 역사상 최대 규모의 금융 사기 재판으로 기록된 것입니다.",
+    "fact_verifiability": "user",
+    "fact_risk": "user-reviewed",
+    "fact_applied": true,
+    "title_opts": {
+      "color1": "#000000",
+      "color2": "#C800FF",
+      "colors1": {
+        "0": "#38e415"
+      },
+      "colors2": {
+        "1": "#ff0038"
+      }
+    },
+    "rap": true,
+    "rap_of": 565,
+    "review_ok": true,
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "KaiPilger",
+        "page": "https://pixabay.com/photos/city-of-london-bank-london-england-4481399/",
+        "id": 4481399
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "InstagramFOTOGRAFIN",
+        "page": "https://pixabay.com/photos/vietnam-me-ho-chi-saigon-twilight-4131606/",
+        "id": 4131606
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "Brandonrush",
+        "license": "CC0",
+        "title": "Vietnam Era monument on Conway County Courthouse grounds.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Vietnam_Era_monument_on_Conway_County_Courthouse_grounds.jpg",
+        "id": "c:129050809"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vietnam prison cell, documentary scene"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vietnam courtroom interior, documentary scene"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vạn Thịnh Phát fraud, documentary scene"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vietnam landmark, documentary scene"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vietnam culture scene"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vietnam street, documentary scene"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vietnam people, documentary scene"
+      }
+    ],
+    "image_queries_done": [
+      "Vietnam bank building",
+      "Ho Chi Minh City skyline",
+      "Vietnam courthouse",
+      "Vietnam prison cell",
+      "Vietnam courtroom interior",
+      "Vạn Thịnh Phát fraud",
+      "Vietnam landmark",
+      "Vietnam culture",
+      "Vietnam street",
+      "Vietnam people"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "audio\\0764_rap_v2.mp3",
+    "timing_path_v2": "audio\\0764_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0764_베트남.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0764_베트남_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0764_베트남.mp4",
+    "youtube_id": "H-UCYhHpdm0",
+    "uploaded_at": "2026-11-28T15:45:42.185858+09:00"
+  },
+  {
     "topic": "스페인(Habsburg Spain)의 제국, 한 왕이 두 대륙을 동시에 통치",
     "hook": "남미와 필리핀을 지배하고, 영국까지 정복하려 했던 스페인의 왕이 있었습니다!",
     "body": "16세기 스페인은 유럽과 아메리카에 걸친 거대한 제국을 형성했습니다. 그 중심에는 펠리페 2세가 있었죠. 그의 아버지는 신성로마제국 황제이자 스페인 왕이었던 카를 5세였습니다.",
@@ -89041,5 +89272,700 @@
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0764_스페인.mp4",
     "youtube_id": "4gFZDCz69V4",
     "uploaded_at": "2026-11-28T18:45:28.426648+09:00"
+  },
+  {
+    "topic": "하니시 제도(Hanish Islands) 분쟁의 짧은 전투와 국제 판결",
+    "hook": "3일간 섬을 차지하기 위해 전쟁을 벌였는데, 3년 뒤 국제중재에서 영토 주인이 바뀌었다면 믿으시겠습니까?",
+    "body": "1995년 예멘과 에리트레아는 홍해의 하니시 제도를 둘러싸고 무력 충돌을 벌였습니다.",
+    "twist": "전투에서는 에리트레아가 섬을 점령했지만, 국제중재 결과 주요 섬들의 영유권은 예멘에 돌아갔습니다.",
+    "caveat": "이 사건은 1995년 전투와 1998년 판결에 한정된 사례이며, 이후 상황은 변동될 수 있다.",
+    "country": "예멘",
+    "theme": "영토/국경",
+    "wiki_title": "Hanish Islands conflict",
+    "source_url": "https://en.wikipedia.org/wiki/Hanish_Islands_conflict",
+    "verify_note": "Hanish Islands conflict",
+    "confidence": "source",
+    "created_at": "2026-11-07T00:18:16.837749+00:00",
+    "status": "video_done",
+    "narration": "3일 섬 잡으려 전쟁했네, 3년 뒤 중재서 바뀐 줄 알겠네.\n1995년 12월, 예멘·에리트레아 홍해 하니시서 격돌했네.\n15일부터 17일, 에리트레아는 그레이터 잡고, 예멘은 주카르 차지됐네.\n양국 중재 맡겨, 1998년 10월 판결이 확정됐네.\n중재판정부는 그레이터 포함 하니시 제도들을 예멘 영토로 인정했네.\n반면 모하바카·헤이콕 등은 에리트레아 영토로 판정했네.\n전투 점령과 국제법 판정, 결과가 엇갈려서 다네.\n총 들고 차지한 땅과 법이 인정한 영토, 어디가 진짜다네.",
+    "title_line1": "하니시 제도 3일 전쟁",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "단 *3일간의 전투*"
+      },
+      {
+        "s": 2,
+        "text": "홍해의 *하니시 제도*"
+      },
+      {
+        "s": 3,
+        "text": "에리트레아군 *섬 점령*"
+      },
+      {
+        "s": 4,
+        "text": "1998년 *국제중재*"
+      },
+      {
+        "s": 5,
+        "text": "주요 섬은 *예멘 영토*"
+      },
+      {
+        "s": 6,
+        "text": "전투와 판정은 *달랐다*"
+      },
+      {
+        "s": 8,
+        "text": "영토의 주인은 *누가 결정할까?*"
+      }
+    ],
+    "image_queries": [
+      "Greater Hanish Island Red Sea aerial view",
+      "Eritrea Yemen Hanish Islands 1995 military conflict historical",
+      "Eritrean troops Hanish Island 1995 archival photo",
+      "Permanent Court of Arbitration Hague building",
+      "Greater Hanish Island deserted coastline",
+      "Eritrea Yemen territorial dispute Red Sea map",
+      "international arbitration judges courtroom",
+      "Hanish Islands Yemen Eritrea sovereignty map",
+      "Hanish Islands conflict",
+      "Yemen landmark"
+    ],
+    "scene_count": 10,
+    "narration_original": "3일간 섬을 차지하기 위해 전쟁을 벌였는데, 3년 뒤 국제중재에서 영토 주인이 바뀌었다면 믿으시겠습니까? 1995년 12월, 예멘과 에리트레아는 홍해의 하니시 제도를 둘러싸고 무력 충돌을 벌였습니다. 15일부터 17일까지 이어진 전투에서 에리트레아군은 그레이터 하니시섬을 점령했고, 예멘군은 주카르섬을 차지했습니다. 이후 양국은 영토 분쟁을 국제중재에 맡겼고, 1998년 10월 판정이 내려졌습니다. 중재판정부는 그레이터 하니시를 포함한 주요 하니시 제도의 섬들을 예멘 영토로 인정했습니다. 반면 모하바카와 헤이콕 제도 등 일부 섬과 암초는 에리트레아 영토로 판정했습니다. 흥미로운 점은 전투에서 섬을 점령한 결과와 국제법에 따른 영유권 판정이 서로 달랐다는 것입니다. 그렇다면 총을 들고 차지한 땅과 국제법이 인정하는 영토는 무엇이 달랐던 걸까요?",
+    "fact_verifiability": "user",
+    "fact_risk": "user-reviewed",
+    "fact_applied": true,
+    "image_check": [
+      {
+        "verdict": "ok",
+        "clip": 0.2426,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "00196428146a",
+        "at": "2026-11-07 15:08",
+        "scene": 1,
+        "rejected_ids": [
+          3018634,
+          4408573
+        ]
+      },
+      {
+        "verdict": "bad",
+        "clip": 0.1126,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "b4e633da3763",
+        "at": "2026-11-07 15:08",
+        "scene": 2,
+        "rejected_ids": [
+          4499000,
+          469503,
+          9764984
+        ]
+      },
+      {
+        "verdict": "bad",
+        "clip": 0.1461,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "006ce62da81d",
+        "at": "2026-11-07 15:08",
+        "scene": 3,
+        "rejected_ids": [
+          256889,
+          3018634,
+          7666143
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2458,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "1e4f2061f87c",
+        "at": "2026-11-07 15:08",
+        "scene": 4,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.238,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "d0e922c4e58f",
+        "at": "2026-11-07 15:08",
+        "scene": 5,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "bad",
+        "clip": 0.1731,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "35d2081b435e",
+        "at": "2026-11-07 15:08",
+        "scene": 6,
+        "rejected_ids": [
+          230012,
+          547526,
+          8526430
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.3514,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "e39621905a66",
+        "at": "2026-11-07 15:08",
+        "scene": 7,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2732,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "3c0e5cdf2833",
+        "at": "2026-11-07 15:08",
+        "scene": 8,
+        "rejected_ids": [
+          62823,
+          950353
+        ]
+      }
+    ],
+    "overlays": [
+      {
+        "text": "3일 전쟁, 3년 후 주인 바껴!?",
+        "start": 0.1,
+        "dur": 3.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FF3B30",
+        "stroke": "#000000",
+        "bold": true,
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "1995년 12월, 예멘 vs. 에리트레아 무력충돌",
+        "start": 7.4,
+        "dur": 3.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FF3B30",
+        "stroke": "#000000",
+        "bold": true,
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "3일 전투, 에리트리아 : 하니시섬 점령",
+        "start": 14.6,
+        "dur": 4.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#2ECC71",
+        "stroke": "#000000",
+        "bold": true,
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "에멘군 : 주카르섬 점령",
+        "start": 19.0,
+        "dur": 4.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FF3B30",
+        "stroke": "#000000",
+        "bold": true,
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "국재중재, 1998년 10월 판정 내려져",
+        "start": 23.0,
+        "dur": 5.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FF5FA2",
+        "stroke": "#000000",
+        "bold": true,
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "중재판정부, 주요섬을 예멘 영토로 인정!",
+        "start": 36.2,
+        "dur": 5.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#FF5FA2",
+        "stroke": "#000000",
+        "bold": true,
+        "effect": "타자기",
+        "bg": "#FFFFFF"
+      },
+      {
+        "text": "국제법 기준이..?",
+        "start": 49.1,
+        "dur": 5.0,
+        "pos": "직접",
+        "x": 50.0,
+        "y": 50.0,
+        "size": 80,
+        "color": "#2F80FF",
+        "stroke": "#000000",
+        "bold": true,
+        "effect": "페이드",
+        "bg": "#FFFFFF"
+      }
+    ],
+    "need": "curiosity",
+    "emotion": "surprise",
+    "rap": true,
+    "rap_of": 556,
+    "review_ok": true,
+    "ai_prompts": [
+      "A low-angle view of soldiers storming a small Red Sea island with smoke and artillery fire, 1990s military uniforms, harsh desert sky.",
+      "A bird's-eye view of the same island three years later, showing abandoned trenches and a diplomatic tent with flags, sunrise lighting.",
+      "A wide shot of naval vessels from Yemen and Eritrea clashing near the Hanish Islands in December 1995, choppy sea and distant coastline.",
+      "An overhead drone perspective of Eritrean forces securing Greater Hanish while Yemeni troops occupy Jukkar, dotted with sand dunes and scattered equipment.",
+      "A close-up side view of Eritrean marines raising a flag on Greater Hanish, with Yemeni soldiers retreating on the opposite shore, late afternoon light.",
+      "A courtroom-like setting rendered as a panoramic illustration of an international arbitration hall in October 1998, judges in robes, maps on tables.",
+      "A dramatic low-angle depiction of a tribunal's decision scroll hovering over Greater Hanish, with Yemeni flag colors subtly illuminated.",
+      "A high-angle view of Mohaba and Heykoc islands bathed in sunrise, Eritrean flags planted, gentle waves lapping the shore.",
+      "A split-scene composition contrasting chaotic battle remnants on one side with solemn legal documents on the other, highlighting conflicting outcomes.",
+      "A tilted perspective of a soldier holding a rifle standing on disputed land, juxtaposed with a glowing legal boundary line on a map, questioning legitimacy."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "marcinjozwiak",
+        "page": "https://pixabay.com/photos/production-facility-logistic-4408573/",
+        "id": 4408573
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "Matias_Luge",
+        "page": "https://pixabay.com/photos/modelling-miniature-plastic-hobby-9764984/",
+        "id": 9764984
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "fotoblend",
+        "page": "https://pixabay.com/photos/photos-nostalgia-retro-photography-7666143/",
+        "id": 7666143
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "MarcusFriedrich",
+        "page": "https://pixabay.com/photos/leipzig-building-saxony-germany-6367607/",
+        "id": 6367607
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "Walkerssk",
+        "page": "https://pixabay.com/photos/beach-sea-panorama-panoramic-1824855/",
+        "id": 1824855
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "MartinStr",
+        "page": "https://pixabay.com/photos/boxfish-dive-underwater-red-sea-230012/",
+        "id": 230012
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/courtroom-benches-seats-law-898931/",
+        "id": 898931
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "miniformat65",
+        "page": "https://pixabay.com/photos/chameleon-reptile-animal-233095/",
+        "id": 233095
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "stevepb",
+        "page": "https://pixabay.com/photos/egg-hammer-hit-beat-fragile-583163/",
+        "id": 583163
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "title": "Ancient Ma'rib 01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ancient_Ma%27rib_01.jpg",
+        "id": "c:18341048"
+      }
+    ],
+    "image_queries_done": [
+      "Greater Hanish Island Red Sea aerial view",
+      "Eritrea Yemen Hanish Islands 1995 military conflict historical",
+      "Eritrean troops Hanish Island 1995 archival photo",
+      "Permanent Court of Arbitration Hague building",
+      "Greater Hanish Island deserted coastline",
+      "Eritrea Yemen territorial dispute Red Sea map",
+      "international arbitration judges courtroom",
+      "Hanish Islands Yemen Eritrea sovereignty map",
+      "Hanish Islands conflict",
+      "Yemen landmark"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "audio\\0766_rap_v2.mp3",
+    "timing_path_v2": "audio\\0766_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0766_예멘.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0766_예멘_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0766_예멘.mp4",
+    "youtube_id": "-NGBdFbUiG0",
+    "uploaded_at": "2026-11-28T20:50:31.801442+09:00"
+  },
+  {
+    "topic": "800 위켓을 잡은 유일한 투수",
+    "hook": "크리켓에서 타자를 800번이나 아웃시킨 투수가 있습니다. 그런데 그의 투구 동작은 오랫동안 반칙이라는 의심을 받았습니다.",
+    "body": "스리랑카의 무티아 무라리타란은 테스트 경기에서 800위켓이라는 역대 최다 기록을 세웠습니다.",
+    "twist": "그의 독특한 투구 동작은 공을 던지는 것이 아니냐는 논란을 일으켰고, 결국 국제 크리켓의 투구 규정에도 영향을 주었습니다.",
+    "caveat": "위 기록은 2026년까지의 국제 경기 기록에 한정된다.",
+    "country": "스리랑카",
+    "theme": "법/제도",
+    "wiki_title": "Muttiah Muralitharan",
+    "source_url": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan",
+    "verify_note": "Muttiah Muralitharan",
+    "confidence": "source",
+    "created_at": "2026-11-06T01:12:14.224886+00:00",
+    "status": "video_done",
+    "narration": "Yo, 크리켓 투수 800번 타자 아웃했네.\n그 투구 동작 반칙 의심 받아도 아웃했네.\n스리랑카 무티아 무라리타란 800위켓 기록했네.\n위켓은 야구 아웃 비슷한 기록했네.\n삼진뿐 아니라 여러 방식으로 아웃됐네.\n호주 셰인 워른 708개 기록도 됐네.\n92개 차이 나는 거, 큰 차이였네.\n무라리타란 투구 독특해 던지는 게 아니었네.\nICC 15도 허용 기준 과학 검사까지 했네.\n2010 인도 마지막 테스트서 800번째 위켓 달성했네.\n끊임없는 논란 속에 기록 완성, 무라리타란이었네.",
+    "title_line1": "800위켓의 전설",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*800번* 타자 아웃"
+      },
+      {
+        "s": 2,
+        "text": "*투구동작*으로 '반칙'의심"
+      },
+      {
+        "s": 3,
+        "text": "*무티아 무라리타란* 800위켓 기록보유"
+      },
+      {
+        "s": 4,
+        "text": "위켓은 야구의 *아웃*"
+      },
+      {
+        "s": 5,
+        "text": "역대 2위와 *92개* 차이"
+      }
+    ],
+    "scene_count": 10,
+    "narration_original": "크리켓에서 타자를 800번이나 아웃시킨 투수가 있습니다. 그런데 그의 투구 동작은 오랫동안 반칙이라는 의심을 받았습니다. 스리랑카의 무티아 무라리타란은 테스트 경기에서 800위켓을 기록한 역대 최다 기록 보유자입니다. 위켓은 야구의 아웃과 비슷한 개념으로, 타자를 아웃시킨 기록입니다. 다만 삼진뿐 아니라 다양한 아웃 방식이 포함됩니다. 역대 2위인 호주의 셰인 워른도 708개에 그쳤습니다. 무려 92개나 차이 나는 기록이죠. 그런데 무라리타란은 독특한 투구 동작 때문에 공을 던지는 것이 아니냐는 의혹을 여러 차례 받았습니다. 과학적 검사까지 진행됐고, 국제 크리켓 기구 ICC는 팔꿈치가 펴지는 각도에 대한 15도 허용 기준을 정립했습니다. 그리고 2010년 인도와의 마지막 테스트 경기에서 마지막 투구로 자신의 800번째 위켓을 잡았습니다. 끊임없는 논란 속에서도 역사적인 기록을 완성한 선수, 바로 무라리타란이었습니다.",
+    "fact_verifiability": "user",
+    "fact_risk": "user-reviewed",
+    "fact_applied": true,
+    "image_check": [
+      {
+        "verdict": "ok",
+        "clip": 0.3345,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "6ce6a2b68b46",
+        "at": "2026-11-08 13:20",
+        "scene": 1,
+        "rejected_ids": [
+          5375835,
+          "c:194056405"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.323,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "458d6b19cb8d",
+        "at": "2026-11-08 13:20",
+        "scene": 2,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2773,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "bba66b405bf7",
+        "at": "2026-11-08 13:20",
+        "scene": 3,
+        "rejected_ids": [
+          5375835,
+          "c:10944006",
+          "c:33529668"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.3044,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "1b4c56995998",
+        "at": "2026-11-08 13:20",
+        "scene": 4,
+        "rejected_ids": [
+          5348882,
+          "c:115125210"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2575,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "36c9998e28ea",
+        "at": "2026-11-08 13:20",
+        "scene": 5,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2819,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "da5269e90c1d",
+        "at": "2026-11-08 13:20",
+        "scene": 6,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2883,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "812078a0b9d8",
+        "at": "2026-11-08 13:20",
+        "scene": 7,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.3196,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "e8d365d63b25",
+        "at": "2026-11-08 13:20",
+        "scene": 8,
+        "rejected_ids": [
+          7768168,
+          "c:10944006"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.3402,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "1cf7f9355680",
+        "at": "2026-11-08 13:20",
+        "scene": 9,
+        "rejected_ids": []
+      },
+      {
+        "verdict": "ok",
+        "clip": 0.2823,
+        "ollama": null,
+        "seen": "",
+        "tools": "clip",
+        "sig": "6aeece7711a3",
+        "at": "2026-11-08 13:20",
+        "scene": 10,
+        "rejected_ids": []
+      }
+    ],
+    "highlight_style": {
+      "effect": "타자기",
+      "scale": 0.9,
+      "font": "",
+      "x": 50,
+      "y": null,
+      "color_hl": "#FFE200",
+      "color_base": "#FFFFFF",
+      "stroke": "#000000"
+    },
+    "redo_ts": 1794111833.5113115,
+    "image_queries": [
+      "Sri Lanka cricket bowler delivering",
+      "Sri Lanka bowling action controversy",
+      "Sri Lanka cricket scoreboard 800",
+      "Sri Lanka wicket dismissal types",
+      "cricket record comparison chart",
+      "significant wicket difference",
+      "unusual bowling action",
+      "scientific cricket arm test",
+      "final test match 2010",
+      "historic cricket achievement"
+    ],
+    "need": "curiosity",
+    "emotion": "surprise",
+    "rap": true,
+    "rap_of": 551,
+    "review_ok": true,
+    "ai_prompts": [
+      "A dramatic cricket stadium view from the stands, showing a bowler delivering a ball that hits the stumps, the batsman’s leg broken in mid‑air, captured from a low angle emphasizing the wicket falling.",
+      "Close‑up side view of a bowler mid‑action with a suspicious arm bend, the umpire signaling out, the batsman shown in silhouette being dismissed, all under stadium lights.",
+      "A panoramic view of a historic Sri Lankan cricket ground, focusing on a lone bowler raising his arm after taking his 800th wicket, with a glowing scoreboard in the background, shot from a high angle.",
+      "An artistic split‑screen scene: left shows a cricket wicket with a bowler’s delivery, right shows a baseball strike‑out, both illustrating various dismissal methods, filmed from a bird’s‑eye perspective.",
+      "A vibrant Australian cricket arena with a bowler celebrating his 708th wicket, teammates cheering, captured from a diagonal side angle that highlights the crowd’s excitement.",
+      "A contrasting split‑screen of two scoreboards: one displaying 800 wickets, the other 708, with a measuring tape graphic between them, shot from a frontal low‑angle to emphasize the numeric gap.",
+      "A stylized illustration of a bowler’s unique, wrist‑spinning delivery, the ball swirling in mid‑air, viewed from a dynamic overhead tilt showing the unconventional grip.",
+      "A scientific laboratory scene with a cricket ball under a microscope, a scientist adjusting a 15‑degree angle device, and a digital readout of arm‑extension limits, captured from a close, side‑on angle.",
+      "A dusk‑lit Indian test match pavilion, the bowler raising his arm after the 800th wicket, teammates applauding, with a subtle sunrise horizon, filmed from a low, dramatic perspective.",
+      "A moody, rain‑slicked cricket field at night, the bowler alone under a solitary spotlight, reflecting on his controversial record, captured from a wide, slightly tilted angle with no faces visible."
+    ],
+    "ai_prompts_done": [
+      "A dramatic cricket stadium view from the stands, showing a bowler delivering a ball that hits the stumps, the batsman’s leg broken in mid‑air, captured from a low angle emphasizing the wicket falling.",
+      "Close‑up side view of a bowler mid‑action with a suspicious arm bend, the umpire signaling out, the batsman shown in silhouette being dismissed, all under stadium lights.",
+      "A panoramic view of a historic Sri Lankan cricket ground, focusing on a lone bowler raising his arm after taking his 800th wicket, with a glowing scoreboard in the background, shot from a high angle.",
+      "An artistic split‑screen scene: left shows a cricket wicket with a bowler’s delivery, right shows a baseball strike‑out, both illustrating various dismissal methods, filmed from a bird’s‑eye perspective.",
+      "A vibrant Australian cricket arena with a bowler celebrating his 708th wicket, teammates cheering, captured from a diagonal side angle that highlights the crowd’s excitement.",
+      "A contrasting split‑screen of two scoreboards: one displaying 800 wickets, the other 708, with a measuring tape graphic between them, shot from a frontal low‑angle to emphasize the numeric gap.",
+      "A stylized illustration of a bowler’s unique, wrist‑spinning delivery, the ball swirling in mid‑air, viewed from a dynamic overhead tilt showing the unconventional grip.",
+      "A scientific laboratory scene with a cricket ball under a microscope, a scientist adjusting a 15‑degree angle device, and a digital readout of arm‑extension limits, captured from a close, side‑on angle.",
+      "A dusk‑lit Indian test match pavilion, the bowler raising his arm after the 800th wicket, teammates applauding, with a subtle sunrise horizon, filmed from a low, dramatic perspective.",
+      "A moody, rain‑slicked cricket field at night, the bowler alone under a solitary spotlight, reflecting on his controversial record, captured from a wide, slightly tilted angle with no faces visible."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic cricket stadium view from the stands, showing a bowler delivering a b"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close‑up side view of a bowler mid‑action with a suspicious arm bend, the umpire"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a historic Sri Lankan cricket ground, focusing on a lone bow"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An artistic split‑screen scene: left shows a cricket wicket with a bowler’s deli"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A vibrant Australian cricket arena with a bowler celebrating his 708th wicket, t"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A contrasting split‑screen of two scoreboards: one displaying 800 wickets, the o"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized illustration of a bowler’s unique, wrist‑spinning delivery, the ball "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scientific laboratory scene with a cricket ball under a microscope, a scientis"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dusk‑lit Indian test match pavilion, the bowler raising his arm after the 800t"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A moody, rain‑slicked cricket field at night, the bowler alone under a solitary "
+      }
+    ],
+    "image_queries_done": [
+      "Sri Lanka cricket bowler delivering",
+      "Sri Lanka bowling action controversy",
+      "Sri Lanka cricket scoreboard 800",
+      "Sri Lanka wicket dismissal types",
+      "cricket record comparison chart",
+      "significant wicket difference",
+      "unusual bowling action",
+      "scientific cricket arm test",
+      "final test match 2010",
+      "historic cricket achievement"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio\\0767_rap_v2.mp3",
+    "timing_path_v2": "audio\\0767_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0767_스리랑카.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0767_스리랑카_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0767_스리랑카.mp4",
+    "youtube_id": "1QP10BR8xks",
+    "uploaded_at": "2026-11-29T14:39:03.688939+09:00"
   }
 ]
