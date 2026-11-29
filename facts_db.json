@@ -58479,7 +58479,7 @@
     "verify_note": "Holman Fenwick Willan",
     "confidence": "source",
     "created_at": "2026-11-03T05:33:32.159091+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-11-11",
@@ -58526,7 +58526,10 @@
       "Holman Fenwick Willan model display",
       "lawyer pointing to model",
       "Holman Fenwick Willan office symbol",
-      "industrial history exhibit"
+      "industrial history exhibit",
+      "Holman Fenwick Willan",
+      "Brazil landmark",
+      "Brazil culture"
     ],
     "scene_count": 10,
     "curate_score": 2,
@@ -58663,10 +58666,15 @@
       "Brazil culture"
     ],
     "image_source": "commons",
-    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0493_브라질_v2.mp3",
-    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0493_브라질_v2_timing.json",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0493_브라질_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0493_브라질_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0493_브라질.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0493_브라질.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "rh4-vton8WE",
+    "uploaded_at": "2026-11-30T06:26:53.602973+09:00"
   },
   {
     "topic": "코로나·틱톡이 만든 집밥 열풍",
@@ -73185,7 +73193,7 @@
     "verify_note": "Median kingdom",
     "confidence": "source",
     "created_at": "2026-11-09T08:04:31.104495+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -73281,7 +73289,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "reject_reason": "나라와 주제 불일치(캐나다 / )"
   },
   {
     "topic": "루마니아 형법, 446조가 한 번에 개정된 순간",
@@ -74483,7 +74492,7 @@
     "verify_note": "Rashidun conquests under Umar",
     "confidence": "source",
     "created_at": "2026-11-09T07:57:58.099516+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "narration": "우마 이븐 알카타브가 10년 만에 4,050여 도시를 정복했다면, 그 규모는 얼마나 어마어마했을까요? 634년부터 644년까지 그는 비잔틴·사산 제국의 방어선을 무너뜨리며 오늘날 이라크·이란·시리아·이집트를 포함한 광활한 영토를 차례로 장악했습니다. 특히 636년 야르무크 전투와 같은 대승리로 비잔틴은 영토의 ¾ 이상을, 사산은 거의 전부를 상실했죠. 이 모든 정복은 뛰어난 장군들의 협력과 체계적인 전략 덕분이었습니다. 역사가들은 당시 기록을 토대로 약 4,050개의 도시가 정복됐다고 추정합니다. 결국, “한 왕이 한 번에 4,050도시를 정복했다”는 말은 10년이라는 짧은 시간에 차례로 이룬 결과이며, 우마의 리더십이 만든 역사적 기적이라 할 수 있습니다.",
     "title_line1": "라시둔 제국 급속 확장",
     "title_line2": "4,050도시 한 번에?",
@@ -74718,7 +74727,8 @@
       "sentences": 6,
       "ground_done": true
     },
-    "review_needed": true
+    "review_needed": true,
+    "reject_reason": "나라와 주제 불일치(남아프리카공화국 / IQ,IR,SY,EG)"
   },
   {
     "topic": "이오지마 상륙 작전, 18km 터널 네트워크",
@@ -77139,7 +77149,7 @@
     "verify_note": "Japan",
     "confidence": "source",
     "created_at": "2026-11-13T14:14:01.903236+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -77152,7 +77162,189 @@
     },
     "curate_score": 6,
     "curate_why": "산악 비율·농업 궁금, 구체적 숫자·시각 보강 필요",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions. Around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.\nThe first known habitation of the archipelago dates to the Upper Paleolithic, with the beginning of the Japanese Paleolithic dating to c. 36,000 BC. Between the 4th and 6th centuries, its kingdoms were united under an emperor in Nara and later in Heian-kyō. From the 12th century, actual power was held by military aristocrats known as shōgun and feudal lords called daimyō, enforced by warrior nobility named samurai. After rule by the Kamakura and Ashikaga shogunates and a century of warring states, Japan was unified in 1600 by the Tokugawa shogunate, which implemented an isolationist foreign policy. In 1853, an American fleet forced Japan to open trade to the West, which led to the end of the shogunate and the restoration of imperial power in 1868.\nThe Meiji period saw Japan pursue rapid industrialization, modernization, militarism, and overseas colonization. Declaring itself an imperial power in 1889 with the promulgation of the Meiji Constitution, it annexed Taiwan in 1895, followed by Korea in 1910. In 1937, Japan invaded China and attacked the U.S. and European colonial powers in 1941, thus entering World War II as an Axis power. After being defeated in the Pacific War and suffering the U.S. atomic bombings of Hiroshima and Nagasaki, Japan surrendered in 1945 and was under Allied occupation until 1952. It underwent rapid economic growth in the following decades and became one of the first major non-NATO allies of the U.S. Since the collapse of the Japanese asset price bubble in the early 1990s, it has experienced a prolonged period of economic stagnation referred to as the Lost Decades.\nJapan is a constitutional monarchy with a bicameral legislature known as the National Diet. Widely considered a great power and the only Asian member of the G7, it maintains one of the world's strongest militaries but has constitutionally renounced its right to declare war. A developed country with one of the world's largest economies by nominal GDP, it is a global leader in the automotive, electronics, and robotics industries, in addition to making significant contributions to science and technology. It has one of the world's highest life expectancies, but is undergoing a population decline. The culture of Japan is well known around the world, particularly its popular culture as expressed in animation, art, comics, cuisine, fashion, films, music, television, theater, and video games.\n== Etymology ==\nThe name for Japan in Japanese is written using the kanji 日本 and is pronounced Nihon or Nippon. Before 日本 was adopted in the early 8th century, the country was known in China as Wa (倭, changed in Japan around 757 to 和) and in Japan by the endonym Yamato. Nippon, the original Sino-Japanese reading of the characters, is favored for official uses, including on Japanese banknotes and postage stamps. Nihon is typically used in everyday speech and reflects shifts in Japanese phonology during the Edo period. The characters 日本 mean 'sun origin', which is the source of the popular Western epithet \"Land of the Rising Sun\".\nThe name \"Japan\" is based on Mi",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [
+        "궁금증 전환 1번 (알찬 소재라면 새 궁금증을 더 열 수 있음)"
+      ],
+      "rounds": 0,
+      "first": "일본 땅의 3분의 2가 산이라면, 농사는 어디서?",
+      "sentences": 8
+    },
+    "narration": "일본 땅의 3분의 2가 산이라면, 농사는 어디서?  \n일본은 섬나라인데 전체 영토의 약 75%가 울창한 산악지대라서 평야가 아주 제한돼요. 그래서 사람과 농업은 주로 동부 해안 평야에 몰려 있습니다. 그곳은 도쿄와 같은 대도시가 자리한 지역이기도 하죠. 그런데 이 평야가 바로 일본 최대의 농업 생산지라는 사실, 생각보다 놀랍지 않나요? 산으로 뒤덮인 나라에서 가장 비옥한 땅이 대도시 주변에 집중된다는 점, 바로 그곳에서 쌀과 채소가 풍성히 자라나고 인구가 밀집해 생활이 이어집니다. 결국 “산이 많다”는 말은, 일본의 식량과 사람들은 바다를 끼고 펼쳐진 좁은 평야에 의존한다는 의미가 됩니다. 일본의 산악 풍경과 대도시가 만든 이 독특한 균형, 이제 이해가 되셨나요?",
+    "title_line1": "일본은 75%가 산악",
+    "title_line2": "밭은 어디에?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*산*이 3분의 2"
+      },
+      {
+        "s": 2,
+        "text": "*평야*는 제한"
+      },
+      {
+        "s": 5,
+        "text": "*농업* 생산지"
+      },
+      {
+        "s": 7,
+        "text": "*식량*은 평야"
+      }
+    ],
+    "image_queries": [
+      "Japanese mountains",
+      "Japanese plains",
+      "Eastern Japan coastal plain",
+      "Tokyo cityscape",
+      "Japanese farmland",
+      "Tokyo outskirts fields",
+      "Japanese rice fields",
+      "Japan mountain city view",
+      "Japan",
+      "Japan landmark"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "산악지대",
+      "평야",
+      "도쿄",
+      "농업"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "bignum",
+      "title": "일본 산지 비율",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "산지",
+          "value": null,
+          "text": "3분의 2"
+        },
+        {
+          "label": "산지",
+          "value": null,
+          "text": "≈75%"
+        }
+      ],
+      "none": false
+    },
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0647_일본_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0647_일본_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "Aerial view of a sprawling Japanese island dominated by dense green mountains, with thin ribbon-like valleys cutting through the terrain, early morning mist hovering over the peaks.",
+      "Wide-angle landscape showing a rugged mountain range covering three quarters of the island, with a narrow, sunlit plain stretching along the eastern coast, clouds low over the peaks.",
+      "Side view of the eastern coastal plain crowded with terraced rice fields and small villages, framed by towering forested mountains in the background, late afternoon light.",
+      "Bird's-eye perspective of a bustling metropolis like Tokyo nestled on the edge of the coastal plain, skyscrapers rising beside expansive agricultural fields, sunrise reflecting on the water.",
+      "Close-up overhead shot of golden rice paddies shimmering under the sun, bordered by distant city skyline, illustrating the fertile heart of Japan's agriculture.",
+      "Ground-level view of a lush vegetable garden thriving near urban outskirts, with mountain silhouettes looming behind, farmers tending rows under a clear blue sky.",
+      "Low-angle shot from within a field looking toward distant high-rise buildings, showing the contrast between fertile farmland and the towering city beyond, midday shadows.",
+      "Panoramic vista from a mountain ridge looking down at the dense urban area surrounded by patchwork farms, emphasizing the concentration of fertile land near the city.",
+      "Wide shot of narrow coastal plains squeezed between steep cliffs and the sea, dotted with tiny farms and villages, highlighting the reliance on limited flat land for food and habitation.",
+      "Dynamic tilt-shot sweeping from misty mountain peaks down to a modern skyline and surrounding fields, capturing the unique balance of rugged nature and urban development in Japan."
+    ],
+    "ai_prompts_done": [
+      "Aerial view of a sprawling Japanese island dominated by dense green mountains, with thin ribbon-like valleys cutting through the terrain, early morning mist hovering over the peaks.",
+      "Wide-angle landscape showing a rugged mountain range covering three quarters of the island, with a narrow, sunlit plain stretching along the eastern coast, clouds low over the peaks.",
+      "Side view of the eastern coastal plain crowded with terraced rice fields and small villages, framed by towering forested mountains in the background, late afternoon light.",
+      "Bird's-eye perspective of a bustling metropolis like Tokyo nestled on the edge of the coastal plain, skyscrapers rising beside expansive agricultural fields, sunrise reflecting on the water.",
+      "Close-up overhead shot of golden rice paddies shimmering under the sun, bordered by distant city skyline, illustrating the fertile heart of Japan's agriculture.",
+      "Ground-level view of a lush vegetable garden thriving near urban outskirts, with mountain silhouettes looming behind, farmers tending rows under a clear blue sky.",
+      "Low-angle shot from within a field looking toward distant high-rise buildings, showing the contrast between fertile farmland and the towering city beyond, midday shadows.",
+      "Panoramic vista from a mountain ridge looking down at the dense urban area surrounded by patchwork farms, emphasizing the concentration of fertile land near the city.",
+      "Wide shot of narrow coastal plains squeezed between steep cliffs and the sea, dotted with tiny farms and villages, highlighting the reliance on limited flat land for food and habitation.",
+      "Dynamic tilt-shot sweeping from misty mountain peaks down to a modern skyline and surrounding fields, capturing the unique balance of rugged nature and urban development in Japan."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aerial view of a sprawling Japanese island dominated by dense green mountains, w"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide-angle landscape showing a rugged mountain range covering three quarters of "
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Side view of the eastern coastal plain crowded with terraced rice fields and sma"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Bird's-eye perspective of a bustling metropolis like Tokyo nestled on the edge o"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close-up overhead shot of golden rice paddies shimmering under the sun, bordered"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Ground-level view of a lush vegetable garden thriving near urban outskirts, with"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Low-angle shot from within a field looking toward distant high-rise buildings, s"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Panoramic vista from a mountain ridge looking down at the dense urban area surro"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide shot of narrow coastal plains squeezed between steep cliffs and the sea, do"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dynamic tilt-shot sweeping from misty mountain peaks down to a modern skyline an"
+      }
+    ],
+    "image_queries_done": [
+      "Japanese mountains",
+      "Japanese plains",
+      "Eastern Japan coastal plain",
+      "Tokyo cityscape",
+      "Japanese farmland",
+      "Tokyo outskirts fields",
+      "Japanese rice fields",
+      "Japan mountain city view",
+      "Japan",
+      "Japan landmark"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0647_일본.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0647_일본.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "xZlTYU09ZK0",
+    "uploaded_at": "2026-11-30T06:29:01.922511+09:00"
   },
   {
     "topic": "멕시코시티 16세기 건물 안에 있는 복합 매장",
@@ -77433,7 +77625,7 @@
     "verify_note": "Colonial Nigeria",
     "confidence": "source",
     "created_at": "2026-11-13T14:14:29.244030+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -77446,7 +77638,98 @@
     },
     "curate_score": 6,
     "curate_why": "왕실 회사·식민지 운영, 역사·권력 대비",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "source_text": "Colonial Nigeria formed part of the British Empire from the mid-nineteenth century until 1 October 1960, when Nigeria achieved independence. Britain annexed Lagos in 1861 and established the Oil River Protectorate in 1884. British influence in the Niger area increased gradually in the course of the 19th century, but Britain did not effectively occupy the area until 1885. Other European powers acknowledged Britain's dominance over the area at the 1885 Berlin Conference.\nFrom 1886 to 1899, much of the area was ruled by the Royal Niger Company, authorised by charter, and governed by George Taubman Goldie. In 1900, the Southern Nigeria Protectorate and Northern Nigeria Protectorate passed from company hands to the Crown. At the urging of Governor Frederick Lugard, the two territories were amalgamated as the Colony and Protectorate of Nigeria, while each of the three major regions (Northern protectorate, Southern protectorate and the Colony of Lagos) retained considerable regional autonomy. Progressive constitutions after World War II provided for increasing representation and electoral government by Nigerians. The colonial-period proper in Nigeria lasted from 1900 to 1960, after which Nigeria gained its independence.\n== Overview ==\nThrough a progressive sequence of regimes, the British imposed Crown Colony and protectorate government on parts of West Africa which came to be known as Nigeria, a form of rule which was both autocratic and bureaucratic. After initially adopting an indirect rule approach, in 1906 the British merged the small Lagos Colony and the Southern Nigeria Protectorate into a new Southern Nigeria Protectorate, and in 1914 that was combined with the Northern Nigeria Protectorate to form the Colony and Protectorate of Nigeria. Administration and military control of the territory was conducted primarily by white Britons, both in London and in Nigeria.\nFollowing military conquest, the British imposed an economic system designed to profit from African labour. The essential basis of this system was a  money economy—specifically the British pound sterling—which could be demanded through taxation, paid to cooperative natives, and levied as a fine.\nThe amalgamation of different ethnic and religious groups into one federation created internal tension which persists in Nigeria to the present day.\n== Origins of British influence ==\nIn the 1700s, the British Empire and other European powers had settlements and forts in West Africa but had not yet established the full-scale plantation colonies which existed in the Americas. Adam Smith wrote in 1776 that the African societies were \"better established and more populous than those of the Americas, thus creating a more formidable barrier to European expansion. Though the Europeans possessed many considerable settlements both upon the coast of Africa and in the East Indies, they have not yet established in either of those regions such numerous and thriving colonies as those in the islands and continent of the America.\" \nEarlier elements related to this were its founding of the Sierra Leone Colony in 1787 as a refuge for freed slaves, the independent missionary movement intended to bring Christianity to the Edo Kingdom, and programs of exploration sponsored by learned societies and scientific groups, such as the London-based African Association.\nLocal leaders, cognizant of the situation in the West Indies, India, and elsewhere, recognised the risks of British expansion. A chief of Bonny in 1860 explained that he refused a British treaty due to the tendency to \"induce the Chiefs to sign a treaty whose meaning they did not understand, and then seize upon the country\".\nThe Headquarters of Gombe emirate was Gombe-Abba until when the then Emir of Gombe, Umaru Kwairanga (1898–1922), was force",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 4번 문장 '그런데 이 회사는 단순 무역 조직이 아니라 왕실 특허를…' — 본문에 '영토 전체' 관리라고 명시되지 않음"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "왕실 나이저 회사가 나라 전체를 운영한다면 어떤 모습일까요?",
+      "sentences": 7
+    },
+    "review_needed": true,
+    "narration": "왕실 나이저 회사가 나라 전체를 운영한다면 어떤 모습일까요? 19세기 중반부터 1960년 독립까지 나이지리아는 영국 제국의 식민지였고, 1885년 베를린 회의에서 영국이 이 지역에 대한 우위를 인정받았습니다. 그해부터 1886년~1899년까지 실제 통치를 맡은 것이 바로 로열 나이저 컴퍼니였습니다.  \n\n그런데 이 회사는 단순 무역 조직이 아니라 왕실 특허를 받아 영토 전체를 기업처럼 관리했는데, 마치 오늘날 다국적 기업이 한 나라를 장악한 듯한 구조였습니다.  \n\n1900년이 되면서 남부와 북부가 각각 보호령으로 재편되면서 로열 나이저 컴퍼니의 직접 통치는 종료되었습니다. 결국 왕실 회사가 전부를 다스리던 시기는 짧았지만, 그때의 기업 통치는 식민지 행정의 독특한 한 단면을 보여줍니다.  \n\n그때의 나이저 회사가 없었다면, 오늘의 나이지리아는 어떤 모습일지 상상해 보세요.",
+    "title_line1": "왕실 나이저가 나라를",
+    "title_line2": "진짜 식민지 행정?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*통치*하는 왕실 회사"
+      },
+      {
+        "s": 3,
+        "text": "통치 주인공 *로열*"
+      },
+      {
+        "s": 4,
+        "text": "*기업*처럼 나라 장악"
+      },
+      {
+        "s": 5,
+        "text": "*종료*된 보호령"
+      },
+      {
+        "s": 7,
+        "text": "*어떤* 나이지리아"
+      }
+    ],
+    "image_queries": [
+      "royal company building",
+      "19th century Nigeria map",
+      "royal company flag",
+      "Nigeria country takeover office",
+      "protected territory border",
+      "colonial Nigeria office",
+      "future Nigeria landscape"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "왕실나이저컴퍼니",
+      "식민지행정",
+      "보호령재편",
+      "독립전야"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "왕실 나이저 회사 연대기",
+      "s": 2,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "19세기 중반",
+          "value": null,
+          "text": "식민지 시작"
+        },
+        {
+          "label": "1885년",
+          "value": null,
+          "text": "베를린 회의"
+        },
+        {
+          "label": "1886~1899년",
+          "value": null,
+          "text": "로열 나이저 통치"
+        },
+        {
+          "label": "1900년",
+          "value": null,
+          "text": "보호령 재편"
+        },
+        {
+          "label": "1960년",
+          "value": null,
+          "text": "독립"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "이탈리아 공화국 헌법, 453표만으로 통과",
@@ -77730,7 +78013,7 @@
     "verify_note": "Imperial Russian Navy",
     "confidence": "source",
     "created_at": "2026-11-13T14:17:37.797714+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -77743,7 +78026,193 @@
     },
     "curate_score": 6,
     "curate_why": "19세기 해군 규모·제3위, 구체적 숫자·흥미",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "source_text": "The Imperial Russian Navy (Russian: Российский императорский флот) operated as the navy of the Russian Tsardom and later the Russian Empire from 1696 to 1917. Formally established in 1696, it lasted until being dissolved in the wake of the February Revolution and the declaration of the Russian Republic in 1917. It developed from a smaller force that had existed prior to Tsar Peter the Great's founding of the modern Russian navy during the Second Azov campaign in 1696, and expanded in the second half of the 18th century (before the era of the Empress Elizabeth) reaching its peak strength by the early part of the 19th century, behind only the British and French fleets in terms of size.\nThe Imperial Navy drew its officers from the aristocracy of the Empire, who belonged to the state Russian Orthodox Church. Young aristocrats began to be trained for leadership at a national naval boarding school, the Naval Cadet Corps. From 1818 on, only officers of the Imperial Russian Navy were appointed to the position of Chief Manager of the Russian-American Company, based in Russian America (present-day Alaska) for colonization and fur-trade development. Although the early Imperial Navy initially employed paid foreign sailors, the government began to recruit native-born sailors as conscripts, drafted (as were men to serve in the army). Service in the navy was lifelong before the 1874 decree on conscription limited the service term to six years at most. Many naval commanders and recruits came from Imperial Russia's non-Russian lands with maritime traditions—Finland and (especially) the Baltic governorates.\nThe Russian Navy went into a period of decline due to the Empire's slow technical and economic development in the first half of the 19th century. It had a revival in the latter part of the century during the reign of Emperor Nicholas II (r. 1894–1917), but most of its Pacific Fleet (along with the Baltic Fleet sent to the Far East) was destroyed in the disastrous Russo-Japanese War of 1904–1905. Nicholas II, who was a naval enthusiast, had a major role in both the build up of the navy before the war with Japan and the rebuilding of it in the decade after.\nThe navy had mixed experiences during the First World War, with the Germans generally gaining the upper hand in the Baltic Sea, while the Russians took control of the Black Sea. The Russian Baltic Fleet mostly stayed on the defensive, but the Black Sea Fleet's attacks on Ottoman merchant shipping nearly cut off the coal supply to Constantinople and threatened the Ottoman Empire's ability to stay in the war. The Russian Revolution marked the end of the Imperial Navy; the Russian Provisional Government carried out reforms to the navy and its command structure, including the removal of imperial references from its rank insignia. Its officers had mostly aligned with the emperor, and the sailors split to fight on either side during the Russian Civil War of 1917–1922. The Soviet Navy, established as the Red Fleet in 1918 after the Revolution, took over the available surviving ships that did not evacuate from Crimea.\nStrategically, the Imperial Russian Navy faced two overarching issues: the use of ice-free ports and open access to the high seas. Saint Petersburg and the other Baltic ports, as well as Vladivostok, could not operate in winter, hence the push for Russia to establish naval facilities on the Black Sea coast and (eventually) at Murmansk. And even substantial naval forces in the Baltic Sea remained confined by the lack of free access to the Atlantic via the Øresund, just as the Black Sea Fleet could not always rely on passage through the Bosphorus and the Dardanelles. As a result, separate naval groupings developed in relative isolation in the Baltic, the Black Sea, the Russian Far East and ",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "19세기 초, 세계에서 세 번째로 큰 함대가 있었는데 이름이 뭐였을까요?",
+      "sentences": 8
+    },
+    "narration": "19세기 초, 세계에서 세 번째로 큰 함대가 있었는데 이름이 뭐였을까요?  \n\n제국 러시아 해군은 1696년 피터 대제가 설립한 뒤, 2차 아조프 전투를 계기로 급성장했습니다. 18세기 후반에 힘을 키운 이 해군은 19세기 초, 영국과 프랑스에 이어 세계에서 세 번째 규모를 자랑했어요.  \n\n그런데 흥미로운 점은, 그때 러시아는 해군보다 육군에 훨씬 더 많은 자원을 집중했다는 사실입니다. 해군 규모가 크다고 해도, 전쟁 준비의 중심은 여전히 육군이었죠.  \n\n이처럼 제국 러시아 해군은 거대한 함대를 보유했지만, 실제 국방 정책에서는 해군보다 육군이 우선이었다는 역설적인 모습이 오늘날에도 기억됩니다.  \n\n그럼, 그때 러시아 해군의 이름이 궁금하시죠? 바로 “제국 러시아 해군”이었습니다.",
+    "title_line1": "19세기 러시아 해군",
+    "title_line2": "육군이 먼저였어요",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*함대*는?"
+      },
+      {
+        "s": 3,
+        "text": "*규모*는 3위"
+      },
+      {
+        "s": 4,
+        "text": "*육군*에 집중"
+      },
+      {
+        "s": 7,
+        "text": "*해군* 이름?"
+      }
+    ],
+    "image_queries": [
+      "19th century Russian fleet",
+      "Peter the Great warships",
+      "Russian third largest fleet",
+      "Russian army resource focus",
+      "Russian naval shipyard",
+      "Russian navy strategy map",
+      "Imperial Russian Navy name",
+      "Imperial Russian Navy flag",
+      "Imperial Russian Navy",
+      "Russia landmark"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "피터대제",
+      "제국러시아해군",
+      "2차아조프전투",
+      "영국",
+      "프랑스"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "러시아 해군 성장",
+      "s": 2,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1696년",
+          "value": null,
+          "text": "피터 대제 설립"
+        },
+        {
+          "label": "2차 아조프 전투",
+          "value": null,
+          "text": "급성장 계기"
+        },
+        {
+          "label": "18세기 후반",
+          "value": null,
+          "text": "힘 키움"
+        }
+      ],
+      "none": false
+    },
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0654_러시아_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0654_러시아_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A sweeping aerial view of a massive early 19th‑century fleet anchored in a foggy Baltic harbor, rows of tall wooden warships with towering masts, sunrise glinting on the water.",
+      "Close‑up side view of a towering 19th‑century Russian ship of the line, its ornate gilded figurehead and cannons glinting, set against a stormy sea horizon.",
+      "Dramatic low angle of Peter the Great standing on a dock in 1696, overseeing the launch of a new Russian warship, with workers and scaffolding bustling around.",
+      "Panoramic vista of a late 18th‑century Russian naval base, dozens of sailing ships lined up, distant hills and a bustling port town under a clear sky.",
+      "High‑angle bird’s‑eye view of a crowded 19th‑century naval harbor, Russian vessels intermingled with British and French ships, illustrating the third‑largest fleet size.",
+      "Intimate interior of a 19th‑century Russian army barracks, soldiers polishing muskets, contrasted with a small model of a warship on a table, highlighting army priority.",
+      "Dynamic mid‑shot of Russian infantry marching in formation across a snowy plain, distant silhouettes of warships on the horizon, emphasizing land force focus.",
+      "Wide shot of a grand Russian naval parade on a frozen river, massive ships frozen in ice while troops march on the banks, showing the paradox of naval grandeur versus army priority.",
+      "Over‑the‑shoulder perspective of a Russian admiral studying a large map of fleet deployments, while army officers train nearby, underscoring strategic emphasis on land forces.",
+      "Sunset silhouette of a lone Russian warship sailing on a calm sea, its flags billowing, embodying the name “Imperial Russian Navy” as the voice‑over asks the question."
+    ],
+    "ai_prompts_done": [
+      "A sweeping aerial view of a massive early 19th‑century fleet anchored in a foggy Baltic harbor, rows of tall wooden warships with towering masts, sunrise glinting on the water.",
+      "Close‑up side view of a towering 19th‑century Russian ship of the line, its ornate gilded figurehead and cannons glinting, set against a stormy sea horizon.",
+      "Dramatic low angle of Peter the Great standing on a dock in 1696, overseeing the launch of a new Russian warship, with workers and scaffolding bustling around.",
+      "Panoramic vista of a late 18th‑century Russian naval base, dozens of sailing ships lined up, distant hills and a bustling port town under a clear sky.",
+      "High‑angle bird’s‑eye view of a crowded 19th‑century naval harbor, Russian vessels intermingled with British and French ships, illustrating the third‑largest fleet size.",
+      "Intimate interior of a 19th‑century Russian army barracks, soldiers polishing muskets, contrasted with a small model of a warship on a table, highlighting army priority.",
+      "Dynamic mid‑shot of Russian infantry marching in formation across a snowy plain, distant silhouettes of warships on the horizon, emphasizing land force focus.",
+      "Wide shot of a grand Russian naval parade on a frozen river, massive ships frozen in ice while troops march on the banks, showing the paradox of naval grandeur versus army priority.",
+      "Over‑the‑shoulder perspective of a Russian admiral studying a large map of fleet deployments, while army officers train nearby, underscoring strategic emphasis on land forces.",
+      "Sunset silhouette of a lone Russian warship sailing on a calm sea, its flags billowing, embodying the name “Imperial Russian Navy” as the voice‑over asks the question."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping aerial view of a massive early 19th‑century fleet anchored in a foggy"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close‑up side view of a towering 19th‑century Russian ship of the line, its orna"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dramatic low angle of Peter the Great standing on a dock in 1696, overseeing the"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Panoramic vista of a late 18th‑century Russian naval base, dozens of sailing shi"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "High‑angle bird’s‑eye view of a crowded 19th‑century naval harbor, Russian vesse"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Intimate interior of a 19th‑century Russian army barracks, soldiers polishing mu"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dynamic mid‑shot of Russian infantry marching in formation across a snowy plain,"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide shot of a grand Russian naval parade on a frozen river, massive ships froze"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Over‑the‑shoulder perspective of a Russian admiral studying a large map of fleet"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sunset silhouette of a lone Russian warship sailing on a calm sea, its flags bil"
+      }
+    ],
+    "image_queries_done": [
+      "19th century Russian fleet",
+      "Peter the Great warships",
+      "Russian third largest fleet",
+      "Russian army resource focus",
+      "Russian naval shipyard",
+      "Russian navy strategy map",
+      "Imperial Russian Navy name",
+      "Imperial Russian Navy flag",
+      "Imperial Russian Navy",
+      "Russia landmark"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0654_러시아.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0654_러시아.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "MnYkcVqSd6Q",
+    "uploaded_at": "2026-11-30T06:31:08.950315+09:00"
   },
   {
     "topic": "인도와 스리랑카 사이의 영토 분쟁",
@@ -79211,7 +79680,7 @@
     "verify_note": "Guyana–Venezuela territorial dispute",
     "confidence": "source",
     "created_at": "2026-11-13T14:49:59.126889+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -79304,7 +79773,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "reject_reason": "나라와 주제 불일치(스페인 / GY,VE,FR,GB)"
   },
   {
     "topic": "볼리비아 바베큐는 소스와 오일을 두 번 바른다",
@@ -83435,7 +83905,7 @@
     "body": "구황제신축제는 9일간 이어지는 도교 축제로, 말레이시아·싱가포르·인도네시아·남부 태국 등에서 퍼라낙인 공동체가 주관한다. 태국에서는 '테사칸 킨체'라 불리며, 푸껫에서는 인구 절반이 퍼라낙인이라 축제가 가장 활발히 열린다.",
     "twist": "그럼에도 불구하고 푸껫 외 지역에서는 이 축제가 거의 알려지지 않는다.",
     "caveat": "축제 관련 내용은 주로 말레이시아·싱가포르·인도네시아·남부 태국 등 퍼라낙인 공동체가 있는 지역에 국한된다.",
-    "country": "인도네시아",
+    "country": "태국",
     "theme": "축제/의례",
     "wiki_title": "Nine Emperor Gods Festival",
     "source_url": "https://en.wikipedia.org/wiki/Nine_Emperor_Gods_Festival",
@@ -83530,7 +84000,8 @@
     "status_tts_v2": "done",
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0183_인도네시아.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0183_인도네시아.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "country_before_fix": "인도네시아"
   },
   {
     "topic": "펀자브인들은 같은 문화지만 나라별로 축제 인식이 달라",
@@ -83538,7 +84009,7 @@
     "body": "펀자브인(Punjabi)은 종교가 다양해 이슬람, 시크교, 힌두교 축제를 각각 지킨다. 파키스탄(Pakistan)에서는 공식 휴일이 이슬람 축제만 인정되고, 인도(India)에 사는 펀자브인들은 힌두·시크 축제를 주로 기념한다.",
     "twist": "2007년 추정에 따르면 펀자브 인구의 약 75%가 이슬람을 믿는다.",
     "caveat": "이 수치는 2007년 추정치이며, 실제 비율은 변동 가능하다.",
-    "country": "덴마크",
+    "country": "파키스탄",
     "theme": "축제/의례",
     "wiki_title": "Punjabi festivals",
     "source_url": "https://en.wikipedia.org/wiki/Punjabi_festivals",
@@ -83659,7 +84130,8 @@
     "image_source": "pixabay",
     "srt_path": "/home/runner/work/shorts/shorts/videos/0207_덴마크.srt",
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0207_덴마크.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "country_before_fix": "덴마크"
   },
   {
     "topic": "이오지마 상륙 작전, 18km 터널 네트워크",
@@ -87382,6 +87854,18 @@
         }
       ],
       "none": false
+    },
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 6,
+      "reason": "에드워드 2세 폐위 후 국왕 없이 진행된 1327년 의회는 영국 고유의 사건이지만, 발췌문이 없고 학자마다 해석 차이가 있어 근거가 다소 약함",
+      "avg": 7.0,
+      "flags": [
+        "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+      ]
     }
   },
   {
@@ -87401,7 +87885,19 @@
     "status": "verified",
     "curate_score": 5,
     "curate_why": "3000년 전 돌 그림, 사실성·시각화 약함",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 5,
+      "concrete": 6,
+      "supported": 5,
+      "reason": "석기시대 예술은 한국뿐 아니라 전 세계에 존재하지만 3000 BC 한국 석조 예술에 대한 구체적 수치·발굴 사례가 제한적이며, 인용된 영문 텍스트는 불완전",
+      "avg": 5.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "발리 섬의 힌두교 신앙",
@@ -87420,7 +87916,17 @@
     "status": "verified",
     "curate_score": 5,
     "curate_why": "99%·힌두교 대비, 충돌 요소 부족",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "발리 인구·히두교 비율 등 구체적 수치가 제시돼 한국·인도네시아 일반론이 아니라 발리 특수성을 잘 보여줌",
+      "avg": 7.7,
+      "flags": []
+    }
   },
   {
     "topic": "페루에서는 사막·산·정글을 한 나라 안에서 모두 만날 수 있다",
@@ -87439,7 +87945,17 @@
     "status": "verified",
     "curate_score": 4,
     "curate_why": "사막·산·정글 동시, 전쟁·권력 부재",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "페루의 사막·안데스·아마존 삼중 지형은 세계적으로도 드물며, 위키피디아 내용과 일치하는 구체적 지리·생물다양성 설명이 충분",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "아이슬란드 엘프 학교에서는 눈에 보이지 않는 8cm 엘프를 가르친다",
@@ -87458,7 +87974,17 @@
     "status": "verified",
     "curate_score": 3,
     "curate_why": "보이지 않는 8cm 엘프, 사실성 낮음",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "아이슬란드 엘프 학교의 존재와 8 cm 엘프 설명은 매우 특수하고 구체적인 사실이며, 공식 웹사이트 내용과 일치",
+      "avg": 8.3,
+      "flags": []
+    }
   },
   {
     "topic": "일본의 벚꽃 구경, 한나미는 꽃이 일정에 영향을 준다",
@@ -87477,7 +88003,17 @@
     "status": "verified",
     "curate_score": 4,
     "curate_why": "벚꽃·날씨 연결, 구체적 숫자 없음",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "한나미와 벚꽃 전선 예보는 일본 전역에 일반적이지만, 기상청 발표·시기 등 구체적 정보가 있어 충분히 근거가 있음",
+      "avg": 7.0,
+      "flags": []
+    }
   },
   {
     "topic": "핀란드에서는 공식 표지판이 핀란드어와 스웨덴어 두 언어로 동시에 표시됩니다.",
@@ -87496,7 +88032,17 @@
     "status": "verified",
     "curate_score": 3,
     "curate_why": "두 언어 표지판, 충돌·숫자 부재",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "핀란드 표지판이 두 언어로 표시된다는 사실은 해당 국가에만 해당되는 구체적 제도이며, 인구 비율·언어 데이터가 명시돼 있어 구체적이고 근거가 확실함.",
+      "avg": 7.7,
+      "flags": []
+    }
   },
   {
     "topic": "울란바토르는 평균 연간 기온이 가장 낮은 세계 최냉각 수도입니다.",
@@ -87515,7 +88061,19 @@
     "status": "verified",
     "curate_score": 3,
     "curate_why": "최냉각 수도, 숫자·권력 요소 부족",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "울란바토르가 세계 최냉각 수도라는 점과 연도·인구·고도 등 구체적 수치가 제시돼 있어 매우 구체적이며, 위키피디아 내용과 일치함.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "마사이 인구가 30년 사이에 3배 이상 급증했습니다.",
@@ -87534,7 +88092,19 @@
     "status": "verified",
     "curate_score": 4,
     "curate_why": "30년·인구 3배, 숫자·충돌 약함",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 6,
+      "concrete": 8,
+      "supported": 7,
+      "reason": "마사이 인구 30년 사이 3배 증가는 케냐 통계에 근거한 구체적 수치지만, 탄자니아 데이터가 누락돼 있어 완전한 근거는 다소 부족함.",
+      "avg": 7.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "사람이 직접 순록을 몰아 목축하는 전통",
@@ -87553,7 +88123,19 @@
     "status": "verified",
     "curate_score": 4,
     "curate_why": "100,000명 순록 몰기, 규모는 있으나 전쟁·권력 부재",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 5,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "‘북극 9개국에서 순록 목축’은 사실이지만, ‘100,000명’이라는 수치는 출처가 없고 일반적인 추정에 불과해 지원이 약함.",
+      "avg": 6.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "물 위에서 파는 다양한 태국 전통 음식",
@@ -87572,7 +88154,19 @@
     "status": "verified",
     "curate_score": 4,
     "curate_why": "2004년·물 위 음식, 금지·처벌 요소 없음",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "Khlong Lat Mayom 수상 시장의 설립 연도·위치·대표 음식 등 구체적 정보가 제공되고, 위키피디아 내용과 일치해 신뢰성이 높음.",
+      "avg": 7.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "왁스를 이용해 천에 색이 스며들지 못하게 하는 전통 염색법, 배틱.",
@@ -87591,7 +88185,20 @@
     "status": "verified",
     "curate_score": 5,
     "curate_why": "왁스 금지 구역, 법·제재 암시",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "바틱 등 전통 저항 염색법은 전 세계에 퍼져 있지만, 왁스를 이용한 구체적 과정 설명이 있어 어느 정도 구체적이며, 일반적인 저항 염색 설명과 일치함.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음",
+        "수치·원어 표기 같은 구체 정보 없음"
+      ]
+    }
   },
   {
     "topic": "스코틀랜드는 영국의 일부이며, 인구는 약 540만 명이다.",
@@ -87610,7 +88217,17 @@
     "status": "verified",
     "curate_score": 3,
     "curate_why": "인구 540만, 일반적 소개·충돌 없음",
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "스코틀랜드 인구·위치·수도·최대 도시 등 구체적 수치와 지리적 특성이 명확히 제시돼 영상 소재로 충분히 활용 가능",
+      "avg": 8.0,
+      "flags": []
+    }
   },
   {
     "topic": "이오지마 상륙 작전, 18km 터널 네트워크",
@@ -90244,7 +90861,17 @@
     "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0769_미국,영국_v2.mp3",
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0769_미국,영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "돼지 전쟁은 미국·영국만의 특수 사건이며, 인원·함선 수, 연도 등 구체적 데이터가 풍부해 신뢰성 높음",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -90445,7 +91072,17 @@
       "pig war monument",
       "Pig War (1859)",
       "United Kingdom landmark"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "내용이 2번과 동일하지만 중복이라 별도 점수는 동일하게 유지",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -90650,7 +91287,17 @@
     "audio_path_v2": "audio\\0771_rap_v2.mp3",
     "timing_path_v2": "audio\\0771_rap_v2_timing.json",
     "status_tts_v2": "done",
-    "tts_voice_v2": "supertonic-rapflow"
+    "tts_voice_v2": "supertonic-rapflow",
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "중복된 소재이지만 여전히 구체적·특수적이며 문서와 일치",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -90855,7 +91502,17 @@
     "audio_path_v2": "audio\\0772_rap_v2.mp3",
     "timing_path_v2": "audio\\0772_rap_v2_timing.json",
     "status_tts_v2": "done",
-    "tts_voice_v2": "ko-KR-InJoonNeural"
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "중복이지만 여전히 독특한 역사적 사건으로 충분히 구체적·지원됨",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -91056,7 +91713,17 @@
       "pig war monument",
       "Pig War (1859)",
       "United Kingdom landmark"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "같은 이유로 중복이지만 내용 자체는 구체적이고 문서와 일치",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -91261,7 +91928,17 @@
     "audio_path_v2": "audio\\0774_rap_v2.mp3",
     "timing_path_v2": "audio\\0774_rap_v2_timing.json",
     "status_tts_v2": "done",
-    "tts_voice_v2": "ko-KR-InJoonNeural"
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-29",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 5,
+      "reason": "미국·영국 사이의 구체적 사건이라 독특하고 수치·함선·인원 등 구체적 정보가 있으나, 독일 황제 중재 등 일부 내용은 사실과 다르므로 근거가 완전하지 않다.",
+      "avg": 6.7,
+      "flags": []
+    }
   },
   {
     "topic": "모로코에 스페인 영토가 있다",
