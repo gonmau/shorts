@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 16:38:51 (KST) · 기록 2366건 · 소재 768개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 16:53:50 (KST) · 기록 2368건 · 소재 769개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -31,7 +31,7 @@
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 115 | 0 | 2분 58초 |
 | promote_ready | 219 | 0 | 51초 |
-| rap_short | 42 | 0 | 16분 26초 |
+| rap_short | 43 | 0 | 16분 39초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
@@ -41,7 +41,7 @@
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
 | 쇼츠 | 129 | 6 | 12시간 17분 |
-| 코드업데이트 | 136 | 0 | 0초 |
+| 코드업데이트 | 137 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -49,6 +49,8 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 16:52 | PC | rap_short | rap_short.py make --index 505 | ✅ | 13초 |  |
+| 16:50 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, rap_short.py) | ✅ |  |  |
 | 14:39 | PC | upload_to_youtube | upload_to_youtube.py --indexes 767 | ✅ | 9초 |  |
 | 14:38 | PC | rap_short | rap_short.py beat --index 767 --bpm 92 --style auto | ✅ | 6초 |  |
 | 14:38 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 767 | ✅ | 1초 |  |
