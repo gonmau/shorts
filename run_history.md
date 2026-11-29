@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 14:11:36 (KST) · 기록 2358건 · 소재 767개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 16:38:51 (KST) · 기록 2366건 · 소재 768개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -13,7 +13,7 @@
 | apply_review | 219 | 0 | 58초 |
 | approve | 73 | 0 | 17초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 116 | 0 | 18시간 29분 |
+| build_video | 117 | 0 | 18시간 38분 |
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -22,28 +22,41 @@
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
 | export_review | 82 | 0 | 18초 |
-| fetch_images | 242 | 9 | 2시간 56분 |
+| fetch_images | 243 | 9 | 2시간 56분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
 | generate_script | 278 | 0 | 2시간 39분 |
 | generate_tts | 123 | 0 | 39분 59초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 114 | 0 | 2분 57초 |
+| make_thumbnail | 115 | 0 | 2분 58초 |
 | promote_ready | 219 | 0 | 51초 |
-| rap_short | 38 | 0 | 14분 52초 |
+| rap_short | 42 | 0 | 16분 26초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
 | trend_research | 4 | 3 | 2분 58초 |
 | update_description | 7 | 1 | 22초 |
-| upload_to_youtube | 46 | 0 | 46분 4초 |
+| upload_to_youtube | 47 | 0 | 46분 13초 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
 | 쇼츠 | 129 | 6 | 12시간 17분 |
 | 코드업데이트 | 136 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-11-29
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 14:39 | PC | upload_to_youtube | upload_to_youtube.py --indexes 767 | ✅ | 9초 |  |
+| 14:38 | PC | rap_short | rap_short.py beat --index 767 --bpm 92 --style auto | ✅ | 6초 |  |
+| 14:38 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 767 | ✅ | 1초 |  |
+| 14:38 | PC | build_video | build_video.py --index 767 --channel gonmauY --handle @gonmauY | ✅ | 9분 0초 |  |
+| 14:29 | PC | rap_short | rap_short.py flow --index 767 --bpm 92 | ✅ | 1분 15초 |  |
+| 14:28 | PC | rap_short | rap_short.py fill-gaps --index 767 | ✅ | 1초 |  |
+| 14:28 | PC | fetch_images | fetch_images.py --index 767 | ✅ | 34초 |  |
+| 14:27 | PC | rap_short | rap_short.py make --index 551 | ✅ | 11초 |  |
 
 ### 2026-11-28
 
@@ -1896,168 +1909,3 @@
 | 01:27 | Actions | 쇼츠 | culture-shorts-pipeline #105 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41082654452 |
 | 00:51 | PC | fetch_images | fetch_images.py --limit 20 --start 379 --any | ✅ | 33분 52초 |  |
 | 00:17 | PC | generate_script | generate_script.py --extras-only --limit 20 --start 379 | ✅ | 27분 57초 |  |
-
-### 2026-10-30
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 23:49 | PC | promote_ready | promote_ready.py --start 379 | ✅ | 0초 |  |
-| 23:49 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 23:25 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 24초 |  |
-| 23:19 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 31초 |  |
-| 23:14 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 6초 |  |
-| 22:50 | PC | discover_sns | discover_sns.py --subs todayilearned,travel,Damnthatsinteresting --time week --limit 15 --mastodon-tags culture,Japan --curate | ✅ | 1분 22초 |  |
-| 22:39 | PC | generate_culture_facts | generate_culture_facts.py --count 10 | ✅ | 2분 9초 |  |
-| 22:30 | PC | upload_to_youtube | upload_to_youtube.py --indexes 338,332 --daily-max 2 | ✅ | 0초 |  |
-| 22:08 | PC | 코드업데이트 | gonmau/shorts: 3개 (local_ui.py, sync_db.py, upload_to_youtube.py) | ✅ |  |  |
-| 21:34 | PC | generate_tts | generate_tts.py --index 339 | ✅ | 29초 |  |
-| 21:34 | PC | generate_script | generate_script.py --extras-only --index 339 | ✅ | 1초 |  |
-| 21:34 | PC | build_video | build_video.py --index 338 --channel gonmauY --handle @gonmauY | ✅ | 10분 57초 |  |
-| 21:23 | PC | generate_tts | generate_tts.py --index 338 | ✅ | 27초 |  |
-| 21:22 | PC | generate_script | generate_script.py --extras-only --index 338 | ✅ | 1초 |  |
-| 21:22 | PC | build_video | build_video.py --index 337 --channel gonmauY --handle @gonmauY | ✅ | 12분 11초 |  |
-| 21:10 | PC | generate_tts | generate_tts.py --index 337 | ✅ | 32초 |  |
-| 21:10 | PC | generate_script | generate_script.py --extras-only --index 337 | ✅ | 1초 |  |
-| 21:10 | PC | build_video | build_video.py --index 335 --channel gonmauY --handle @gonmauY | ✅ | 11분 5초 |  |
-| 20:59 | PC | generate_tts | generate_tts.py --index 335 | ✅ | 27초 |  |
-| 20:58 | PC | generate_script | generate_script.py --extras-only --index 335 | ✅ | 1초 |  |
-| 20:58 | PC | build_video | build_video.py --index 333 --channel gonmauY --handle @gonmauY | ✅ | 11분 34초 |  |
-| 20:46 | PC | generate_tts | generate_tts.py --index 333 | ✅ | 28초 |  |
-| 20:46 | PC | generate_script | generate_script.py --extras-only --index 333 | ✅ | 1초 |  |
-| 20:46 | PC | build_video | build_video.py --index 332 --channel gonmauY --handle @gonmauY | ✅ | 7분 43초 |  |
-| 20:38 | PC | generate_tts | generate_tts.py --index 332 | ✅ | 19초 |  |
-| 20:38 | PC | generate_script | generate_script.py --extras-only --index 332 | ✅ | 1초 |  |
-| 20:38 | PC | build_video | build_video.py --index 331 --channel gonmauY --handle @gonmauY | ✅ | 8분 35초 |  |
-| 20:29 | PC | generate_tts | generate_tts.py --index 331 | ✅ | 22초 |  |
-| 20:29 | PC | generate_script | generate_script.py --extras-only --index 331 | ✅ | 1초 |  |
-| 20:29 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 20:29 | PC | promote_ready | promote_ready.py --start 106 | ✅ | 0초 |  |
-| 20:10 | PC | upload_to_youtube | upload_to_youtube.py --limit 14 --daily-max 20 | ✅ | 2분 23초 |  |
-| 20:06 | PC | upload_to_youtube | upload_to_youtube.py --limit 1 --daily-max 20 | ✅ | 13초 |  |
-| 20:05 | PC | 코드업데이트 | gonmau/shorts: 2개 (notify_discord.py, yt_report.py) | ✅ |  |  |
-| 19:44 | PC | generate_tts | generate_tts.py --index 331 | ✅ | 20초 |  |
-| 19:44 | PC | generate_script | generate_script.py --extras-only --index 331 | ✅ | 1초 |  |
-| 19:44 | PC | build_video | build_video.py --index 330 --channel gonmauY --handle @gonmauY | ✅ | 12분 20초 |  |
-| 19:32 | PC | generate_tts | generate_tts.py --index 330 | ✅ | 29초 |  |
-| 19:31 | PC | generate_script | generate_script.py --extras-only --index 330 | ✅ | 1초 |  |
-| 19:31 | PC | build_video | build_video.py --index 328 --channel gonmauY --handle @gonmauY | ✅ | 11분 33초 |  |
-| 19:20 | PC | generate_tts | generate_tts.py --index 328 | ✅ | 28초 |  |
-| 19:19 | PC | generate_script | generate_script.py --extras-only --index 328 | ✅ | 13초 |  |
-| 19:19 | PC | build_video | build_video.py --index 327 --channel gonmauY --handle @gonmauY | ✅ | 7분 45초 |  |
-| 19:11 | PC | generate_tts | generate_tts.py --index 327 | ✅ | 18초 |  |
-| 19:11 | PC | generate_script | generate_script.py --extras-only --index 327 | ✅ | 1초 |  |
-| 19:11 | PC | build_video | build_video.py --index 326 --channel gonmauY --handle @gonmauY | ✅ | 8분 6초 |  |
-| 19:03 | PC | generate_tts | generate_tts.py --index 326 | ✅ | 20초 |  |
-| 19:02 | PC | generate_script | generate_script.py --extras-only --index 326 | ✅ | 1초 |  |
-| 19:02 | PC | build_video | build_video.py --index 325 --channel gonmauY --handle @gonmauY | ✅ | 10분 42초 |  |
-| 18:52 | PC | generate_tts | generate_tts.py --index 325 | ✅ | 26초 |  |
-| 18:51 | PC | generate_script | generate_script.py --extras-only --index 325 | ✅ | 1초 |  |
-| 18:51 | PC | build_video | build_video.py --index 323 --channel gonmauY --handle @gonmauY | ✅ | 8분 3초 |  |
-| 18:43 | PC | generate_tts | generate_tts.py --index 323 | ✅ | 19초 |  |
-| 18:43 | PC | generate_script | generate_script.py --extras-only --index 323 | ✅ | 1초 |  |
-| 18:43 | PC | build_video | build_video.py --index 322 --channel gonmauY --handle @gonmauY | ✅ | 7분 30초 |  |
-| 18:35 | PC | generate_tts | generate_tts.py --index 322 | ✅ | 20초 |  |
-| 18:35 | PC | generate_script | generate_script.py --extras-only --index 322 | ✅ | 1초 |  |
-| 18:35 | PC | build_video | build_video.py --index 319 --channel gonmauY --handle @gonmauY | ✅ | 9분 47초 |  |
-| 18:25 | PC | generate_tts | generate_tts.py --index 319 | ✅ | 24초 |  |
-| 18:25 | PC | generate_script | generate_script.py --extras-only --index 319 | ✅ | 2초 |  |
-| 18:25 | PC | promote_ready | promote_ready.py --start 106 | ✅ | 0초 |  |
-| 18:25 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 18:10 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, upload_to_youtube.py) | ✅ |  |  |
-| 17:59 | PC | 코드업데이트 | gonmau/shorts: 1개 (common.py) | ✅ |  |  |
-| 17:54 | PC | upload_to_youtube | upload_to_youtube.py --limit 2 --daily-max 6 | ✅ | 25초 |  |
-| 17:52 | PC | upload_to_youtube | upload_to_youtube.py --limit 1 --daily-max 6 | ✅ | 11초 |  |
-| 17:51 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 17:50 | PC | upload_to_youtube | upload_to_youtube.py --limit 1 | ✅ | 0초 |  |
-| 17:47 | PC | 코드업데이트 | gonmau/shorts: 2개 (get_refresh_token.py, local_ui.py) | ✅ |  |  |
-| 17:38 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 286,304 | ✅ | 2초 |  |
-| 17:38 | PC | build_video | build_video.py --index 304 --channel gonmauY --handle @gonmauY | ✅ | 9분 29초 |  |
-| 17:28 | PC | generate_tts | generate_tts.py --index 304 | ✅ | 22초 |  |
-| 17:28 | PC | generate_script | generate_script.py --extras-only --index 304 | ✅ | 1초 |  |
-| 17:28 | PC | build_video | build_video.py --index 286 --channel gonmauY --handle @gonmauY | ✅ | 8분 38초 |  |
-| 17:19 | PC | generate_tts | generate_tts.py --index 286 | ✅ | 20초 |  |
-| 17:19 | PC | generate_script | generate_script.py --extras-only --index 286 | ✅ | 2초 |  |
-| 17:19 | PC | promote_ready | promote_ready.py --start 106 | ✅ | 0초 |  |
-| 17:19 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:18 | PC | generate_tts | generate_tts.py --index 286 | ✅ | 18초 |  |
-| 17:17 | PC | generate_script | generate_script.py --extras-only --index 286 | ✅ | 1초 |  |
-| 17:17 | PC | promote_ready | promote_ready.py --start 106 | ✅ | 0초 |  |
-| 17:17 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:17 | PC | redo_videos | redo_videos.py --indexes 286,304 | ✅ | 0초 |  |
-| 17:16 | PC | 코드업데이트 | gonmau/shorts: 3개 (local_ui.py, redo_videos.py, sync_db.py) | ✅ |  |  |
-| 17:11 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:11 | PC | redo_videos | redo_videos.py --indexes 286,304 | ✅ | 0초 |  |
-| 17:11 | PC | promote_ready | promote_ready.py --start 106 | ✅ | 0초 |  |
-| 17:08 | PC | promote_ready | promote_ready.py --start 106 | ✅ | 0초 |  |
-| 17:08 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:08 | PC | redo_videos | redo_videos.py --indexes 286,304 | ✅ | 0초 |  |
-| 17:04 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 17:04 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:04 | PC | redo_videos | redo_videos.py --indexes 286,304 | ✅ | 0초 |  |
-| 16:42 | PC | fetch_images | fetch_images.py --index 365 --force | ✅ | 31초 |  |
-| 16:41 | PC | generate_script | generate_script.py --extras-only --index 365 --regen-queries | ✅ | 3초 |  |
-| 16:41 | PC | fetch_images | fetch_images.py --index 357 --force | ✅ | 51초 |  |
-| 16:40 | PC | generate_script | generate_script.py --extras-only --index 357 --regen-queries | ✅ | 3초 |  |
-| 16:40 | PC | fetch_images | fetch_images.py --index 356 --force | ✅ | 4분 13초 |  |
-| 16:36 | PC | generate_script | generate_script.py --extras-only --index 356 --regen-queries | ✅ | 6초 |  |
-| 16:36 | PC | fetch_images | fetch_images.py --index 355 --force | ✅ | 1분 25초 |  |
-| 16:34 | PC | generate_script | generate_script.py --extras-only --index 355 --regen-queries | ✅ | 5초 |  |
-| 16:34 | PC | fetch_images | fetch_images.py --index 351 --force | ✅ | 1분 17초 |  |
-| 16:33 | PC | generate_script | generate_script.py --extras-only --index 351 --regen-queries | ✅ | 4초 |  |
-| 16:33 | PC | fetch_images | fetch_images.py --index 348 --force | ✅ | 2분 27초 |  |
-| 16:30 | PC | generate_script | generate_script.py --extras-only --index 348 --regen-queries | ✅ | 5초 |  |
-| 16:30 | PC | fetch_images | fetch_images.py --index 347 --force | ✅ | 2분 33초 |  |
-| 16:28 | PC | generate_script | generate_script.py --extras-only --index 347 --regen-queries | ✅ | 5초 |  |
-| 16:28 | PC | fetch_images | fetch_images.py --index 346 --force | ✅ | 4분 52초 |  |
-| 16:23 | PC | generate_script | generate_script.py --extras-only --index 346 --regen-queries | ✅ | 4초 |  |
-| 16:23 | PC | fetch_images | fetch_images.py --index 345 --force | ✅ | 1분 21초 |  |
-| 16:21 | PC | generate_script | generate_script.py --extras-only --index 345 --regen-queries | ✅ | 6초 |  |
-| 16:21 | PC | fetch_images | fetch_images.py --index 344 --force | ✅ | 1분 38초 |  |
-| 16:19 | PC | generate_script | generate_script.py --extras-only --index 344 --regen-queries | ✅ | 5초 |  |
-| 15:49 | PC | fetch_images | fetch_images.py --index 343 --force | ✅ | 1분 15초 |  |
-| 15:48 | PC | generate_script | generate_script.py --extras-only --index 343 --regen-queries | ✅ | 6초 |  |
-| 15:48 | PC | fetch_images | fetch_images.py --index 342 --force | ✅ | 3분 36초 |  |
-| 15:44 | PC | generate_script | generate_script.py --extras-only --index 342 --regen-queries | ✅ | 4초 |  |
-| 15:44 | PC | fetch_images | fetch_images.py --index 341 --force | ✅ | 1분 16초 |  |
-| 15:43 | PC | generate_script | generate_script.py --extras-only --index 341 --regen-queries | ✅ | 5초 |  |
-| 15:42 | PC | fetch_images | fetch_images.py --index 339 --force | ✅ | 2분 38초 |  |
-| 15:40 | PC | generate_script | generate_script.py --extras-only --index 339 --regen-queries | ✅ | 5초 |  |
-| 15:40 | PC | fetch_images | fetch_images.py --index 338 --force | ✅ | 1분 19초 |  |
-| 15:38 | PC | generate_script | generate_script.py --extras-only --index 338 --regen-queries | ✅ | 5초 |  |
-| 15:38 | PC | fetch_images | fetch_images.py --index 337 --force | ✅ | 1분 8초 |  |
-| 15:37 | PC | generate_script | generate_script.py --extras-only --index 337 --regen-queries | ✅ | 4초 |  |
-| 15:37 | PC | fetch_images | fetch_images.py --index 335 --force | ✅ | 1분 38초 |  |
-| 15:35 | PC | generate_script | generate_script.py --extras-only --index 335 --regen-queries | ✅ | 5초 |  |
-| 15:35 | PC | fetch_images | fetch_images.py --index 333 --force | ✅ | 1분 33초 |  |
-| 15:34 | PC | generate_script | generate_script.py --extras-only --index 333 --regen-queries | ✅ | 4초 |  |
-| 15:34 | PC | fetch_images | fetch_images.py --index 332 --force | ✅ | 1분 17초 |  |
-| 15:32 | PC | generate_script | generate_script.py --extras-only --index 332 --regen-queries | ✅ | 3초 |  |
-| 15:32 | PC | fetch_images | fetch_images.py --index 331 --force | ✅ | 1분 35초 |  |
-| 15:31 | PC | generate_script | generate_script.py --extras-only --index 331 --regen-queries | ✅ | 2초 |  |
-| 15:31 | PC | fetch_images | fetch_images.py --index 330 --force | ✅ | 1분 49초 |  |
-| 15:29 | PC | generate_script | generate_script.py --extras-only --index 330 --regen-queries | ✅ | 12초 |  |
-| 15:29 | PC | fetch_images | fetch_images.py --index 328 --force | ✅ | 9초 |  |
-| 15:29 | PC | generate_script | generate_script.py --extras-only --index 328 --regen-queries | ✅ | 19초 |  |
-| 15:28 | PC | fetch_images | fetch_images.py --index 327 --force | ✅ | 45초 |  |
-| 15:27 | PC | generate_script | generate_script.py --extras-only --index 327 --regen-queries | ✅ | 5초 |  |
-| 15:27 | PC | fetch_images | fetch_images.py --index 326 --force | ✅ | 1분 5초 |  |
-| 15:26 | PC | generate_script | generate_script.py --extras-only --index 326 --regen-queries | ✅ | 2초 |  |
-| 15:26 | PC | fetch_images | fetch_images.py --index 325 --force | ✅ | 2분 25초 |  |
-| 15:24 | PC | generate_script | generate_script.py --extras-only --index 325 --regen-queries | ✅ | 5초 |  |
-| 15:24 | PC | fetch_images | fetch_images.py --index 323 --force | ✅ | 40초 |  |
-| 15:23 | PC | generate_script | generate_script.py --extras-only --index 323 --regen-queries | ✅ | 3초 |  |
-| 15:23 | PC | fetch_images | fetch_images.py --index 322 --force | ✅ | 57초 |  |
-| 15:22 | PC | generate_script | generate_script.py --extras-only --index 322 --regen-queries | ✅ | 2초 |  |
-| 15:22 | PC | fetch_images | fetch_images.py --index 319 --force | ✅ | 56초 |  |
-| 15:21 | PC | generate_script | generate_script.py --extras-only --index 319 --regen-queries | ✅ | 6초 |  |
-| 15:21 | PC | fetch_images | fetch_images.py --index 304 --force | ✅ | 52초 |  |
-| 15:20 | PC | generate_script | generate_script.py --extras-only --index 304 --regen-queries | ✅ | 3초 |  |
-| 15:20 | PC | fetch_images | fetch_images.py --index 286 --force | ✅ | 1분 34초 |  |
-| 15:18 | PC | generate_script | generate_script.py --extras-only --index 286 --regen-queries | ✅ | 5초 |  |
-| 14:52 | PC | fetch_images | fetch_images.py --limit 1 --start 106 --any | ✅ | 32초 |  |
-| 14:51 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 106 | ✅ | 1초 |  |
-| 14:51 | PC | promote_ready | promote_ready.py --start 106 | ✅ | 0초 |  |
-| 14:51 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 14:12 | PC | 코드업데이트 | gonmau/shorts: 2개 (build_longform.py, local_ui.py) | ✅ |  |  |
-| 11:36 | PC | 코드업데이트 | gonmau/shorts: 5개 (build_longform.py, deep.py, local_ui.py, longform_render.py, longform_script.py) | ✅ |  |  |
-| 01:21 | Actions | 쇼츠 | culture-shorts-pipeline #104 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/40906342614 |
