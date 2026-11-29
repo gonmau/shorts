@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 17:51:53 (KST) · 기록 2395건 · 소재 772개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 17:54:26 (KST) · 기록 2400건 · 소재 772개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -31,7 +31,7 @@
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 115 | 0 | 2분 58초 |
 | promote_ready | 225 | 0 | 52초 |
-| rap_short | 48 | 1 | 18분 17초 |
+| rap_short | 53 | 1 | 19분 13초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
@@ -49,6 +49,11 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 17:53 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style dark | ✅ | 3초 |  |
+| 17:53 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style lofi | ✅ | 3초 |  |
+| 17:53 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style trap | ✅ | 2초 |  |
+| 17:52 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style boombap | ✅ | 2초 |  |
+| 17:52 | PC | rap_short | rap_short.py flow --index 771 --bpm 92 | ✅ | 45초 |  |
 | 17:50 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style trap | ✅ | 2초 |  |
 | 17:50 | PC | rap_short | rap_short.py flow --index 771 --bpm 92 | ✅ | 53초 |  |
 | 17:49 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
