@@ -91841,5 +91841,193 @@
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0776_싱가포르.mp4",
     "youtube_id": "_4wo6mNYzNA",
     "uploaded_at": "2026-11-29T21:18:40.175105+09:00"
+  },
+  {
+    "topic": "카자흐스탄(Kazakhstan)의 내륙 국가이면서도 바다를 가진 사실",
+    "hook": "‘내륙 나라라서 바다가 없다고?’ 라고 생각한 당신, 오늘은 카자흐스탄이 카스피해(Caspian Sea)까지 손을 뻗었다는 걸 알려줄게!",
+    "body": "카자흐스탄은 세계에서 아홉 번째로 큰 나라이며, 가장 큰 내륙 국가다. 그런데 이 거대한 땅이 카스피해에 해안선을 가지고 있다는 점, 알고 있었니?",
+    "twist": "그 해안선은 실제로는 세계에서 가장 큰 내륙해에 접해 있어, 바다와 호수의 경계가 모호한 독특한 지형이다.",
+    "caveat": "이 내용은 카자흐스탄 전체 영토를 기준으로 한 것이며, 해안선 길이는 제한적이다.",
+    "country": "카자흐스탄",
+    "theme": "군사/전쟁사",
+    "wiki_title": "Kazakhstan",
+    "source_url": "https://en.wikipedia.org/wiki/Kazakhstan",
+    "verify_note": "Kazakhstan",
+    "confidence": "source",
+    "created_at": "2026-11-07T00:18:16.837749+00:00",
+    "status": "video_done",
+    "need": "curiosity",
+    "emotion": "surprise",
+    "narration": "카자흐스탄, 내륙이라 생각했지? 이제 바다, 카스피해.\n세계 아홉 번째, 내륙 제일 큰 나라, 그게 바로 카자흐스탄, 카스피해.\n거대한 땅이지만, 카스피해에 해안선, 바로 그 운.\n내륙해 중 제일 커, 바다와 호수 경계가 흐린 운.\n내륙에 서도 실질 해안, 누리는 그 길.\n하지만 전체 대비 해안선 짧아, 그게 짧은 길.\n내륙이면서 바다 맞닿아, 복잡한 매력 품은 복.\n‘내륙 나라’ 고정관념, 다시 생각하게 만든 복.",
+    "title_line1": "내륙 국가 카자흐스탄",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "내륙에 *바다*?"
+      },
+      {
+        "s": 2,
+        "text": "9번째 *대국*"
+      },
+      {
+        "s": 3,
+        "text": "*카스피해* 해안"
+      },
+      {
+        "s": 5,
+        "text": "내륙이지만 *해안*"
+      }
+    ],
+    "image_queries": [
+      "Kazakhstan inland sea map",
+      "Kazakhstan world size map",
+      "Kazakhstan Caspian Sea coast",
+      "Caspian Sea inland sea",
+      "Kazakhstan shoreline view",
+      "Kazakhstan coastline aerial",
+      "Kazakhstan landscape sea horizon",
+      "Caspian Sea border Kazakhstan",
+      "Kazakhstan",
+      "Kazakhstan landmark"
+    ],
+    "scene_count": 10,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-17",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "카자흐스탄이 세계 최대 내륙 국가이면서 카스피해에 해안선을 가진 사실은 구체적이고 문서화된 지리 정보와 일치한다.",
+      "avg": 7.7,
+      "flags": []
+    },
+    "curate_why": "내륙·바다 대비",
+    "curate_top": false,
+    "hashtags": [
+      "카스피해",
+      "내륙국가",
+      "카자흐스탄지리",
+      "세계9위",
+      "해안선"
+    ],
+    "infographic": {
+      "on": false,
+      "none": true,
+      "why": "대본과 대조해 쓸 수 있는 행이 부족"
+    },
+    "ai_prompts": [
+      "A wide aerial view of Kazakhstan's western border meeting the Caspian Sea, showing the shoreline stretching into the steppe under a bright sky.",
+      "A low-angle shot of a lone yurt near the Caspian coastline, with gentle waves lapping the shore and endless steppe beyond.",
+      "A bird's-eye map-style illustration of Kazakhstan highlighting its massive land area as the ninth-largest country, with a subtle overlay of its inland borders.",
+      "A panoramic vista from a cliff overlooking the Caspian Sea coast of Kazakhstan, emphasizing the unexpected shoreline against the vast desert landscape.",
+      "A serene sunrise over the Caspian Sea, its calm waters blending into the horizon, illustrating the ambiguous boundary between sea and lake.",
+      "A close-up of rippling water at the Caspian shore with distant dunes, capturing the unique blend of marine and lake characteristics.",
+      "A side view from a boat on the Caspian Sea showing Kazakhstan's coastline on one side and open water on the other, highlighting the inland nation's access to the sea.",
+      "A top-down satellite perspective of Kazakhstan's coastline, showing the relatively short stretch of shore compared to the country's total area.",
+      "A wide-angle shot of a Kazakh steppe transitioning into the Caspian shoreline, depicting the complex geography of an inland country with a sea border.",
+      "A reflective sunset scene over the Caspian Sea with the Kazakh steppe in silhouette, prompting viewers to reconsider the 'landlocked' notion."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of Kazakhstan's western border meeting the Caspian Sea, showing the shoreline stretching into the steppe under a bright sky.",
+      "A low-angle shot of a lone yurt near the Caspian coastline, with gentle waves lapping the shore and endless steppe beyond.",
+      "A bird's-eye map-style illustration of Kazakhstan highlighting its massive land area as the ninth-largest country, with a subtle overlay of its inland borders.",
+      "A panoramic vista from a cliff overlooking the Caspian Sea coast of Kazakhstan, emphasizing the unexpected shoreline against the vast desert landscape.",
+      "A serene sunrise over the Caspian Sea, its calm waters blending into the horizon, illustrating the ambiguous boundary between sea and lake.",
+      "A close-up of rippling water at the Caspian shore with distant dunes, capturing the unique blend of marine and lake characteristics.",
+      "A side view from a boat on the Caspian Sea showing Kazakhstan's coastline on one side and open water on the other, highlighting the inland nation's access to the sea.",
+      "A top-down satellite perspective of Kazakhstan's coastline, showing the relatively short stretch of shore compared to the country's total area.",
+      "A wide-angle shot of a Kazakh steppe transitioning into the Caspian shoreline, depicting the complex geography of an inland country with a sea border.",
+      "A reflective sunset scene over the Caspian Sea with the Kazakh steppe in silhouette, prompting viewers to reconsider the 'landlocked' notion."
+    ],
+    "narration_original": "‘내륙 나라라서 바다가 없다고?’ 라고 생각한 당신, 오늘은 카자흐스탄이 카스피해까지 손을 뻗었다는 걸 알려드릴게요. 카자흐스탄은 세계에서 아홉 번째로 큰 나라이면서, 가장 큰 내륙 국가로 알려져 있습니다. 그런데 이 거대한 땅이 바로 카스피해에 해안선을 가지고 있다는 사실, 알고 계셨나요? 카스피해는 세계에서 가장 큰 내륙해인데, 바다와 호수의 경계가 모호한 독특한 지형을 가지고 있습니다. 그래서 카자흐스탄은 내륙에 있으면서도 실질적인 해안을 누릴 수 있는 것이죠. 다만, 해안선 길이는 전체 영토를 기준으로 할 때 제한적이라는 점을 기억해 주세요. 이렇게 내륙 국가이면서도 바다와 맞닿은 카자흐스탄, 생각보다 더 복잡한 지리적 매력을 품고 있습니다. 결국, ‘내륙 나라’라는 고정관념을 다시 한 번 되돌아보게 만드는 사례가 아닐까요?",
+    "rap": true,
+    "rap_of": 555,
+    "review_ok": true,
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of Kazakhstan's western border meeting the Caspian Sea, showi"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle shot of a lone yurt near the Caspian coastline, with gentle waves la"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bird's-eye map-style illustration of Kazakhstan highlighting its massive land "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic vista from a cliff overlooking the Caspian Sea coast of Kazakhstan, "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A serene sunrise over the Caspian Sea, its calm waters blending into the horizon"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of rippling water at the Caspian shore with distant dunes, capturing "
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view from a boat on the Caspian Sea showing Kazakhstan's coastline on one"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A top-down satellite perspective of Kazakhstan's coastline, showing the relative"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle shot of a Kazakh steppe transitioning into the Caspian shoreline, d"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A reflective sunset scene over the Caspian Sea with the Kazakh steppe in silhoue"
+      }
+    ],
+    "image_queries_done": [
+      "Kazakhstan inland sea map",
+      "Kazakhstan world size map",
+      "Kazakhstan Caspian Sea coast",
+      "Caspian Sea inland sea",
+      "Kazakhstan shoreline view",
+      "Kazakhstan coastline aerial",
+      "Kazakhstan landscape sea horizon",
+      "Caspian Sea border Kazakhstan",
+      "Kazakhstan",
+      "Kazakhstan landmark"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio\\0777_rap_v2.mp3",
+    "timing_path_v2": "audio\\0777_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0777_카자흐스탄.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0777_카자흐스탄_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0777_카자흐스탄.mp4",
+    "youtube_id": "B78Pc3YNiEk",
+    "uploaded_at": "2026-11-29T21:34:09.096973+09:00"
   }
 ]
