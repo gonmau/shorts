@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 20:49:01 (KST) · 기록 2448건 · 소재 776개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 21:22:46 (KST) · 기록 2460건 · 소재 777개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -13,7 +13,7 @@
 | apply_review | 225 | 0 | 1분 0초 |
 | approve | 73 | 0 | 17초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 118 | 0 | 18시간 44분 |
+| build_video | 119 | 0 | 18시간 53분 |
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -22,26 +22,26 @@
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
 | export_review | 82 | 0 | 18초 |
-| fetch_images | 244 | 9 | 2시간 57분 |
+| fetch_images | 245 | 9 | 2시간 58분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
 | generate_script | 278 | 0 | 2시간 39분 |
-| generate_tts | 135 | 0 | 41분 1초 |
+| generate_tts | 136 | 0 | 41분 12초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 116 | 0 | 2분 59초 |
+| make_thumbnail | 117 | 0 | 3분 2초 |
 | promote_ready | 225 | 0 | 52초 |
-| rap_short | 86 | 3 | 30분 11초 |
+| rap_short | 90 | 3 | 30분 25초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
 | trend_research | 4 | 3 | 2분 58초 |
 | update_description | 7 | 1 | 22초 |
-| upload_to_youtube | 48 | 0 | 46분 22초 |
+| upload_to_youtube | 49 | 0 | 46분 36초 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
 | 쇼츠 | 129 | 6 | 12시간 17분 |
-| 코드업데이트 | 143 | 0 | 0초 |
+| 코드업데이트 | 146 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -49,6 +49,18 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 21:22 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
+| 21:18 | PC | upload_to_youtube | upload_to_youtube.py --indexes 776 | ✅ | 13초 |  |
+| 21:18 | PC | rap_short | rap_short.py beat --index 776 --bpm 92 --style auto | ✅ | 6초 |  |
+| 21:18 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 776 | ✅ | 2초 |  |
+| 21:18 | PC | build_video | build_video.py --index 776 --channel gonmauY --handle @gonmauY | ✅ | 9분 38초 |  |
+| 21:08 | PC | rap_short | rap_short.py align --index 776 --bpm 92 | ✅ | 2초 |  |
+| 21:08 | PC | generate_tts | generate_tts.py --index 776 | ✅ | 10초 |  |
+| 21:08 | PC | rap_short | rap_short.py fill-gaps --index 776 | ✅ | 1초 |  |
+| 21:08 | PC | fetch_images | fetch_images.py --index 776 | ✅ | 31초 |  |
+| 21:07 | PC | rap_short | rap_short.py make --index 583 | ✅ | 4초 |  |
+| 21:03 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
+| 21:00 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
 | 20:48 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
 | 20:44 | PC | rap_short | rap_short.py make --index 583 | ❌ failed | 9초 |   가사 시도 3/4: 숫자 누락 2024: Yo, 남중국해 8해협 지나 6조 4천억 달러   가사 시도 4/4: 숫자 누락 2024: Yo, 남중국해 8해협 지나 6조 4천억 달러 랩 가사 생성 실패 (숫자 누락  |
 | 20:41 | PC | 코드업데이트 | gonmau/shorts: 2개 (generate_tts.py, rap_short.py) | ✅ |  |  |
