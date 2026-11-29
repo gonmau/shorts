@@ -86,7 +86,7 @@ def valid(orig, rap):
     from collections import Counter
     ends = Counter(re.sub(r"[^가-힣]", "", r)[-1:] for r in rap)
     top, cnt = (ends.most_common(1) or [("", 0)])[0]
-    if cnt > max(3, int(len(rap) * 0.4)): return f"줄 끝이 '{top}'로 {cnt}번 반복됨: 같은 어미로 끝내지 말고 줄 끝을 명사·핵심 단어로 바꾸고 짝마다 다른 끝소리로 다시 쓰세요"
+    if cnt > 2: return f"줄 끝이 '{top}'로 {cnt}번 반복됨: 같은 어미로 끝내지 말고 줄 끝을 명사·핵심 단어로 바꾸고 짝마다 다른 끝소리로 다시 쓰세요"
     if ratio < 0.7: return "라임 부족: 줄 " + ", ".join(f"{a}-{b}" for a, b in bad[:5]) + " 쌍의 끝 두 글자 모음이 서로 달라요. 각 쌍이 같은 소리로 끝나게(예: ~했네/~됐네, ~섬에/~점에) 끝말을 고쳐 다시 쓰세요"
     return soft
 
@@ -288,6 +288,27 @@ def beat_track(dur, sr, bpm, voice_rms, style="boombap"):
     out = out * (voice_rms * 0.55 / rms); prms = float(np.sqrt((pad ** 2).mean())) or 1.0
     return out + pad * (voice_rms * P["pad"] / prms) + vinyl * voice_rms
 
+def tts_text(text):
+    """문장 단위(line) 랩에서 TTS 로 읽힐 글: 'Yo'->'요', 'Yeah'->'예', 숫자는 한글로 풀어 또박또박(자막용 원문과는 따로 쓴다)."""
+    def tok(w):
+        core = re.sub(r"[^0-9A-Za-z가-힣%.,]", "", w)
+        low = core.lower().strip(".,")
+        if low == "yo": return w.replace(core, "요" + re.sub(r"[^,.!?]", "", core))
+        if low == "yeah": return w.replace(core, "예" + re.sub(r"[^,.!?]", "", core))
+        return spell_nums(w) if re.search(r"\d", w) else w
+    return " ".join(tok(w) for w in str(text).split(" "))
+
+
+def _est_words(text, start, end):
+    """문장 안 단어(어절) 시작 시각을 글자 수 비례로 추정한다(문장 단위 랩에서도 한 단어씩 노랗게 박히는 자막을 쓰기 위해)."""
+    toks = str(text).split()
+    if not toks: return []
+    w = [max(1, len(re.sub(r"[^가-힣A-Za-z]", "", spell_nums(t)))) for t in toks]
+    tot = float(sum(w)); span = max(0.2, end - start); acc = 0.0; out = []
+    for x in w: out.append({"start": round(start + span * acc / tot, 3)}); acc += x
+    return out
+
+
 def align(a):
     """각 가사 줄을 비트 격자(2박 단위)에 맞게 늘이고/줄이고 줄 사이에 비트용 여백을 둬서 박자에 올라타게 한다. 음성 파일과 timing json 을 덮어쓴다(원본은 _orig 로 보관)."""
     import numpy as np, shutil
@@ -299,7 +320,10 @@ def align(a):
     if not bk.exists(): shutil.copy(ap, bk)
     if not tbk.exists(): shutil.copy(tp, tbk)
     data = json.load(open(tsrc, encoding="utf-8")); chunks = []; new = []; pos = 0.0
-    for s_ in data["sentences"]:
+    _orig_lines = split_sentences(it.get("narration", ""))
+    _same = len(_orig_lines) == len(data["sentences"])           # TTS 용으로 풀어 쓴 글(요/한글 숫자)이 아니라 가사 원문을 자막으로
+    for _i, s_ in enumerate(data["sentences"]):
+        if _same: s_ = {**s_, "text": _orig_lines[_i]}
         st, en = float(s_["start"]), float(s_["end"]); d = max(0.3, en - st)
         u = max(1, round(d / U)); r = d / (u * U * 0.94)
         while r > 1.45: u += 1; r = d / (u * U * 0.94)
@@ -309,7 +333,8 @@ def align(a):
         raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{st:.3f}", "-t", f"{d:.3f}", "-i", str(src), "-af", af, "-t", f"{T:.4f}", "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
                              capture_output=True, check=True).stdout
         x = np.frombuffer(raw, dtype=np.float32); need = int(round(T * sr)); x = np.pad(x, (0, max(0, need - len(x))))[:need]; chunks.append(x)
-        new.append({"start": round(pos, 3), "end": round(pos + min(T, d / r), 3), "text": s_["text"]}); pos += T
+        _e = round(pos + min(T, d / r), 3)
+        new.append({"start": round(pos, 3), "end": _e, "text": s_["text"], "words": _est_words(s_["text"], pos, _e)}); pos += T
     y = np.concatenate(chunks); y = y / max(1.0, float(np.abs(y).max()) / 0.95)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-b:a", "192k", str(ap)], input=y.astype(np.float32).tobytes(), check=True)
     data["sentences"] = new; data["rap_bpm"] = a.bpm; json.dump(data, open(tp, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
@@ -337,6 +362,7 @@ def spell_nums(w):
         if "." in txt:
             a, b = txt.split("."); return sino(int(a or 0)) + "점" + "".join(_D[int(c)] for c in b) + unit
         n = int(txt)
+        if unit.startswith("척") and n in NATIVE: return NATIVE[n] + " " + unit      # '삼척'(도시)으로 들리지 않게 '세 척'
         if unit.startswith(("마리", "개", "잔", "병", "그루")) and n in NATIVE: return NATIVE[n] + unit
         return sino(n) + unit
     return re.sub(r"(\d[\d,]*\.?\d*)([가-힣%]*)", lambda m: rep(m).replace("%", "퍼센트"), w)

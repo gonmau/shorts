@@ -262,6 +262,9 @@ def main():
     for n, (idx, fact) in enumerate(targets, start=1):
         country = fact.get("country", "Unknown")
         text = fact.get("narration", "").strip()
+        if fact.get("rap") and text:
+            from rap_short import tts_text      # 랩: Yo/Yeah 를 읽게 하고 숫자를 또박또박 (자막 원문은 rap_short align 이 복원)
+            text = "\n".join(tts_text(l) for l in text.split("\n"))
 
         log(f"\n[{n}/{len(targets)}] {idx:04d} {country} - 생성 중 ({len(text)}자)...")
 
