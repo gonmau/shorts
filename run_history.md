@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 18:43:30 (KST) · 기록 2434건 · 소재 776개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 18:46:02 (KST) · 기록 2437건 · 소재 776개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -25,13 +25,13 @@
 | fetch_images | 243 | 9 | 2시간 56분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
 | generate_script | 278 | 0 | 2시간 39분 |
-| generate_tts | 133 | 0 | 40분 49초 |
+| generate_tts | 134 | 0 | 40분 58초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 115 | 0 | 2분 58초 |
 | promote_ready | 225 | 0 | 52초 |
-| rap_short | 81 | 2 | 29분 50초 |
+| rap_short | 83 | 2 | 29분 55초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
@@ -49,6 +49,9 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 18:44 | PC | rap_short | rap_short.py preview --index 775 --bpm 92 --style boombap | ✅ | 2초 |  |
+| 18:44 | PC | rap_short | rap_short.py align --index 775 --bpm 92 | ✅ | 2초 |  |
+| 18:44 | PC | generate_tts | generate_tts.py --index 775 | ✅ | 8초 |  |
 | 18:40 | PC | rap_short | rap_short.py make --index 505 | ✅ | 13초 |  |
 | 18:36 | PC | rap_short | rap_short.py preview --index 774 --bpm 92 --style boombap | ✅ | 2초 |  |
 | 18:36 | PC | rap_short | rap_short.py align --index 774 --bpm 92 | ✅ | 1초 |  |
