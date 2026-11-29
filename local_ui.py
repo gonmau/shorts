@@ -4069,6 +4069,24 @@ with TR:
                 else:
                     _it["narration"] = "\n".join(l if l[-1] in ".!?" else l + "." for l in _lines)
                     _sd2(_db2); st.success("가사를 저장했습니다. 이제 ② 영상 만들기를 누르세요.")
+            st.markdown("**🎧 미리 듣기** (영상·이미지 없이 음성만 만들어 들어 봅니다. 마음에 들면 아래 영상 만들기)")
+            p1, p2, p3 = st.columns(3)
+            _bpm = str(int(rap_bpm))
+            _voice_step = ("rap_short.py", "flow", "--index", str(int(_rn)), "--bpm", _bpm) if rap_flow.startswith("word") else None
+            if p1.button("🗣 음성만 만들기", key="rap_pv_voice", help="가사를 랩 음성으로 만듭니다(비트 없음). 목소리·엔진을 바꿔 가며 비교할 때"):
+                TTS_CFG["voice"] = rap_voice; TTS_CFG["rate"] = 8
+                if _voice_step: chain([_voice_step])
+                else: chain([("generate_tts.py", "--index", str(int(_rn))), ("rap_short.py", "align", "--index", str(int(_rn)), "--bpm", _bpm)])
+            if p2.button("🥁 비트 입혀 듣기", key="rap_pv_beat", help="이미 만든 음성에 비트 스타일을 입힌 mp3를 만듭니다. 스타일만 바꿔 다시 눌러 비교하세요"):
+                chain([("rap_short.py", "preview", "--index", str(int(_rn)), "--bpm", _bpm, "--style", rap_style)])
+            _ap = _it.get("audio_path_v2")
+            _pvs = sorted(Path(_ap).parent.glob(Path(_ap).stem + "_preview_*.mp3"), key=lambda p: p.stat().st_mtime, reverse=True) if _ap and Path(_ap).exists() else []
+            if _ap and Path(_ap).exists():
+                st.caption("🗣 랩 음성 (비트 없음)"); st.audio(str(_ap))
+            for _p in _pvs[:3]:
+                st.caption(f"🥁 {_p.stem.split('_preview_')[-1]}"); st.audio(str(_p))
+            if p3.button("🗑 미리듣기 파일 지우기", key="rap_pv_clear"):
+                for _p in _pvs: _p.unlink(missing_ok=True)
             if c2.button("🎬 ② 이 가사로 영상 만들기", type="primary", key="rap_build"):
                 TTS_CFG["voice"] = rap_voice; TTS_CFG["rate"] = 8
                 chain(_rap_steps(int(_rn)))

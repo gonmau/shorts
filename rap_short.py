@@ -432,6 +432,8 @@ def beat(a):
     import numpy as np
     import generate_script as G
     db = G.load_db(); it = db[a.index]; vp = it.get("video_path_v6")
+    if vp and str(vp).endswith("_rap.mp4") and it.get("video_path_beatless") and Path(it["video_path_beatless"]).exists():
+        vp = it["video_path_beatless"]       # 이미 비트가 입혀진 영상 위에 또 입히지 않는다(스타일을 바꿔 다시 입힐 때)
     if not vp or not Path(vp).exists(): sys.exit(f"영상 파일이 없습니다: {vp}")
     sr = 44100
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", vp, "-vn", "-ac", "2", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout
@@ -443,13 +445,30 @@ def beat(a):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vp, "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", tmp, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
     os.unlink(tmp); it["video_path_beatless"] = vp; it["video_path_v6"] = out; G.save_db(db); print(f"비트 입힘({sty}, {a.bpm}bpm): {out}")
 
+def preview(a):
+    """영상 없이 랩 음성(+비트)만 mp3 로 만들어 미리 듣는다. 비트 스타일/BPM 비교용."""
+    import numpy as np
+    import generate_script as G
+    db = G.load_db(); it = db[a.index]; ap = it.get("audio_path_v2")
+    if not ap or not Path(ap).exists(): sys.exit("랩 음성이 없습니다. 먼저 '음성 만들기'를 하세요")
+    sr = 44100
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", ap, "-ac", "2", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    v = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2); dur = len(v) / sr; rms = float(np.sqrt((v ** 2).mean())) or 0.1
+    sty = pick_style(getattr(a, "style", "auto"), a.index)
+    out = Path(ap).with_name(f"{Path(ap).stem}_preview_{sty.replace(':', '_')}.mp3")
+    mix = v if sty == "none" else np.clip(v + beat_track(dur, sr, a.bpm, rms, sty)[:, None], -1, 1).astype(np.float32)
+    with tempfile.NamedTemporaryFile(suffix=".raw", delete=False) as f: f.write(mix.tobytes()); tmp = f.name
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", tmp, "-b:a", "192k", str(out)], check=True); os.unlink(tmp)
+    print(f"미리듣기 파일({sty}, {a.bpm}bpm): {out}")
+
 def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     m = sp.add_parser("make"); m.add_argument("--index", type=int, required=True)
     fl = sp.add_parser("flow"); fl.add_argument("--index", type=int, required=True); fl.add_argument("--bpm", type=int, default=92)
     al = sp.add_parser("align"); al.add_argument("--index", type=int, required=True); al.add_argument("--bpm", type=int, default=92)
     b = sp.add_parser("beat"); b.add_argument("--index", type=int, required=True); b.add_argument("--bpm", type=int, default=92); b.add_argument("--style", default="auto", help="auto|boombap|trap|lofi|dark|file:<bgm폴더 파일명>")
+    pv = sp.add_parser("preview"); pv.add_argument("--index", type=int, required=True); pv.add_argument("--bpm", type=int, default=92); pv.add_argument("--style", default="auto")
     g = sp.add_parser("fill-gaps"); g.add_argument("--index", type=int, required=True)
-    a = ap.parse_args(); {"make": make, "flow": flow, "align": align, "beat": beat, "fill-gaps": fill_gaps}[a.cmd](a)
+    a = ap.parse_args(); {"make": make, "flow": flow, "align": align, "beat": beat, "fill-gaps": fill_gaps, "preview": preview}[a.cmd](a)
 if __name__ == "__main__":
     main()
