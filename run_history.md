@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-29 17:46:40 (KST) · 기록 2391건 · 소재 772개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-11-29 17:49:14 (KST) · 기록 2393건 · 소재 772개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -31,7 +31,7 @@
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 115 | 0 | 2분 58초 |
 | promote_ready | 225 | 0 | 52초 |
-| rap_short | 46 | 0 | 17분 11초 |
+| rap_short | 46 | 1 | 17분 22초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
@@ -41,7 +41,7 @@
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
 | 쇼츠 | 129 | 6 | 12시간 17분 |
-| 코드업데이트 | 139 | 0 | 0초 |
+| 코드업데이트 | 140 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -49,6 +49,8 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 17:49 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
+| 17:47 | PC | rap_short | rap_short.py flow --index 771 --bpm 92 | ❌ failed | 10초 |     k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))        # 한 줄이 몇 마디(bar)를 쓸지: 말 속도가 가장 |
 | 17:46 | PC | rap_short | rap_short.py make --index 649 | ✅ | 9초 |  |
 | 17:43 | PC | rap_short | rap_short.py make --index 649 | ✅ | 12초 |  |
 | 17:41 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
