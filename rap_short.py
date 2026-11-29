@@ -336,19 +336,28 @@ def spell_nums(w):
 
 _USED = {}
 
-def _edge_word(word, out_wav, pitch=0):
+def _edge_word(word, out_wav, pitch=0, vol=0, rate=0):
     import os, asyncio, edge_tts
     mp3 = str(out_wav) + ".mp3"
     voice = os.environ.get("TTS_EDGE_VOICE") or "ko-KR-InJoonNeural"
-    asyncio.run(edge_tts.Communicate(word, voice, rate="+0%", pitch=f"{pitch:+d}Hz").save(mp3))
+    asyncio.run(edge_tts.Communicate(word, voice, rate=f"{rate:+d}%", volume=f"{vol:+d}%", pitch=f"{pitch:+d}Hz").save(mp3))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mp3, str(out_wav)], check=True); os.unlink(mp3)
 
-def synth_word(word, out_wav, pitch=0):
+def ACCENT(i, n, is_num):
+    """Edge 전용 강약·고저·길이: (피치 Hz, 음량 %, 속도 %). 줄 끝(라임) 단어는 높고 크고 길게, 숫자는 강조, 줄 첫 단어는 살짝 세게, 중간은 평평. 환경변수 RAP_ACCENT=0 으로 끔."""
+    import os
+    if os.environ.get("RAP_ACCENT", "1") == "0": return (0, 0, 0)
+    if i == n - 1: return (14, 25, -12)
+    if is_num: return (8, 15, -6)
+    if i == 0: return (4, 10, 0)
+    return (0, 0, 0)
+
+def synth_word(word, out_wav, pitch=0, vol=0, rate=0):
     """단어 하나를 음성으로. RAP_TTS=edge 면 Edge(피치 조절 가능: 줄 끝 라임 단어·숫자를 높여 억양을 준다), 기본은 Supertonic(키 불필요) 우선, 안 되면 Edge."""
     import os
     if os.environ.get("RAP_TTS", "").lower() == "edge":
         try:
-            _edge_word(word, out_wav, pitch); _USED["edge"] = _USED.get("edge", 0) + 1; return
+            _edge_word(word, out_wav, pitch, vol, rate); _USED["edge"] = _USED.get("edge", 0) + 1; return
         except Exception as e0:
             _USED["fallback"] = _USED.get("fallback", 0) + 1
             if _USED["fallback"] == 1: print(f"  ⚠ Edge 실패({type(e0).__name__}: {str(e0)[:80]}) -> Supertonic로 대체")
@@ -357,7 +366,7 @@ def synth_word(word, out_wav, pitch=0):
         supertonic_sentence(word, out_wav, "ko", 1.0); _USED["supertonic"] = _USED.get("supertonic", 0) + 1; return
     except Exception as e1:
         try:
-            _edge_word(word, out_wav, pitch); _USED["edge"] = _USED.get("edge", 0) + 1; return
+            _edge_word(word, out_wav, pitch, vol, rate); _USED["edge"] = _USED.get("edge", 0) + 1; return
         except Exception as e2:
             raise RuntimeError(f"단어 음성 실패: {word} / {str(e1)[:60]} / {str(e2)[:60]}")
 
@@ -378,16 +387,16 @@ def flow(a):
     cache, out_lines, timing, pos = {}, [], [], 0.0
     import os as _os; _USED.clear()
     print(f"음성 설정: 엔진={_os.environ.get('RAP_TTS') or 'supertonic'} · Supertonic 목소리={_os.environ.get('SUPERTONIC_VOICE_KO') or '기본'} · Edge 목소리={_os.environ.get('TTS_EDGE_VOICE') or '기본'}")
-    def word_audio(w, pitch=0):
-        if (w, pitch) in cache: return cache[(w, pitch)]
-        raw = work / f"w{len(cache):03d}.wav"; synth_word(w, raw, pitch)
+    def word_audio(w, acc=(0, 0, 0)):
+        if (w, acc) in cache: return cache[(w, acc)]
+        raw = work / f"w{len(cache):03d}.wav"; synth_word(w, raw, *acc)
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-55dB,areverse,apad=pad_dur=0.04,aresample=%d" % sr,
                               "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
-        x = np.frombuffer(pcm, dtype=np.float32).copy(); cache[(w, pitch)] = x; return x
+        x = np.frombuffer(pcm, dtype=np.float32).copy(); cache[(w, acc)] = x; return x
     for line in lines:
         words = [re.sub(r"[,!?.…~\"'“”]+", "", w) for w in line.split()]; words = [("요" if w.lower() == "yo" else ("예" if w.lower() == "yeah" else w)) for w in words if w]
         isnum = [bool(re.search(r"\d", w)) for w in words]
-        xs = [word_audio(spell_nums(w), (14 if i == len(words) - 1 else (8 if isnum[i] else 0))) for i, w in enumerate(words)]   # Edge 일 때만 반영: 줄 끝(라임) 단어와 숫자를 높여 억양; d = [max(0.12, len(x) / sr) * (1.35 if n else 1.0) for x, n in zip(xs, isnum)]; nat = sum(d)      # 숫자는 칸을 더 넓게
+        xs = [word_audio(spell_nums(w), ACCENT(i, len(words), isnum[i])) for i, w in enumerate(words)]   # Edge 일 때만 반영: 줄 끝(라임) 단어와 숫자를 높여 억양; d = [max(0.12, len(x) / sr) * (1.35 if n else 1.0) for x, n in zip(xs, isnum)]; nat = sum(d)      # 숫자는 칸을 더 넓게
         k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))        # 한 줄이 몇 마디(bar)를 쓸지: 말 속도가 가장 덜 변하는 쪽
         while k < 4 and nat / (k * bar * 0.93) > 1.25: k += 1                                 # 평균 25% 넘게 빨라져야 하면 한 마디 더 줘서 음절이 뭉개지지 않게
         span = k * bar * 0.93; f = span / nat; cum, ons = 0.0, []
