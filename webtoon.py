@@ -114,7 +114,9 @@ def prompt_variants(c):
     first = cut_prompt(c)
     second = f"{soften(c['scene'])}. Characters: {cast}. Style: {st}" if cast else f"{soften(c['scene'])}. Style: {st}"
     third = f"{cast}, standing in a cozy living room, simple background. Style: {st}" if cast else f"a cozy living room. Style: {st}"
-    return [first, second, third]
+    fourth = f"{soften(c['scene'])}. Style: {st}"                                   # 인물 묘사 없이 장면만
+    fifth = f"an empty cozy living room with a sofa and a small table, simple background. Style: {st}"   # 최후: 인물 없는 배경 컷
+    return [first, second, third, fourth, fifth]
 
 
 def cut_prompt(c):
@@ -153,9 +155,16 @@ def gen_image(prompt, seed, dest, gen=None):
 
 
 def _need(ep):
-    """모든 컷에 이미지가 하나 이상 있어야 영상을 만들 수 있다. 없으면 어느 컷이 비었는지 알리고 실패 종료(다음 단계가 헛돌지 않게)."""
-    d = load(ep); miss = [i for i in range(1, len(d["cuts"]) + 1) if not list(ep_dir(ep).glob(f"cut_{i:02d}_*.png"))]
-    if miss: sys.exit(f"이미지가 없는 컷: {miss} - 위 ⚠ 로그의 원인(한도 429·키 오류 등)을 확인하세요")
+    """이미지가 없는 컷은 가장 가까운 컷 이미지를 복사해 채워 영상은 끝까지 만들 수 있게 한다(경고 표시, 나중에 그 컷만 다시 생성 가능). 한 장도 없으면 실패 종료."""
+    import shutil
+    d = load(ep); n = len(d["cuts"]); fol = ep_dir(ep)
+    have = {i: sorted(fol.glob(f"cut_{i:02d}_*.png")) for i in range(1, n + 1)}
+    ok = [i for i in have if have[i]]
+    if not ok: sys.exit("이미지가 한 장도 없습니다 - 위 ⚠ 로그의 원인(한도 429·키 오류 등)을 확인하세요")
+    miss = [i for i in have if not have[i]]
+    for i in miss:
+        near = min(ok, key=lambda h: (abs(h - i), h > i)); shutil.copy2(have[near][0], fol / f"cut_{i:02d}_1.png")
+    if miss: print(f"  ⚠ 이미지를 못 만든 컷 {miss} 은(는) 가까운 컷 그림으로 임시 대체했습니다. 그 컷만 다시 만들려면: 해당 cut_NN_1.png 를 지우고 images 를 다시 실행")
 
 
 def cmd_images(a, gen=None):
