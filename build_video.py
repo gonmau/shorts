@@ -1015,6 +1015,11 @@ def build_one(idx, item):
         ],
     )
 
+    try:
+        import loudness; loudness.normalize(out_path)      # 음량을 -14 LUFS 로 일정하게 (LOUDNORM=off 로 끔)
+    except Exception as _e:
+        print(f"  (음량 맞춤 건너뜀: {_e})")
+
     # DB 업데이트
     item["video_path_v6"] = str(out_path)
     item["status"] = "video_done"

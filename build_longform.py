@@ -430,6 +430,10 @@ def concat(parts, out_path):
     r = subprocess.run(cmd)
     if r.returncode != 0:
         raise RuntimeError("ffmpeg concat 실패")
+    try:
+        import loudness; loudness.normalize(out_path)      # 롱폼도 -14 LUFS 로 (LOUDNORM=off 로 끔)
+    except Exception as _e:
+        print(f"  (음량 맞춤 건너뜀: {_e})")
 
 
 # ---------------------------------------------------------------- 제목/설명/썸네일

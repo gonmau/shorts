@@ -516,7 +516,11 @@ def beat(a):
     out = str(Path(vp).with_name(Path(vp).stem + "_rap.mp4"))
     with tempfile.NamedTemporaryFile(suffix=".raw", delete=False) as f: f.write(mix.tobytes()); tmp = f.name
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vp, "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", tmp, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
-    os.unlink(tmp); it["video_path_beatless"] = vp; it["video_path_v6"] = out; G.save_db(db); print(f"비트 입힘({sty}, {a.bpm}bpm): {out}")
+    os.unlink(tmp)
+    try:
+        import loudness; loudness.normalize(out)      # 비트 입힌 뒤 최종 음량을 -14 LUFS 로
+    except Exception as _e: print(f"  (음량 맞춤 건너뜀: {_e})")
+    it["video_path_beatless"] = vp; it["video_path_v6"] = out; G.save_db(db); print(f"비트 입힘({sty}, {a.bpm}bpm): {out}")
 
 def _fit(b, n):
     """비트 길이를 음성 샘플 수(n)에 정확히 맞춘다 (int(dur*sr) 반올림 오차 1샘플 방지)."""
