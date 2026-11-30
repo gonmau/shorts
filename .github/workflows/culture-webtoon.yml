@@ -9,6 +9,12 @@ on:
       topic:
         description: "소재 한 줄 (예: 새벽 3시 배달 시킬까 말까)"
         required: true
+      ep_no:
+        description: "몇 화인지 (캐릭터 과거 떡밥이 회차에 맞춰 암시/공개됨: 5화부터 암시, 15화에 두부가 가족이 된 사연 공개)"
+        default: "1"
+      notes:
+        description: "작가 추가 지시 (선택, 예: 곤이를 더 구질구질하게 / 마지막은 두부가 은근히 챙기는 쪽으로)"
+        default: ""
       cuts:
         description: "컷 수 (5~8)"
         default: "6"
@@ -30,6 +36,8 @@ jobs:
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       TOPIC: ${{ github.event.inputs.topic }}
       CUTS: ${{ github.event.inputs.cuts || '6' }}
+      EP_NO: ${{ github.event.inputs.ep_no || '1' }}
+      NOTES: ${{ github.event.inputs.notes }}
       CANDS: ${{ github.event.inputs.cands || '2' }}
     steps:
       - uses: actions/checkout@v4
@@ -41,7 +49,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
       - run: pip install -r requirements.txt
-      - run: python webtoon.py script "$TOPIC" --cuts "$CUTS" --name ep
+      - run: python webtoon.py script "$TOPIC" --cuts "$CUTS" --ep-no "$EP_NO" --notes "$NOTES" --name ep
       - run: python webtoon.py images ep --cands "$CANDS"
       - run: python webtoon.py video ep
       - uses: actions/upload-artifact@v4

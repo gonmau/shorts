@@ -32,21 +32,6 @@ def save(ep, d):
     (ep_dir(ep) / "episode.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-SCRIPT_PROMPT = """한국어 일상 코미디 웹툰 쇼츠 대본을 {n}컷으로 쓰세요.
-시리즈: {series}
-등장인물: {cast}
-소재: {topic}
-
-규칙:
-- 컷마다 장면 묘사(scene)는 **영어 한 문장**, 구도·행동·배경만(글자·말풍선·유명인 금지). 주인공 외형 묘사는 쓰지 말 것(자동으로 붙음).
-- who: 그 컷에 그려질 인물 키 목록(예 ["gon","tofu"]). 얼굴 클로즈업은 줄이고 뒷모습·손·소품·중경을 섞으세요.
-- lines: 대사 배열 [{{"who":"gon|tofu|narr","text":"..."}}]. 컷당 1~2개, 대사 한 개는 18자 이내, 구어체. narr는 상황 설명 자막.
-- 흐름: 1컷 상황 제시 → 중간 전개 → 마지막 컷 두부의 한 줄 팩트 폭격으로 반전. 두부는 시니컬하고 곤이만 말이 들림.
-- 공감되는 자취생 일상, 비속어 금지. 장면 묘사는 건전하게: 침대·욕실·잠옷·누운 자세·술·신체 묘사를 피하고 부엌·거실·책상·소파·현관·편의점 같은 장소와 옷을 다 입은 모습으로(이미지 AI의 NSFW 필터 오탐 방지).
-- title: 25자 이내 쇼츠 제목, hook: 첫 컷 위에 크게 보일 5~12자 훅 문구.
-출력은 JSON 객체 하나만: {{"title":"","hook":"","cuts":[{{"scene":"","who":[],"lines":[{{"who":"","text":""}}]}}]}}"""
-
-
 def _json(text):
     m = re.search(r"\{.*\}", text, re.S)
     if not m: return None
@@ -65,34 +50,52 @@ def check_ep(d, n):
         ls = [l for l in (c.get("lines") or []) if isinstance(l, dict) and str(l.get("text", "")).strip()]
         if not ls: return f"{i}컷 대사 없음"
         for l in ls:
-            if l.get("who") not in keys and l.get("who") != "narr": l["who"] = "narr"
+            if l.get("who") not in keys and l.get("who") not in ("narr", "think"): l["who"] = "narr"
             l["text"] = str(l["text"]).strip()
-            if len(l["text"]) > 26: return f"{i}컷 대사가 너무 김: {l['text']}"
-        c["lines"] = ls[:2]
+            if len(l["text"]) > (40 if l["who"] == "think" else 26): return f"{i}컷 대사가 너무 김: {l['text']}"
+        c["lines"] = ls[:3]
     d["title"] = str(d.get("title") or "").strip()[:40] or "곤이의 하루"
     d["hook"] = str(d.get("hook") or "").strip()[:16]
     return None
 
 
-def cmd_script(a):
+def _llm():
     import generate_script as G
     from groq import Groq
-    ch = chars(); n = a.cuts
-    cast = "; ".join(f"{k}={v['name']}({v['desc'].split(',')[0]})" for k, v in ch["characters"].items())
     client = Groq(api_key=os.environ["GROQ_API_KEY"].strip(), timeout=90.0)
-    models = G.pick_models(client)
-    fb = ""; d = None
-    for _ in range(3):
-        p = SCRIPT_PROMPT.format(n=n, series=ch["series"], cast=cast, topic=a.topic) + (f"\n\n[이전 시도의 문제] {fb}" if fb else "")
-        got = G.ask_models(client, models, "당신은 한국 숏폼 웹툰 작가입니다. JSON만 출력합니다.", p, 2500, 2, _json)
-        fb = check_ep(got, n)
-        if got and not fb: d = got; break
-    if not d: sys.exit(f"시나리오 생성 실패: {fb}")
-    ep = a.name or time.strftime("%m%d_%H%M")
-    d["topic"] = a.topic; d["picks"] = {}
-    save(ep, d)
-    print(f"에피소드 {ep}: {d['title']} / 훅 {d['hook']}")
+    return client, G.pick_models(client), G.ask_models
+
+
+def _show(d):
     for i, c in enumerate(d["cuts"], 1): print(f" {i}컷 {c['scene']} | " + " / ".join(f"{l['who']}:{l['text']}" for l in c["lines"]))
+
+
+def cmd_script(a, llm=None):
+    import webtoon_script as WS
+    client, models, ask = llm or _llm(); ep = a.name or time.strftime("%m%d_%H%M")
+    d, rv = WS.make_episode(a.topic, a.cuts, a.ep_no, client, models, ask, check_ep, notes=getattr(a, "notes", "") or "")
+    d["topic"] = a.topic; d["picks"] = {}; save(ep, d)
+    print(f"에피소드 {ep} ({a.ep_no}화): {d['title']} / 훅 {d['hook']} / 최종 점검 {rv[-1].get('score')}/10"); _show(d)
+    if rv[-1].get("issues"): print("남은 지적:", " | ".join(rv[-1]["issues"]))
+
+
+def cmd_revise(a, llm=None):
+    import webtoon_script as WS
+    client, models, ask = llm or _llm(); d = load(a.ep)
+    nd = WS.revise_with_note(d, a.note, len(d["cuts"]), client, models, ask, check_ep)
+    for k in ("title", "hook", "cuts"): d[k] = nd[k]
+    d["picks"] = {}; save(a.ep, d); print(f"수정 반영: {d['title']}"); _show(d)
+    print("※ 장면이 바뀌었으니 images 를 --force 로 다시 만들어야 그림이 대본과 맞습니다 (대사만 바뀐 컷은 그림 재생성 불필요)")
+
+
+def cmd_log(a):
+    """에피소드를 series_log.json 에 기록(다음 화 기획 때 반복 방지·연속성). 요약은 대사에서 자동 생성."""
+    d = load(a.ep); lp = Path(__file__).resolve().parent / "series_log.json"
+    try: arr = json.loads(lp.read_text(encoding="utf-8"))
+    except Exception: arr = []
+    summ = a.summary or " → ".join((c["lines"][-1]["text"]) for c in d["cuts"][:: max(1, len(d["cuts"]) // 3)])[:140]
+    arr = [x for x in arr if x.get("ep") != d.get("ep_no")] + [{"ep": d.get("ep_no", len(arr) + 1), "title": d["title"], "summary": summ}]
+    lp.write_text(json.dumps(arr, ensure_ascii=False, indent=1), encoding="utf-8"); print(f"series_log.json 기록: {d.get('ep_no')}화 {d['title']}")
 
 
 _RISKY = {r"\bbed(room)?s?\b": "room", r"\b(shower|bath(room|tub)?|toilet)\b": "kitchen", r"\b(naked|nude|underwear|lingerie|pajamas?|nightgown|shirtless)\b": "hoodie",
@@ -217,14 +220,17 @@ def _wrap(draw, text, font, maxw):
 
 def bubble(im, text, who, slot, narr_top=False):
     """패널 위에 말풍선(곤이=왼쪽 아래, 두부=오른쪽 위쪽) 또는 상단 자막 상자(narr)"""
-    dr = ImageDraw.Draw(im); f = _font(54); pad = 26; maxw = 640
+    text = str(text).replace("…", "...").replace("—", "-"); dr = ImageDraw.Draw(im); f = _font(54); pad = 26; maxw = 640      # 폰트에 없는 …·— 는 네모로 나오므로 치환
     ls = _wrap(dr, text, f, maxw); lh = 66
     tw = max(dr.textlength(l, font=f) for l in ls); bw, bh = int(tw + pad * 2), lh * len(ls) + pad * 2 - 8
-    if who == "narr": x, y = (PANEL - bw) // 2, 40 + slot * (bh + 14); fill = (255, 255, 255)
+    if who == "think": x, y = 40, 40 + slot * (bh + 30); fill = (232, 242, 255)
+    elif who == "narr": x, y = (PANEL - bw) // 2, 40 + slot * (bh + 14); fill = (255, 255, 255)
     elif who == "tofu": x, y = PANEL - bw - 50, 70 + slot * (bh + 40); fill = (255, 255, 255)
     else: x, y = 50, PANEL - bh - 90 - slot * (bh + 40); fill = (255, 245, 150)
     dr.rounded_rectangle((x, y, x + bw, y + bh), 28, fill=fill, outline=(0, 0, 0), width=5)
-    if who != "narr":
+    if who == "think":
+        for cx, cy, rr in ((x + 50, y + bh + 14, 12), (x + 38, y + bh + 36, 7)): dr.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=fill, outline=(0, 0, 0), width=3)
+    elif who != "narr":
         tx = x + (bw - 70 if who == "tofu" else 60); ty = y + bh if who == "gon" else y + bh
         dr.polygon([(tx - 22, y + bh - 3), (tx + 22, y + bh - 3), (tx + (8 if who == "tofu" else -8), y + bh + 44)], fill=fill, outline=(0, 0, 0))
         dr.line([(tx - 20, y + bh - 2), (tx + 20, y + bh - 2)], fill=fill, width=6)
@@ -270,11 +276,13 @@ def cmd_video(a):
 
 def main():
     p = argparse.ArgumentParser(); sp = p.add_subparsers(dest="cmd", required=True)
-    s = sp.add_parser("script"); s.add_argument("topic"); s.add_argument("--cuts", type=int, default=6); s.add_argument("--name", default="")
+    s = sp.add_parser("script"); s.add_argument("topic"); s.add_argument("--cuts", type=int, default=6); s.add_argument("--name", default=""); s.add_argument("--ep-no", type=int, default=1); s.add_argument("--notes", default="")
     i = sp.add_parser("images"); i.add_argument("ep"); i.add_argument("--cands", type=int, default=2); i.add_argument("--force", action="store_true")
     k = sp.add_parser("pick"); k.add_argument("ep"); k.add_argument("pairs", nargs="+")
     v = sp.add_parser("video"); v.add_argument("ep")
-    a = p.parse_args(); {"script": cmd_script, "images": cmd_images, "pick": cmd_pick, "video": cmd_video}[a.cmd](a)
+    rv = sp.add_parser("revise"); rv.add_argument("ep"); rv.add_argument("note")
+    lg = sp.add_parser("log"); lg.add_argument("ep"); lg.add_argument("--summary", default="")
+    a = p.parse_args(); {"script": cmd_script, "images": cmd_images, "pick": cmd_pick, "video": cmd_video, "revise": cmd_revise, "log": cmd_log}[a.cmd](a)
 
 
 if __name__ == "__main__":
