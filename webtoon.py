@@ -116,7 +116,7 @@ def _cf(prompt, seed, sess):
         print(f"  (seed 거부됨: {r.text[:160]}) -> seed 없이 재시도")
         _NOSEED = True; body.pop("seed")
         r = sess.post(url, headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=120)
-    if r.status_code == 429: raise RuntimeError("Cloudflare 한도 초과(429)")
+    if r.status_code == 429: raise RuntimeError("Cloudflare 한도 초과(429): " + r.text[:300])
     if r.status_code >= 400: raise RuntimeError(f"{r.status_code}: {r.text[:200]}")
     b64 = (r.json().get("result") or {}).get("image")
     if not b64: raise RuntimeError("응답에 이미지 없음")
