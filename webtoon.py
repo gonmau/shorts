@@ -42,7 +42,7 @@ SCRIPT_PROMPT = """한국어 일상 코미디 웹툰 쇼츠 대본을 {n}컷으�
 - who: 그 컷에 그려질 인물 키 목록(예 ["gon","tofu"]). 얼굴 클로즈업은 줄이고 뒷모습·손·소품·중경을 섞으세요.
 - lines: 대사 배열 [{{"who":"gon|tofu|narr","text":"..."}}]. 컷당 1~2개, 대사 한 개는 18자 이내, 구어체. narr는 상황 설명 자막.
 - 흐름: 1컷 상황 제시 → 중간 전개 → 마지막 컷 두부의 한 줄 팩트 폭격으로 반전. 두부는 시니컬하고 곤이만 말이 들림.
-- 공감되는 자취생 일상, 비속어 금지.
+- 공감되는 자취생 일상, 비속어 금지. 장면 묘사는 건전하게: 침대·욕실·잠옷·누운 자세·술·신체 묘사를 피하고 부엌·거실·책상·소파·현관·편의점 같은 장소와 옷을 다 입은 모습으로(이미지 AI의 NSFW 필터 오탐 방지).
 - title: 25자 이내 쇼츠 제목, hook: 첫 컷 위에 크게 보일 5~12자 훅 문구.
 출력은 JSON 객체 하나만: {{"title":"","hook":"","cuts":[{{"scene":"","who":[],"lines":[{{"who":"","text":""}}]}}]}}"""
 
@@ -95,6 +95,28 @@ def cmd_script(a):
     for i, c in enumerate(d["cuts"], 1): print(f" {i}컷 {c['scene']} | " + " / ".join(f"{l['who']}:{l['text']}" for l in c["lines"]))
 
 
+_RISKY = {r"\bbed(room)?s?\b": "room", r"\b(shower|bath(room|tub)?|toilet)\b": "kitchen", r"\b(naked|nude|underwear|lingerie|pajamas?|nightgown|shirtless)\b": "hoodie",
+          r"\b(lying|laying|sleeping|asleep)\b": "sitting", r"\b(kiss(ing)?|hug(ging)?|sexy|seductive|body|bodies|chest|legs?)\b": "", r"\b(blood|gun|knife|drunk|alcohol|beer|soju)\b": "snack",
+          r"\bchubby\b": "plump", r"\byoung (korean )?(man|woman|boy|girl)\b": "cartoon character"}
+
+
+def soften(text):
+    """Cloudflare NSFW 필터가 오탐하기 쉬운 단어(침대·욕실·누운 자세 등)를 무난한 말로 바꾼다"""
+    for pat, rep in _RISKY.items():
+        text = re.sub(pat, rep, text, flags=re.I)
+    return re.sub(r"\s{2,}", " ", text).strip()
+
+
+def prompt_variants(c):
+    """(1) 원래 프롬프트 (2) 위험 단어를 순화 (3) 장면을 단순한 거실 장면으로 대체. NSFW(8007)로 거절될 때 차례로 시도"""
+    ch = chars(); who = c.get("who") or []; cast = ". ".join(soften(ch["characters"][k]["desc"]) for k in who)
+    st = ch["style"] + ", wholesome family-friendly cartoon, fully clothed"
+    first = cut_prompt(c)
+    second = f"{soften(c['scene'])}. Characters: {cast}. Style: {st}" if cast else f"{soften(c['scene'])}. Style: {st}"
+    third = f"{cast}, standing in a cozy living room, simple background. Style: {st}" if cast else f"a cozy living room. Style: {st}"
+    return [first, second, third]
+
+
 def cut_prompt(c):
     ch = chars(); who = c.get("who") or []
     cast = ". ".join(ch["characters"][k]["desc"] for k in who)
@@ -145,7 +167,16 @@ def cmd_images(a, gen=None):
             dest = ep_dir(a.ep) / f"cut_{i:02d}_{k}.png"
             if dest.exists() and not a.force: continue
             try:
-                gen_image(cut_prompt(c), base + i * 10 + k, dest, gf); made += 1
+                last = None
+                for vi, pr in enumerate(prompt_variants(c)):
+                    try:
+                        gen_image(pr, base + i * 10 + k, dest, gf); made += 1; last = None
+                        if vi: print(f"  ({i}컷 후보{k}: NSFW 오탐 → 순화한 프롬프트{vi}로 생성)")
+                        break
+                    except Exception as e1:
+                        last = e1
+                        if "8007" not in str(e1) and "NSFW" not in str(e1): raise
+                if last: raise last
             except Exception as e:
                 fail += 1; print(f"  ⚠ {i}컷 후보{k} 실패: {e}")
                 if "429" in str(e): print("한도 초과: 여기서 멈춤. 내일 다시 이어서(이미 만든 건 건너뜀)"); _need(a.ep); return made, fail
