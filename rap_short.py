@@ -369,6 +369,13 @@ def sino(n):
     while n: n, r = divmod(n, 10000); parts.append((_sino4(r) + _BIG[i]) if r else ""); i += 1
     return "".join(reversed(parts))
 NATIVE = {1: "한", 2: "두", 3: "세", 4: "네"}
+_ON = ["", "한", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉"]
+_TEN = ["", "열", "스물", "서른", "마흔", "쉰", "예순", "일흔", "여든", "아흔"]
+COUNTERS = ("명", "마리", "개", "잔", "병", "그루", "채", "척", "살", "송이", "번", "곳", "권", "장", "가지")
+def native(n):
+    """1~99 고유어 수: 43 -> '마흔세', 20 -> '스무', 21 -> '스물한' (명·마리·개 등 세는 말 앞에서 쓴다)"""
+    t, o = divmod(n, 10)
+    return "스무" if (t == 2 and o == 0) else _TEN[t] + _ON[o]
 _UNITS = [(r"km\s*(?:\^\s*2|²)|㎢", "제곱킬로미터"), (r"m\s*(?:\^\s*2|²)|㎡", "제곱미터"), (r"km\s*/\s*h|㎞/h", "킬로미터 퍼 아워"),
           (r"(?:km|㎞)", "킬로미터"), (r"cm", "센티미터"), (r"mm", "밀리미터"), (r"kg", "킬로그램"), (r"mg", "밀리그램"),
           (r"ha", "헥타르"), (r"°\s*C|℃", "도"), (r"m", "미터"), (r"g", "그램"), (r"[lL]", "리터"), (r"t", "톤")]
@@ -386,8 +393,9 @@ def spell_nums(w):
         if "." in txt:
             a, b = txt.split("."); return sino(int(a or 0)) + "점" + "".join(_D[int(c)] for c in b) + unit
         n = int(txt)
-        if unit.startswith("척") and n in NATIVE: return NATIVE[n] + " " + unit      # '삼척'(도시)으로 들리지 않게 '세 척'
-        if unit.startswith(("마리", "개", "잔", "병", "그루")) and n in NATIVE: return NATIVE[n] + unit
+        if unit.startswith(COUNTERS) and not unit.startswith(("곳곳", "장군", "장면", "채널", "개최", "개발", "개방", "개혁", "번역", "번영")) and 1 <= n <= 99:
+            return native(n) + " " + unit            # '43명' -> '마흔세 명' (고유어 + 띄어서: TTS가 단위를 삼키지 않게)
+        if unit.startswith(("명", "마리", "개", "척", "채", "그루", "송이", "곳")): return sino(n) + " " + unit   # 100 이상은 '백 명'
         return sino(n) + unit
     return re.sub(r"(\d[\d,]*\.?\d*)([가-힣%]*)", lambda m: rep(m).replace("%", "퍼센트"), w)
 
