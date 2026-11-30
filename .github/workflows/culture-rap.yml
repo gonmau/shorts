@@ -34,9 +34,9 @@ on:
         description: "비트 스타일 (auto=소재마다 다르게 / boombap / trap / lofi / dark / file:파일명 = bgm/ 폴더 음원)"
         default: "auto"
       flow:
-        description: "랩 방식 (word=단어별로 16분음표에 얹는 끊어 읽기, line=문장 단위 박자 맞춤)"
+        description: "랩 방식 (word=단어별로 16분음표에 얹는 끊어 읽기, mix=숫자·첫/끝 줄은 단어별+나머지는 문장 흐름, line=문장 단위 박자 맞춤)"
         type: choice
-        options: [word, line]
+        options: [word, mix, line]
         default: word
       voice:
         description: "목소리 (Supertonic: M1~M5 남성 / F1~F5 여성, 비우면 설정 기본값). 랩은 남성 M2~M4를 추천"
@@ -110,7 +110,9 @@ jobs:
           SUPERTONIC_VOICE_KO: ${{ github.event.inputs.voice || vars.RAP_VOICE || 'M3' }}
           RAP_TTS: ${{ github.event.inputs.engine || 'supertonic' }}
           TTS_EDGE_VOICE: ${{ github.event.inputs.edge_voice || 'ko-KR-InJoonNeural' }}
-        run: python rap_short.py flow --index "$NEW" --bpm "$BPM"
+        run: |
+          MIXARG=""; [ "${{ github.event.inputs.flow }}" = "mix" ] && MIXARG="--mix"
+          python rap_short.py flow --index "$NEW" --bpm "$BPM" $MIXARG
       - name: 음성(TTS) - 문장 단위
         if: ${{ github.event.inputs.flow == 'line' }}
         env:

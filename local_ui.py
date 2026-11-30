@@ -4020,14 +4020,14 @@ with TR:
     os.environ["RAP_TTS"] = "edge" if rap_engine.startswith("edge") else "supertonic"
     _edge_v = {"edge · 현수(다국어)": "ko-KR-HyunsuMultilingualNeural", "edge · 선희(여)": "ko-KR-SunHiNeural"}.get(rap_engine, "ko-KR-InJoonNeural")
     os.environ["TTS_EDGE_VOICE"] = _edge_v
-    rap_flow = st.radio("랩 방식", ["word (단어별 끊어 읽기, 추천)", "line (문장 단위 박자 맞춤)"], horizontal=True, key="rap_flow")
+    rap_flow = st.radio("랩 방식", ["word (단어별 끊어 읽기, 추천)", "mix (섞기: 숫자·첫/끝 줄은 단어별, 나머지는 문장 흐름)", "line (문장 단위 박자 맞춤)"], horizontal=True, key="rap_flow")
     rap_upload = st.checkbox("끝나면 유튜브에 비공개 업로드", False, key="rap_up")
     rap_once = st.checkbox("가사 확인 없이 한 번에 끝까지 진행", False, key="rap_once", help="끄면(기본) ①가사만 만들고 멈춰서 가사를 보고 고친 뒤 ②영상 만들기를 누릅니다")
 
     def _rap_steps(_n):
         steps = [("fetch_images.py", "--index", str(_n)), ("rap_short.py", "fill-gaps", "--index", str(_n))]
-        if rap_flow.startswith("word"):
-            steps.append(("rap_short.py", "flow", "--index", str(_n), "--bpm", str(int(rap_bpm))))
+        if rap_flow.startswith(("word", "mix")):
+            steps.append(("rap_short.py", "flow", "--index", str(_n), "--bpm", str(int(rap_bpm)), *(("--mix",) if rap_flow.startswith("mix") else ())))
         else:
             steps += [("generate_tts.py", "--index", str(_n)), ("rap_short.py", "align", "--index", str(_n), "--bpm", str(int(rap_bpm)))]
         steps += [("build_video.py", "--index", str(_n), "--channel", CH, "--handle", HD), ("make_thumbnail.py", "--channel", CH, "--handle", HD, "--start", str(_n)),
@@ -4073,7 +4073,7 @@ with TR:
             st.markdown("**🎧 미리 듣기** (영상·이미지 없이 음성만 만들어 들어 봅니다. 마음에 들면 아래 영상 만들기)")
             p1, p2, p3 = st.columns(3)
             _bpm = str(int(rap_bpm))
-            _voice_step = ("rap_short.py", "flow", "--index", str(int(_rn)), "--bpm", _bpm) if rap_flow.startswith("word") else None
+            _voice_step = ("rap_short.py", "flow", "--index", str(int(_rn)), "--bpm", _bpm, *(("--mix",) if rap_flow.startswith("mix") else ())) if rap_flow.startswith(("word", "mix")) else None
             if p1.button("🗣 음성만 만들기", key="rap_pv_voice", help="가사를 랩 음성으로 만듭니다(비트 없음). 목소리·엔진을 바꿔 가며 비교할 때"):
                 TTS_CFG["voice"] = rap_voice; TTS_CFG["rate"] = 8; TTS_CFG["edge"] = _edge_v
                 if _voice_step: chain([_voice_step])

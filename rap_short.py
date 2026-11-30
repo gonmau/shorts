@@ -323,6 +323,22 @@ def _est_words(text, start, end):
     return out
 
 
+def remap_sentences(orig_lines, sents):
+    """엔진이 낸 문장 구간(sents: start/end/text)을, 가사 원문 줄 수(orig_lines)에 맞게 다시 나눈다. 글자 수(한글·영문·숫자) 위치로 시각을 선형 보간한다."""
+    norm = lambda t: re.sub(r"[^0-9A-Za-z가-힣]", "", str(t))
+    L = [max(1, len(norm(tts_text(l)))) for l in orig_lines]; tot = float(sum(L))
+    T = [max(1, len(norm(x.get("text", "")))) for x in sents]; ttot = float(sum(T))
+    ranges, acc = [], 0.0
+    for x, t in zip(sents, T): ranges.append((acc / ttot, (acc + t) / ttot, float(x["start"]), float(x["end"]))); acc += t
+    def at(p):
+        for a_, b_, s0, e0 in ranges:
+            if p <= b_ + 1e-9: return s0 + (e0 - s0) * (0 if b_ == a_ else (p - a_) / (b_ - a_))
+        return ranges[-1][3]
+    out, c = [], 0.0
+    for l, n in zip(orig_lines, L):
+        out.append({"start": round(at(c / tot), 3), "end": round(at((c + n) / tot), 3), "text": l}); c += n
+    return out
+
 def align(a):
     """각 가사 줄을 비트 격자(2박 단위)에 맞게 늘이고/줄이고 줄 사이에 비트용 여백을 둬서 박자에 올라타게 한다. 음성 파일과 timing json 을 덮어쓴다(원본은 _orig 로 보관)."""
     import numpy as np, shutil
@@ -335,9 +351,10 @@ def align(a):
     if not tbk.exists(): shutil.copy(tp, tbk)
     data = json.load(open(tsrc, encoding="utf-8")); chunks = []; new = []; pos = 0.0
     _orig_lines = split_sentences(it.get("narration", ""))
-    _same = len(_orig_lines) == len(data["sentences"])           # TTS 용으로 풀어 쓴 글(요/한글 숫자)이 아니라 가사 원문을 자막으로
+    if len(_orig_lines) != len(data["sentences"]):               # 엔진이 문장을 다르게 쪼갠 경우: 글자 위치로 가사 원문 줄에 시간을 다시 나눠 붙인다
+        data["sentences"] = remap_sentences(_orig_lines, data["sentences"])
     for _i, s_ in enumerate(data["sentences"]):
-        if _same: s_ = {**s_, "text": _orig_lines[_i]}
+        s_ = {**s_, "text": _orig_lines[_i]}                    # TTS 용으로 풀어 쓴 글(요/한글 숫자)이 아니라 가사 원문을 자막으로
         st, en = float(s_["start"]), float(s_["end"]); d = max(0.3, en - st)
         u = max(1, round(d / U)); r = d / (u * U * 0.94)
         while r > 1.45: u += 1; r = d / (u * U * 0.94)
@@ -441,6 +458,11 @@ def _atempo(r):
     while r < 0.5: f.append("atempo=0.5"); r /= 0.5
     f.append(f"atempo={r:.4f}"); return ",".join(f)
 
+def _line_style(i, n, line):
+    """섞기 모드: 이 줄을 문장 흐름으로 읽을지. 숫자·단위가 있는 줄(정확한 발음·강조)과 첫 줄·마지막 줄(펀치라인)은 단어별, 나머지는 번갈아."""
+    if re.search(r"\d", line) or i == 0 or i == n - 1: return False
+    return i % 2 == 1
+
 def flow(a):
     """단어(어절)별로 따로 읽은 음성을 16분음표 격자 위에 하나씩 얹어 끊어 읽는 랩 플로우를 만든다. 음성 파일과 timing json 을 덮어쓴다."""
     import numpy as np, shutil
@@ -460,7 +482,20 @@ def flow(a):
         x = np.frombuffer(pcm, dtype=np.float32).copy()
         if len(x) < 0.09 * sr: print(f"  ⚠ 단어 음성이 거의 비었음(무음 처리됨): {w!r} {len(x)/sr:.2f}초")
         cache[(w, acc)] = x; return x
-    for line in lines:
+    mix = bool(getattr(a, "mix", False))
+    if mix: print("랩 방식: 섞기(숫자 있는 줄·첫 줄·끝 줄은 단어별, 나머지는 한 줄씩 문장 흐름으로 번갈아)")
+    for li, line in enumerate(lines):
+        if mix and _line_style(li, len(lines), line):            # 문장 흐름 줄: 문장 전체를 한 번에 읽혀 자연스럽게, 마디에 맞춰 속도만 조절
+            x = word_audio(tts_text(line)); nat = len(x) / sr
+            k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))
+            while k < 4 and nat / (k * bar * 0.93) > 1.3: k += 1
+            span = k * bar * 0.93; r = min(max(nat / span, 0.85), 1.5)
+            y = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", _atempo(r), "-f", "f32le", "-"],
+                                             input=x.tobytes(), capture_output=True, check=True).stdout, dtype=np.float32).copy()
+            y = y[:int(span * sr)]; buf = np.zeros(int(k * bar * sr) + sr, dtype=np.float32); buf[:len(y)] += y * 1.1
+            e_ = round(pos + min(span, len(y) / sr), 3)
+            out_lines.append(buf[:int(k * bar * sr)]); timing.append({"start": round(pos, 3), "end": e_, "text": line, "words": _est_words(line, pos, e_)}); pos += k * bar
+            continue
         words = [re.sub(r"[,!?.…~\"'“”]+", "", w) for w in line.split()]; words = [("요오" if w.lower() == "yo" else ("예에" if w.lower() == "yeah" else w)) for w in words if w]
         isnum = [bool(re.search(r"\d", w)) for w in words]
         xs = [word_audio(spell_nums(w), ACCENT(i, len(words), isnum[i])) for i, w in enumerate(words)]; d = [max(0.12, len(x) / sr) * (1.35 if n else 1.0) for x, n in zip(xs, isnum)]; nat = sum(d)      # 숫자는 칸을 더 넓게 (Edge 일 때는 줄 끝·숫자에 피치/음량/속도 강약 적용)
@@ -554,7 +589,7 @@ def preview(a):
 def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     m = sp.add_parser("make"); m.add_argument("--index", type=int, required=True)
-    fl = sp.add_parser("flow"); fl.add_argument("--index", type=int, required=True); fl.add_argument("--bpm", type=int, default=92)
+    fl = sp.add_parser("flow"); fl.add_argument("--index", type=int, required=True); fl.add_argument("--bpm", type=int, default=92); fl.add_argument("--mix", action="store_true")
     al = sp.add_parser("align"); al.add_argument("--index", type=int, required=True); al.add_argument("--bpm", type=int, default=92)
     b = sp.add_parser("beat"); b.add_argument("--index", type=int, required=True); b.add_argument("--bpm", type=int, default=92); b.add_argument("--style", default="auto", help="auto|boombap|trap|lofi|dark|file:<bgm폴더 파일명>")
     pv = sp.add_parser("preview"); pv.add_argument("--index", type=int, required=True); pv.add_argument("--bpm", type=int, default=92); pv.add_argument("--style", default="auto")
