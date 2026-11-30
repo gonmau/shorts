@@ -70,6 +70,33 @@ def _show(d):
     for i, c in enumerate(d["cuts"], 1): print(f" {i}컷 {c['scene']} | " + " / ".join(f"{l['who']}:{l['text']}" for l in c["lines"]))
 
 
+PROFILE_SHOTS = {
+    "gon": "front-facing chest-up portrait of {cast}, big friendly smile, simple pale background, centered, bold clean outlines",
+    "tofu": "front-facing portrait of {cast}, centered, smug expression, simple pale background, bold clean outlines",
+    "both": "{cast}, sitting side by side facing the viewer, centered, simple pale background, bold clean outlines",
+}
+
+
+def cmd_profile(a, gen=None):
+    """인스타·유튜브 프로필용 정사각형 이미지 (곤이 / 두부 / 둘이 함께). webtoon/profile/<who>_<k>.png (1080x1080, 원형 크롭에서 안 잘리게 가운데 배치)"""
+    ch = chars(); sess = requests.Session(); gf = gen or (lambda p, s: _cf(p, s, sess)); made = fail = 0
+    for who in (["gon", "tofu", "both"] if a.who == "all" else [a.who]):
+        keys = ["gon", "tofu"] if who == "both" else [who]; cast = " and ".join(ch["characters"][k]["desc"] for k in keys)
+        for k in range(1, a.cands + 1):
+            dest = OUT / "profile" / f"{who}_{k}.png"
+            if dest.exists() and not a.force: continue
+            base = f"{PROFILE_SHOTS[who].format(cast=cast)}. Style: {ch['style']}"
+            for vi, pr in enumerate([base, soften(base), f"{soften(PROFILE_SHOTS[who].format(cast=cast))}. Style: black and white ink cartoon, wholesome"]):
+                try:
+                    gen_image(pr, 0, dest, gf); made += 1; break
+                except Exception as e:
+                    if "429" in str(e): print("한도 초과: 여기서 멈춤", e); return made, fail
+                    if "8007" not in str(e) and "NSFW" not in str(e): print(f"  ⚠ {who} 후보{k} 실패: {e}"); fail += 1; break
+            else:
+                fail += 1; print(f"  ⚠ {who} 후보{k}: NSFW 오탐으로 실패")
+    print(f"프로필 이미지: 새로 {made}장, 실패 {fail}장 -> {OUT / 'profile'}"); return made, fail
+
+
 def cmd_script(a, llm=None):
     import webtoon_script as WS
     client, models, ask = llm or _llm(); ep = a.name or time.strftime("%m%d_%H%M")
@@ -280,9 +307,10 @@ def main():
     i = sp.add_parser("images"); i.add_argument("ep"); i.add_argument("--cands", type=int, default=2); i.add_argument("--force", action="store_true")
     k = sp.add_parser("pick"); k.add_argument("ep"); k.add_argument("pairs", nargs="+")
     v = sp.add_parser("video"); v.add_argument("ep")
+    pf = sp.add_parser("profile"); pf.add_argument("--who", choices=["gon", "tofu", "both", "all"], default="all"); pf.add_argument("--cands", type=int, default=2); pf.add_argument("--force", action="store_true")
     rv = sp.add_parser("revise"); rv.add_argument("ep"); rv.add_argument("note")
     lg = sp.add_parser("log"); lg.add_argument("ep"); lg.add_argument("--summary", default="")
-    a = p.parse_args(); {"script": cmd_script, "images": cmd_images, "pick": cmd_pick, "video": cmd_video, "revise": cmd_revise, "log": cmd_log}[a.cmd](a)
+    a = p.parse_args(); {"script": cmd_script, "images": cmd_images, "pick": cmd_pick, "video": cmd_video, "revise": cmd_revise, "profile": cmd_profile, "log": cmd_log}[a.cmd](a)
 
 
 if __name__ == "__main__":

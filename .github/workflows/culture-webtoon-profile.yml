@@ -1,0 +1,41 @@
+# 웹툰 캐릭터 프로필 이미지 (인스타·유튜브 채널용 정사각형) - 곤이 / 두부 / 둘이 함께, 후보 여러 장
+# 아이폰: GitHub 앱 > Actions > culture-webtoon-profile > Run workflow  -> 아티팩트에서 마음에 드는 걸 저장해 프로필로 사용
+name: culture-webtoon-profile
+
+on:
+  workflow_dispatch:
+    inputs:
+      who:
+        description: "누구 (all=곤이·두부·둘이 함께 / gon / tofu / both)"
+        type: choice
+        options: [all, gon, tofu, both]
+        default: all
+      cands:
+        description: "후보 수 (1~4, 이미지 한도 아끼려면 2)"
+        default: "2"
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUNBUFFERED: "1"
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      WHO: ${{ github.event.inputs.who || 'all' }}
+      CANDS: ${{ github.event.inputs.cands || '2' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python webtoon.py profile --who "$WHO" --cands "$CANDS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: webtoon-profile
+          path: webtoon/profile/
