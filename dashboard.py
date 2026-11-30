@@ -62,6 +62,38 @@ def _fetch_stats(repo, force=False, max_age_h=6):
         return [], note
 
 
+def _score_table(st, db, start=0):
+    """소재 점수(curate_score) 번호·순위 표: 전체 순위(점수순)와, 랩 버전을 아직 안 만든 것 중 순서(다음 랩 후보). 랩 복제 소재·폐기는 제외."""
+    from common import rap_covered
+    cov = rap_covered(db)
+    pool = [(i, f) for i, f in enumerate(db) if i >= start and not f.get("rap") and f.get("status") != "rejected"]
+    pool.sort(key=lambda x: (-(x[1].get("curate_score") if x[1].get("curate_score") is not None else -1), x[0]))
+    rk, rap_rk, rows, n_all, n_rap = {}, {}, [], 0, 0
+    for i, f in pool:
+        sc = f.get("curate_score")
+        if sc is not None:
+            n_all += 1; rk[i] = n_all
+        if i not in cov:
+            n_rap += 1; rap_rk[i] = n_rap
+    with st.expander(f"🏅 소재 점수·순위 (점수 있는 소재 {n_all}개 · 랩 안 한 것 {n_rap}개)", expanded=False):
+        only_todo = st.checkbox("랩 버전 안 한 것만 보기", True, key="dash_rap_only")
+        only_scored = st.checkbox("점수 있는 것만 보기", True, key="dash_sc_only")
+        for i, f in pool:
+            if only_todo and i in cov: continue
+            if only_scored and f.get("curate_score") is None: continue
+            rows.append({"전체 순위": rk.get(i), "랩 후보 순서": rap_rk.get(i), "번호": i, "점수": f.get("curate_score"),
+                         "나라": f.get("country", ""), "소재": str(f.get("topic", ""))[:40],
+                         "상태": "업로드됨" if f.get("youtube_id") else (f.get("status") or ""), "랩": "완료" if i in cov else "-",
+                         "이유": str(f.get("curate_why", ""))[:40]})
+        if not rows:
+            st.info("표시할 소재가 없습니다. (점수는 소재 선별 점검의 '채점'을 돌리면 생깁니다)")
+            return
+        st.dataframe(pd.DataFrame(rows), hide_index=True, height=min(640, 38 + 35 * len(rows)))
+        nxt = [r for r in rows if r["랩"] == "-" and r["점수"] is not None][:5]
+        if nxt:
+            st.caption("다음 랩 후보 상위: " + " · ".join(f"{r['번호']}({r['점수']}점)" for r in nxt))
+
+
 def render(st, db, start=0, daily_max=None, repo=""):
     today = datetime.now(KST).strftime("%Y-%m-%d")
     if start > 0:
@@ -82,6 +114,8 @@ def render(st, db, start=0, daily_max=None, repo=""):
     c[3].metric("승인 대기", sum(1 for _, f in items if f.get("status") == "unverified"))
     c[4].metric("폐기", len(rejected))
     c[5].metric("오늘 업로드 한도", f"{today_up}/{daily_max}" if daily_max else str(today_up))
+
+    _score_table(st, db, start)
 
     left, right = st.columns(2)
     with left:
