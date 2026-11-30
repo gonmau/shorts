@@ -388,7 +388,7 @@ def sino(n):
 NATIVE = {1: "한", 2: "두", 3: "세", 4: "네"}
 _ON = ["", "한", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉"]
 _TEN = ["", "열", "스물", "서른", "마흔", "쉰", "예순", "일흔", "여든", "아흔"]
-COUNTERS = ("명", "마리", "개", "잔", "병", "그루", "채", "척", "살", "송이", "번", "곳", "권", "장", "가지")
+COUNTERS = ("명", "마리", "개", "잔", "병", "그루", "채", "척", "살", "송이", "번", "곳", "시", "권", "장", "가지")
 def native(n):
     """1~99 고유어 수: 43 -> '마흔세', 20 -> '스무', 21 -> '스물한' (명·마리·개 등 세는 말 앞에서 쓴다)"""
     t, o = divmod(n, 10)
@@ -413,6 +413,9 @@ def spell_nums(w):
         if unit.startswith(COUNTERS) and not unit.startswith(("곳곳", "장군", "장면", "채널", "개최", "개발", "개방", "개혁", "번역", "번영")) and 1 <= n <= 99:
             return native(n) + " " + unit            # '43명' -> '마흔세 명' (고유어 + 띄어서: TTS가 단위를 삼키지 않게)
         if unit.startswith(("명", "마리", "개", "척", "채", "그루", "송이", "곳")): return sino(n) + " " + unit   # 100 이상은 '백 명'
+        if unit.startswith("월") and n in (6, 10): return {6: "유", 10: "시"}[n] + unit                         # 유월·시월 (육월·십월 아님)
+        if unit.startswith(("년", "월", "일", "세기", "시", "초", "분", "주", "세")) and not unit.startswith(("일본", "시대", "시민", "시장", "시절", "시작", "일부", "일반", "일부", "초기", "초반", "주민", "주변", "세계", "세력", "세금")):
+            return sino(n) + " " + unit              # '2010년' -> '이천십 년': 끝의 'ㄴ' 받침 단위가 뭉개져 잘리지 않게 띄어서 또렷하게
         return sino(n) + unit
     return re.sub(r"(\d[\d,]*\.?\d*)([가-힣%]*)", lambda m: rep(m).replace("%", "퍼센트"), w)
 
@@ -477,7 +480,7 @@ def flow(a):
     def word_audio(w, acc=(0, 0, 0)):
         if (w, acc) in cache: return cache[(w, acc)]
         raw = work / f"w{len(cache):03d}.wav"; synth_word(w, raw, *acc)
-        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-55dB,areverse,apad=pad_dur=0.04,aresample=%d" % sr,
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-62dB,areverse,apad=pad_dur=0.05,aresample=%d" % sr,
                               "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
         x = np.frombuffer(pcm, dtype=np.float32).copy()
         if len(x) < 0.09 * sr: print(f"  ⚠ 단어 음성이 거의 비었음(무음 처리됨): {w!r} {len(x)/sr:.2f}초")
@@ -512,7 +515,7 @@ def flow(a):
             slot = max(S, (g1 - g0) * S - 0.012); dn = len(x) / sr; r = min(max(dn / slot, 0.85), 1.25 if isn else 1.7)     # 최대 1.7배속: 그 이상 줄이면 끝음절이 뭉개지므로 다음 칸에 살짝 걸치게 둔다
             y = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", _atempo(r), "-f", "f32le", "-"],
                                              input=x.tobytes(), capture_output=True, check=True).stdout, dtype=np.float32).copy()
-            keep = int((slot + 0.45 * S) * sr)                                                     # 다음 단어 시작 직전까지만 (칸의 45% 정도는 걸쳐도 됨)
+            keep = int((slot + (1.0 if isn else 0.45) * S) * sr)                                                     # 다음 단어 시작 직전까지만 (칸의 45% 정도는 걸쳐도 됨)
             if len(y) > keep:                                                                       # 잘라야 할 때는 뚝 끊지 않고 짧게 페이드
                 y = y[:keep]; nf = int(0.03 * sr); y[-nf:] *= np.linspace(1, 0, nf, dtype=np.float32)
             y = y * (1.25 if g0 % 4 == 0 else 1.0) * (1.3 if isn else 1.0)                                                 # 박(1,2,3,4박) 머리의 단어는 조금 세게
