@@ -309,7 +309,7 @@ def tts_text(text):
         low = core.lower().strip(".,")
         if low == "yo": return w.replace(core, "요오" + re.sub(r"[^,.!?]", "", core))
         if low == "yeah": return w.replace(core, "예에" + re.sub(r"[^,.!?]", "", core))
-        return spell_nums(w) if re.search(r"\d", w) else w
+        return spell_nums(w)
     return " ".join(tok(w) for w in str(text).split(" "))
 
 
@@ -369,7 +369,17 @@ def sino(n):
     while n: n, r = divmod(n, 10000); parts.append((_sino4(r) + _BIG[i]) if r else ""); i += 1
     return "".join(reversed(parts))
 NATIVE = {1: "한", 2: "두", 3: "세", 4: "네"}
+_UNITS = [(r"km\s*(?:\^\s*2|²)|㎢", "제곱킬로미터"), (r"m\s*(?:\^\s*2|²)|㎡", "제곱미터"), (r"km\s*/\s*h|㎞/h", "킬로미터 퍼 아워"),
+          (r"(?:km|㎞)", "킬로미터"), (r"cm", "센티미터"), (r"mm", "밀리미터"), (r"kg", "킬로그램"), (r"mg", "밀리그램"),
+          (r"ha", "헥타르"), (r"°\s*C|℃", "도"), (r"m", "미터"), (r"g", "그램"), (r"[lL]", "리터"), (r"t", "톤")]
+def spell_units(w):
+    """'5,000km²' -> '5,000제곱킬로미터', 'km^2' -> '제곱킬로미터', '300m' -> '300미터', 'kg' -> '킬로그램' (영어 단위가 안 읽히는 문제). 영어 단어 안의 글자는 건드리지 않는다."""
+    for pat, ko in _UNITS:
+        w = re.sub(r"(?<![A-Za-z])(?:" + pat + r")(?![A-Za-z])", ko, w)
+    return w
+
 def spell_nums(w):
+    w = spell_units(w)
     """'64명' -> '육십사명', '3마리' -> '세마리', '1859년' -> '천팔백오십구년', '12.5%' -> '십이점오퍼센트'. 숫자를 또박또박 읽게 한글로 풀어 쓴다."""
     def rep(m):
         txt, unit = m.group(1).replace(",", ""), m.group(2)
