@@ -1,0 +1,50 @@
+# 웹툰 컷 쇼츠 (일상 코미디: 곤이 + 고양이 두부) - 소재 한 줄 -> 시나리오 -> 컷 이미지 후보 -> 세로 영상 (아이폰에서 실행)
+# 아이폰: GitHub 앱 > Actions > culture-webtoon > Run workflow
+# 결과: 아티팩트(episode.mp4 + 컷 후보 PNG + episode.json). 후보 중 마음에 드는 컷은 PC UI/pick 로 지정 가능.
+name: culture-webtoon
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "소재 한 줄 (예: 새벽 3시 배달 시킬까 말까)"
+        required: true
+      cuts:
+        description: "컷 수 (5~8)"
+        default: "6"
+      cands:
+        description: "컷당 이미지 후보 수 (1~3, 한도 아끼려면 1)"
+        default: "2"
+
+permissions:
+  contents: read
+
+jobs:
+  webtoon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: "1"
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      TOPIC: ${{ github.event.inputs.topic }}
+      CUTS: ${{ github.event.inputs.cuts || '6' }}
+      CANDS: ${{ github.event.inputs.cands || '2' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - run: python webtoon.py script "$TOPIC" --cuts "$CUTS" --name ep
+      - run: python webtoon.py images ep --cands "$CANDS"
+      - run: python webtoon.py video ep
+      - uses: actions/upload-artifact@v4
+        with:
+          name: webtoon-episode
+          path: webtoon/ep/
