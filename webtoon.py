@@ -119,6 +119,12 @@ def gen_image(prompt, seed, dest, gen=None):
     Path(dest).parent.mkdir(parents=True, exist_ok=True); im.save(dest, "PNG")
 
 
+def _need(ep):
+    """모든 컷에 이미지가 하나 이상 있어야 영상을 만들 수 있다. 없으면 어느 컷이 비었는지 알리고 실패 종료(다음 단계가 헛돌지 않게)."""
+    d = load(ep); miss = [i for i in range(1, len(d["cuts"]) + 1) if not list(ep_dir(ep).glob(f"cut_{i:02d}_*.png"))]
+    if miss: sys.exit(f"이미지가 없는 컷: {miss} - 위 ⚠ 로그의 원인(한도 429·키 오류 등)을 확인하세요")
+
+
 def cmd_images(a, gen=None):
     d = load(a.ep); ch = chars(); sess = requests.Session()
     gf = gen or (lambda p, s: _cf(p, s, sess)); made = fail = 0
@@ -131,8 +137,10 @@ def cmd_images(a, gen=None):
                 gen_image(cut_prompt(c), base + i * 10 + k, dest, gf); made += 1
             except Exception as e:
                 fail += 1; print(f"  ⚠ {i}컷 후보{k} 실패: {e}")
-                if "429" in str(e): print("한도 초과: 여기서 멈춤. 내일 다시 이어서(이미 만든 건 건너뜀)"); return made, fail
-    print(f"이미지 완료: 새로 {made}장, 실패 {fail}장"); return made, fail
+                if "429" in str(e): print("한도 초과: 여기서 멈춤. 내일 다시 이어서(이미 만든 건 건너뜀)"); _need(a.ep); return made, fail
+    print(f"이미지 완료: 새로 {made}장, 실패 {fail}장")
+    _need(a.ep)
+    return made, fail
 
 
 def cmd_pick(a):
