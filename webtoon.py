@@ -101,12 +101,23 @@ def cut_prompt(c):
     return f"{c['scene']}. Characters: {cast}. Style: {ch['style']}" if cast else f"{c['scene']}. Style: {ch['style']}"
 
 
+_NOSEED = False
+
+
 def _cf(prompt, seed, sess):
+    """seed 를 받는 모델이면 같이 보내고, 400(스키마 거부)이면 seed 없이 다시 시도해 이후엔 seed 를 안 보낸다. 프롬프트는 2000자 이내."""
+    global _NOSEED
     acc, tok = os.environ["CF_ACCOUNT_ID"].strip(), os.environ["CF_API_TOKEN"].strip()
-    r = sess.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{CF_MODEL}", headers={"Authorization": f"Bearer {tok}"},
-                  json={"prompt": prompt, "steps": 4, "seed": int(seed)}, timeout=120)
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{CF_MODEL}"
+    body = {"prompt": prompt[:2000], "steps": 4}
+    if not _NOSEED: body["seed"] = int(seed)
+    r = sess.post(url, headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=120)
+    if r.status_code == 400 and "seed" in body:
+        print(f"  (seed 거부됨: {r.text[:160]}) -> seed 없이 재시도")
+        _NOSEED = True; body.pop("seed")
+        r = sess.post(url, headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=120)
     if r.status_code == 429: raise RuntimeError("Cloudflare 한도 초과(429)")
-    r.raise_for_status()
+    if r.status_code >= 400: raise RuntimeError(f"{r.status_code}: {r.text[:200]}")
     b64 = (r.json().get("result") or {}).get("image")
     if not b64: raise RuntimeError("응답에 이미지 없음")
     return base64.b64decode(b64)
