@@ -94051,5 +94051,223 @@
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0784_칠레.mp4",
     "youtube_id": "sYQngWV6OOU",
     "uploaded_at": "2026-11-30T21:42:50.334239+09:00"
+  },
+  {
+    "topic": "프랑스·사르디니아·오스트리아, 1859 전쟁 발발 비밀",
+    "hook": "오스트리아가 ‘전쟁 중단’ 명령을 보냈지만, 사르디니아는 무시하고 바로 전쟁을 시작!",
+    "body": "1859년, 제2프랑스제국과 사르디니아 왕국이 오스트리아 제국에 맞서 전쟁을 준비했다. 사르디니아는 3월 9일에 군대를 동원하고, 오스트리아는 4월 9일에 동원했다. 4월 23일, 오스트리아는 사르디니아에게 전쟁 중단을 요구했지만 거부당했다.",
+    "twist": "전쟁은 그 요구가 내려진 3일 뒤인 4월 26일에 바로 발발했다.",
+    "caveat": "이 사건은 1859년 이탈리아 통일 과정의 일부이며, 해당 연도와 날짜에 한정된다.",
+    "country": "이탈리아",
+    "theme": "군사/전쟁사",
+    "wiki_title": "Second Italian War of Independence",
+    "source_url": "https://en.wikipedia.org/wiki/Second_Italian_War_of_Independence",
+    "verify_note": "Second Italian War of Independence",
+    "confidence": "source",
+    "created_at": "2026-11-07T00:18:38.449401+00:00",
+    "status": "video_done",
+    "narration": "Yo, 오스트리아 명령 무시하고 사르디니아 전쟁 시작.\n1859년 프랑스와 사르디니아 준비 서두르네, No way, 전쟁 시작.\n3월 9일 사르디니아 급히 군대 동원, 그때는 거절.\n23일 4월 9일 오스트리아 뒤늦게 동원, 역시 거절.\n26일 4월 23일 오스트리아 중단 요구, 사르디니아는 거부, 전환점.\n3일 뒤 4월 26일 전쟁 폭발, 프랑스·사르디니아 동시 공격, Hit it, 전환점.\n전쟁 시작이 1859년 한 해, 이탈리아 국경 잡는 역사.\n오스트리아 요구 무시, 전쟁 바로 시작, 역사의 흐름 역사.",
+    "title_line1": "오스트리아 전쟁 중단",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*중단* 무시"
+      },
+      {
+        "s": 3,
+        "text": "사르디니아 *급동원*"
+      },
+      {
+        "s": 4,
+        "text": "오스트리아 *요구*"
+      },
+      {
+        "s": 5,
+        "text": "3일 뒤 *전쟁* 발발"
+      },
+      {
+        "s": 6,
+        "text": "프랑스·사르 *공격*"
+      }
+    ],
+    "image_queries": [
+      "Sardinia ignoring ceasefire",
+      "French Empire and Sardinia troops",
+      "Sardinia rapid mobilization",
+      "Austria demand ceasefire",
+      "War outbreak three days",
+      "France Sardinia attack",
+      "1859 Italian battlefield map",
+      "Austrian army marching",
+      "Second Italian War of",
+      "Italy landmark"
+    ],
+    "scene_count": 10,
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-17",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "1859년 전쟁 발발 일정을 구체적 날짜와 사건으로 제시했으며, 역사 문헌에 잘 기록돼 있어 신뢰성이 높다.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+      ]
+    },
+    "curate_why": "전쟁 비밀·숫자",
+    "curate_top": false,
+    "hashtags": [
+      "사르디니아",
+      "오스트리아제국",
+      "제2프랑스제국",
+      "이탈리아통일",
+      "1859전쟁"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "1859년 전쟁 전개",
+      "s": 3,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "3월 9일",
+          "value": null,
+          "text": "사르디니아 군대 급동원"
+        },
+        {
+          "label": "4월 9일",
+          "value": null,
+          "text": "오스트리아 군대 동원"
+        },
+        {
+          "label": "4월 23일",
+          "value": null,
+          "text": "오스트리아 전쟁 중단 요구"
+        },
+        {
+          "label": "4월 26일",
+          "value": null,
+          "text": "전쟁 발발"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "A dramatic low-angle view of Sardinian troops marching out of a mountain pass, ignoring a distant Austrian messenger's flag, early 1859, misty Alpine scenery.",
+      "A bird's-eye view of Sardinian artillery positioned on a ridge, while an Austrian courier's empty scroll flutters on the ground below, 1859 war tension.",
+      "A wide panoramic scene of French imperial troops and Sardinian soldiers assembling in a sunlit field, banners fluttering, preparing for battle against Austria, mid‑1859.",
+      "An overhead map‑style illustration of Sardinian forces rapidly gathering on March 9, contrasted with a sparse Austrian camp delayed until April 9, 1859.",
+      "A close-up side shot of Austrian envoys delivering a cease‑fire demand to a Sardinian camp, with Sardinian officers turning away, April 23, 1859.",
+      "A dynamic three‑quarter view of cannon smoke rising as Sardinian and French forces launch an attack three days after the cease‑fire demand, April 26, 1859.",
+      "A sweeping battlefield vista showing French cavalry and Sardinian infantry charging simultaneously toward Austrian lines, dawn light highlighting the turning point of Italian unification.",
+      "A dramatic tilt‑up perspective of French and Sardinian flags soaring above a chaotic clash with Austrian troops, emphasizing the pivotal moment of the 1859 conflict.",
+      "A stylized timeline illustration with moving silhouettes of armies across the Italian peninsula, marking 1859 as the decisive year shaping modern Italy's borders.",
+      "A powerful low-angle shot of shattered Austrian banners on a battlefield, with Sardinian and French soldiers advancing, symbolizing the ignored cease‑fire and the war that reshaped history."
+    ],
+    "ai_prompts_done": [
+      "A dramatic low-angle view of Sardinian troops marching out of a mountain pass, ignoring a distant Austrian messenger's flag, early 1859, misty Alpine scenery.",
+      "A bird's-eye view of Sardinian artillery positioned on a ridge, while an Austrian courier's empty scroll flutters on the ground below, 1859 war tension.",
+      "A wide panoramic scene of French imperial troops and Sardinian soldiers assembling in a sunlit field, banners fluttering, preparing for battle against Austria, mid‑1859.",
+      "An overhead map‑style illustration of Sardinian forces rapidly gathering on March 9, contrasted with a sparse Austrian camp delayed until April 9, 1859.",
+      "A close-up side shot of Austrian envoys delivering a cease‑fire demand to a Sardinian camp, with Sardinian officers turning away, April 23, 1859.",
+      "A dynamic three‑quarter view of cannon smoke rising as Sardinian and French forces launch an attack three days after the cease‑fire demand, April 26, 1859.",
+      "A sweeping battlefield vista showing French cavalry and Sardinian infantry charging simultaneously toward Austrian lines, dawn light highlighting the turning point of Italian unification.",
+      "A dramatic tilt‑up perspective of French and Sardinian flags soaring above a chaotic clash with Austrian troops, emphasizing the pivotal moment of the 1859 conflict.",
+      "A stylized timeline illustration with moving silhouettes of armies across the Italian peninsula, marking 1859 as the decisive year shaping modern Italy's borders.",
+      "A powerful low-angle shot of shattered Austrian banners on a battlefield, with Sardinian and French soldiers advancing, symbolizing the ignored cease‑fire and the war that reshaped history."
+    ],
+    "narration_original": "오스트리아가 ‘전쟁 중단’ 명령을 보냈지만, 사르디니아는 무시하고 바로 전쟁을 시작! 1859년, 제2프랑스제국과 사르디니아 왕국은 오스트리아 제국에 맞설 준비를 서두릅니다. 사르디니아는 3월 9일, 군대를 급히 동원했고, 오스트리아는 한 달 뒤인 4월 9일에야 동원에 나섰습니다. 양측이 전력을 끌어모은 뒤, 4월 23일 오스트리아는 사르디니아에게 전쟁 중단을 요구했지만 사르디니아는 이를 거부합니다.  \n\n그런데, 그 요구가 내려진 불과 3일 뒤, 4월 26일 전쟁이 바로 발발합니다. 전쟁이 시작된 순간, 프랑스와 사르디니아는 오스트리아를 향해 동시에 공격을 감행했고, 이는 이탈리아 통일 과정의 중요한 전환점이 됩니다. 전쟁이 일어난 정확한 시점과 날짜는 1859년에 한정된 사건이며, 그때의 움직임이 오늘날 이탈리아의 국경을 형성하는 데 큰 역할을 했습니다. 결국, 오스트리아의 중단 요구는 무시당했고, 전쟁은 바로 시작돼 역사의 흐름을 바꾸었습니다.",
+    "rap": true,
+    "rap_of": 558,
+    "review_ok": true,
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic low-angle view of Sardinian troops marching out of a mountain pass, i"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bird's-eye view of Sardinian artillery positioned on a ridge, while an Austria"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide panoramic scene of French imperial troops and Sardinian soldiers assembli"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead map‑style illustration of Sardinian forces rapidly gathering on Marc"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up side shot of Austrian envoys delivering a cease‑fire demand to a Sard"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dynamic three‑quarter view of cannon smoke rising as Sardinian and French forc"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping battlefield vista showing French cavalry and Sardinian infantry charg"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic tilt‑up perspective of French and Sardinian flags soaring above a cha"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized timeline illustration with moving silhouettes of armies across the It"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A powerful low-angle shot of shattered Austrian banners on a battlefield, with S"
+      }
+    ],
+    "image_queries_done": [
+      "Sardinia ignoring ceasefire",
+      "French Empire and Sardinia troops",
+      "Sardinia rapid mobilization",
+      "Austria demand ceasefire",
+      "War outbreak three days",
+      "France Sardinia attack",
+      "1859 Italian battlefield map",
+      "Austrian army marching",
+      "Second Italian War of",
+      "Italy landmark"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio/0785_rap_v2.mp3",
+    "timing_path_v2": "audio/0785_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0785_이탈리아.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0785_이탈리아_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0785_이탈리아.mp4",
+    "youtube_id": "Xl60lsBmCAs",
+    "uploaded_at": "2026-12-01T17:35:08.560258+09:00"
   }
 ]
