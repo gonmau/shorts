@@ -29,7 +29,8 @@ def ensure_png(idx, item, channel=None, handle="@gonmauY", style=None):
     import make_thumbnail as mt
     from thumb_redo import has_background
     vp = item.get("video_path_v6") or item.get("video_path")
-    stem = Path(vp).stem if vp else f"{idx}"
+    import re
+    stem = Path(re.split(r"[\\/]", str(vp))[-1]).stem if vp else f"{idx}"   # 윈도우 경로로 저장된 소재도 파일명만 안전하게
     out = mt.OUT_DIR / f"{stem}.png"
     if out.exists():
         return out
@@ -37,7 +38,7 @@ def ensure_png(idx, item, channel=None, handle="@gonmauY", style=None):
     channel = channel or os.environ.get("CHANNEL_NAME") or "gonmauY"
     style = style or os.environ.get("THUMB_STYLE", "hook")
     if not has_background(idx, item) and vp:
-        _frame_bg(vp, idx)
+        _frame_bg(vp, idx)      # (윈도우 경로면 영상 파일을 못 찾아 건너뜀 → 그라데이션 배경)
     if style == "classic":
         im = mt.make(idx, item, channel, handle, "avatar.png")
     elif style == "pop":
