@@ -97,6 +97,56 @@ def cmd_profile(a, gen=None):
     print(f"프로필 이미지: 새로 {made}장, 실패 {fail}장 -> {OUT / 'profile'}"); return made, fail
 
 
+CAPTION_PROMPT = """아래 웹툰 쇼츠(곤이와 두부, 일상 코미디) 에피소드의 업로드용 글을 쓰세요.
+제목: {title}
+대사 흐름:
+{lines}
+
+만들 것:
+- insta: 인스타 릴스 캡션. 첫 줄은 스크롤을 멈추게 하는 한 줄(공감 질문이나 상황), 이어서 1~2줄 짧게, 마지막 줄은 댓글을 유도하는 질문(예: "여러분은 몇 시까지 참아봤나요?"). 이모지 2~4개. 광고성 문구·구독 구걸 금지. 줄바꿈은 \\n.
+- hashtags: 인스타 해시태그 8~12개(#웹툰 #일상툰 #자취생 처럼 한국어 위주, 소재 관련 2~3개, '#' 포함, 공백으로 구분한 한 문자열)
+- yt_title: 유튜브 쇼츠 제목 40자 이내(끝에 #Shorts 는 붙이지 말 것)
+- yt_desc: 유튜브 설명 2~3줄(+ 마지막 줄에 해시태그 3개)
+JSON 하나만: {{"insta":"","hashtags":"","yt_title":"","yt_desc":""}}"""
+
+
+def cmd_caption(a, llm=None):
+    """업로드용 글 자동 생성: <ep>/caption.txt (인스타 캡션+해시태그, 유튜브 제목·설명). 실패해도 기본 문안으로 대체."""
+    d = load(a.ep); lines = "\n".join(f"{i}컷 " + " / ".join(f"{l['who']}:{l['text']}" for l in c["lines"]) for i, c in enumerate(d["cuts"], 1))
+    cap = None
+    try:
+        client, models, ask = llm or _llm()
+        cap = ask(client, models, "당신은 한국 숏폼 웹툰 계정 운영자입니다. JSON만 출력합니다.", CAPTION_PROMPT.format(title=d["title"], lines=lines), 900, 2, _json)
+    except Exception as e:
+        print(f"  (캡션 생성 실패, 기본 문안 사용: {e})")
+    cap = cap if isinstance(cap, dict) and cap.get("insta") else {}
+    insta = str(cap.get("insta") or f"{d['title']} 🐈\n여러분은 어떠세요?").replace("\\n", "\n")
+    tags = str(cap.get("hashtags") or "#웹툰 #일상툰 #자취생 #고양이 #공감 #곤이와두부")
+    yt_t = str(cap.get("yt_title") or d["title"])[:60]; yt_d = str(cap.get("yt_desc") or d["title"]).replace("\\n", "\n")
+    txt = f"[인스타 릴스 캡션]\n{insta}\n\n{tags}\n\n[유튜브 제목]\n{yt_t}\n\n[유튜브 설명]\n{yt_d}\n"
+    ep_dir(a.ep).mkdir(parents=True, exist_ok=True); (ep_dir(a.ep) / "caption.txt").write_text(txt, encoding="utf-8")
+    d["caption"] = {"insta": insta, "hashtags": tags, "yt_title": yt_t, "yt_desc": yt_d}; save(a.ep, d); print(txt)
+
+
+def cmd_notify(a, post=None):
+    """디스코드로: 상태+실행/아티팩트 링크, 영상 파일(작으면 첨부), 인스타 캡션·유튜브 제목·설명(각각 별도 메시지 = 길게 눌러 복사)."""
+    import notify_discord as N
+    url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+    if not url and not post: print("DISCORD_WEBHOOK_URL 없음: 디스코드 알림 건너뜀"); return
+    send = post or (lambda t: N.post_long(url, t))
+    d = load(a.ep); folder = ep_dir(a.ep); links = [x for x in (os.environ.get("RUN_URL", ""), os.environ.get("ART_URL", "")) if x]
+    send(f"🐈 웹툰 쇼츠 완성: {d['title']} ({d.get('ep_no', '?')}화)\n" + ("▶ 영상·그림 다운로드(아티팩트): " + links[-1] + "\n" if len(links) > 1 else "") + ("▶ 실행 로그: " + links[0] if links else ""))
+    mp4 = folder / "episode.mp4"
+    if mp4.exists() and mp4.stat().st_size <= 9 * 1024 * 1024 and not post and url:
+        N.post_file(url, mp4, "🎬 episode.mp4 (길게 눌러 저장 → 인스타 릴스·유튜브 쇼츠에 업로드)")
+    elif mp4.exists() and not post: print(f"영상 {mp4.stat().st_size/1e6:.1f}MB: 디스코드 첨부 제한으로 아티팩트 링크만 보냄")
+    c = d.get("caption") or {}
+    if c:
+        send("📝 인스타 릴스 캡션 (길게 눌러 복사)")
+        send(c["insta"]); send(c["hashtags"])
+        send("▶ 유튜브 제목\n" + c["yt_title"]); send("▶ 유튜브 설명\n" + c["yt_desc"])
+
+
 def cmd_script(a, llm=None):
     import webtoon_script as WS
     client, models, ask = llm or _llm(); ep = a.name or time.strftime("%m%d_%H%M")
@@ -308,9 +358,11 @@ def main():
     k = sp.add_parser("pick"); k.add_argument("ep"); k.add_argument("pairs", nargs="+")
     v = sp.add_parser("video"); v.add_argument("ep")
     pf = sp.add_parser("profile"); pf.add_argument("--who", choices=["gon", "tofu", "both", "all"], default="all"); pf.add_argument("--cands", type=int, default=2); pf.add_argument("--force", action="store_true")
+    cp = sp.add_parser("caption"); cp.add_argument("ep")
+    nt = sp.add_parser("notify"); nt.add_argument("ep")
     rv = sp.add_parser("revise"); rv.add_argument("ep"); rv.add_argument("note")
     lg = sp.add_parser("log"); lg.add_argument("ep"); lg.add_argument("--summary", default="")
-    a = p.parse_args(); {"script": cmd_script, "images": cmd_images, "pick": cmd_pick, "video": cmd_video, "revise": cmd_revise, "profile": cmd_profile, "log": cmd_log}[a.cmd](a)
+    a = p.parse_args(); {"script": cmd_script, "images": cmd_images, "pick": cmd_pick, "video": cmd_video, "revise": cmd_revise, "caption": cmd_caption, "notify": cmd_notify, "profile": cmd_profile, "log": cmd_log}[a.cmd](a)
 
 
 if __name__ == "__main__":

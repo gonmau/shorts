@@ -34,6 +34,7 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
       TOPIC: ${{ github.event.inputs.topic }}
       CUTS: ${{ github.event.inputs.cuts || '6' }}
       EP_NO: ${{ github.event.inputs.ep_no || '1' }}
@@ -52,7 +53,23 @@ jobs:
       - run: python webtoon.py script "$TOPIC" --cuts "$CUTS" --ep-no "$EP_NO" --notes "$NOTES" --name ep
       - run: python webtoon.py images ep --cands "$CANDS"
       - run: python webtoon.py video ep
+      - name: 업로드용 캡션·제목 생성
+        run: python webtoon.py caption ep
       - uses: actions/upload-artifact@v4
+        id: art
         with:
           name: webtoon-episode
           path: webtoon/ep/
+      - name: 디스코드 알림 (아티팩트 링크 + 영상 + 인스타 캡션)
+        if: ${{ success() && env.DISCORD_WEBHOOK_URL != '' }}
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          ART_URL: ${{ steps.art.outputs.artifact-url }}
+        run: python webtoon.py notify ep
+      - name: 디스코드 알림 (실패)
+        if: ${{ failure() && env.DISCORD_WEBHOOK_URL != '' }}
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          curl -sS -H "Content-Type: application/json" -d "{\"content\":\"🐈 웹툰 쇼츠 실패 — ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}" "$DISCORD_WEBHOOK_URL" >/dev/null || true
