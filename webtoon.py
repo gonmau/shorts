@@ -208,17 +208,28 @@ def prompt_variants(c):
     ch = chars(); who = c.get("who") or []; cast = ". ".join(soften(ch["characters"][k]["desc"]) for k in who)
     st = ch["style"] + ", wholesome family-friendly cartoon, fully clothed"
     first = cut_prompt(c)
-    second = f"{soften(c['scene'])}. Characters: {cast}. Style: {st}" if cast else f"{soften(c['scene'])}. Style: {st}"
+    second = f"{soften(clean_scene(c))}. Characters: {cast}. Style: {st}" if cast else f"{soften(clean_scene(c))}. Style: {st}"
     third = f"{cast}, standing in a cozy living room, simple background. Style: {st}" if cast else f"a cozy living room. Style: {st}"
-    fourth = f"{soften(c['scene'])}. Style: {st}"                                   # 인물 묘사 없이 장면만
+    fourth = f"{soften(clean_scene(c))}. Style: {st}"                                   # 인물 묘사 없이 장면만
     fifth = f"an empty cozy living room with a sofa and a small table, simple background. Style: {st}"   # 최후: 인물 없는 배경 컷
     return [first, second, third, fourth, fifth]
+
+
+def clean_scene(c):
+    """장면 문장을 캐릭터 일관성에 맞게 정리: 'a man/the cat' 같은 일반 명사를 캐릭터 이름으로, 머리가 안 보이는 뒷모습·후드 쓴 모습은 측면으로"""
+    sc = str(c["scene"]); who = c.get("who") or []
+    if "gon" in who: sc = re.sub(r"\b(?:a|the)\s+(?:young\s+|tired\s+|lonely\s+)?(?:man|guy|person|boy|male|figure|adult|character|protagonist)\b", "Gon", sc, flags=re.I)
+    if "tofu" in who: sc = re.sub(r"\b(?:a|the)\s+(?:plump\s+|white\s+|fat\s+|small\s+)?(?:cat|kitten|pet|animal)\b", "Tofu", sc, flags=re.I)
+    sc = re.sub(r"\b(?:from behind|back view|rear view|seen from the back|facing away(?: from the viewer)?|with (?:his|the) back to the camera|hood up)\b", "in side view", sc, flags=re.I)
+    sc = re.sub(r"(?:,\s*)?in side view(?:,?\s*in side view)+", ", in side view", sc)
+    return re.sub(r"\s{2,}", " ", sc).strip().rstrip(".")
 
 
 def cut_prompt(c):
     ch = chars(); who = c.get("who") or []
     cast = ". ".join(ch["characters"][k]["desc"] for k in who)
-    return f"{c['scene']}. Characters: {cast}. Style: {ch['style']}" if cast else f"{c['scene']}. Style: {ch['style']}"
+    sc = clean_scene(c)
+    return f"{sc}. Characters: {cast}. Style: {ch['style']}" if cast else f"{sc}. Style: {ch['style']}"
 
 
 _NOSEED = False
@@ -246,7 +257,8 @@ def _cf(prompt, seed, sess):
 def gen_image(prompt, seed, dest, gen=None):
     raw = (gen or (lambda p, s: _cf(p, s, requests.Session())))(prompt, seed)
     im = Image.open(io.BytesIO(raw)).convert("RGB"); w, h = im.size; s = min(w, h)
-    im = im.crop(((w - s) // 2, (h - s) // 2, (w - s) // 2 + s, (h - s) // 2 + s)).resize((PANEL, PANEL))
+    m = int(s * 0.055)                                                       # 모델이 모서리에 넣는 서명·로고를 없애려고 가장자리 5.5%를 잘라낸다
+    im = im.crop(((w - s) // 2 + m, (h - s) // 2 + m, (w - s) // 2 + s - m, (h - s) // 2 + s - m)).resize((PANEL, PANEL))
     Path(dest).parent.mkdir(parents=True, exist_ok=True); im.save(dest, "PNG")
 
 
