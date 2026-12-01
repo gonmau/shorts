@@ -60271,7 +60271,7 @@
     "verify_note": "Literature of Laos",
     "confidence": "source",
     "created_at": "2026-11-03T05:44:32.466183+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-11-11",
@@ -60320,7 +60320,10 @@
       "remote Lao ethnic village",
       "colorful Lao traditional textiles",
       "four language storytelling Laos",
-      "living multicultural literature Laos"
+      "living multicultural literature Laos",
+      "Literature of Laos",
+      "Laos landmark",
+      "Laos culture"
     ],
     "scene_count": 10,
     "infographic": {
@@ -60386,63 +60389,79 @@
     "image_credits": [
       {
         "scene": 1,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Laos village storytelling gathering, documentary scene"
+        "source": "pixabay",
+        "user": "CharlVera",
+        "page": "https://pixabay.com/photos/spiritual-serene-ancient-robed-9982004/",
+        "id": 9982004
       },
       {
         "scene": 2,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Laos traditional oral storytelling, documentary scene"
+        "source": "commons",
+        "user": "Grossbildjaeger",
+        "license": "CC BY-SA 3.0",
+        "title": "Wat Mai Detailansicht Luang Prabang Laos.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wat_Mai_Detailansicht_Luang_Prabang_Laos.jpg",
+        "id": "c:28878582"
       },
       {
         "scene": 3,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "multicultural village Laos, documentary scene"
+        "source": "commons",
+        "user": "Blue Plover",
+        "license": "CC BY-SA 3.0",
+        "title": "Khamla Panyasouk of Big Brother Mouse reads to children.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Khamla_Panyasouk_of_Big_Brother_Mouse_reads_to_children.jpg",
+        "id": "c:26109091"
       },
       {
         "scene": 4,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "remote Lao ethnic village, documentary scene"
+        "source": "pixabay",
+        "user": "nguyenhuynhmai",
+        "page": "https://pixabay.com/photos/mother-son-village-road-landscape-1505000/",
+        "id": 1505000
       },
       {
         "scene": 5,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "colorful Lao traditional textiles, documentary scene"
+        "source": "commons",
+        "user": "Shiv's fotografia",
+        "license": "CC BY-SA 4.0",
+        "title": "Romanticized bird in literature - Asian Koel.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Romanticized_bird_in_literature_-_Asian_Koel.jpg",
+        "id": "c:64760719"
       },
       {
         "scene": 6,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "four language storytelling Laos, documentary scene"
+        "source": "pixabay",
+        "user": "MarcelDominic",
+        "page": "https://pixabay.com/photos/plant-sunlight-tropical-leaves-4214358/",
+        "id": 4214358
       },
       {
         "scene": 7,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "living multicultural literature Laos, documentary scene"
+        "source": "pixabay",
+        "user": "JayMantri",
+        "page": "https://pixabay.com/photos/bookshelf-library-literature-books-413705/",
+        "id": 413705
       },
       {
         "scene": 8,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Literature of Laos, documentary scene"
+        "source": "pixabay",
+        "user": "sasint",
+        "page": "https://pixabay.com/photos/book-asia-children-boys-education-1822474/",
+        "id": 1822474
       },
       {
         "scene": 9,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Laos landmark, documentary scene"
+        "source": "pixabay",
+        "user": "tumtac",
+        "page": "https://pixabay.com/photos/reclining-buddha-laos-temple-2065653/",
+        "id": 2065653
       },
       {
         "scene": 10,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Laos culture, documentary scene"
+        "source": "pixabay",
+        "user": "duongtoan",
+        "page": "https://pixabay.com/photos/artist-pen-painting-man-elderly-3008031/",
+        "id": 3008031
       }
     ],
     "image_queries_done": [
@@ -60457,11 +60476,16 @@
       "Laos landmark",
       "Laos culture"
     ],
-    "image_source": "commons",
-    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0502_라오스_v2.mp3",
-    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0502_라오스_v2_timing.json",
+    "image_source": "pixabay",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0502_라오스_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0502_라오스_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0502_라오스.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0502_라오스.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "dPUASfM3Ovo",
+    "uploaded_at": "2026-12-01T21:09:58.999481+09:00"
   },
   {
     "topic": "멕시코 거리에서 살아 숨쉬는 옛날 옥수수 처리법",
@@ -60476,7 +60500,7 @@
     "verify_note": "Mexican cuisine",
     "confidence": "source",
     "created_at": "2026-11-03T05:44:32.466183+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-11-11",
@@ -60526,7 +60550,10 @@
       "Mexican street food stall",
       "boiling corn on site",
       "Mexican street ancient taste",
-      "hands holding traditional corn"
+      "hands holding traditional corn",
+      "Mexican cuisine",
+      "Mexico landmark",
+      "Mexico culture"
     ],
     "scene_count": 10,
     "infographic": {
@@ -60586,63 +60613,73 @@
     "image_credits": [
       {
         "scene": 1,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Mexican traditional corn boiling, documentary scene"
+        "source": "pixabay",
+        "user": "rickbella",
+        "page": "https://pixabay.com/photos/food-elote-mexican-sweet-corn-4004711/",
+        "id": 4004711
       },
       {
         "scene": 2,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "ancient nixtamalization stone, documentary scene"
+        "source": "pixabay",
+        "user": "Engin_Akyurt",
+        "page": "https://pixabay.com/photos/historical-ruins-ancient-wall-city-9869855/",
+        "id": 9869855
       },
       {
         "scene": 3,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Teotihuacan cooking pottery, documentary scene"
+        "source": "pixabay",
+        "user": "alluregraphicdesign",
+        "page": "https://pixabay.com/photos/wood-pots-shadow-table-kitchen-744306/",
+        "id": 744306
       },
       {
         "scene": 4,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Mexican street food stall, documentary scene"
+        "source": "pixabay",
+        "user": "Jcarlosmpxl",
+        "page": "https://pixabay.com/photos/tacos-mexico-tortilla-food-taco-4179895/",
+        "id": 4179895
       },
       {
         "scene": 5,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "boiling corn on site, documentary scene"
+        "source": "pixabay",
+        "user": "kaboompics",
+        "page": "https://pixabay.com/photos/cooking-boiling-corn-food-water-791354/",
+        "id": 791354
       },
       {
         "scene": 6,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Mexican street ancient taste, documentary scene"
+        "source": "pixabay",
+        "user": "djedj",
+        "page": "https://pixabay.com/photos/street-pantheon-rome-italy-3401918/",
+        "id": 3401918
       },
       {
         "scene": 7,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "hands holding traditional corn, documentary scene"
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/cliff-beach-holding-hands-arms-1846233/",
+        "id": 1846233
       },
       {
         "scene": 8,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Mexican cuisine, documentary scene"
+        "source": "pixabay",
+        "user": "SallyMeza",
+        "page": "https://pixabay.com/photos/tacos-al-pastor-4351813/",
+        "id": 4351813
       },
       {
         "scene": 9,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Mexico landmark, documentary scene"
+        "source": "pixabay",
+        "user": "Walkerssk",
+        "page": "https://pixabay.com/photos/chichen-itza-mexico-pyramid-1025099/",
+        "id": 1025099
       },
       {
         "scene": 10,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Mexico culture, documentary scene"
+        "source": "pixabay",
+        "user": "MULTIMEDIOSDS",
+        "page": "https://pixabay.com/photos/city-mexico-architecture-historical-3985941/",
+        "id": 3985941
       }
     ],
     "image_queries_done": [
@@ -60657,11 +60694,16 @@
       "Mexico landmark",
       "Mexico culture"
     ],
-    "image_source": "commons",
-    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0503_멕시코_v2.mp3",
-    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0503_멕시코_v2_timing.json",
+    "image_source": "pixabay",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0503_멕시코_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0503_멕시코_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0503_멕시코.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0503_멕시코.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "RMyuonZt8LY",
+    "uploaded_at": "2026-12-01T21:12:11.954794+09:00"
   },
   {
     "topic": "러시아 음식 이름은 소련 이전부터 그대로",
@@ -61761,7 +61803,7 @@
     "verify_note": "Kneeling",
     "confidence": "source",
     "created_at": "2026-11-03T17:53:59.552099+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-11-11",
@@ -61777,7 +61819,94 @@
     "curate_score": 5,
     "curate_why": "침팬지 무릎꿇기, 동물 행동·흥미",
     "prev_status": "verified",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "wonder",
+    "source_text": "Kneeling is a basic human position where one or both knees touch the ground. According to Merriam-Webster, kneeling is defined as \"to position the body so that one or both knees rest on the floor\". Kneeling with only one knee, and not both, is called genuflection.\nKneeling is also a primate behavior used to convey deference by making the figure that is kneeling appear smaller than the other. Primates themselves establish a dominance hierarchy (or \"pecking order\") which is important to the survival and behavior of the group. Chimpanzees, for example, have a complex social group that involves a dominant male and a corresponding female, to whom the other males and the juvenile chimps are submissive. Males who threaten the hierarchy are often severely injured or killed; in some instances, the use of submissive behavior is necessary to ensure survival.\n== Religion ==\nHumans have inherited the custom of entering a submissive frame of mind, and kneeling has become prevalent in religious practices. It has been used as a form of prayer and a way to worship God or revere deities and supernatural entities. Kneeling has taken on many different forms and styles as different cultures and institutions have adopted it.\n=== Judaism and Islam ===\nKneeling is one way of praying in both Judaism and Islam, however, the more prevalent way to pray in Judaism is to stand up and perform the Amidah. Kneeling in Judaism is saved for specific kneeling stones which have become obsolete. Both faiths also perform a type of kneeling prostration that involves the entire body including the head, Qidah in Hebrew, and Sajdah in Arabic. This involves getting down on both knees and extending your hands on the ground until your forehead is up against the ground as well. Sometimes the disciples go so far as to lay down completely on the floor instead of just kneeling. In Islam, kneeling or prostrating (sujud) is usually performed on a dedicated prayer rug which is treated with especial care. Though common for Islam, there is also a prayer rug in Judaism in conjunction with the holiday of Yom Kippur (Day of Atonement). This holiday is one of the few times in Judaism in which it is customary to pray while kneeling on the rug.\n=== Christianity ===\nThe history of kneeling and prostration have always been a sign of prayer and worship in Christianity. It is mentioned in the New Testament that \"whenever you pray, do not be like the hypocrites; for they love to stand and pray in the synagogues\". The origin of this practice is within Sacred Scripture, which states: \"Therefore God also highly exalted Him and gave Him the name that is above every name, so that at the name of Jesus every knee should bend, in heaven and on earth and under the earth\" (NRSV).\nSome Christian churches, particularly those of the Roman Catholic and Evangelical-Lutheran traditions, have pews with kneelers. During the Liturgy of the Eucharist, Evangelical-Lutheran churches have a chancel rail at which the faithful kneel to receive Holy Communion. Certain parts of the church, such as where there is a votive candle rack, may have an individual kneeler known as a prie-dieu; the homes of Christians may have a prie-dieu as well for Bible reading and praying the breviary daily. In Christian churches of the Methodist and Baptist traditions, it is common for believers to kneel in their pews during a prayer led by the pastor (or a congregant) after prayer requests, praise reports and testimonies are shared. During altar calls in the Methodist tradition, congregants are invited to kneel at the chancel rails or mourner's bench to seek the New Birth (first work of grace), entire sanctification (second work of grace), or repent from backsliding.\n== Marriage ==\n=== Proposals ===\nKneeling is the position often associated ",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 4번 문장 '에콰도르의 숲속에서 관찰된 침팬지 무리도 같은 방식으로…' — 본문에 에콰도르 언급 없음"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "침팬지가 무릎을 꿇고 우두머리를 인정한다면, 그 의미는 무엇일까요?",
+      "sentences": 7
+    },
+    "review_needed": true,
+    "narration": "침팬지가 무릎을 꿇고 우두머리를 인정한다면, 그 의미는 무엇일까요? 영장류가 바닥에 무릎을 대는 자세를 kneeling이라고 하고, 한쪽 무릎만 꿇는 행위를 genuflection이라고 합니다. 이 자세는 자신을 작게 보이게 하여 상대에게 복종을 표현하는 신호로 사용됩니다. 에콰도르의 숲속에서 관찰된 침팬지 무리도 같은 방식으로 서열을 확인합니다. 그런데 이 작은 자세가 오히려 우두머리를 더 크게 보이게 만든다는 점이 흥미롭습니다. 복종을 나타내는 몸짓이지만, 그 결과 우두머리의 권위는 시각적으로 강화됩니다. 결국, 작은 genuflection 하나가 사회적 위계를 확립하는 데 큰 역할을 한다는 사실, 생각보다 깊은 의미를 담고 있지 않나요?",
+    "title_line1": "에콰도르 침팬지 무릎",
+    "title_line2": "우두머리 권위가 커진다",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "침팬지 *무릎* 꿇기?"
+      },
+      {
+        "s": 3,
+        "text": "복종 *신호* 작게"
+      },
+      {
+        "s": 5,
+        "text": "*우두머리* 더 크게"
+      },
+      {
+        "s": 7,
+        "text": "한 번 *위계*"
+      }
+    ],
+    "image_queries": [
+      "chimpanzee kneeling",
+      "primate genuflection",
+      "primate submissive posture",
+      "Ecuador forest chimpanzee",
+      "chimpanzee dominant pose",
+      "chimpanzee authority display",
+      "chimpanzee social hierarchy"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "영장류",
+      "무릎꿇기",
+      "genuflection",
+      "서열"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "steps",
+      "title": "침팬지 복종 행동",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "무릎 자세",
+          "value": null,
+          "text": "kneeling"
+        },
+        {
+          "label": "한쪽 무릎",
+          "value": null,
+          "text": "genuflection"
+        },
+        {
+          "label": "복종 신호",
+          "value": null,
+          "text": "작게 보임"
+        },
+        {
+          "label": "서열 확인",
+          "value": null,
+          "text": "에콰도르 숲"
+        },
+        {
+          "label": "권위 강화",
+          "value": null,
+          "text": "우두머리↑"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "미국 영토는 두 조각으로 나뉜다",
@@ -70238,7 +70367,7 @@
     "verify_note": "Drinking culture of Korea",
     "confidence": "source",
     "created_at": "2026-11-08T07:43:57.133758+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "narration": "936년, 외국 물 한 방울이 한국 술을 만들게 했습니다. 고려왕조가 936년부터 943년까지 다스리던 시기에 이슬람 세계와 교류하면서 증류된 물이 전해졌고, 그때부터 우리 땅에서 최초의 증류주가 탄생했습니다. 이 술은 단순히 마시는 음료를 넘어, 가족·친구 간의 유대를 굳게 만들고 조상에게 경의를 표하는 의식에서도 중요한 역할을 했습니다.  \n\n그런데 오늘날에도 술은 사람 사이의 관계를 이어주는 핵심 매개체로 남아 있습니다. 회식 자리에서 동료와 이야기를 나누고, 명절엔 제사와 함께 술을 올리며, 작은 모임에서도 한 잔을 나누는 순간이 사람들을 가까이 이어줍니다.  \n\n고려 시대에 시작된 이 전통이 수백 년을 거쳐 현재까지 이어지는 이유는, 술이 단순히 알코올이 아니라 사람과 사람을 연결하는 문화적 다리 역할을 해왔기 때문입니다. 그때의 한 방울 물이 만든 이야기가 오늘도 우리 일상 속에 살아 숨 쉬고 있음을 기억해 주세요.",
     "title_line1": "고려 시대, 이란 물",
     "title_line2": "한 방울이 술을?",
@@ -70263,7 +70392,10 @@
       "Korean alcohol connecting people",
       "colleagues drinking soju at meeting",
       "historic Korean drinking ceremony",
-      "single water drop creating Korean liquor"
+      "single water drop creating Korean liquor",
+      "Drinking culture of Korea",
+      "Iran landmark",
+      "Iran culture"
     ],
     "scene_count": 10,
     "grounding": {
@@ -70312,7 +70444,116 @@
         }
       ],
       "none": false
-    }
+    },
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0584_이란_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0584_이란_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A 10th‑century Korean pottery workshop by a riverbank, a monk pouring a single droplet of foreign water into a copper cauldron, low angle view.",
+      "A bustling Goryeo market scene, traders from the Islamic world presenting a glass distillation apparatus to Korean scholars, aerial perspective.",
+      "Inside a dimly lit Goryeo tavern, a copper still glows as the first distilled spirit is produced, close‑up from the side.",
+      "A traditional Korean family gathered around a low wooden table, elders raising a ceramic jar of liquor in a ceremonial toast, eye‑level view.",
+      "Friends in hanbok sharing drinks beside a stone lantern in a moonlit garden, the liquor bottle reflecting lantern light, over‑the‑shoulder angle.",
+      "Modern office conference room, colleagues clinking glasses of soju during a team dinner, shallow depth of field, frontal shot.",
+      "A festive Korean holiday altar with ancestral tablets, a steaming bowl of rice wine offered, top‑down view.",
+      "A contemporary rooftop gathering at sunset, young adults passing a bottle of makgeolli, wide angle from a corner.",
+      "An elderly storyteller seated on a wooden bench in a park, recounting ancient drinking customs while holding a small earthenware cup, side profile.",
+      "A single droplet of water falling into a modern glass of soju, reflected in a cityscape window, macro close‑up."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "ronymichaud",
+        "page": "https://pixabay.com/photos/drop-of-water-drop-impact-ripples-578897/",
+        "id": 578897
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "Ekkatterrinna",
+        "license": "CC BY-SA 4.0",
+        "title": "Drinking horns from Georgia.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Drinking_horns_from_Georgia.jpg",
+        "id": "c:145194348"
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "TheNabinRai",
+        "page": "https://pixabay.com/photos/drinks-alcohol-wine-drink-party-4412066/",
+        "id": 4412066
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "RondellMelling",
+        "page": "https://pixabay.com/photos/bar-people-bottles-beverages-463476/",
+        "id": 463476
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "StartupStockPhotos",
+        "page": "https://pixabay.com/photos/meeting-brainstorming-business-594091/",
+        "id": 594091
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "manseok_Kim",
+        "page": "https://pixabay.com/photos/women-korean-hanbok-tea-time-5781549/",
+        "id": 5781549
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "Quadronet_Webdesign",
+        "page": "https://pixabay.com/photos/drop-splash-impact-ripples-water-1004250/",
+        "id": 1004250
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "AKuptsova",
+        "page": "https://pixabay.com/photos/gyeongbokgung-monk-seoul-buddhism-6257203/",
+        "id": 6257203
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "mostafa_meraji",
+        "page": "https://pixabay.com/photos/ali-qapu-palace-palace-night-6732253/",
+        "id": 6732253
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "mostafa_meraji",
+        "page": "https://pixabay.com/photos/theater-art-artist-qom-iran-6780537/",
+        "id": 6780537
+      }
+    ],
+    "image_queries_done": [
+      "water droplet with Korean liquor",
+      "ancient Korean distilled spirit",
+      "family sharing traditional Korean alcohol",
+      "Korean alcohol connecting people",
+      "colleagues drinking soju at meeting",
+      "historic Korean drinking ceremony",
+      "single water drop creating Korean liquor",
+      "Drinking culture of Korea",
+      "Iran landmark",
+      "Iran culture"
+    ],
+    "image_source": "pixabay",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0584_이란.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0584_이란.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "iSvqqZHel7U",
+    "uploaded_at": "2026-12-01T21:14:22.164757+09:00"
   },
   {
     "topic": "노바스코샤가 한때 두 나라까지 포함한 광대한 영토",
@@ -72912,7 +73153,7 @@
     "verify_note": "Supper",
     "confidence": "source",
     "created_at": "2026-11-09T08:01:49.862149+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "need": "curiosity",
     "emotion": "surprise",
     "narration": "저녁 식사 없이 ‘스퍼’만? 영국에서 이렇게 먹는다!  \n\n영국에서는 ‘스퍼(Supper)’가 보통 저녁에 먹는 주된 식사를 의미하지만, 정식 저녁식사인 ‘디너(dinner)’와는 구분돼요. 디너가 공식적인 메인 코스라면, 스퍼는 좀 더 비공식적이고 가벼운 식사로 여겨집니다. 그래서 저녁에 간단히 빵이나 과자를 먹더라도 “스퍼”라고 부르면 공식적인 저녁 식사로 인정받을 수 있죠.  \n\n그런데 스위스에서는 같은 단어가 조금 다르게 쓰입니다. 스위스에서는 스퍼가 가벼운 야식까지 포함하는 포괄적인 용어로 쓰여요. 즉, 밤늦게 라면 한 그릇을 먹어도 스퍼라고 부를 수 있는 겁니다.  \n\n이 차이는 영국 전통에 뿌리를 두고 있지만, 모든 영국 가정에 동일하게 적용되는 건 아니라는 점을 기억해 주세요. 같은 단어가 두 나라에서 이렇게 다른 의미로 쓰인다는 사실, 생각보다 흥미롭지 않나요?",
@@ -72971,7 +73212,137 @@
     },
     "curate_score": 2,
     "curate_why": "식사 용어·전쟁·벌칙 요소 거의 없음",
-    "curate_top": false
+    "curate_top": false,
+    "hashtags": [
+      "스퍼",
+      "디너",
+      "저녁식사",
+      "야식",
+      "포괄용어"
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0604_스위스_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0604_스위스_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A cozy British kitchen at twilight, a single plate with a modest slice of bread and a cup of tea on a wooden table, shot from a low angle looking up toward the warm lighting.",
+      "A bustling London pub interior with wooden beams, a bartender sliding a small plate of crackers onto the bar, captured from a high angle over the patrons' shoulders.",
+      "An elegant Victorian dining room, a polished mahogany table set with a formal dinner plate beside a casual plate of toast, viewed from a side perspective showing the contrast between dinner and supper.",
+      "A relaxed family living room in the UK, a coffee table scattered with biscuits and a teapot, photographed from a diagonal angle emphasizing the informal atmosphere of supper.",
+      "A modest kitchen nook with a single slice of bread on a plate beside a candle, taken from a close-up overhead view to highlight the simplicity of a recognized supper.",
+      "A traditional Swiss chalet kitchen, a rustic wooden table holding a bowl of ramen and a small glass of wine, captured from a wide-angle perspective showing the alpine window view.",
+      "A night-time Swiss apartment balcony, a low-lit table with a steaming bowl of noodles and a soft blanket, shot from a low angle emphasizing the late-night supper vibe.",
+      "A quiet Swiss bedroom, a bedside table with a half-eaten ramen bowl and a dim lamp, photographed from a side view that shows the intimate late-night snack setting.",
+      "A historic British townhouse hallway, family members passing by a modest supper spread on a sideboard, captured from a mid-level angle to suggest varied household practices.",
+      "A split-scene illustration showing a British kitchen on one side and a Swiss chalet kitchen on the other, each with their respective supper foods, viewed from opposite angles to highlight cultural contrast."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "kaboompics",
+        "page": "https://pixabay.com/photos/christmas-background-table-setting-791110/",
+        "id": 791110
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "omisido",
+        "page": "https://pixabay.com/photos/meat-pie-peas-food-pie-gravy-6932960/",
+        "id": 6932960
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "UKinUSA",
+        "license": "CC BY-SA 2.0",
+        "title": "British Consulate-General Boston's Burns Night Dinner on 22 January 2025 supported by Depa",
+        "page": "https://commons.wikimedia.org/wiki/File:British_Consulate-General_Boston%27s_Burns_Night_Dinner_on_22_January_2025_supported_by_Department_for_Business_and_Trade_Scotland_02.jpg",
+        "id": "c:159948048"
+      },
+      {
+        "scene": 4,
+        "source": "commons",
+        "user": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "title": "DFC 2084 A street vendor prepares food from a small illuminated cart on a quiet city corne",
+        "page": "https://commons.wikimedia.org/wiki/File:DFC_2084_A_street_vendor_prepares_food_from_a_small_illuminated_cart_on_a_quiet_city_corner_at_night_while_a_customer_waits_nearby.jpg",
+        "id": "c:190207321"
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "Gunn, Thomas Butler, 1826-1903",
+        "license": "Public domain",
+        "title": "Thomas Butler Gunn Diaries- Volume 1, page 113, May 10-11, 1850.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Thomas_Butler_Gunn_Diaries-_Volume_1,_page_113,_May_10-11,_1850.jpg",
+        "id": "c:61770384"
+      },
+      {
+        "scene": 6,
+        "source": "commons",
+        "user": "Leonardo da Vinci",
+        "license": "Public domain",
+        "title": "Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+        "id": "c:24759"
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "anonymous Italian painter",
+        "license": "Public domain",
+        "title": "Supper at Emmaus Italy 17th c.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Supper_at_Emmaus_Italy_17th_c.jpg",
+        "id": "c:7302562"
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "Josh Lim ( Sky Harbor )",
+        "license": "CC BY-SA 4.0",
+        "title": "Yume Wo Katare exterior at night.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yume_Wo_Katare_exterior_at_night.jpg",
+        "id": "c:84220183"
+      },
+      {
+        "scene": 9,
+        "source": "commons",
+        "user": "northernblue109",
+        "license": "CC BY-SA 2.0",
+        "title": "British Railways Peppercorn A2 Pacific 60539 'Bronzino' (fiction) (15563002144).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:British_Railways_Peppercorn_A2_Pacific_60539_%27Bronzino%27_(fiction)_(15563002144).jpg",
+        "id": "c:114553132"
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Alberto Fernandez Fernandez",
+        "license": "CC BY 2.5",
+        "title": "Detail of the Da Vinci's The Last Supper by Giacomo Raffaelli, Vienna.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Detail_of_the_Da_Vinci%27s_The_Last_Supper_by_Giacomo_Raffaelli,_Vienna.jpg",
+        "id": "c:3121032"
+      }
+    ],
+    "image_queries_done": [
+      "supper only dinner",
+      "British dinner table",
+      "British supper dinner",
+      "informal light meal",
+      "simple supper official",
+      "Swiss supper usage",
+      "Swiss supper inclusive",
+      "late night ramen",
+      "UK tradition variation",
+      "supper difference surprising"
+    ],
+    "image_source": "pixabay",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0604_스위스.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0604_스위스.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "gGEnXm2-MNU",
+    "uploaded_at": "2026-12-01T21:16:33.690346+09:00"
   },
   {
     "topic": "법률에서 ‘유사 사건’으로 판결을 구하는 방법",
@@ -73190,7 +73561,7 @@
     "verify_note": "Median kingdom",
     "confidence": "source",
     "created_at": "2026-11-09T08:04:31.104495+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -73286,7 +73657,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "reject_reason": "나라와 주제 불일치(캐나다 / )"
   },
   {
     "topic": "루마니아 형법, 446조가 한 번에 개정된 순간",
@@ -74488,7 +74860,7 @@
     "verify_note": "Rashidun conquests under Umar",
     "confidence": "source",
     "created_at": "2026-11-09T07:57:58.099516+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "narration": "우마 이븐 알카타브가 10년 만에 4,050여 도시를 정복했다면, 그 규모는 얼마나 어마어마했을까요? 634년부터 644년까지 그는 비잔틴·사산 제국의 방어선을 무너뜨리며 오늘날 이라크·이란·시리아·이집트를 포함한 광활한 영토를 차례로 장악했습니다. 특히 636년 야르무크 전투와 같은 대승리로 비잔틴은 영토의 ¾ 이상을, 사산은 거의 전부를 상실했죠. 이 모든 정복은 뛰어난 장군들의 협력과 체계적인 전략 덕분이었습니다. 역사가들은 당시 기록을 토대로 약 4,050개의 도시가 정복됐다고 추정합니다. 결국, “한 왕이 한 번에 4,050도시를 정복했다”는 말은 10년이라는 짧은 시간에 차례로 이룬 결과이며, 우마의 리더십이 만든 역사적 기적이라 할 수 있습니다.",
     "title_line1": "라시둔 제국 급속 확장",
     "title_line2": "4,050도시 한 번에?",
@@ -74723,7 +75095,8 @@
       "sentences": 6,
       "ground_done": true
     },
-    "review_needed": true
+    "review_needed": true,
+    "reject_reason": "나라와 주제 불일치(남아프리카공화국 / IQ,IR,SY,EG)"
   },
   {
     "topic": "이오지마 상륙 작전, 18km 터널 네트워크",
@@ -78813,7 +79186,7 @@
     "verify_note": "Savaiʻi",
     "confidence": "source",
     "created_at": "2026-11-13T14:19:06.023629+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -78826,7 +79199,91 @@
     },
     "curate_score": 6,
     "curate_why": "섬 전체 인구·단일 마을, 제한적이지만 시각적",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "wonder",
+    "source_text": "Savaiʻi is the largest and highest island both in Samoa and in the Samoan Islands chain. The island is also the sixth largest in Polynesia, behind the three main islands of New Zealand and the Hawaiian Islands of Hawaii and Maui. While it is larger than the second main island, Upolu, it is significantly less populated.\nSamoans sometimes refer to the island of Savaiʻi as Salafai: This is its classical Samoan name, and is used in formal oratory and prose. The island is home to 43,958 people (2016 census), and they make up 24% of the population of Samoa.\nThe island's only township and ferry terminal is called Salelologa. It is the main point of entry to the island, and is situated at the east end of Savaiʻi. A tar sealed road serves as the single main highway, connecting most of the villages. Local bus routes also operate, reaching most settlements.\nSavaiʻi is made up of six itūmālō (political districts). Each district is made up of villages that have strong traditional ties with each other — of kinship, history, and land — and that use similar matai (titles for their village chiefs). Savaiʻi's relatively limited ecotourism operations are organized mostly at the village level. The Mau, Samoa's non-violent movement for political independence during colonialism in the early 1900s, had its beginnings on Savaiʻi, with the Mau a Pule movement.\nThe island is the largest shield volcano in the South Pacific. Its most recent eruptions were in the early 1900s. Its central region comprises the Central Savaiʻi Rainforest, extending over 72,699 hectares (726.99 square kilometres; 280.69 square miles) which is the largest contiguous rainforest in Polynesia. It is dotted with more than 100 volcanic craters and contains most of Samoa's native species of flora and fauna, making it one of the world's most globally significant conservation areas.\n== Society and culture ==\nFaʻa Sāmoa, the unique traditional culture and way of life in Samoan society, remains strong in Savaiʻi, where there are fewer signs of modern life and less development than on the island of Upolu, where the capital, Apia, is located.\nSamoan society is communal and based on extended family relationships and socio-cultural obligations, so that kinship and genealogies are important. These faʻa Sāmoa values are also associated with concepts of love (alofa), service (tautua) to family and community, respect (faʻaaloalo) and discipline (usitaʻi). Most families are made up of a number of different households situated close to each other.\nLike the rest of Samoa, Savaiʻi is made up of villages with most of the land collectively owned by families or ʻaiga. Most people on Savaiʻi, 93% of the island population, live on customary land. The heads of the family are called matai, the holders of family names and titles. An extended family can have a number of chiefs with different chief titles. Men and women in Samoa have equal rights to chief titles which are bestowed by consensus of the extended family. Traditionally, male and female roles are defined by labours and tasks, chiefly status and age. Women play an important role contributing to family decisions as well as village governance. Elders are revered and respected. Social relationships are dictated by cultural etiquettes of politeness and common greetings.\nThe Samoan language has a 'polite' and formal variant used in Samoan oratory and ceremony as well as in communication with elders, guests, people of rank and strangers. In all villages, the majority of people are largely sustained by plantation work and fishing with financial assistance from relatives working in Apia or overseas.\nMost people live in coastal villages although there are some settlements inland such as the villages of Aopo, Patamea and Sili.\nBehind the villages are cultivated ",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 3번 문장 '섬은 뉴질랜드와 하와이 제도보다 넓지만 인구는 적어, …' — 섬 크기가 뉴질랜드·하와이보다 크다는 주장은 본문과 반대"
+      ],
+      "advice": [
+        "첫 문장이 김",
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "사바이 섬은 인구 43,958명 (2016년) 전체의 24 %를 차지하지만, 섬을 오가는 사람은 동쪽 끝 ‘살렐로가’ 한 마을의 페리 터미널을 거쳐야 합니다.",
+      "sentences": 6
+    },
+    "review_needed": true,
+    "narration": "사바이 섬은 인구 43,958명 (2016년) 전체의 24 %를 차지하지만, 섬을 오가는 사람은 동쪽 끝 ‘살렐로가’ 한 마을의 페리 터미널을 거쳐야 합니다. 이곳은 사바이 유일의 타르 포장 도로가 연결된 주요 고속도로의 시작점이자, 대부분의 버스 노선이 지나가는 관문이죠. 섬은 뉴질랜드와 하와이 제도보다 넓지만 인구는 적어, 마을 하나가 섬 전체의 교통 흐름을 장악합니다. 살렐로가에 내리면 곧바로 중앙의 거대한 방패 화산과 726 km²에 달하는 폴리네시아 최대의 연속 열대우림이 펼쳐집니다. 전통적인 사모아 문화가 살아 숨 쉬는 이곳은 93 %가 관습 토지 위에 살며, 마타이(족장)들이 공동체를 이끌고 있습니다. 결국 사바이 섬의 모든 입출입이 한 마을에 집중된 이유는, 그곳이 섬 전체를 연결하는 유일한 도로와 페리 터미널을 품고 있기 때문입니다.",
+    "title_line1": "사바이 섬 입출입은?",
+    "title_line2": "한마을에집중!",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "살렐로가 *터미널*"
+      },
+      {
+        "s": 2,
+        "text": "섬 유일 *고속도로*"
+      },
+      {
+        "s": 3,
+        "text": "전체 교통 *관문*"
+      },
+      {
+        "s": 6,
+        "text": "입출입 *한마을*"
+      }
+    ],
+    "image_queries": [
+      "Saleloga ferry terminal",
+      "Savai'i only highway",
+      "Savai'i traffic gateway",
+      "Savai'i volcanic shield",
+      "Samoan traditional village",
+      "Savai'i single village entry"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "사바이섬",
+      "살렐로가",
+      "연속열대우림",
+      "마타이"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "bars",
+      "title": "사바이 섬 주요 수치",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "인구",
+          "value": 43958.0,
+          "text": "43,958명"
+        },
+        {
+          "label": "비율",
+          "value": 24.0,
+          "text": "24 %"
+        },
+        {
+          "label": "면적",
+          "value": 726.0,
+          "text": "726 km²"
+        },
+        {
+          "label": "토지비",
+          "value": 93.0,
+          "text": "93 %"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "법원 보조원의 판결 영향력",
@@ -79341,7 +79798,7 @@
     "verify_note": "Boundary Treaty of 1881 between Chile and Argentina",
     "confidence": "source",
     "created_at": "2026-11-13T14:49:10.532365+00:00",
-    "status": "verified",
+    "status": "video_done",
     "curate_score": 6,
     "curate_why": "1881년 조약·5600km 국경, 구체적 숫자·역사적",
     "curate_top": false,
@@ -79354,7 +79811,184 @@
       "reason": "1881년 남미 국경 조약은 구체적인 날짜·인물·길이(5600km) 등 고유 정보가 풍부하고, 문서와 일치해 신뢰도가 높다.",
       "avg": 8.7,
       "flags": []
-    }
+    },
+    "need": "curiosity",
+    "emotion": "pride",
+    "source_text": "The Boundary Treaty of 1881 (Spanish: Tratado de Límites de 1881) between Argentina and Chile was signed on 23 July 1881 in Buenos Aires by Bernardo de Irigoyen, for Argentina, and Francisco de Borja Echeverría, for Chile, with the aim of establishing a precise border between the two countries based on the uti possidetis juris principle. Despite dividing largely unexplored lands, the treaty laid the groundwork for nearly all of Chile's and Argentina's 5600 km current border.\n== Background ==\nArgentina declared its independence from Spain in 1816 and Chile did so in 1818. Once the Spaniards had been expelled, relations between the two nations soured primarily due to a border dispute: both claimed to have inherited overlapping parts of Patagonia.\nThe Chilean constitution of 1833 established the Andes as its eastern boundary. That was challenged in 1853 by Miguel Luis Amunategui's book Titles of the Republic of Chile to Sovereignty and Dominion of the Extreme South of the American Continent in which he put forward that Chile had valid arguments to claim all of Patagonia. This started an academic debate with Argentine counterparts. These claims traced Chilean claims back to the conquest of Chile in the 16th century by Pedro de Valdivia, arguing that Pedro de Valdivia obtained rights from the Spanish crown to establish a captaincy limited by the Strait of Magellan to the south. Pedro de Valdivia subsequently founded several cities through southern Chile with the goal of reaching the Strait of Magellan. However, the remoteness of the region and the Mapuche in the War of Arauco limited further expansion to the south.\n=== Chilean takeover of the Strait of Magellan ===\nThe Republic of Chile founded Fuerte Bulnes in 1843, and later moved that settlement to the site of  Punta Arenas in 1847, giving a strong impulse to steam navigation through the Strait of Magellan and probably averted the occupation of the strategically crucial strait by the European powers or the United States. As stated in a book about the Strait of Magellan:\nAn 1837 French expedition of Dumont D'Urville surveyed navigational conditions in the Strait of Magellan and recommended that a French colony be established at the strait to support future traffic along the route.\n=== Treaty of 1856 ===\n \nThe 1855/1856 treaty's Article 40 established a 12-year sunset for its commerce and navigation articles.\n== Interests of Chile, Argentina, and the great powers ==\n=== Chile ===\nChilean trade and culture were oriented towards Europe and therefore the complete control of the strait was a core Chilean interest.  In contrast the rest of Patagonia was seen by influential Chilean politicians as a worthless desert. This view was shared by Diego Barros Arana and was inspired by Charles Darwin's description of the area as a useless moorland.\nThe possession of the Straits of Magellan in all its length is of such great importance for Chile, that in that possession she sees linked not only her progress and development, but also her very existence as an independent nation. – Adolfo Ibáñez\n=== Argentina ===\nMapuches and araucanized Indians had for a long time ranged the Argentine southern frontier in search for cattle that were later taken to Chile through the Camino de los chilenos. The cattle were sometimes traded in Chile for weapons and alcoholic beverages. These tribes had strong connections with Chile and therefore gave Chile influence over the pampas. Argentine authorities feared an eventual war with Chile over the region where the natives would side with the Chileans, and that the war would be therefore fought in the vicinities of Buenos Aires.\nIn the 1870s, Argentina built a more than 500-km long trench called Zanja de Alsina, which Argentina had undertaken during the Conquest of the Des",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [
+        "첫 문장이 김"
+      ],
+      "rounds": 2,
+      "first": "5600km에 달하는 남미 최장 국경, 그 시작은 1881년 7월 23일 부에노스아이레스에서 두 외교관이 손을 맞잡은 순간이었습니다.",
+      "sentences": 5
+    },
+    "narration": "5600km에 달하는 남미 최장 국경, 그 시작은 1881년 7월 23일 부에노스아이레스에서 두 외교관이 손을 맞잡은 순간이었습니다. 아르헨티나의 베르나르도 데 이리고옌과 칠레의 프란시스코 데 보르하 에체베리아가 체결한 ‘국경 조약’은 탐사되지 않은 안데스와 파타고니아 지역을 uti possidetis juris 원칙에 따라 나누는 기준을 만들었습니다.  \n\n당시 지도에 선이 거의 없던 이 땅을 두 나라가 명확히 구분하면서, 오늘날 양국이 보유한 5600km 국경선이 탄생했습니다. 조약에 담긴 경계 원칙은 이후 수십 년간 변함없이 적용돼, 남미 대륙에서 가장 긴 국경이 전쟁 없이 유지되는 기반이 되었습니다.  \n\n즉, 한 손을 잡은 그 순간이 현재까지 이어지는 평화의 경계선을 만든 셈입니다.",
+    "title_line1": "1881년 국경 조약",
+    "title_line2": "한 손이 만든 평화",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*손*을 맞잡다"
+      },
+      {
+        "s": 2,
+        "text": "안데스 *분할*"
+      },
+      {
+        "s": 4,
+        "text": "*최장* 국경"
+      }
+    ],
+    "image_queries": [
+      "handshake Argentina Chile",
+      "Andes mountains border division",
+      "Argentina Chile border map",
+      "longest South America border",
+      "handshake peace line",
+      "Boundary Treaty of 1881",
+      "Argentina landmark",
+      "Argentina culture",
+      "Argentina street",
+      "Argentina people"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "부에노스아이레스",
+      "안데스",
+      "파타고니아",
+      "국경조약",
+      "1881년"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "bignum",
+      "title": "남미 최장 국경",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "국경길이",
+          "value": null,
+          "text": "5600km"
+        }
+      ],
+      "none": false
+    },
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0666_아르헨티나_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0666_아르헨티나_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A historic 1880s diplomatic hall in Buenos Aires, two suited diplomats shaking hands over a wooden table, warm lighting, low-angle view.",
+      "Close-up of the handshake between two 1880s diplomats in a grand Buenos Aires conference room, ornate walls, soft focus on clasped hands.",
+      "A parchment map spread on a table showing the Andes and Patagonia, two 19th‑century diplomats pointing at borders, overhead perspective.",
+      "Side view of two diplomats in period attire reviewing a large map of untouched Andes, candlelight flickering, vintage studio lighting.",
+      "A dramatic mountain landscape of the Andes, foggy peaks dividing Argentina and Chile, aerial view with a faint invisible line.",
+      "Panoramic vista of Patagonia's icy plains under a sunrise, subtle ridge indicating the treaty‑defined border, distant camera angle.",
+      "An old hand‑drawn map being inked with a bold line across the South American continent, top‑down view, sepia tones.",
+      "A modern satellite‑style illustration of the 5600 km border winding through mountains and plains, vibrant colors, bird's‑eye perspective.",
+      "A peaceful scene of Argentine and Chilean flags fluttering on opposite sides of a mountain pass, no people, wide landscape view.",
+      "Sunset over the Andes with a faint glowing line tracing the historic border, serene atmosphere, low horizon camera angle."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "sebadelval",
+        "page": "https://pixabay.com/photos/landscape-truck-andes-dessert-74572/",
+        "id": 74572
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "sebadelval",
+        "page": "https://pixabay.com/photos/desert-mountains-countryside-74781/",
+        "id": 74781
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "472619",
+        "page": "https://pixabay.com/photos/andes-mountains-south-america-chile-472334/",
+        "id": 472334
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "geralt",
+        "page": "https://pixabay.com/photos/hand-keep-globe-earth-continents-1030565/",
+        "id": 1030565
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "cocoparisienne",
+        "page": "https://pixabay.com/photos/hands-cohesion-together-people-2888625/",
+        "id": 2888625
+      },
+      {
+        "scene": 6,
+        "source": "commons",
+        "user": "Engineer Carlos M. Prieto of the Chilean Hydrographic Office",
+        "license": "Public domain",
+        "title": "Chile.CarlosPrieto.1881.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chile.CarlosPrieto.1881.jpg",
+        "id": "c:2827661"
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "HalloweenHJB",
+        "page": "https://pixabay.com/photos/buenos-aires-argentina-obelisk-2437858/",
+        "id": 2437858
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "pinthemapproject",
+        "page": "https://pixabay.com/photos/tango-argentina-buenos-aires-latin-935221/",
+        "id": 935221
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "ArtTower",
+        "page": "https://pixabay.com/photos/emotional-couple-tango-dance-50309/",
+        "id": 50309
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Shanthanu Bhardwaj",
+        "license": "CC BY-SA 2.0",
+        "title": "Anas flavirostris - Pineyro, Buenos Aires, Argentina-8.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anas_flavirostris_-_Pineyro,_Buenos_Aires,_Argentina-8.jpg",
+        "id": "c:11053369"
+      }
+    ],
+    "image_queries_done": [
+      "handshake Argentina Chile",
+      "Andes mountains border division",
+      "Argentina Chile border map",
+      "longest South America border",
+      "handshake peace line",
+      "Boundary Treaty of 1881",
+      "Argentina landmark",
+      "Argentina culture",
+      "Argentina street",
+      "Argentina people"
+    ],
+    "image_source": "pixabay",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0666_아르헨티나.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0666_아르헨티나.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "n7DgYc4xJ3E",
+    "uploaded_at": "2026-12-01T21:18:44.374775+09:00"
   },
   {
     "topic": "전 세계 의회의 절반이 두 회의실을 사용",
@@ -79646,7 +80280,7 @@
     "verify_note": "Alaska boundary dispute",
     "confidence": "source",
     "created_at": "2026-11-13T14:49:59.126889+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -79659,7 +80293,82 @@
     },
     "curate_score": 6,
     "curate_why": "국경 분쟁·역사·극적인 경계 변화",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "The Alaska boundary dispute was a territorial dispute between the United States and the British Empire over the Canada–United States border regarding Alaska between the 1890s and 1900s. As Canada was then a British dominion, the United Kingdom held the responsibility of negotiating with the American government over the dispute, which had existed since 1825 between Britain and Russia. Following the United States' acquisition of Alaska from Russia in 1867, the Canada–Alaska border continued to be disputed, which intensified following the 1897 Klondike Gold Rush in Yukon. \nEventually, Anglo-American negotiations led to the dispute being resolved by arbitration in 1903. The final resolution favored the American position, as Canada did not get an all-Canadian outlet from Yukon's gold fields to the Pacific Ocean. News of the dispute's outcome was met with widespread anger in Canada, which viewed the British government as betraying them by prioritizing better Anglo-American relations over Canadian interests.\n== Background ==\n=== 1825–1897 ===\nIn 1825 Russia and the United Kingdom signed a treaty to define the borders of their respective colonial possessions, the Anglo-Russian Convention of 1825. Part of the wording of the treaty was that:\nthe said line shall ascend to the north along the channel called Portland Channel as far as the point of the continent where it strikes the 56th degree of north latitude; from this last-mentioned point, the line of demarcation shall follow the summit of the mountains situated parallel to the coast as far as the point of intersection of the 141st degree of west longitude\nThe vague phrase \"the mountains parallel to the coast\" was further qualified thus:\nWhenever the summit of the mountains ... shall prove to be at the distance of more than ten marine leagues from the ocean, the limit ... shall be formed by a line parallel to the winding of the coast, and which shall never exceed the distance of ten marine leagues therefrom.\nThis part of the treaty language was an agreement on general principles for establishing a boundary in the area in the future, rather than any exact demarcated line.\nSigned in 1839, the RAC–HBC Agreement created an understanding between the Russian-American Company and the Hudson's Bay Company. Typically referred to as the lisière (edge), a stretch of the Alaskan Panhandle from Cross Sound to 54°40′ was given to the HBC as a fur trade monopoly in exchange for the agricultural and pastoral products produced by its subsidiary, the Puget Sound Agricultural Company, along with an annual amount of furs given to the Russian company. The lease was renewed until the end of Russian America. This lease was later brought up by the Province of British Columbia as bearing upon its own territorial interests in the region, but was ignored by Ottawa and London.\nThe United States bought Alaska in 1867 from the Russian Empire in the Alaska Purchase, but the boundary terms were ambiguous. In 1871, British Columbia united with the new Dominion of Canada. The Canadian government requested a survey of the boundary, but the United States rejected it as too costly; the border area was very remote and sparsely settled, and without economic or strategic interest. In 1898, the national governments agreed on a compromise, but the government of British Columbia rejected it. U.S. President McKinley proposed a permanent lease to Canada of a port near Haines, but Canada rejected that compromise.\n=== Klondike gold rush ===\nIn 1897–98 the Klondike Gold Rush in Yukon, Canada, enormously increased the population of the general area, which reached 30,000, composed largely of Americans. Some 100,000 fortune seekers moved through Alaska to the Klondike gold region. From a population of 500 in 1896, the village's population ",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 8번 문장 '눈 깜짝할 사이에 바뀐 선이, 실은 80년 전 갈등의 …' — 80년이라는 수치는 본문에 없음"
+      ],
+      "advice": [
+        "궁금증 전환 1번 (알찬 소재라면 새 궁금증을 더 열 수 있음)"
+      ],
+      "rounds": 2,
+      "first": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요?",
+      "sentences": 8
+    },
+    "review_needed": true,
+    "narration": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요? 19세기 말, 미국과 대영제국은 알래스카와 캐나다 사이의 정확한 경계를 두고 격렬히 다투었습니다. 그때 클론다이크 금광 열풍이 일어나면서 양측의 이익이 급증했고, 갈등은 더욱 격화되었습니다. \n\n그런데 이 분쟁은 단순히 금광 때문이 아니라, 1825년 러시아와 영국 사이에 있었던 영토 갈등에서 이어진 연장선이었습니다. 러시아가 알래스카를 미국에 매각한 뒤에도, 영국은 여전히 북서부 해안의 경계 해석을 두고 입장을 고수했죠. \n\n결국 1903년, 영국이 미국과 직접 협상에 나서 중재를 진행했고, 캐나다는 협상 과정에 직접 참여하지 않았습니다. 이 중재를 통해 현재 우리가 알고 있는 알래스카‑캐나다 경계선이 확정되었습니다. 눈 깜짝할 사이에 바뀐 선이, 실은 80년 전 갈등의 잔재였다는 점, 생각해 보시면 흥미롭지 않나요?",
+    "title_line1": "알래스카 국경 분쟁",
+    "title_line2": "눈깜짝 경계선 변신!",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "눈 깜짝 *경계* 변환"
+      },
+      {
+        "s": 3,
+        "text": "클론다이크 *금광* 열풍"
+      },
+      {
+        "s": 5,
+        "text": "러시아 매각 후 *영국* 고집"
+      },
+      {
+        "s": 7,
+        "text": "1903년 *중재*로 선 확정"
+      }
+    ],
+    "image_queries": [
+      "Alaska border change 1903",
+      "US Britain Alaska dispute",
+      "Klondike gold rush",
+      "1825 Russia Britain conflict",
+      "British claim after Alaska sale",
+      "1903 British-US arbitration",
+      "1903 arbitration border line",
+      "Alaska Canada historic border"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "알래스카",
+      "영국",
+      "러시아",
+      "클론다이크"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "알래스카‑캐나다 경계 변천",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1825년",
+          "value": null,
+          "text": "러시아‑영국 영토 갈등"
+        },
+        {
+          "label": "1903년",
+          "value": null,
+          "text": "미‑영 중재, 현 경계 확정"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "에세키보 지역 영토 분쟁",
@@ -79675,7 +80384,7 @@
     "verify_note": "Guyana–Venezuela territorial dispute",
     "confidence": "source",
     "created_at": "2026-11-13T14:49:59.126889+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -79768,7 +80477,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "reject_reason": "나라와 주제 불일치(스페인 / GY,VE,FR,GB)"
   },
   {
     "topic": "볼리비아 바베큐는 소스와 오일을 두 번 바른다",
@@ -81683,7 +82393,7 @@
     "verify_note": "Aymara people",
     "confidence": "source",
     "created_at": "2026-11-18T02:05:15.166557+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-11-18",
@@ -81698,7 +82408,61 @@
     },
     "curate_score": 6,
     "curate_why": "7,250년·역사·숫자, 상상력 유발",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "wonder",
+    "source_text": "The Aymara or Aimara (Aymara: aymara, ) people are an Indigenous people in the Andes and Altiplano regions of South America. Approximately 2.3 million Aymara live in northwest Argentina, Bolivia, Chile, and Peru.\nThe Aymara have lived in the region for over 7,250 years. In the late 15th century or early 16th century, Aymaras came under the rule of the Inca Empire and later of the Spanish Empire in the 16th century. Following the Spanish American wars of independence (1810–1825), the Aymara became subjects to the new nations of Bolivia and Peru. After the War of the Pacific (1879–1883), Chile annexed territory inhabited by the Aymara population.\n== Etymology ==\nThe name of the Aymara people stems from the word Ayma-ra-mi meaning \"a place with many communally owned farms\". The word \"Aymara\" also refers to a group of language dialects of which the origin, spread and time-frame are debated.\n== History ==\n=== Early history ===\nAccording to research by the Max Planck Institute, the ancestors of the Aymara people have a continuous genetic heritage in the Andean highlands dating back at least 8,750 years to around 6750 BCE, the Late Mesolithic / Early Neolithic, showing close ties to the region's earliest settlers and adaptations to the high-altitude environment. While genetics supports Aymara's deep human roots in the region, linguistic evidence suggests the modern Aymara language developed later.\nThe early history of the Aymara people is uncertain. Various hypotheses have been voiced. Archeological data of the Titicaca basin in the Altiplano (high plain) comes from the site of the ancient city of Tiwanaku. A radiocarbon dating study suggests the ancient city was founded in about 110 AD. Origin legends of the Aymara people in terms of time frame seem inconsistent to archeologists. Archeologist Carlos Mamani Condori suggests this is because the Aymara tradition may see the passage of time as a continuum rather than in terms of prehistory and history. The Aymara may have been settlers from elsewhere rather than the builders of the ancient city. Pedro Cieza de León (1518–1554), the Spanish chronicler of Peru, wrote that the Aymara people he met did not know who had built the ancient city.\n=== Inca era ===\n==== Kingdom of Cusco ====\nWhen Inca migrants first arrived at the traditional lands of the Aymara people, some Aymara people and other ethnic groups were living side by side in the village of Acamaca. Acamaca, located to the north of Lake Titicaca,  would grow to be the site of the later Kingdom of Cusco, the capital of the Inca Empire and the current day city of Cusco. The Inca arrived not as an army but as migrants searching for agricultural land.\nThe Aymara people of the Altiplano, the Titicaca basin, and the ancient city of Tiwanaku to the south of Lake Titicaca, also encountered the Inca civilisation prior to the rise of the Inca Empire. One of the Inca origin stories tells of Manco Capac and Mama Occlo being brought up from the waters of Lake Titicaca by the Sun God to create an Inca dynasty.\nThe rulers of the Kingdom of Cusco were obligated to travel regularly to the Isla del Sol (Sun Island), a rocky island in the southern part of Lake Titicaca, for ritual worship of the Sun God. Charles Stanish writes:\nThroughout their short reigns, Inca emperors were obligated to make a long pilgrimage to the Island of the Sun and the Island of the Moon to the ruined but ritually powerful city of Tiwanaku, sought to have some of their sons and daughters conceived and born in the lake area (and) offered precious objects to the cold waters.\nIn 1438, Aymara warriors were, be it as mercenaries, volunteers or conscripts, present in the army of the Inca ruler, Pachacuti in the defense of Cusco during the Chanka–Inca War.\n==== Inca empire ====\nThe date",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 3번 문장 '그들은 고도가 높은 곳에서 오래 살아온 결과, 혈액 내…' — 호흡 방식 근거 없음",
+        "근거 없음/틀림: 4번 문장 '그런데 이 적응은 단순히 폐가 커진 것이 아니라, 호흡…' — CO2 보유 메커니즘 언급 없음",
+        "근거 없음/틀림: 5번 문장 '이런 생리적 변화를 통해 아이마라는 혹독한 고산 환경에…' — 생리적 변화 내용 근거 없음"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "7,250년 동안 안데스 고산에 살아온 사람들은 어떻게 숨을 쉬나요?",
+      "sentences": 6
+    },
+    "review_needed": true,
+    "narration": "7,250년 동안 안데스 고산에 살아온 사람들은 어떻게 숨을 쉬나요? 아이마라 사람들은 안데스와 알티플라노 지역에 7,250년 넘게 자리 잡은 원주민으로, 현재는 볼리비아·페루·칠레·아르헨티나 네 나라에 약 230만 명이 모여 삽니다. 그들은 고도가 높은 곳에서 오래 살아온 결과, 혈액 내 산소 운반 효율을 높이는 독특한 호흡 방식을 발달시켰습니다. 그런데 이 적응은 단순히 폐가 커진 것이 아니라, 호흡 시 이산화탄소를 더 오래 보유해 산소 흡수를 최적화하는 메커니즘이 포함됩니다. 이런 생리적 변화를 통해 아이마라는 혹독한 고산 환경에서도 일상적인 생활을 이어갈 수 있었죠. 고산에 사는 사람들의 숨 쉬는 비밀, 이제 이해가 되셨나요?",
+    "title_line1": "안데스 고산 원주민",
+    "title_line2": "숨 쉬는 비밀은?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "고산 *숨* 비밀?"
+      },
+      {
+        "s": 3,
+        "text": "산소 운반 *혁신*?"
+      },
+      {
+        "s": 5,
+        "text": "고산 생활 *가능*!"
+      }
+    ],
+    "image_queries": [
+      "Andes mountain air",
+      "Aymara people Andes",
+      "blood oxygen transport",
+      "lungs carbon dioxide retention",
+      "high altitude village",
+      "Andes breathing secret"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "아이마라",
+      "안데스",
+      "고산인",
+      "혈액산소",
+      "호흡메커니즘"
+    ],
+    "infographic": {
+      "on": false,
+      "none": true,
+      "why": "대본과 대조해 쓸 수 있는 행이 부족"
+    }
   },
   {
     "topic": "중세 아이슬란드 신화 속 엘프는 인간에게 도움도 방해도 하는 양면 존재",
@@ -83899,7 +84663,7 @@
     "body": "구황제신축제는 9일간 이어지는 도교 축제로, 말레이시아·싱가포르·인도네시아·남부 태국 등에서 퍼라낙인 공동체가 주관한다. 태국에서는 '테사칸 킨체'라 불리며, 푸껫에서는 인구 절반이 퍼라낙인이라 축제가 가장 활발히 열린다.",
     "twist": "그럼에도 불구하고 푸껫 외 지역에서는 이 축제가 거의 알려지지 않는다.",
     "caveat": "축제 관련 내용은 주로 말레이시아·싱가포르·인도네시아·남부 태국 등 퍼라낙인 공동체가 있는 지역에 국한된다.",
-    "country": "인도네시아",
+    "country": "태국",
     "theme": "축제/의례",
     "wiki_title": "Nine Emperor Gods Festival",
     "source_url": "https://en.wikipedia.org/wiki/Nine_Emperor_Gods_Festival",
@@ -83994,7 +84758,8 @@
     "status_tts_v2": "done",
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0183_인도네시아.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0183_인도네시아.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "country_before_fix": "인도네시아"
   },
   {
     "topic": "펀자브인들은 같은 문화지만 나라별로 축제 인식이 달라",
@@ -84002,7 +84767,7 @@
     "body": "펀자브인(Punjabi)은 종교가 다양해 이슬람, 시크교, 힌두교 축제를 각각 지킨다. 파키스탄(Pakistan)에서는 공식 휴일이 이슬람 축제만 인정되고, 인도(India)에 사는 펀자브인들은 힌두·시크 축제를 주로 기념한다.",
     "twist": "2007년 추정에 따르면 펀자브 인구의 약 75%가 이슬람을 믿는다.",
     "caveat": "이 수치는 2007년 추정치이며, 실제 비율은 변동 가능하다.",
-    "country": "덴마크",
+    "country": "파키스탄",
     "theme": "축제/의례",
     "wiki_title": "Punjabi festivals",
     "source_url": "https://en.wikipedia.org/wiki/Punjabi_festivals",
@@ -84123,7 +84888,8 @@
     "image_source": "pixabay",
     "srt_path": "/home/runner/work/shorts/shorts/videos/0207_덴마크.srt",
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0207_덴마크.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "country_before_fix": "덴마크"
   },
   {
     "topic": "이오지마 상륙 작전, 18km 터널 네트워크",
