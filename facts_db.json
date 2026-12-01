@@ -94269,5 +94269,227 @@
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0785_이탈리아.mp4",
     "youtube_id": "Xl60lsBmCAs",
     "uploaded_at": "2026-12-01T17:35:08.560258+09:00"
+  },
+  {
+    "topic": "벨기에(Belgium), 독일(Germany)의 통과 요구를 거절한 순간",
+    "hook": "1914년 2일, 독일(Germany)이 ‘통과해!’ 라고 외치자 벨기에(Belgium)가 ‘아니!’",
+    "body": "독일(Germany)은 1914년 2일에 벨기에(Belgium에) 통과 요구를 하는 최후통첩을 보냈다. 벨기에 정부는 이를 거부했고, 영국(Britain)은 즉시 군사 지원을 약속했다.",
+    "twist": "그 뒤 4일째 되는 날, 독일은 전쟁을 선언하고 국경을 넘었다.",
+    "caveat": "이 사건은 제1차 세계대전 초기 상황에 국한된다.",
+    "country": "벨기에",
+    "theme": "군사/전쟁사",
+    "wiki_title": "German invasion of Belgium (1914)",
+    "source_url": "https://en.wikipedia.org/wiki/German_invasion_of_Belgium_(1914)",
+    "verify_note": "German invasion of Belgium (1914)",
+    "confidence": "source",
+    "created_at": "2026-11-09T08:05:42.720777+00:00",
+    "status": "video_done",
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-17",
+      "distinct": 5,
+      "concrete": 4,
+      "supported": 3,
+      "reason": "벨기에 거부 사건은 실제지만 날짜와 세부 내용이 잘못돼 신뢰도 낮음",
+      "avg": 4.0,
+      "flags": []
+    },
+    "curate_why": "전쟁 직전 거부·연도·숫자·긴장감",
+    "curate_top": true,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "The German invasion of Belgium began on 4 August 1914 during the first World War. On 24 July, the Belgian government had announced that if war came it would uphold its neutrality. The Belgian government mobilised its armed forces on 31 July and a state of heightened alert (Kriegsgefahr) was proclaimed in Germany. On 2 August, the German government sent an ultimatum to Belgium, demanding passage through the country and German forces invaded Luxembourg. Two days later, the Belgian government refused the German demands and the British government guaranteed military support to Belgium. The German government declared war on Belgium on 4 August; German troops crossed the border and began the Battle of Liège.\nGerman military operations in Belgium were intended to bring the 1st, 2nd and 3rd Armies into positions in Belgium from which they could invade France, which, after the fall of Liège on 7 August, led to sieges of Belgian fortresses along the river Meuse at Namur and the surrender of the last forts (16–17 August). The government abandoned the capital, Brussels, on 17 August and after fighting on the Gete river, the Belgian field army withdrew westwards to the National Redoubt at Antwerp on 19 August. Brussels was occupied the following day and the siege of Namur began on 21 August.\nAfter the Battle of Mons and the Battle of Charleroi, the bulk of the German armies in Belgium marched south into France, leaving small forces to garrison Brussels and the Belgian railways. The III Reserve Corps advanced to the fortified zone around Antwerp and a division of the IV Reserve Corps took over in Brussels. The Belgian field army made several sorties from Antwerp in late August and September to harass German communications and to assist the French and the British Expeditionary Force (BEF) by keeping German troops in Belgium. German troop withdrawals to reinforce the main armies in France were postponed to repulse a Belgian sortie from 9 to 13 September and a German corps in transit was retained in Belgium for several days. Belgian resistance and German fear of francs-tireurs led the Germans to implement a policy of terror (schrecklichkeit) against Belgian civilians soon after the invasion, in which massacres, executions, hostage-taking and the burning of towns and villages took place and became known as the Rape of Belgium.\nAfter the Battle of the Frontiers ended, the French armies in the north and the BEF began the Great Retreat into France (24 August – 28 September), the Belgian army and small detachments of French and British troops fought in Belgium against German cavalry and Jäger (light infantry). On 27 August, a squadron of the Royal Naval Air Service (RNAS) flew to Ostend, to conduct air reconnaissance between Bruges, Ghent and Ypres. Royal Marines landed in France on 19 to 20 September and began scouting unoccupied Belgium in motor cars; an RNAS Armoured Car Section was created by fitting vehicles with bulletproof steel. On 2 October, the Marine Brigade of the Royal Naval Division was moved to Antwerp, followed by the rest of the division on 6 October. From 6 to 7 October, the 7th Division and the 3rd Cavalry Division landed at Zeebrugge and naval forces collected at Dover were formed into the Dover Patrol, to operate in the Channel and off the French–Belgian coast. Despite minor British reinforcement, the siege of Antwerp ended when its defensive ring of forts was destroyed by German super-heavy artillery. The city was abandoned on 9 October and Allied forces withdrew to West Flanders.\nAt the end of the Great Retreat, the Race to the Sea (17 September – 19 October) began, a period of reciprocal attempts by German and Franco-British forces to outflank each other, extending the front line northwards from the Aisne, into Picardy, Artois, ",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 3번 문장 '벨기에군은 31일째까지 메즈 강 일대 나뉘르 요새들을 …' — 날짜·사실 오류"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "벨기에가 독일의 “8월 2일 통과 요구”를 거부하고 영국의 즉각적인 군사 지원을 받았다면, 서부 전선은 어떻게 뒤틀렸을까요?",
+      "sentences": 5,
+      "ground_done": true
+    },
+    "narration": "Yo, 벨기에가 독일 8월 2일 통과 요구 거부했지, 영국 지원 받아서 요새.\n독일 8월 4일 벨기에 선전포고, 리에주 전투 시작해 7일 만에 요새, Hit it.\n벨기에군 31일째 메즈 강 나뉘르 요새 저지, 브뤼셀 8월 17일 버려진 전선.\n독일 소수 부대 브뤼셀 방어, 철도망 지키며 프랑스 진격, 연합 지원에 전선.\n결국 중립 방어와 영국 약속, 서부 전선 뒤흔든 결정적 전환점.",
+    "title_line1": "벨기에 거절",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*거절*로 전쟁의 씨앗 뿌리다"
+      },
+      {
+        "s": 2,
+        "text": "영국이 *도움*을 서약"
+      },
+      {
+        "s": 3,
+        "text": "독일, 4일만에 전쟁 선포"
+      },
+      {
+        "s": 5,
+        "text": "*침공*이 연합을 촉발"
+      }
+    ],
+    "image_queries": [
+      "Belgian government building",
+      "British diplomatic meeting",
+      "German war proclamation",
+      "Leuven city street 1914",
+      "World War I alliance map",
+      "Desolate battlefield landscape",
+      "German invasion of Belgium",
+      "Belgium landmark",
+      "Belgium culture",
+      "Belgium street"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "최후통첩",
+      "거절",
+      "루벤",
+      "프랑스진격",
+      "전쟁초기"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "전쟁 발발 과정",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1914년 2월 2일",
+          "value": null,
+          "text": "독일 최후통첩"
+        },
+        {
+          "label": "4일 뒤",
+          "value": null,
+          "text": "독일 전쟁 선포"
+        },
+        {
+          "label": "제1차 세계대전 초기",
+          "value": null,
+          "text": "독일 침공 촉발"
+        }
+      ],
+      "none": false
+    },
+    "redo_ts": 1795474750.5690923,
+    "narration_original": "벨기에가 독일의 “8월 2일 통과 요구”를 거부하고 영국의 즉각적인 군사 지원을 받았다면, 서부 전선은 어떻게 뒤틀렸을까요?  \n\n독일은 8월 4일 벨기에에 선전포고하고 국경을 넘어 리에주 전투를 시작했으며, 7일 만에 리에주 요새를 함락했습니다. 벨기에군은 31일째까지 메즈 강 일대 나뉘르 요새들을 저지했고, 수도 브뤼셀은 8월 17일에 버려졌습니다.  \n\n독일은 남은 소수 부대로 브뤼셀과 철도망을 방어하면서 프랑스로 진격했지만, 벨기에 저항과 영국·프랑스 연합군의 지원으로 전선은 급격히 확대되었습니다.  \n\n결과적으로 벨기에의 중립 방어와 영국의 즉각적인 약속이 독일의 서부 전선 전개를 뒤흔들어, 전쟁 초기의 전략적 균형을 무너뜨린 결정적 전환점이 되었습니다.",
+    "rap": true,
+    "rap_of": 618,
+    "review_ok": true,
+    "ai_prompts": [
+      "A low-angle view of Belgian soldiers in 1914 field uniforms refusing a German officer's demand at a fortified checkpoint near the German border, muddy road and barbed wire, overcast sky.",
+      "A bird's-eye view of a Belgian fortification on the Meuse River, British red cross flags flying, German troops halted at the gate, 1914 autumn foliage.",
+      "A close-up side shot of a Belgian artillery crew loading a cannon inside a stone fort, smoke rising, German uniforms visible in the background, 1914 era.",
+      "A dramatic wide-angle scene of the Battle of Liège on August 4, 1914, German infantry advancing under artillery fire toward fortified forts, clouds of explosions, early morning light.",
+      "An overhead perspective of the ruined forts of Liège after seven days of fighting, German soldiers marching through debris, shattered walls and smoke lingering, 1914.",
+      "A mid-level view of Belgian troops defending a narrow bridge over the Meuse at Namur on the 31st day, rifles aimed, German forces attempting to cross, misty river water.",
+      "A distant long shot of abandoned trenches near Brussels on August 17, 1914, deserted sandbags, wilted poppies, faint outlines of German barbed wire, muted colors.",
+      "A low-angle perspective of a small German garrison defending a railway station in Brussels, trains halted, soldiers guarding tracks, distant French troops advancing, 1914 winter haze.",
+      "A tilted aerial view of German troops holding a railway junction outside Brussels, smoke plumes from distant artillery, French infantry moving forward, winter clouds overhead, 1914.",
+      "A sweeping panoramic scene of the Western Front in late 1914, Belgian neutral forts illuminated by sunrise, British troops arriving, German lines retreating, the landscape marked by craters and barbed wire."
+    ],
+    "ai_prompts_done": [
+      "A low-angle view of Belgian soldiers in 1914 field uniforms refusing a German officer's demand at a fortified checkpoint near the German border, muddy road and barbed wire, overcast sky.",
+      "A bird's-eye view of a Belgian fortification on the Meuse River, British red cross flags flying, German troops halted at the gate, 1914 autumn foliage.",
+      "A close-up side shot of a Belgian artillery crew loading a cannon inside a stone fort, smoke rising, German uniforms visible in the background, 1914 era.",
+      "A dramatic wide-angle scene of the Battle of Liège on August 4, 1914, German infantry advancing under artillery fire toward fortified forts, clouds of explosions, early morning light.",
+      "An overhead perspective of the ruined forts of Liège after seven days of fighting, German soldiers marching through debris, shattered walls and smoke lingering, 1914.",
+      "A mid-level view of Belgian troops defending a narrow bridge over the Meuse at Namur on the 31st day, rifles aimed, German forces attempting to cross, misty river water.",
+      "A distant long shot of abandoned trenches near Brussels on August 17, 1914, deserted sandbags, wilted poppies, faint outlines of German barbed wire, muted colors.",
+      "A low-angle perspective of a small German garrison defending a railway station in Brussels, trains halted, soldiers guarding tracks, distant French troops advancing, 1914 winter haze.",
+      "A tilted aerial view of German troops holding a railway junction outside Brussels, smoke plumes from distant artillery, French infantry moving forward, winter clouds overhead, 1914.",
+      "A sweeping panoramic scene of the Western Front in late 1914, Belgian neutral forts illuminated by sunrise, British troops arriving, German lines retreating, the landscape marked by craters and barbed wire."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle view of Belgian soldiers in 1914 field uniforms refusing a German of"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bird's-eye view of a Belgian fortification on the Meuse River, British red cro"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up side shot of a Belgian artillery crew loading a cannon inside a stone"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic wide-angle scene of the Battle of Liège on August 4, 1914, German inf"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead perspective of the ruined forts of Liège after seven days of fightin"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A mid-level view of Belgian troops defending a narrow bridge over the Meuse at N"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant long shot of abandoned trenches near Brussels on August 17, 1914, dese"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle perspective of a small German garrison defending a railway station i"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A tilted aerial view of German troops holding a railway junction outside Brussel"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping panoramic scene of the Western Front in late 1914, Belgian neutral fo"
+      }
+    ],
+    "image_queries_done": [
+      "Belgian government building",
+      "British diplomatic meeting",
+      "German war proclamation",
+      "Leuven city street 1914",
+      "World War I alliance map",
+      "Desolate battlefield landscape",
+      "German invasion of Belgium",
+      "Belgium landmark",
+      "Belgium culture",
+      "Belgium street"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio/0786_rap_v2.mp3",
+    "timing_path_v2": "audio/0786_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0786_벨기에.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0786_벨기에_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0786_벨기에.mp4",
+    "youtube_id": "OTqMY9GI7eA",
+    "uploaded_at": "2026-12-01T17:46:51.296253+09:00"
   }
 ]
