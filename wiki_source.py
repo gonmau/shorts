@@ -161,6 +161,15 @@ def gather(session, db, count, rng=random, sleep=0.6):
     return cands
 
 
+# 주제어(전쟁·사건 계열) 후보 사전 필터: 발췌에 분쟁·사건 단서가 있어야 하고, 영화·목록·인물 위주 문서는 제외 (2026-12 채널 분석)
+EVENT_RE = re.compile(r"\b(war|wars|battle|siege|invasion|treaty|dispute|incident|crisis|rebellion|revolt|uprising|conflict|blockade|annex\w*|colon\w*|empire|fleet|armada|navy|sovereignty|border|territor\w*|smuggl\w*|fraud|scandal|coup|arbitration)\b", re.I)
+SKIP_EVENT_TITLE = re.compile(r"\(film\)|\(TV|\(album|\(song|\(video game|listings in|List of|National Register|Marvel|Cinematic|Mouse|\bCat\b|county,|^\d{4}$|Carnival|Festival", re.I)
+
+
+def is_event_doc(h):
+    return bool(EVENT_RE.search(h["title"] + " " + h["extract"][:500])) and not SKIP_EVENT_TITLE.search(h["title"])
+
+
 def gather_keywords(session, db, keywords, sleep=0.6, per_kw=1):
     """나라와 무관하게 '주제어'(영어 위키 검색어)로 후보를 모은다. 키워드마다 per_kw개, 서로 다른 문서만. 검색이 계속 실패하면 예외."""
     skip = used_titles(db)
@@ -178,6 +187,7 @@ def gather_keywords(session, db, keywords, sleep=0.6, per_kw=1):
                 raise
             time.sleep(sleep)
             continue
+        hits = [h for h in hits if is_event_doc(h)]
         for h in hits[:per_kw]:
             skip.add(_norm(h["title"]))
             cands.append({**h, "country": "", "theme": "", "keyword": kw})
