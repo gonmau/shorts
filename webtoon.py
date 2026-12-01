@@ -1,5 +1,5 @@
 """웹툰 컷 쇼츠 (일상 코미디): 소재 한 줄 -> 컷 시나리오(Groq) -> 컷 이미지(Cloudflare, 캐릭터 시트 고정) -> 말풍선 합성 세로 영상.
-  python webtoon.py script "배달 시킬까 말까" --cuts 6      # webtoon/<ep>/episode.json
+  python webtoon.py script "배달 시킬까 말까" [--cuts auto|N]      # webtoon/<ep>/episode.json
   python webtoon.py images <ep> [--cands 2]                  # cut_NN_k.png 후보
   python webtoon.py pick <ep> 1=2 3=1                        # 컷별 쓸 후보 지정(기본 1)
   python webtoon.py video <ep>                               # <ep>/episode.mp4 (1080x1920)
@@ -454,7 +454,7 @@ def cmd_video(a):
 
 def main():
     p = argparse.ArgumentParser(); sp = p.add_subparsers(dest="cmd", required=True)
-    s = sp.add_parser("script"); s.add_argument("topic"); s.add_argument("--cuts", type=int, default=6); s.add_argument("--name", default=""); s.add_argument("--ep-no", type=int, default=1); s.add_argument("--notes", default="")
+    s = sp.add_parser("script"); s.add_argument("topic"); s.add_argument("--cuts", type=lambda x: 0 if str(x).strip().lower() in ("auto", "0", "") else int(x), default=0, help="컷 수 (auto/0 = 이야기에 맞게 4~12컷 자동)"); s.add_argument("--name", default=""); s.add_argument("--ep-no", type=int, default=1); s.add_argument("--notes", default="")
     i = sp.add_parser("images"); i.add_argument("ep"); i.add_argument("--cands", type=int, default=2); i.add_argument("--force", action="store_true"); i.add_argument("--recheck", type=int, default=1, help="그림 점검 후 문제 있으면 다시 그리는 최대 횟수(0=끔, 한도를 더 씀)")
     k = sp.add_parser("pick"); k.add_argument("ep"); k.add_argument("pairs", nargs="+")
     v = sp.add_parser("video"); v.add_argument("ep")

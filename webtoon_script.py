@@ -43,7 +43,7 @@ def recent_log(n=5):
     return "\n".join(f"- {x.get('ep')}화 {x.get('title', '')}: {x.get('summary', '')}" for x in d[-n:])
 
 
-PLAN_PROMPT = """한국어 일상 코미디 웹툰 쇼츠(1화 {n}컷)의 **웃음 설계**를 하세요. 대본이 아니라, 웃기고 마음이 남는 구조를 먼저 짜는 단계입니다.
+PLAN_PROMPT = """한국어 일상 코미디 웹툰 쇼츠(1화 {ncut})의 **웃음 설계**를 하세요. 대본이 아니라, 웃기고 마음이 남는 구조를 먼저 짜는 단계입니다.
 {bible}
 {log}
 이번 소재: {topic}   (이번이 {ep_no}화)
@@ -61,7 +61,7 @@ PLAN_PROMPT = """한국어 일상 코미디 웹툰 쇼츠(1화 {n}컷)의 **웃�
 - escalation: 게임이 3단계로 커지는 구체적 장면 3개(각각 금액·메뉴 등 숫자 포함)
 - twist: 마지막에 뒤집는 반전 + 두부의 마지막 한마디 후보 3개
 - heart: 웃음 뒤에 남길 마음 한 줄(곤이의 외로움이나 두부의 은근한 챙김을 설명 없이 행동으로)
-- beats: 컷 1~{n} 각각의 역할과 한 줄 내용
+- beats: 컷마다 역할과 한 줄 내용(배열 길이 = 컷 수). 컷 수는 이야기에 필요한 만큼만: 가볍고 빠른 개그는 4~5컷, 보통은 6~8컷, 감정이나 전개가 크면 9~12컷도 좋습니다. 컷 수 자체가 웃음의 호흡입니다.
 - callback: 반복 개그 또는 설정 중 이번 화에 변주해서 쓸 것 1개
 JSON 하나만: {{"joke_bank":[],"game":"","escalation":[],"twist":"","heart":"","beats":[],"callback":""}}"""
 
@@ -131,7 +131,13 @@ def make_episode(topic, n, ep_no, client, models, ask, check, notes="", rounds=2
     """기획 -> 대본 -> 점검 -> 보완. (episode dict, 점검 기록 list) 를 돌려준다. check(d,n)->문제문자열|None 은 형식 검증."""
     bible, log = bible_text(ep_no), recent_log()
     log = f"[지난 화 기록 - 같은 소재·농담 반복 금지]\n{log}" if log else ""
-    plan = _ask(ask, models, client, PLAN_PROMPT.format(n=n, bible=bible, log=log, topic=topic, ep_no=ep_no)) or {}
+    auto = not n
+    ncut = "컷 수는 이야기에 맞게 4~12컷 중에서 직접 정할 것" if auto else f"{n}컷"
+    plan = _ask(ask, models, client, PLAN_PROMPT.format(ncut=ncut, bible=bible, log=log, topic=topic, ep_no=ep_no)) or {}
+    if auto:                                          # 컷 수는 기획의 beats 길이로 정한다(4~12). 못 읽으면 6
+        b = plan.get("beats") if isinstance(plan, dict) else None
+        n = min(12, max(4, len(b))) if isinstance(b, list) and b else 6
+        say(f"컷 수: {n}컷 (이야기에 맞춰 자동 결정)")
     plan_s = json.dumps(plan, ensure_ascii=False, indent=1)
     say("① 웃음 설계: " + str(plan.get("game", "")) + " | 반전: " + str(plan.get("twist", ""))[:80])
     extra = f"[작가 추가 지시] {notes}" if notes else ""

@@ -16,8 +16,8 @@ on:
         description: "작가 추가 지시 (선택, 예: 곤이를 더 구질구질하게 / 마지막은 두부가 은근히 챙기는 쪽으로)"
         default: ""
       cuts:
-        description: "컷 수 (5~8)"
-        default: "6"
+        description: "컷 수 (auto=이야기에 맞게 4~12컷 자동 / 숫자로 고정). 컷이 많을수록 이미지 한도를 더 씀"
+        default: "auto"
       recheck:
         description: "그림 자동 점검 후 재생성 최대 횟수 (0=끔. 머리 없음·다른 인물·글자 등을 AI가 보고 다시 그림, 한도 더 씀)"
         default: "1"
@@ -39,7 +39,7 @@ jobs:
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
       TOPIC: ${{ github.event.inputs.topic }}
-      CUTS: ${{ github.event.inputs.cuts || '6' }}
+      CUTS: ${{ github.event.inputs.cuts || 'auto' }}
       EP_NO: ${{ github.event.inputs.ep_no || '1' }}
       NOTES: ${{ github.event.inputs.notes }}
       CANDS: ${{ github.event.inputs.cands || '2' }}
