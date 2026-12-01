@@ -70622,7 +70622,7 @@
     "verify_note": "Military history of Nova Scotia",
     "confidence": "source",
     "created_at": "2026-11-08T07:44:15.945206+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -70637,7 +70637,9 @@
     },
     "curate_score": 5,
     "curate_why": "광대한 영토·과거·숫자 있으나 구체성 낮음",
-    "curate_top": false
+    "curate_top": false,
+    "prev_status": "verified",
+    "reject_reason": "수동 정리: 점수 5 이하·사건성 약함(2026-12 채널 분석)"
   },
   {
     "topic": "샤를 드골, 3주간 32,000km 라틴아메리카 순방",
@@ -76655,7 +76657,7 @@
     "verify_note": "Military history of Croatia",
     "confidence": "source",
     "created_at": "2026-11-11T07:06:46.654452+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -76668,7 +76670,9 @@
     },
     "curate_score": 4,
     "curate_why": "해군 방어는 평범, 구체적 숫자·대비 없어",
-    "curate_top": false
+    "curate_top": false,
+    "prev_status": "verified",
+    "reject_reason": "수동 정리: 점수 5 이하·사건성 약함(2026-12 채널 분석)"
   },
   {
     "topic": "산 호세 광산 붕괴와 69일 뒤 구조",
@@ -77380,7 +77384,7 @@
     "verify_note": "Border",
     "confidence": "source",
     "created_at": "2026-11-13T14:13:14.542801+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -77396,7 +77400,9 @@
     },
     "curate_score": 5,
     "curate_why": "검문소 없는 국경, 금지·법적 흥미 있으나 구체적 숫자 부족",
-    "curate_top": false
+    "curate_top": false,
+    "prev_status": "verified",
+    "reject_reason": "수동 정리: 점수 5 이하·사건성 약함(2026-12 채널 분석)"
   },
   {
     "topic": "아일랜드의 양당제(Two-party system) 구조",
@@ -81549,7 +81555,7 @@
     "verify_note": "Mexican mask-folk art",
     "confidence": "source",
     "created_at": "2026-11-14T12:57:01.154376+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -81564,8 +81570,9 @@
     },
     "curate_score": 5,
     "curate_why": "식민지 금지와 저항, 역사·정치·시각적 갈등",
-    "prev_status": "unverified",
-    "curate_top": false
+    "prev_status": "verified",
+    "curate_top": false,
+    "reject_reason": "수동 정리: 점수 5 이하·사건성 약함(2026-12 채널 분석)"
   },
   {
     "topic": "브루스 챗윈(Bruce Chatwin)이 1987년 쓴 『The Songlines』는 호주 원주민의 노래길을 소개한다.",
@@ -82378,7 +82385,7 @@
     "verify_note": "Mongolia",
     "confidence": "source",
     "created_at": "2026-11-18T02:05:10.565467+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-18",
@@ -82391,7 +82398,9 @@
     },
     "curate_score": 4,
     "curate_why": "내륙 대규모 영토, 규모는 흥미롭지만 갈등 요소 부족",
-    "curate_top": false
+    "curate_top": false,
+    "prev_status": "verified",
+    "reject_reason": "수동 정리: 점수 5 이하·사건성 약함(2026-12 채널 분석)"
   },
   {
     "topic": "사미 사람들은 전통적으로 양을 포함한 다양한 생활 방식을 유지한다",
