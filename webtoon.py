@@ -275,9 +275,71 @@ def _need(ep):
     if miss: print(f"  ⚠ 이미지를 못 만든 컷 {miss} 은(는) 가까운 컷 그림으로 임시 대체했습니다. 그 컷만 다시 만들려면: 해당 cut_NN_1.png 를 지우고 images 를 다시 실행")
 
 
-def cmd_images(a, gen=None):
+VISION_PROMPT = """웹툰 컷 이미지를 엄격하게 점검하세요.
+이 컷의 장면 설명: {scene}
+그려져야 하는 인물: {who}
+(곤이 = 노란 후드를 입은 검은 머리 남자 / 두부 = 옷을 입지 않은 통통한 흰 고양이, 한쪽 귀 접힘)
+
+검사 항목 - 하나라도 해당하면 ok=false:
+1. 머리 없음: 후드나 옷만 있고 머리가 안 보이거나, 완전한 뒷모습이라 얼굴 방향을 알 수 없음
+2. 다른 인물: 곤이·두부 외의 사람(아이, 여자, 다른 남자 등)이나 다른 동물이 있음
+3. 인물 불일치: 있어야 할 인물이 없음, 곤이가 노란 후드가 아님, 두부가 옷·후드를 입음
+4. 글자·서명·로고·워터마크가 이미지에 보임(말풍선 없이 그려져야 함)
+5. 심하게 깨진 손·얼굴·몸(팔다리 개수 이상 등)
+6. 장면이 어색함(말이 안 되는 자세·구도)
+JSON 하나만: {{"ok":true,"issues":["해당 항목을 한 줄씩"]}}"""
+
+_VM = {}
+
+
+def vision_model(client):
+    """Groq 에서 이미지를 볼 수 있는 모델을 찾는다(llama-4 scout/maverick 등). 없으면 None."""
+    if "m" in _VM: return _VM["m"]
+    try:
+        ids = [m.id for m in client.models.list().data]
+    except Exception:
+        ids = []
+    pref = [m for m in ids if "llama-4" in m and ("scout" in m or "maverick" in m)] + [m for m in ids if "vision" in m]
+    _VM["m"] = pref[0] if pref else None
+    return _VM["m"]
+
+
+def vision_check(client, path, c):
+    """컷 그림 점검: (True, []) / (False, [문제들]) / (None, 사유=점검 불가). 실패해도 파이프라인은 계속 간다."""
+    vm = vision_model(client)
+    if not vm: return None, "비전 모델 없음"
+    try:
+        im = Image.open(path).convert("RGB").resize((640, 640)); b = io.BytesIO(); im.save(b, "JPEG", quality=85)
+        url = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+        who = ", ".join(chars()["characters"][k]["name"] for k in (c.get("who") or [])) or "인물 없음(배경)"
+        r = client.chat.completions.create(model=vm, temperature=0, max_tokens=350, messages=[{"role": "user", "content": [
+            {"type": "text", "text": VISION_PROMPT.format(scene=c.get("scene", ""), who=who)}, {"type": "image_url", "image_url": {"url": url}}]}])
+        d = _json(r.choices[0].message.content)
+        if not isinstance(d, dict) or "ok" not in d: return None, "응답 해석 실패"
+        return bool(d["ok"]), [str(x) for x in (d.get("issues") or [])][:4]
+    except Exception as e:
+        return None, str(e)[:100]
+
+
+def _fix_prompt(pr, issues):
+    """점검에서 나온 문제를 프롬프트에 반영해 다시 그리게 한다."""
+    t = " ".join(issues)
+    add = []
+    if re.search(r"머리|뒷모습|얼굴", t): add.append("character's head, face and messy hair clearly visible, front or three-quarter view")
+    if re.search(r"다른 인물|다른 동물|아이|여자", t): add.append("only the listed characters, no other people, no children")
+    if re.search(r"옷|후드|노란", t): add.append("the cat wears no clothes; only the man wears a yellow hoodie")
+    if re.search(r"글자|서명|로고|워터마크", t): add.append("no text, no signature, no logo")
+    return pr + (". " + ". ".join(add) if add else "")
+
+
+def cmd_images(a, gen=None, vision=None):
     d = load(a.ep); ch = chars(); sess = requests.Session()
-    gf = gen or (lambda p, s: _cf(p, s, sess)); made = fail = 0
+    gf = gen or (lambda p, s: _cf(p, s, sess)); made = fail = 0; checks = {}
+    vc = vision
+    if vc is None and getattr(a, "recheck", 0) and os.environ.get("GROQ_API_KEY"):
+        try: _cl = _llm()[0]; vc = lambda pth, cc: vision_check(_cl, pth, cc)
+        except Exception as e: print(f"  (그림 점검 준비 실패: {e})")
+    vcheck = vc or (lambda pth, cc: (None, "GROQ_API_KEY 없음"))
     for i, c in enumerate(d["cuts"], 1):
         base = ch["characters"][c["who"][0]]["seed"] if c.get("who") else 7
         for k in range(1, a.cands + 1):
@@ -289,6 +351,14 @@ def cmd_images(a, gen=None):
                     try:
                         gen_image(pr, base + i * 10 + k, dest, gf); made += 1; last = None
                         if vi: print(f"  ({i}컷 후보{k}: NSFW 오탐 → 순화한 프롬프트{vi}로 생성)")
+                        for tr in range(getattr(a, "recheck", 0)):               # 그림 점검: 문제 있으면 다시 그리기(한도를 더 쓰므로 횟수 제한)
+                            ok, iss = vcheck(dest, c)
+                            if ok is None: print(f"  (그림 점검 건너뜀: {iss})"); break
+                            if ok: break
+                            print(f"  ✗ {i}컷 후보{k} 점검 불통과({tr + 1}차): " + " | ".join(iss))
+                            checks.setdefault(str(i), []).append(iss)
+                            try: gen_image(_fix_prompt(pr, iss), base + i * 10 + k + 100 * (tr + 1), dest, gf); made += 1
+                            except Exception as e2: print(f"    재생성 실패: {e2}"); break
                         break
                     except Exception as e1:
                         last = e1
@@ -298,6 +368,7 @@ def cmd_images(a, gen=None):
                 fail += 1; print(f"  ⚠ {i}컷 후보{k} 실패: {e}")
                 if "429" in str(e): print("한도 초과: 여기서 멈춤. 내일 다시 이어서(이미 만든 건 건너뜀)"); _need(a.ep); return made, fail
     print(f"이미지 완료: 새로 {made}장, 실패 {fail}장")
+    if checks: d = load(a.ep); d["image_checks"] = checks; save(a.ep, d)
     _need(a.ep)
     return made, fail
 
@@ -382,7 +453,7 @@ def cmd_video(a):
 def main():
     p = argparse.ArgumentParser(); sp = p.add_subparsers(dest="cmd", required=True)
     s = sp.add_parser("script"); s.add_argument("topic"); s.add_argument("--cuts", type=int, default=6); s.add_argument("--name", default=""); s.add_argument("--ep-no", type=int, default=1); s.add_argument("--notes", default="")
-    i = sp.add_parser("images"); i.add_argument("ep"); i.add_argument("--cands", type=int, default=2); i.add_argument("--force", action="store_true")
+    i = sp.add_parser("images"); i.add_argument("ep"); i.add_argument("--cands", type=int, default=2); i.add_argument("--force", action="store_true"); i.add_argument("--recheck", type=int, default=1, help="그림 점검 후 문제 있으면 다시 그리는 최대 횟수(0=끔, 한도를 더 씀)")
     k = sp.add_parser("pick"); k.add_argument("ep"); k.add_argument("pairs", nargs="+")
     v = sp.add_parser("video"); v.add_argument("ep")
     pf = sp.add_parser("profile"); pf.add_argument("--who", choices=["gon", "tofu", "both", "all"], default="all"); pf.add_argument("--cands", type=int, default=2); pf.add_argument("--force", action="store_true")
