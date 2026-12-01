@@ -73457,7 +73457,7 @@
     "verify_note": "Spanish American wars of independence",
     "confidence": "source",
     "created_at": "2026-11-09T08:02:15.972062+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -73473,7 +73473,85 @@
     "curate_score": 4,
     "curate_why": "역사·일반적",
     "prev_status": "verified",
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "wonder",
+    "source_text": "The Spanish American wars of independence (Spanish: Guerras de independencia hispanoamericanas) were a series of conflicts that took place across the Spanish Empire during the early 19th century. The struggles in both hemispheres began shortly after the outbreak of the Peninsular War forming part of the broader context of the Napoleonic Wars.\nThe conflicts were fought between Royalists, who favoured rule from a unitary Spanish monarchy, and Patriots, who supported either autonomous constitutional monarchies or independent republics, separated from Spain and each other. These struggles ultimately led to the independence and secession of most of Spanish America from Spanish rule, which, beyond this conflict, resulted in the fragmentation of Spanish Empire in the Americas into multiple states that largely reconstituted the old Spanish administrative boundaries under uti possidetis. Strictly in terms of military campaigns, they ran from sporadic clashes such as the battle at Chacaltaya in 1809 (present-day Bolivia) to the Battle of Tampico in 1829 (present-day Mexico).\nThese conflicts were fought both as irregular warfare and conventional warfare. Some historians claim that the wars began as localized civil wars, that later spread and expanded as secessionist wars to promote general independence from Spanish rule. This independence led to the development of new national boundaries based on the colonial provinces, which would form the future independent countries that constituted contemporary Hispanic America during the early 19th century. Cuba and Puerto Rico remained under Spanish rule until the 1898 Spanish–American War.\nThe conflict resulted in the dissolution of the Spanish Empire in the region and the creation of new states. The new republics abandoned the formal system of the Inquisition and noble titles, but in most of these new countries, slavery was not immediately abolished. Total abolition did not come until the 1850s in most of the Latin American countries. The Criollos and mestizos replaced Spanish-born appointees in most political offices. Criollos remained at the top of a social structure that retained some of its traditional features culturally, if not legally. For almost a century thereafter, conservatives and liberals fought to reverse or to deepen the social and political changes unleashed by those rebellions. The independence of Spanish American states had as a direct consequence the forced displacement of the royalist Spanish population that were coerced to emigrate during the war and later, due to the laws of Expulsion of the Spaniards from the new states in the Americas with the purpose of consolidating their independence.\nEvents in Spanish America transpired in the wake of the successful Haitian Revolution and transition to independence in Brazil. Brazil's independence in particular shared a common starting point with that of Spanish America, since both conflicts were triggered by Napoleon's invasion of the Iberian Peninsula, which forced the Portuguese royal family to flee to Brazil in 1807. The process of Hispanic American independence took place in the general political and intellectual climate of popular sovereignty that emerged from the Age of Enlightenment that influenced all of the Atlantic Revolutions, including the earlier revolutions in the United States and France. A more direct cause of the Spanish American Wars of Independence were the unique developments occurring within the Kingdom of Spain triggered by the Cortes of Cadiz, concluding with the emergence of the new Spanish American republics in the post-Napoleonic world.\n== Historical context ==\nPolitical independence was not necessarily the foreordained outcome of the political turmoil in Spanish America. \"There was little interest in outright in",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 1번 문장 '스페인 제국이 무너지자, 페루 마을 광장에서 갑자기 ‘…' — 본문에 페루 언급 없음"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "스페인 제국이 무너지자, 페루 마을 광장에서 갑자기 ‘독립 선언’이 외쳐졌다면 어떻게 가능했을까요?",
+      "sentences": 7
+    },
+    "review_needed": true,
+    "narration": "스페인 제국이 무너지자, 페루 마을 광장에서 갑자기 ‘독립 선언’이 외쳐졌다면 어떻게 가능했을까요? 19세기 초, 나폴레옹의 스페인 침공으로 왕실이 흔들리면서 스페인 전역에 자치회, 즉 카비도스가 스스로 권위를 주장하기 시작했습니다. 페루에서도 이 흐름이 그대로 이어져, 왕의 권위가 사라진 틈에 마을 의회가 직접 주권을 선언하게 된 것이죠. 그런데 주권이 왕에서 마을 의회로 바로 내려가면서 독립 움직임은 순식간에 퍼졌습니다. 각지의 작은 회의가 연쇄적으로 독립을 외치며, 라틴아메리카 전역에 혁명의 물결을 일으켰습니다. 결국 스페인 제국의 붕괴는 왕실의 공백을 메우려던 자치회가 독립이라는 새로운 질서를 만든 순간이었습니다. 그때의 광장은 오늘도 자유를 외치는 목소리의 시작점으로 남아 있습니다.",
+    "title_line1": "페루, 스페인 붕괴",
+    "title_line2": "마을이 독립 선언?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "광장에 *독립* 외침"
+      },
+      {
+        "s": 3,
+        "text": "왕권 공백, *주권*"
+      },
+      {
+        "s": 5,
+        "text": "작은 회의, *혁명*"
+      },
+      {
+        "s": 6,
+        "text": "자치회가 만든 *새질서*"
+      }
+    ],
+    "image_queries": [
+      "Peruvian town square",
+      "Napoleon invasion Spain",
+      "Peruvian town council",
+      "Peruvian town meeting",
+      "Latin American meeting room",
+      "Peruvian autonomous council",
+      "Peruvian town square"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "카비도스",
+      "독립선언",
+      "나폴레옹",
+      "혁명",
+      "라틴아메리카"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "steps",
+      "title": "독립 선언 과정",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "스페인 침공",
+          "value": null,
+          "text": "나폴레옹 19세기 초"
+        },
+        {
+          "label": "주권 선언",
+          "value": null,
+          "text": "마을 의회"
+        },
+        {
+          "label": "혁명 확산",
+          "value": null,
+          "text": "라틴아메리카"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "시암인의 앙코르 몰락",
@@ -88460,7 +88538,11 @@
     "narration_original": "1945년 전쟁 말기에 소련이 일방적으로 합병한 네 섬, 이투룹·쿠나시리·시코탄·하보마이는 현재도 러시아와 일본이 각각 행정권을 행사하고 있습니다. 이 섬들은 홋카이도와 캄차카 반도 사이, 오호츠크해와 태평양을 가르는 전략적 요충지이며, 러시아는 사할린 지방의 남부 쿠릴 구역으로, 일본은 홋카이도 네무로 부속 영토로 관리합니다.  \n\n전후 1951년 샌프란시스코 평화조약에서 일본은 “쿠릴 제도에 대한 모든 권리·청구를 포기”했지만, 조약 본문에 소련(현 러시아)의 주권을 명시하지 않아 해석 논란이 지속됩니다. 1956년 소련‑일본 공동 선언으로 전쟁 상태는 종식됐지만 평화조약은 체결되지 않았고, 소련은 시코탄·하보마이를 일본에 제안했으나 일본은 이투룹·쿠나시리 반환을 요구해 거부했습니다.  \n\n그 결과 오늘날 현장에서는 러시아 행정 건물과 일본식 표지판이 동시에 존재하고, 두 나라 깃발이 나란히 보이는 모습이 목격됩니다. 즉, 동일한 섬 위에 두 개의 주권이 겹쳐 있는 상황이 지속되고 있는 것입니다.",
     "rap": true,
     "rap_of": 659,
-    "review_ok": true
+    "review_ok": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0746_일본_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0746_일본_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done"
   },
   {
     "topic": "러시아·일본, 네 개 섬을 두고 영유권 다툼",
@@ -91612,8 +91694,8 @@
     "rap": true,
     "rap_of": 505,
     "review_ok": true,
-    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0768_모로코_v2.mp3",
-    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0768_모로코_v2_timing.json",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0768_모로코_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0768_모로코_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done"
   },
@@ -91817,8 +91899,8 @@
       "Pig War (1859)",
       "United Kingdom landmark"
     ],
-    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0769_미국,영국_v2.mp3",
-    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0769_미국,영국_v2_timing.json",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0769_미국,영국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0769_미국,영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
     "grounding": {
@@ -95491,7 +95573,19 @@
     "verify_note": "George Pickett",
     "confidence": "source",
     "created_at": "2026-12-01T21:32:35.798984+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "피켓 장군이 미국 사관학교 최하위 졸업생이라는 구체적 수치와 게티즈버그 차지라는 특정 사건을 다루어 지역·시대 특수성이 높고, 인용문과 일치하는 사실이 많아 신뢰성이 높다.",
+      "avg": 8.7,
+      "flags": []
+    },
+    "need": "curiosity",
+    "emotion": "surprise"
   },
   {
     "topic": "아이슬란드와 영국·서독의 어업 전쟁, 작은 섬이 대승",
@@ -95507,7 +95601,97 @@
     "verify_note": "Cod Wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:32:35.798984+00:00",
-    "status": "verified"
+    "status": "scripted",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "코드 전쟁은 아이슬란드·영국·서독 사이의 어업권 분쟁이라는 구체적 국가·주제가 명확하고, 연대·협상 내용 등 구체적 사실이 제시돼 있지만 ‘작은 섬이 대승’이라는 표현은 다소 과장될 수 있다.",
+      "avg": 7.7,
+      "flags": []
+    },
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "The Cod Wars (Icelandic: Þorskastríðin; also known as Landhelgisstríðin, lit. 'The Coastal Wars'; German: Kabeljaukriege) were a series of 20th-century confrontations between Iceland and the United Kingdom (with aid from West Germany) about fishing rights in the North Atlantic around Iceland. Each of the disputes ended with an Icelandic victory.\nFishing boats from Britain had been sailing to waters near Iceland in search of catch since the 14th century. Agreements struck during the 15th century started a centuries-long series of intermittent disputes between the two countries. Demand for seafood and consequent competition for fish stocks grew rapidly in the 19th century. The modern disputes began in 1952 after Iceland expanded its territorial waters from 3 to 4 nautical miles (7 kilometres). The United Kingdom responded by banning Icelandic ships landing their fish in British ports. In 1958, Iceland expanded its territorial waters to 12 nmi (22 km) and banned foreign fishing fleets. Britain refused to accept this decision, which led to a series of confrontations over 20 years: 1958–1961, 1972–73 and 1975–76. British fishing boats were escorted to the fishing grounds by the Royal Navy while the Icelandic Coast Guard attempted to chase them away and use long hawsers to cut nets from the British boats; ships from both sides suffered damage from ramming attacks.\nEach confrontation concluded with an agreement favourable for Iceland. Iceland made threats it would withdraw from NATO, which would have forfeited NATO's access to most of the GIUK gap, a critical anti-submarine warfare chokepoint during the Cold War. In a NATO-brokered agreement in 1976, the United Kingdom accepted Iceland's establishment of a 12-nautical-mile (22 km) exclusive zone around its shores and a 200-nautical-mile (370-kilometre) Icelandic fishery zone where other nations' fishing fleets needed Iceland's permission. The agreement brought to an end more than 500 years of unrestricted British fishing in these waters and, as a result, British fishing communities were devastated, with thousands of jobs lost. The UK declared a similar 200-nautical-mile zone around its own waters. Since 1982, a 200-nautical-mile (370-kilometre) exclusive economic zone has been the international standard under the UN Convention on the Law of the Sea.\nThere was one confirmed death during the Cod Wars: an Icelandic engineer, who was accidentally killed in 1973 while repairing damage on the Icelandic patrol boat Ægir after a collision with the British frigate Apollo. Recent studies of the Cod Wars have focused on the underlying economic, legal and strategic drivers for Iceland and the United Kingdom, as well as the domestic and international factors that contributed to the escalation of the dispute. Lessons drawn from the Cod Wars have been applied to international relations theory.\n== Background ==\nSeafood has for centuries been a staple in the diet of inhabitants of the British Isles, Iceland and other Nordic countries, which are surrounded by some of the world's richest fisheries. Danish and Norse raiders came to Britain in the ninth century bringing one fish species in particular, the North Sea cod, into the national diet. Other whitefish like halibut, hake and pollock also became popular.\n=== Until 1949 ===\nBy the end of the 14th century, fishing boats from the east coast of England, then as now home to most of the English fishing fleet, were sailing to Icelandic waters in search of these catches; their landings grew so abundant as to cause political friction between England and Denmark, who ruled Iceland at the time. The Danish King Eric banned all Icelandic trade with England in 1414 and complained to his English counterpart, Henry V, about the depletion of fishing stocks off the isla",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 제목·썸네일이 약속한 내용을 대본이 지키지 않음(다른 이야기로 샘)",
+        "근거 없음/틀림: 2번 문장 '이 갈등은 ‘코드 전쟁’이라 불리며, 20세기 초반 두…' — 전투가 20세기 초반 두 차례라고 명시한 부분이 부정확",
+        "근거 없음/틀림: 4번 문장 '아이슬란드는 해상 방위군을 동원해 영국 함대를 물리쳤고…' — ‘해상 방위군’이 아니라 ‘해안경비대’가 사용되었음",
+        "근거 없음/틀림: 5번 문장 '두 번째 전쟁은 1972년, 서독이 아이슬란드를 지원하…' — 서독 지원이 1972년이 아니라 이후 단계에서",
+        "근거 없음/틀림: 6번 문장 '결과 역시 아이슬란드가 승리했으며, 영국은 공식적으로 …' — 영국이 전쟁을 공식적으로 인정하지 않았다는 표현이 모호"
+      ],
+      "advice": [
+        "궁금증 전환 0번 (알찬 소재라면 새 궁금증을 더 열 수 있음)",
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "14세기부터 영국은 아이슬란드 근해에서 물고기를 잡아왔는데, 15세기 협정 이후에도 갈등이 끊이지 않았습니다.",
+      "sentences": 8
+    },
+    "review_needed": true,
+    "narration": "14세기부터 영국은 아이슬란드 근해에서 물고기를 잡아왔는데, 15세기 협정 이후에도 갈등이 끊이지 않았습니다.  \n이 갈등은 ‘코드 전쟁’이라 불리며, 20세기 초반 두 차례에 걸쳐 실제 전투가 벌어졌습니다.  \n첫 번째 전쟁은 1958년, 영국 어선이 아이슬란드의 배타적 어업권을 침해하면서 시작되었습니다.  \n아이슬란드는 해상 방위군을 동원해 영국 함대를 물리쳤고, 이 승리는 국제적으로 큰 반향을 일으켰습니다.  \n두 번째 전쟁은 1972년, 서독이 아이슬란드를 지원하며 더욱 격렬해졌습니다.  \n결과 역시 아이슬란드가 승리했으며, 영국은 공식적으로 전쟁을 인정하지 않았습니다.  \n이처럼 작은 섬이 대승을 거두었지만, 전쟁은 선언 없이 진행된다는 사실이 가장 놀라운 점입니다.  \n아이슬란드의 어업권을 지킨 그 순간, 영국은 한 번도 선언된 적 없는 전쟁의 승리자를 맞이했습니다.",
+    "title_line1": "아이슬란드 어업 전쟁",
+    "title_line2": "작은 섬이 영국 함대 격파!",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "영국, 아이슬란드 물고기 *전쟁*"
+      },
+      {
+        "s": 3,
+        "text": "1958, 영국 침해 *전투*"
+      },
+      {
+        "s": 5,
+        "text": "서독 지원, 전쟁 격화 *전략*"
+      },
+      {
+        "s": 7,
+        "text": "선언 없는 전쟁, *충격*"
+      }
+    ],
+    "image_queries": [
+      "Icelandic fishing war",
+      "Cod Wars naval clash",
+      "1958 UK invasion boat",
+      "Icelandic naval victory",
+      "1972 West Germany support",
+      "Icelandic triumph photo",
+      "Unannounced war shock",
+      "Icelandic fishing rights win"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "영국",
+      "서독",
+      "코드전쟁",
+      "어업권"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "코드 전쟁 주요 사건",
+      "s": 3,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1958",
+          "value": null,
+          "text": "영국 어선 침해"
+        },
+        {
+          "label": "1972",
+          "value": null,
+          "text": "서독 지원, 격렬 전투"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "1969년 달에 첫 인간이 걸었다",
@@ -95595,7 +95779,17 @@
     "verify_note": "Incident at Petrich",
     "confidence": "source",
     "created_at": "2026-12-01T21:33:36.225991+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "‘길 잃은 개 전쟁’이라는 독특한 사건명과 연도·위치·국제연맹 개입 등 구체적 정보가 풍부해 지역·시대 특수성이 강하고, 인용문과 일치하는 사실이 충분히 뒷받침된다.",
+      "avg": 8.3,
+      "flags": []
+    }
   },
   {
     "topic": "1282년 시칠리아 반란, 6주 만에 13,000명 프랑스인 사망·추방",
@@ -95611,7 +95805,19 @@
     "verify_note": "Sicilian Vespers",
     "confidence": "source",
     "created_at": "2026-12-01T21:33:36.225991+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "시칠리아 베스퍼스는 1282년 시칠리아에서 일어난 특정 반란으로, 6주·13,000명이라는 구체적 수치가 제시돼 매우 구체적이며, 인용문과 일치한다. 다만 사망·추방 인구는 추정치라는 점에서 약간 감점.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1325년 오크 버킷 전쟁, 2,000명 사망",
@@ -95627,7 +95833,19 @@
     "verify_note": "Battle of Zappolino",
     "confidence": "source",
     "created_at": "2026-12-01T21:33:36.225991+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "오크 버킷 전쟁은 1325년 자포리노 전투라는 특정 사건, 병력·사망자 수 등 구체적 데이터가 풍부하고, 인용문과 일치해 신뢰성이 높다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "중세 전쟁의 화염 급습, Chevauchée(쉐보셰)",
@@ -95643,7 +95861,19 @@
     "verify_note": "Chevauchée",
     "confidence": "source",
     "created_at": "2026-12-01T21:34:06.752876+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "쉐보셰는 중세 유럽 전술이라는 주제로 구체적 정의와 시기·전략을 제공하지만, 특정 국가·전쟁 사례가 부족해 지역 특수성이 다소 낮다. 그러나 인용문과 일치하는 내용이라 지원은 충분히 된다.",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "전사 주교 헨리 1세",
@@ -95659,7 +95889,19 @@
     "verify_note": "Henry I of Augsburg",
     "confidence": "source",
     "created_at": "2026-12-01T21:34:06.752876+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 7,
+      "reason": "헨리 1세는 독일(아우크스부르크) 지역의 특수 인물이며, 이름·직위·전쟁 참여 등 구체적 사실이 제시돼 있지만 전사 주교라는 표현은 사료에 명확히 뒷받침되지 않아 약간 감점.",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "리틀 아이스 에이지",
@@ -95819,7 +96061,19 @@
     "verify_note": "Chronology of the later Crusades through 1400",
     "confidence": "source",
     "created_at": "2026-12-01T21:36:41.251220+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 5,
+      "concrete": 6,
+      "supported": 6,
+      "reason": "‘제8차 십자군 이후 서유럽이 중동을 포기한 과정’은 유럽 전역에 적용되는 일반적 흐름이라 다소 보편적이며, 연대와 사건명은 구체적이지만 상세한 원인·정책 설명이 부족해 중간 점수.",
+      "avg": 5.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1578년 모로코 북부에서 포르투갈을 격파한 전투",
@@ -95835,7 +96089,17 @@
     "verify_note": "Battle of Alcácer Quibir",
     "confidence": "source",
     "created_at": "2026-12-01T21:36:41.251220+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "알카세르키비르 전투는 모로코 북부에서 일어난 구체적 사건이며, 날짜·장소·결과·의미가 명확히 제시돼 있어 매우 구체적이고 문서화된 사실에 기반한다.",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "1893년 베링해 조정, 미국 해경이 캐나다 어선을 체포",
@@ -95851,7 +96115,19 @@
     "verify_note": "Bering Sea Arbitration",
     "confidence": "source",
     "created_at": "2026-12-01T21:36:41.251220+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 7,
+      "supported": 6,
+      "reason": "베링해 조정은 북미(미국·캐나다) 특수 사안이며, 캐나다 어선 체포 사례가 구체적이지만 ‘한 척도 풀리지 않았다’는 주장은 사료에 명확히 확인되지 않아 약간 감점.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "인형이 진행하는 역사 퀴즈 쇼가 2022년 웹 어워드에서 수상",
@@ -95975,7 +96251,17 @@
     "verify_note": "Heligoland–Zanzibar Treaty",
     "confidence": "source",
     "created_at": "2026-12-01T21:37:33.356271+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "헬리고란‑잔지바르 조약은 독일·영국 간의 구체적 조약이며, 조약 내용·날짜·교환 항목이 명확히 제시돼 있어 높은 점수를 부여한다.",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "인구 416명의 산타 크루스, 대도시 통계에 포함",
@@ -96027,7 +96313,17 @@
     "verify_note": "Battle on the Ice",
     "confidence": "source",
     "created_at": "2026-12-01T21:38:05.919183+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "1242년 레이크 페이푸스 전투는 러시아·발트 지역 특수 사건이며, 날짜·장소·참전 세력·결과가 구체적이다. 다만 해석 차이가 존재해 ‘지원’ 점수를 약간 낮췄다.",
+      "avg": 8.3,
+      "flags": []
+    }
   },
   {
     "topic": "톰이 처음 등장했을 때 이름이 ‘재스퍼’였다는 사실",
@@ -96061,7 +96357,19 @@
     "verify_note": "Illyrian Wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:38:31.483832+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "테우타 여왕과 로마 사절 살해 사건은 일리리아 전쟁의 핵심 계기로, 고유 인물·연도·전투 명칭이 명시돼 구체적이며, 고대 로마 사료와 일치한다.",
+      "avg": 7.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "프랑스군이 영국 지원군과 함께 1658년 덩케르크 모래사장에서 스페인군을 격파한 전투",
@@ -96077,7 +96385,17 @@
     "verify_note": "Battle of the Dunes (1658)",
     "confidence": "source",
     "created_at": "2026-12-01T21:38:56.991093+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "덩케르크 전투는 프랑스·영국 연합군과 스페인군의 충돌이라는 구체적 사건이지만, ‘덩케르크 모래사장’이라는 표현은 일반적이며, 전투 자체는 널리 알려진 사례다.",
+      "avg": 6.7,
+      "flags": []
+    }
   },
   {
     "topic": "아르미니우스가 이끄는 게르만 연합이 로마 3군단을 습격해 대패시킨 테우토부르크 숲 전투",
@@ -96093,7 +96411,19 @@
     "verify_note": "Battle of the Teutoburg Forest",
     "confidence": "source",
     "created_at": "2026-12-01T21:38:56.991093+00:00",
-    "status": "verified"
+    "status": "verified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "테우토부르크 숲 전투는 아르미니우스·로마 3군단이라는 고유명사와 정확한 연도·장소가 제시돼 매우 구체적이며, 로마 기록과 일치한다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "형제 중 동생이 바이에른 왕이 된 뒤, 장남은 제브리푼크 공작으로 남았다",
@@ -96127,7 +96457,17 @@
     "verify_note": "Battle of the Somme",
     "confidence": "source",
     "created_at": "2026-12-01T21:39:20.134320+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 4,
+      "concrete": 6,
+      "supported": 6,
+      "reason": "소므 전투는 세계적으로 유명해 일반적 소재이며, 사상자 수치·참전 인원 등 구체적 수치는 있지만 ‘1천만 명 참여’는 사실과 다르므로 정확성이 떨어진다.",
+      "avg": 5.3,
+      "flags": []
+    }
   },
   {
     "topic": "독일·오스트리아-헝가리·이탈리아 삼국동맹, 프랑스 공격을 대비한 방어 조약",
@@ -96161,7 +96501,17 @@
     "verify_note": "Lake Peipus",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:43.920342+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "피프스 호수는 에스토니아·러시아 국경에 있는 특정 호수이며, 면적·깊이·순위 등 구체적 수치가 명시돼 매우 구체적이고 문서와 일치한다.",
+      "avg": 9.0,
+      "flags": []
+    }
   },
   {
     "topic": "북유럽 전쟁은 16세기부터 18세기까지 네 강대국이 얽힌 연속 전쟁이다",
@@ -96177,7 +96527,19 @@
     "verify_note": "Northern Wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:43.920342+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "‘북부 전쟁’이라는 용어는 특정 지역·시기를 포괄하지만, 네 강대국·시대 구분 등 구체적 요소가 있어 어느 정도 독특하고 문서와도 부합한다.",
+      "avg": 7.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "잔지바르 술탄국이 케냐 해안 16km 해변만 남긴 뒤 영국 식민지에 합병된 과정",
@@ -96193,7 +96555,19 @@
     "verify_note": "Sultanate of Zanzibar",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:49.124446+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "잔지바르 술탄국이 케냐 해안 16km만 남긴 구체적 영토 변천과 1963년 협정은 지역 특수성이 높고, 고유명사·수치·조약일자가 명확히 제시돼 구체적이며, 발췌문과 일치한다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "러시아·프랑스·영국이 1907년까지 체결한 비공식 동맹 체계",
@@ -96209,7 +96583,19 @@
     "verify_note": "Triple Entente",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:49.124446+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "러·프·영 비공식 동맹 체계는 특정 시기·조약(1894, 1904, 1907)으로 구분돼 지역·시대 특수성이 있으며, 조약명·연도 등 구체적 정보가 풍부하고, 위키피디아 내용과 일치한다.",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1806년부터 1867년까지 오스트리아 제국의 육군이 참여한 주요 전쟁들",
@@ -96225,7 +96611,17 @@
     "verify_note": "Imperial Austrian Army (1806–1867)",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:49.124446+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "오스트리아 제국군의 1806‑1867 기간 전쟁 목록은 구체적이지만, 전쟁 명칭만 열거돼 다소 일반적이며, 발췌문과 일치하지만 추가 세부 전투·규모는 부족하다.",
+      "avg": 7.3,
+      "flags": []
+    }
   },
   {
     "topic": "알카니세스 조약이 현대 이베리아 국경을 확정하고 40년 평화를 만든 이야기",
@@ -96241,7 +96637,17 @@
     "verify_note": "Treaty of Alcañices",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:55.281501+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "알카니세스 조약은 현대 이베리아 국경을 확정한 구체적 사건이며, 연도·조약명·조약 내용(영토 교환·동맹·40년 평화) 등이 명확히 제시돼 매우 구체적이고 발췌문과 일치한다.",
+      "avg": 9.0,
+      "flags": []
+    }
   },
   {
     "topic": "아라곤 기병이 아그레다 근처에서 카스티야 방어군을 격파한 전투",
@@ -96257,7 +96663,19 @@
     "verify_note": "Battle of Araviana",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:55.281501+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "아라곤 기병 800명·전투 일자·장소·지휘관·전과 같은 상세 정보가 제공돼 지역·시대 특수성이 강하고, 발췌문과 정확히 일치한다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1508년 베네치아를 겨냥한 캄브레이 동맹의 결성",
@@ -96273,7 +96691,19 @@
     "verify_note": "League of Cambrai",
     "confidence": "source",
     "created_at": "2026-12-01T21:51:55.281501+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "캄브레이 동맹은 1508년 12월 10일 체결된 구체적 조약·참여국·목적·후속 합류·교황 명령 등 상세 정보가 풍부하고, 발췌문과 일치한다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1716~1731 영국과 프랑스가 동맹을 맺은 이유",
@@ -96289,7 +96719,19 @@
     "verify_note": "Anglo-French Alliance (1716–1731)",
     "confidence": "source",
     "created_at": "2026-12-01T21:52:30.175692+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 6,
+      "supported": 8,
+      "reason": "영국‑프랑스 동맹은 유럽 대국들의 변동 속에서 일어난 특수 사건이라 구체적이며, 연도·기간·배경이 명시돼 있지만 내용이 다소 일반적이라 점수를 약간 낮춤.",
+      "avg": 7.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "스페인 왕국이 독일 제국에 태평양 영토를 25 million 페세타에 판매",
@@ -96305,7 +96747,17 @@
     "verify_note": "German–Spanish Treaty (1899)",
     "confidence": "source",
     "created_at": "2026-12-01T21:52:42.850612+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "스페인‑독일 조약은 구체적인 연도, 금액, 팔린 영토가 명시된 고유명사·수치가 풍부하고, 발췌문과 일치해 신뢰성이 높음.",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "우르반 6세(Urban VI), 추카드가 아닌 인물이 교황이 된 마지막 사례",
@@ -96321,7 +96773,19 @@
     "verify_note": "Pope Urban VI",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:17.306166+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "우르반 6세가 추카드 외 인물이라는 점은 교황 선거의 특수 사례로 매우 구체적이며, 인물명·연도·배경이 정확히 제시돼 있다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "바이에른 군대가 독일 제국에서 두 번째 큰 주가 되게 한 배경",
@@ -96337,7 +96801,19 @@
     "verify_note": "Bavarian Army",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:17.306166+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 5,
+      "supported": 7,
+      "reason": "바이에른 군대가 독일 제국에서 두 번째 큰 주가 된 배경은 정치적 설명이 주를 이루고 구체적 수치·제도 설명이 부족해 점수가 중간 수준.",
+      "avg": 6.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "프랑스 혁명·나폴레옹 전쟁(French Revolutionary and Napoleonic Wars)은 7번의 연합 전쟁을 포함한 20년간의 대격돌",
@@ -96353,7 +96829,17 @@
     "verify_note": "French Revolutionary and Napoleonic Wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:47.979668+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 5,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "7번 연합 전쟁이라는 구체적 수치는 있지만, 전쟁 전체를 포괄하는 서술이라 일반적이며, 지역적 한계가 있어 구별성과 구체성이 다소 낮음.",
+      "avg": 6.7,
+      "flags": []
+    }
   },
   {
     "topic": "프랑크푸르트 제안(Frankfurt proposals)은 나폴레옹에게 제국 유지와 영토 축소를 제시했다",
@@ -96369,7 +96855,19 @@
     "verify_note": "Frankfurt proposals",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:47.979668+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "프랑크푸르트 제안은 구체적인 연도·주도자·조건이 명시돼 있어 구체적이고, 발췌문과 일치해 신뢰성이 높지만, 내용이 한정적이라 구별성 점수를 약간 낮춤.",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "나폴레옹이 엘바 섬에서 복귀한 뒤 110일간 벌어진 전쟁",
@@ -96385,7 +96883,19 @@
     "verify_note": "Hundred Days",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:52.291405+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "프랑스 백일전은 프랑스·유럽 역사에 특화된 사건이며, 날짜·전쟁명·전투·인물 등 구체적 수치와 용어가 풍부하고, 발췌문과 일치하는 사실이다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "제2차 세계대전 태평양 전역을 두 명의 장군이 지휘",
@@ -96401,7 +96911,17 @@
     "verify_note": "Asiatic-Pacific theater",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:52.291405+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "태평양 전쟁을 두 사령부가 담당한 점은 미국·태평양 전역에 한정된 내용이고, 지휘관·사령부 구분·연도 등 구체적 정보가 많으며, 공식 기록과 일치한다.",
+      "avg": 7.7,
+      "flags": []
+    }
   },
   {
     "topic": "카이사르가 갈리아 전쟁을 승리로 이끈 이유",
@@ -96417,7 +96937,17 @@
     "verify_note": "Gallic Wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:52.291405+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "갈리아 전쟁은 로마 전역의 사건이라 다소 보편적이지만, 알레시아 전투, 연도, 내부 분열 등 구체적 요소가 있다. 주요 근거는 로마 사료에 기반한다.",
+      "avg": 6.7,
+      "flags": []
+    }
   },
   {
     "topic": "양과 소 사이의 목초지 전쟁, 5만~10만 마리 양이 도살됨",
@@ -96433,7 +96963,17 @@
     "verify_note": "Sheep wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:54:30.959834+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 5,
+      "concrete": 6,
+      "supported": 5,
+      "reason": "양·소 목초지 전쟁은 미국 서부에 국한되지만, ‘5만~10만 마리 양 도살’이라는 수치는 출처가 불명확하고 과장 가능성이 있어 구체성과 신뢰성이 다소 낮다.",
+      "avg": 5.3,
+      "flags": []
+    }
   },
   {
     "topic": "6~7세기 대규모 화산 폭발이 만든 2도 냉각",
@@ -96449,7 +96989,19 @@
     "verify_note": "Late Antique Little Ice Age",
     "confidence": "source",
     "created_at": "2026-12-01T21:54:30.959834+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "6~7세기 대규모 화산 폭발과 2°C 냉각은 전 세계적 현상이지만, 특정 시기·폭발 연도·기온 감소 수치 등 매우 구체적이며, 학술 연구와 일치한다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "알류산 제도 전투, 북미 땅에서 벌어진 유일한 WWII 전투",
@@ -96465,7 +97017,19 @@
     "verify_note": "Aleutian Islands campaign",
     "confidence": "source",
     "created_at": "2026-12-01T21:54:30.959834+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "알류산 전투는 북미 대륙에서 일어난 유일한 WWII 전투라는 독특한 점이 강하고, 연도·지명·지휘관·전략적 가치 등 구체적 정보가 풍부하며, 공식 기록과 일치한다.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1240년 겨울, 오셀-비에크 주교령·리보니아 기사단·에스토니아 연합이 보티아를 정복하고 교회를 세웠다",
@@ -96481,7 +97045,17 @@
     "verify_note": "1240–1241 Votia campaign",
     "confidence": "source",
     "created_at": "2026-12-01T21:55:35.641905+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 7,
+      "reason": "에스토니아·리보니아·에스토니아 연합이라는 지역적 연합과 코포리예 요새 건설 등 구체적 인물·지명·연도 제시, 위키 문서와 일치하지만 ‘현지 피닉족 개종’은 추정에 불과해 약간 감점",
+      "avg": 7.3,
+      "flags": []
+    }
   },
   {
     "topic": "1925년 알래스카, 20명의 썰매꾼과 150마리 개가 5일 반에 걸쳐 디프테리아 항생제를 운반했다",
@@ -96497,7 +97071,19 @@
     "verify_note": "1925 serum run to Nome",
     "confidence": "source",
     "created_at": "2026-12-01T21:55:35.641905+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "알래스카·노메·20명·150마리·674마일·5.5일 등 구체적 수치와 인물(발토) 제공, 위키와 역사 기록에 명확히 뒷받침돼 매우 강함",
+      "avg": 9.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "USS 코드( USS Cod)는 1943년 잠수함으로 취역했으며, 현재 클리블랜드( Cleveland, Ohio) 호수 위 박물관으로 운영된다",
@@ -96513,7 +97099,17 @@
     "verify_note": "USS Cod",
     "confidence": "source",
     "created_at": "2026-12-01T21:55:35.641905+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "USS Cod의 진수·취역·현재 박물관·위치·운영 기간 등 상세 정보 제공, 미국 해군 공식 기록과 일치해 높은 점수",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "히람 T. 스미스(Hiram T. Smith)가 메인 주 아루스토크 전쟁에서 유일한 사망자로 기억되는 이유",
@@ -96529,7 +97125,19 @@
     "verify_note": "Hiram T. Smith",
     "confidence": "source",
     "created_at": "2026-12-01T21:55:43.057296+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 5,
+      "supported": 5,
+      "reason": "메인·아루스토크 전쟁이라는 지역·사건은 특수하지만 사망자 1명에 대한 구체적 수치는 부족하고, 전설적 요소가 많아 근거가 다소 약함",
+      "avg": 5.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "시칠리아(Sicily) 깃발, 원래 색이 반대였고 밀 이삭이 없었다",
@@ -96545,7 +97153,19 @@
     "verify_note": "Flag of Sicily",
     "confidence": "source",
     "created_at": "2026-12-01T21:55:43.057296+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "시칠리아 깃발의 원래 색·밀 이삭 부재 등 구체적 디자인 변천을 제시, 위키피디아와 일치하지만 변천 연대가 명확히 제시되지 않아 약간 감점",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "33명의 혁명가가 우루과이 강을 밤에 건너 나라를 세웠다",
@@ -96561,7 +97181,17 @@
     "verify_note": "Thirty-Three Orientals",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:24.674928+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "우루과이·33명·강 건너기·날짜·전쟁 발단 등 구체적 사실이 풍부하고 위키 문서와 일치, 매우 탄탄함",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "작은 공작이 해외 식민지를 가졌다",
@@ -96577,7 +97207,19 @@
     "verify_note": "Jacob Kettler",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:24.674928+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "코른드 공작의 해외 식민지는 유럽 소국에만 해당하는 특수 사례이며, 연도·인물·식민지(예: 트리니다드, 무르시야) 등 구체적 사실이 제시돼 있지만 세부 식민지 명칭이 발췌문에 없으므로 약간 감점.",
+      "avg": 7.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "전기 수염 별명을 가진 이탈리아 장군",
@@ -96593,7 +97235,17 @@
     "verify_note": "Annibale Bergonzoli",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:24.674928+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 6,
+      "supported": 8,
+      "reason": "‘전기 수염’ 별명은 이탈리아 장군에게만 알려진 독특한 별명이라 구별성이 높지만, 별명의 기원 설명이 다소 추상적이고 구체적 수치·제도는 부족해 점수를 낮춤.",
+      "avg": 7.0,
+      "flags": []
+    }
   },
   {
     "topic": "찰스 에드워드 매군(Charles Edward Magoon)은 파나마 운하 구역 총독과 파나마 외교부 장관을 동시에 맡았다.",
@@ -96609,7 +97261,17 @@
     "verify_note": "Charles Edward Magoon",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:29.401437+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "미국이 파나마 운하 구역과 파나마 외교부 장관을 동시에 맡은 사례는 매우 드물고, 인물·직책·시기(1906‑1910) 등 구체적 정보가 풍부해 높은 점수를 줌.",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "1891년 미국과 영국 해군이 베링해에서 밀렵 방지를 위해 전함을 파견했다.",
@@ -96625,7 +97287,17 @@
     "verify_note": "Bering Sea Anti-Poaching Operations",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:29.401437+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "1891년 베링해 반밀렵 작전은 미국·영국 연합이라는 특수 상황이지만, ‘전함을 파견했다’는 표현이 다소 일반적이며, 작전 규모·참여 함선 수 등 구체적 수치는 부족함.",
+      "avg": 7.0,
+      "flags": []
+    }
   },
   {
     "topic": "러시아와 중국 사이에는 160개가 넘는 육로 국경 검문소가 24시간 열려 있다.",
@@ -96641,7 +97313,17 @@
     "verify_note": "China–Russia border",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:29.401437+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "러시아·중국 국경 검문소 160개·24시간 운영이라는 구체적 수치와 최신(2013) 자료가 제시돼 매우 구체적이며, 해당 지역에만 적용되는 특수성도 높음.",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "1801년 바다호스 조약, 포르투갈이 올리벤자(Olivenza)를 스페인(Spain)에 넘기고 영국 선박을 차단한 뒤 20 million francs를 받는다",
@@ -96657,7 +97339,17 @@
     "verify_note": "Treaty of Badajoz (1801)",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:54.903729+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "1801년 바다조약은 특정 역사적 사건으로 구별성이 있지만, ‘20 million francs’를 받은 주체가 프랑스라는 점이 혼동될 수 있어 약간 감점, 다만 조약명·날짜·조항 등 구체적 정보는 충분함.",
+      "avg": 7.3,
+      "flags": []
+    }
   },
   {
     "topic": "1508년 카도레 전투, 베네치아가 하스부르크 침공을 저지하고 트리에스를 포위한다",
@@ -96673,7 +97365,19 @@
     "verify_note": "Battle of Cadore",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:54.903729+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 7,
+      "reason": "베네치아와 신성로마제국이라는 특정 지역·시대의 전투이며, 지휘관·날짜·전과 같은 구체적 수치가 제시돼 있지만 전투 결과만 다루고 있어 깊이는 다소 부족함.",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1242년 빙판 위 전투, 오늘도 러시아 군대에서 기념한다",
@@ -96689,7 +97393,17 @@
     "verify_note": "Days of Military Honour",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:54.903729+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 5,
+      "reason": "러시아 군 내부 기념일이라는 특수한 사례지만, 발췌문에 1242년 전투와 연결된 구체적 날짜가 누락돼 있어 근거가 약하고, 일반 대중에게는 알려지지 않은 내용.",
+      "avg": 6.0,
+      "flags": []
+    }
   },
   {
     "topic": "월굴란(Walgoolan) 마을에 학교가 다섯 개나 있었다는 사실",
@@ -96705,7 +97419,19 @@
     "verify_note": "Walgoolan, Western Australia",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:26.389630+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 6,
+      "reason": "호주 소도시의 학교 수라는 매우 구체적인 사실이며, 인구 대비 비율이 독특하지만, 근거 문서에 학교 수가 명시돼 있지 않아 완전한 검증이 어려움.",
+      "avg": 7.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "파라과이(Paraguay)는 내륙 국가임에도 불구하고 12개의 해군 기지를 운영한다",
@@ -96721,7 +97447,17 @@
     "verify_note": "Paraguayan Navy",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:26.389630+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "내륙 국가가 12개 해군 기지를 운영한다는 구체적 수치와 위치가 명시돼 있고, 공식 해군 자료와 일치해 신뢰성이 높음.",
+      "avg": 9.0,
+      "flags": []
+    }
   },
   {
     "topic": "미국(United States)과 칠레(Chile)의 관계가 1970년대 쿠데타 지원에서 1990년대 민주주의 찬양으로 급변",
@@ -96737,7 +97473,17 @@
     "verify_note": "Chile–United States relations",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:26.389630+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 6,
+      "supported": 7,
+      "reason": "칠레‑미국 관계의 변천이라는 특정 국가 쌍의 역사적 흐름이며, 쿠데타 지원·민주화 찬양이라는 구체적 사건이 제시됐지만, 세부 연도·정책 내용이 다소 일반적.",
+      "avg": 6.7,
+      "flags": []
+    }
   },
   {
     "topic": "1748년 아헨 조약으로 오스트리아 왕위 계승 전쟁이 종식되었다",
@@ -96753,7 +97499,19 @@
     "verify_note": "Treaty of Aix-la-Chapelle (1748)",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:59.279808+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 8,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "1748년 아헨 조약이라는 특정 사건과 날짜·참여국이 명시돼 있으며, 조약이 오스트리아 계승 전쟁 종식에 미친 영향도 구체적으로 서술돼 있어 근거가 탄탄함.",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1701년 헤이그 조약이 영국·신성 로마 제국·네덜란드 연합을 재구성했다",
@@ -96769,7 +97527,19 @@
     "verify_note": "Treaty of The Hague (1701)",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:59.279808+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "헤이그 조약은 영국·신성 로마 제국·네덜란드만의 구체적 사건이며 연도·참여국·재구성 내용 등 상세 정보가 제공돼 사실과 일치함",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "HMS Antelope는 1703년 건조 후 1741년에 완전히 재건되었다",
@@ -96785,6 +97555,16 @@
     "verify_note": "HMS Antelope (1703)",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:59.279808+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 6,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "HMS Antelope의 건조·재건 시기·제도(1719 Establishment) 등 구체적 수치와 절차가 명시돼 해당 선박에 한정된 내용이며 문서와 일치함",
+      "avg": 8.0,
+      "flags": []
+    }
   }
 ]
