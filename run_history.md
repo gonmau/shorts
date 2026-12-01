@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-01 21:19:02 (KST) · 기록 2527건 · 소재 787개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-02 07:52:44 (KST) · 기록 2528건 · 소재 867개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 56 | 0 | 47분 53초 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
-| 쇼츠 | 131 | 6 | 12시간 17분 |
+| 쇼츠 | 132 | 6 | 12시간 17분 |
 | 코드업데이트 | 153 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-02
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 07:52 | Actions | 쇼츠 | culture-shorts-pipeline #138 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/46754834333 |
 
 ### 2026-12-01
 
@@ -1789,17 +1795,3 @@
 | 09:29 | PC | resync_meta | resync_meta.py --indexes 446,447,448,449,450,451,452,453,454,455,456,457,458,459,460 | ✅ | 28분 43초 |  |
 | 08:43 | PC | resync_meta | resync_meta.py --indexes 421,422,423,424,429,431,440,441,442,443,444,445 | ✅ | 7분 25초 |  |
 | 08:01 | PC | 코드업데이트 | gonmau/shorts: 2개 (dashboard.py, local_ui.py) | ✅ |  |  |
-
-### 2026-11-02
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 20:13 | PC | fetch_images | fetch_images.py --limit 1 --start 0 --any | ✅ | 1분 10초 |  |
-| 20:12 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 0 | ✅ | 7초 |  |
-| 20:12 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 20:12 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 20:08 | PC | ai_prompts | ai_prompts.py --cuts 1 --style clean editorial illustration, soft warm colors, simple composition, vertical 9:16, no text, no letters, no logos, no wa | ✅ | 2초 |  |
-| 19:58 | PC | 코드업데이트 | gonmau/shorts: 6개 (ai_prompts.py, dashboard.py, local_ui.py, merge_remote_db.py, notify_topics.py, web_ui.py) | ✅ |  |  |
-| 18:18 | Actions | 쇼츠 | culture-shorts-pipeline #110 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41415820066 |
-| 09:48 | Actions | 쇼츠 | culture-shorts-pipeline #109 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41367402014 |
-| 07:29 | Actions | 쇼츠 | culture-shorts-pipeline #108 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41355864864 |
