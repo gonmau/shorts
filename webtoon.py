@@ -79,7 +79,9 @@ def _llm():
     import generate_script as G
     from groq import Groq
     client = Groq(api_key=os.environ["GROQ_API_KEY"].strip(), timeout=90.0)
-    return client, G.pick_models(client), G.ask_models
+    models = G.pick_models(client)
+    best = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "llama-3.1-70b-versatile", "openai/gpt-oss-20b", "gemma2-9b-it", "llama-3.1-8b-instant"]   # 웃긴 글은 큰 모델 먼저 (기본 순서는 8B 가 첫째라 밋밋해짐)
+    return client, sorted(models, key=lambda m: best.index(m) if m in best else 99), G.ask_models
 
 
 def _show(d):
