@@ -150,7 +150,7 @@ def score_topics(client, models, db, cutoff, top_n, force, dry):
         chunk = cand[b:b + BATCH]
         lines = "\n".join(f"{i}. {db[i].get('country', '')} | {db[i].get('topic', '')} | {str(db[i].get('hook', ''))[:70]}" for i in chunk)
         prompt = f"""쇼츠 소재 후보를 채점하세요. 시청층: 20~40대 남성, 전쟁·군사·영토·권력·돈·금지/처벌·역사 반전에 반응. 목표는 첫 3초에 멈춰 세우고 끝까지 보게 하는 소재입니다.
-채점 기준(10점 만점): 첫 문장에 구체적 숫자·대비·걸린 것(목숨/돈/영토/처벌)을 넣을 수 있는가 / 장면이 눈에 그려지는가 / 사실 확인이 되는가 / 평범한 의례·축제·음식 소개나 국가 일반화는 감점.
+채점 기준(10점 만점, 2026-11 채널 데이터 분석 반영): 전쟁·분쟁·제국·영토·사기·"황당한 사건" 소재면 가산(이 계열 조회 중앙값이 다른 소재의 50배 이상), 제목에 숫자·규모(몇 년/몇 명/몇 달러)를 넣을 수 있으면 가산, 35~50초에 끝낼 수 있는 단일 사건이면 가산, 음식·명절·의례·풍습·춤·옷 소개는 큰 폭 감점. 그리고 첫 문장에 구체적 숫자·대비·걸린 것(목숨/돈/영토/처벌)을 넣을 수 있는가 / 장면이 눈에 그려지는가 / 사실 확인이 되는가 / 평범한 의례·축제·음식 소개나 국가 일반화는 감점.
 {traits}
 [잘된 영상 제목] {' / '.join(good)}
 [직접 버린 소재 예] {' / '.join(bad)}
@@ -199,6 +199,32 @@ JSON 배열만 출력: [{{"i": 번호, "s": 1~10 정수, "why": "20자 이내 �
     for i in alive[:top_n]:
         print(f"   {i:4d} [{db[i]['curate_score']}점] {db[i].get('country', '')} - {db[i].get('topic', '')}  ({db[i].get('curate_why', '')})")
     return stop
+
+
+FIT_KW = re.compile(r"전쟁|전투|침공|분쟁|영토|영유권|제국|함대|해군|군사|사건|사기|쿠데타|학살|독립|혁명|처벌|금지|세금|달러|밀수|암살|국경|해협|조약|협정|폭동|반란|스파이|독재|식민|무역|대륙")
+SOFT_KW = re.compile(r"음식|요리|차 |커피|축제|명절|의식|전통|결혼|인사|풍습|식사|빵|사탕|예절|의상|춤|노래|악기|애도|예배|제물|직물")
+
+
+def prune_old(db, cutoff, dry):
+    """영상·업로드 전인 대기 소재(verified/scripted) 중 조건 미달을 폐기(prev_status 보존 → UI에서 되살리기 가능).
+    조건: 점수 cutoff 미만이면서 분쟁·사건 키워드가 없음, 또는 풍습·음식류인데 점수 6 미만."""
+    out = []
+    for i, f in enumerate(db):
+        if f.get("status") not in ("verified", "scripted") or f.get("youtube_id") or f.get("video_path") or f.get("rap") or f.get("curate_keep"):
+            continue
+        sc = f.get("curate_score")
+        if sc is None:
+            continue
+        t = f"{f.get('topic', '')} {f.get('hook', '')}"
+        fit, soft = bool(FIT_KW.search(t)), bool(SOFT_KW.search(str(f.get("topic", ""))))
+        if (sc < cutoff and not fit) or (soft and not fit and sc < 6):
+            out.append(i)
+            if not dry:
+                f["prev_status"] = f["status"]
+                f["status"] = "rejected"
+                f["reject_reason"] = f"자동 정리 {sc}점: 분쟁·사건·숫자 조건 미달(채널 분석 2026-11)"
+    print(f"[정리] 폐기{' 예정' if dry else ''} {len(out)}개")
+    return out
 
 
 def review_scripts(client, models, db, review_max, dry):
@@ -283,6 +309,7 @@ def main():
     ap.add_argument("--playbook", action="store_true")
     ap.add_argument("--score", action="store_true")
     ap.add_argument("--review", action="store_true")
+    ap.add_argument("--prune", action="store_true", help="조건 미달 오래된 대기 소재 폐기(되살리기 가능)")
     ap.add_argument("--cutoff", type=int, default=7)
     ap.add_argument("--top", type=int, default=10)
     ap.add_argument("--review-max", type=int, default=10)
@@ -299,6 +326,14 @@ def main():
                 db[i].pop("review_needed", None)
                 print(f"검수 완료 처리: {i} {db[i].get('country', '')}")
         gs.save_db(db)
+        return
+    if a.prune:
+        db = gs.load_db()
+        ids = prune_old(db, a.cutoff, a.dry_run)
+        for i in ids[:60]:
+            print(f"  {i} [{db[i].get('curate_score')}점] {db[i].get('country','')} - {str(db[i].get('topic',''))[:40]}")
+        if not a.dry_run:
+            gs.save_db(db)
         return
     if not (a.playbook or a.score or a.review):
         a.playbook = a.score = a.review = True
