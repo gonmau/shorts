@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-11-30 22:19:41 (KST) · 기록 2526건 · 소재 786개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-01 21:19:02 (KST) · 기록 2527건 · 소재 787개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 56 | 0 | 47분 53초 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
-| 쇼츠 | 130 | 6 | 12시간 17분 |
+| 쇼츠 | 131 | 6 | 12시간 17분 |
 | 코드업데이트 | 153 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-01
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 21:19 | Actions | 쇼츠 | culture-shorts-pipeline #137 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/46636784453 |
 
 ### 2026-11-30
 
@@ -1797,87 +1803,3 @@
 | 18:18 | Actions | 쇼츠 | culture-shorts-pipeline #110 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41415820066 |
 | 09:48 | Actions | 쇼츠 | culture-shorts-pipeline #109 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41367402014 |
 | 07:29 | Actions | 쇼츠 | culture-shorts-pipeline #108 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41355864864 |
-
-### 2026-11-01
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 21:55 | PC | check_uploads | check_uploads.py | ✅ | 6초 |  |
-| 21:54 | PC | cleanup_media | cleanup_media.py --delete | ✅ | 2초 |  |
-| 21:53 | PC | cleanup_media | cleanup_media.py | ✅ | 1초 |  |
-| 21:52 | PC | 코드업데이트 | gonmau/shorts: 4개 (cleanup_media.py, common.py, local_ui.py, upload_to_youtube.py) | ✅ |  |  |
-| 19:14 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 36초 |  |
-| 17:28 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 1분 48초 |  |
-| 16:56 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 1분 46초 |  |
-| 16:51 | PC | sync_uploads | sync_uploads.py --dry | ✅ | 5초 |  |
-| 16:50 | PC | check_uploads | check_uploads.py | ✅ | 6초 |  |
-| 16:48 | PC | upload_to_youtube | upload_to_youtube.py --indexes 407,409 --daily-max 20 | ✅ | 25초 |  |
-| 16:45 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 407,409 | ✅ | 2초 |  |
-| 16:45 | PC | build_video | build_video.py --index 409 --channel gonmauY --handle @gonmauY | ✅ | 11분 59초 |  |
-| 16:33 | PC | generate_tts | generate_tts.py --index 409 | ✅ | 28초 |  |
-| 16:32 | PC | generate_script | generate_script.py --extras-only --index 409 | ✅ | 1초 |  |
-| 16:32 | PC | build_video | build_video.py --index 407 --channel gonmauY --handle @gonmauY | ✅ | 12분 50초 |  |
-| 16:19 | PC | generate_tts | generate_tts.py --index 407 | ✅ | 27초 |  |
-| 16:19 | PC | generate_script | generate_script.py --extras-only --index 407 | ✅ | 1초 |  |
-| 16:19 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 16:19 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 16:17 | PC | fetch_images | fetch_images.py --index 339 --scene 4 --source pixabay --type photo | ❌ failed | 3초 | 장면 4: Pixabay에서 사진을 못 찾았습니다 (Lozi). 기존 사진 유지 |
-| 16:17 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 25초 |  |
-| 16:15 | PC | image_check | image_check.py --index 347 --scene 2 --force | ✅ | 10초 |  |
-| 16:15 | PC | fetch_images | fetch_images.py --index 347 --scene 2 --source commons --type photo | ✅ | 4초 |  |
-| 16:15 | PC | image_check | image_check.py --index 347 --scene 2 --force | ✅ | 10초 |  |
-| 16:14 | PC | fetch_images | fetch_images.py --index 347 --scene 2 --source pixabay --type photo | ✅ | 2초 |  |
-| 16:14 | PC | fetch_images | fetch_images.py --index 347 --scene 2 --source commons --type photo | ✅ | 3초 |  |
-| 16:14 | PC | fetch_images | fetch_images.py --index 347 --scene 1 --source pixabay --type illustration | ✅ | 3초 |  |
-| 16:14 | PC | fetch_images | fetch_images.py --index 347 --scene 1 --source pixabay --type photo | ✅ | 3초 |  |
-| 16:13 | PC | image_check | image_check.py --index 347 --scene 1 --force | ✅ | 10초 |  |
-| 16:13 | PC | fetch_images | fetch_images.py --index 347 --scene 1 --source pixabay --type photo | ✅ | 1초 |  |
-| 16:13 | PC | fetch_images | fetch_images.py --index 347 --scene 1 --source commons --type photo | ✅ | 2초 |  |
-| 16:13 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 20초 |  |
-| 16:11 | PC | image_check | image_check.py --index 404 --scene 3 --force | ✅ | 10초 |  |
-| 16:11 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source pixabay --type photo | ✅ | 3초 |  |
-| 16:11 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source commons --type photo | ✅ | 6초 |  |
-| 16:11 | PC | image_check | image_check.py --index 404 --scene 3 --force | ✅ | 9초 |  |
-| 16:10 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source pixabay --type photo | ✅ | 3초 |  |
-| 16:10 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source pixabay --type photo | ✅ | 3초 |  |
-| 16:09 | PC | image_check | image_check.py --index 404 --scene 3 --force | ✅ | 10초 |  |
-| 16:09 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source pixabay --type photo | ✅ | 2초 |  |
-| 16:09 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 25초 |  |
-| 16:08 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source commons --type illustration | ✅ | 8초 |  |
-| 16:08 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source pixabay --type illustration | ✅ | 3초 |  |
-| 16:08 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 12초 |  |
-| 16:07 | PC | image_check | image_check.py --index 404 --scene 2 --force | ✅ | 10초 |  |
-| 16:07 | PC | fetch_images | fetch_images.py --index 404 --scene 2 --source pixabay --type photo | ✅ | 1초 |  |
-| 16:07 | PC | fetch_images | fetch_images.py --index 404 --scene 2 --source commons --type photo | ✅ | 2초 |  |
-| 16:07 | PC | image_check | image_check.py --index 404 --scene 2 --force | ✅ | 9초 |  |
-| 16:06 | PC | fetch_images | fetch_images.py --index 404 --scene 3 --source pixabay --type photo | ✅ | 1초 |  |
-| 16:06 | PC | fetch_images | fetch_images.py --index 404 --scene 2 --source commons --type photo | ✅ | 2초 |  |
-| 16:06 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 19초 |  |
-| 16:05 | PC | image_check | image_check.py --index 407 --scene 10 --force | ✅ | 10초 |  |
-| 16:04 | PC | fetch_images | fetch_images.py --index 407 --scene 10 --source pixabay --type photo | ✅ | 3초 |  |
-| 16:04 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 18초 |  |
-| 16:02 | PC | fetch_images | fetch_images.py --index 407 --scene 6 --source pixabay --type photo | ✅ | 1초 |  |
-| 16:01 | PC | fetch_images | fetch_images.py --index 407 --scene 6 --source commons --type photo | ❌ failed | 3초 |   File "C:\Users\seokg\Downloads\latest-cloud\fetch_images.py", line 92, in download     raise RuntimeError(f"이미지가 너무 작음 |
-| 16:01 | PC | fetch_images | fetch_images.py --index 407 --scene 4 --source commons --type illustration | ✅ | 3초 |  |
-| 16:01 | PC | fetch_images | fetch_images.py --index 407 --scene 4 --source pixabay --type illustration | ✅ | 3초 |  |
-| 16:00 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 22초 |  |
-| 15:59 | PC | fetch_images | fetch_images.py --index 409 --scene 3 --source pixabay --type photo | ✅ | 3초 |  |
-| 15:58 | PC | fetch_images | fetch_images.py --index 409 --scene 3 --source commons --type photo | ✅ | 3초 |  |
-| 15:58 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 27초 |  |
-| 15:57 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 17초 |  |
-| 15:57 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 12초 |  |
-| 15:57 | PC | fetch_images | fetch_images.py --index 409 --scene 1 --source pixabay --type photo | ✅ | 2초 |  |
-| 15:56 | PC | fetch_images | fetch_images.py --index 409 --scene 1 --source pixabay --type photo | ✅ | 2초 |  |
-| 15:56 | PC | fetch_images | fetch_images.py --index 409 --scene 1 --source commons --type photo | ✅ | 3초 |  |
-| 15:56 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 21초 |  |
-| 15:51 | PC | fetch_images | fetch_images.py --index 339 --force | ✅ | 1분 50초 |  |
-| 15:49 | PC | fetch_images | fetch_images.py --index 347 --force | ✅ | 2분 11초 |  |
-| 15:47 | PC | fetch_images | fetch_images.py --index 404 --force | ✅ | 2분 2초 |  |
-| 15:45 | PC | fetch_images | fetch_images.py --index 407 --force | ✅ | 1분 27초 |  |
-| 15:43 | PC | fetch_images | fetch_images.py --index 409 --force | ✅ | 1분 36초 |  |
-| 15:39 | PC | resync_meta | resync_meta.py --indexes 339,347,404,407,409 | ✅ | 1분 56초 |  |
-| 13:19 | Actions | 쇼츠 | culture-shorts-pipeline #107 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41271500707 |
-| 01:30 | PC | check_uploads | check_uploads.py | ✅ | 6초 |  |
-| 01:29 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, upload_to_youtube.py) | ✅ |  |  |
-| 01:22 | Actions | 롱폼 | culture-longform #13 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41217445361 |
-| 00:39 | Actions | 쇼츠 | culture-shorts-pipeline #106 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41213407859 |
