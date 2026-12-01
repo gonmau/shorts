@@ -49,12 +49,15 @@ jobs:
         if: ${{ env.YT_REFRESH_TOKEN != '' }}
         run: python yt_report.py --days "$DAYS" --top "$TOP"
 
+      - name: 소재 유형별 성과표 (디스코드로도 전송)
+        run: python topic_class.py --discord
+
       - name: 리포트 커밋
         if: ${{ env.YT_REFRESH_TOKEN != '' }}
         run: |
           git config user.name "culture-shorts-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add yt_report.md yt_stats.json
+          git add yt_report.md yt_stats.json topic_class.md topic_class.json
           git diff --cached --quiet || git commit -m "chore: youtube report [skip ci]"
           for i in 1 2 3; do
             git pull --rebase -X theirs origin "${GITHUB_REF_NAME:-main}" && git push && exit 0

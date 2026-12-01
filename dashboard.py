@@ -94,6 +94,24 @@ def _score_table(st, db, start=0):
             st.caption("다음 랩 후보 상위: " + " · ".join(f"{r['번호']}({r['점수']}점)" for r in nxt))
 
 
+def _class_table(st, db):
+    """업로드 영상 소재 유형(사건+숫자/사건/숫자만/풍습·음식/기타)별 성과 비교"""
+    try:
+        import topic_class as tc
+        out, R = tc.summarize(db)
+    except Exception as e:
+        st.caption(f"소재 유형 분석 실패: {type(e).__name__}")
+        return
+    with st.expander("🧭 소재 유형별 성과 (업로드 영상)", expanded=False):
+        st.dataframe(pd.DataFrame(out), hide_index=True)
+        st.caption("유형은 제목·훅·주제 키워드로 자동 분류(오차 있음). 조회수는 yt_stats.json 의 영상별 최신 값. 깃허브 'culture-yt-report' 가 매일 갱신하고 디스코드로도 보냅니다.")
+        pick = st.selectbox("유형별 영상 보기", ["(선택)"] + tc.ORDER, key="dash_cls_pick")
+        if pick != "(선택)":
+            g = sorted([x for x in R if x["class"] == pick], key=lambda x: -(x["views"] or -1))
+            st.dataframe(pd.DataFrame([{"번호": x["idx"], "조회": x["views"], "시청%": x["pct"], "나라": x["country"], "제목": x["title"]} for x in g]),
+                         hide_index=True, height=min(480, 38 + 35 * len(g)))
+
+
 def render(st, db, start=0, daily_max=None, repo=""):
     today = datetime.now(KST).strftime("%Y-%m-%d")
     if start > 0:
@@ -116,6 +134,7 @@ def render(st, db, start=0, daily_max=None, repo=""):
     c[5].metric("오늘 업로드 한도", f"{today_up}/{daily_max}" if daily_max else str(today_up))
 
     _score_table(st, db, start)
+    _class_table(st, db)
 
     left, right = st.columns(2)
     with left:

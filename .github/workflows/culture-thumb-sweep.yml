@@ -1,0 +1,66 @@
+name: culture-thumb-sweep
+
+# 업로드한 영상 중 썸네일이 안 붙은 것을 찾아 다시 설정하고 디스코드로 보고 (매일 1회 + 수동 실행)
+on:
+  schedule:
+    - cron: "17 3 * * *"     # 한국시간 12:17
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "최근 며칠 안에 올린 영상만 (0이면 전체)"
+        default: "3"
+      indexes:
+        description: "특정 소재 번호만 (쉼표, 비우면 자동)"
+        default: ""
+
+concurrency:
+  group: culture-thumb-sweep
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    if: ${{ github.event_name != 'schedule' || vars.AUTO_RUN != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUNBUFFERED: "1"
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      CHANNEL_NAME: ${{ vars.CHANNEL_NAME }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 공유 설정 적용 (글씨체 등)
+        run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"
+      - name: 썸네일 점검·적용
+        if: ${{ env.YT_REFRESH_TOKEN != '' }}
+        env:
+          DAYS: ${{ github.event.inputs.days || '3' }}
+          IDX: ${{ github.event.inputs.indexes }}
+        run: |
+          ARGS=(--days "$DAYS")
+          [ "$DAYS" = "0" ] && ARGS=(--all)
+          [ -n "$IDX" ] && ARGS+=(--indexes "$IDX")
+          python thumb_sweep.py "${ARGS[@]}"
+      - name: DB 커밋
+        run: |
+          git config user.name "culture-shorts-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add facts_db.json
+          [ -d thumb_bg ] && git add thumb_bg || true
+          git diff --cached --quiet || git commit -m "chore: thumb sweep [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME:-main}" && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 3
+          done
+          echo "push 실패"; exit 1

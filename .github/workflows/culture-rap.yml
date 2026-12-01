@@ -134,7 +134,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           PUBLISH_SLOTS: off
-          YT_THUMBNAIL: ${{ vars.YT_THUMBNAIL || '' }}
+          YT_THUMBNAIL: ${{ vars.YT_THUMBNAIL || 'on' }}
         run: python upload_to_youtube.py --indexes "$NEW"
 
       - name: facts_db.json 커밋 (랩 소재 추가분)

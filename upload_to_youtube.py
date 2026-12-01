@@ -54,7 +54,7 @@ def youtube():
         client_secret=os.environ["YT_CLIENT_SECRET"],
     )  # scopes는 지정하지 않음: 토큰이 받은 권한 그대로 갱신 (없는 권한을 요청하면 영상 업로드까지 invalid_scope로 실패함)
     try:
-        if os.environ.get("YT_THUMBNAIL", "").lower() in ("on", "1", "true"):
+        if os.environ.get("YT_THUMBNAIL", "on").lower() not in ("off", "0", "false"):
             import google.auth.transport.requests as _gr
             creds.refresh(_gr.Request())
             granted = set(getattr(creds, "granted_scopes", None) or [])
@@ -120,30 +120,20 @@ def main():
         if _pl:
             import playlist as _pls
             _pls.add_to_named(yt, _pl, res["id"])
-        if os.environ.get("YT_THUMBNAIL", "").lower() in ("on", "1", "true"):   # 썸네일 자동 설정 (토큰에 youtube.force-ssl 권한이 있어야 함)
-            th = Path("thumbnails") / (Path(path).stem + ".png")
-            if not th.exists():
-                print(f"  썸네일 파일 없음(건너뜀): {th}  ← 먼저 make_thumbnail.py 실행 필요")
+        if os.environ.get("YT_THUMBNAIL", "on").lower() not in ("off", "0", "false"):   # 썸네일 자동 설정: 기본 켬 (끄려면 YT_THUMBNAIL=off). 토큰에 youtube.force-ssl 권한 필요
+            import thumb_guard as _tg
+            try:
+                _png = _tg.ensure_png(_n, item)
+                _ok, _why = _tg.apply(yt, res["id"], _png)
+            except Exception as e:
+                _ok, _why = False, f"썸네일 준비 실패: {str(e)[:200]}"
+            item["thumb_ok"] = bool(_ok)
+            if _ok:
+                item.pop("thumb_err", None)
+                print(f"  썸네일 설정 완료: {Path(path).stem}")
             else:
-                try:
-                    import io
-                    from PIL import Image
-                    im = Image.open(th).convert("RGB")
-                    buf = io.BytesIO(); q = 92
-                    while True:                       # YouTube 한도 2MB 이하 JPEG로 변환
-                        buf.seek(0); buf.truncate(); im.save(buf, "JPEG", quality=q)
-                        if buf.tell() < 1_900_000 or q <= 50: break
-                        q -= 10
-                    tj = th.with_suffix(".jpg"); tj.write_bytes(buf.getvalue())
-                    import time as _t
-                    for _try in range(3):      # 업로드 직후엔 유튜브가 처리 중 자동 썸네일로 덮어쓰는 일이 있어, 시간을 두고 다시 설정한다
-                        if _try:
-                            _t.sleep(60)
-                        r_ = yt.thumbnails().set(videoId=res["id"], media_body=MediaFileUpload(str(tj), mimetype="image/jpeg")).execute()
-                        _u = ((r_.get("items") or [{}])[0].get("default") or {}).get("url", "")
-                        print(f"  썸네일 설정 {_try + 1}/3: {tj.name} ({tj.stat().st_size//1024}KB) {_u[-40:]}")
-                except Exception as e:
-                    print(f"  썸네일 설정 실패(영상은 올라감): {str(e)[:300]}")
+                item["thumb_err"] = _why
+                print(f"  ⚠ 썸네일 설정 실패(영상은 올라감, thumb_sweep 이 다시 시도): {_why}")
         if os.environ.get("YT_CAPTIONS", "off").lower() in ("on", "1", "true"):   # 수동 자막(한국어) 추가(YT_CAPTIONS=on 일 때만, 기본 꺼짐): 영상 옆 .srt 를 올린다 (토큰에 youtube.force-ssl 권한 필요, 쿼터 약 400)
             _srt = Path(path).with_suffix(".srt")
             if not _srt.exists():
