@@ -39,7 +39,22 @@ def _json(text):
     except Exception: return None
 
 
-def check_ep(d, n):
+def _fit_line(l, force=False):
+    """긴 대사를 자동으로 다듬는다: 곤이의 긴 입 밖 대사는 속마음(think)으로 바꾸고, 그래도 길면 첫 문장만 남기고, force 면 글자 수에서 자른다."""
+    t = l["text"]; lim = 44 if l["who"] == "think" else 26
+    if len(t) > lim and l["who"] == "gon" and len(t) <= 44: l["who"] = "think"; return t          # 길게 고민하는 말 = 속마음
+    if len(t) > lim:
+        first = re.split(r"(?<=[.!?…])\s+", t)[0].strip()
+        if 4 <= len(first) <= lim and l["who"] != "gon": return first
+        if l["who"] == "gon" and 4 <= len(first) <= 44: l["who"] = "think"; return first
+    if len(t) > lim and force:
+        if l["who"] == "gon": l["who"] = "think"; lim = 44
+        cut = t[:lim - 1]; sp = cut.rfind(" ")
+        return (cut[:sp] if sp >= lim // 2 else cut).rstrip(",. ") + "…"
+    return t
+
+
+def check_ep(d, n, force=False):
     """시나리오 형식 검증: 문제 문자열 또는 None"""
     cuts = (d or {}).get("cuts")
     if not isinstance(cuts, list) or len(cuts) != n: return f"cuts 가 정확히 {n}개여야 함(현재 {len(cuts) if isinstance(cuts, list) else '없음'})"
@@ -52,7 +67,8 @@ def check_ep(d, n):
         for l in ls:
             if l.get("who") not in keys and l.get("who") not in ("narr", "think"): l["who"] = "narr"
             l["text"] = str(l["text"]).strip()
-            if len(l["text"]) > (40 if l["who"] == "think" else 26): return f"{i}컷 대사가 너무 김: {l['text']}"
+            l["text"] = _fit_line(l, force)
+            if len(l["text"]) > (44 if l["who"] == "think" else 26): return f"{i}컷 대사가 너무 김: {l['text']}"
         c["lines"] = ls[:3]
     d["title"] = str(d.get("title") or "").strip()[:40] or "곤이의 하루"
     d["hook"] = str(d.get("hook") or "").strip()[:16]

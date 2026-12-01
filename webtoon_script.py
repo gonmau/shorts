@@ -119,6 +119,10 @@ def make_episode(topic, n, ep_no, client, models, ask, check, notes="", rounds=2
         d = _ask(ask, models, client, WRITE_PROMPT.format(n=n, bible=bible, plan=plan_s, extra=extra + (f"\n[형식 문제] {fb}" if fb else "")))
         fb = check(d, n)
         if d and not fb: break
+    if d and fb:                                     # 3번 다 형식 문제(주로 대사 길이)면 버리지 말고 자동으로 다듬어서 진행
+        try: fb = check(d, n, force=True)
+        except TypeError: pass
+        if not fb: say("대사 길이 문제를 자동으로 다듬어 진행")
     if not d or fb: raise RuntimeError(f"대본 생성 실패: {fb}")
     reviews, best = [], None
     for r in range(rounds + 1):
@@ -131,6 +135,9 @@ def make_episode(topic, n, ep_no, client, models, ask, check, notes="", rounds=2
         nd = _ask(ask, models, client, REVISE_PROMPT.format(n=n, bible=bible, plan=plan_s, script=json.dumps(d, ensure_ascii=False), extra=extra,
                                                               issues="\n".join(f"- {x}" for x in rv.get("issues", [])), keep="\n".join(f"- {x}" for x in rv.get("keep", []))))
         f2 = check(nd, n)
+        if nd and f2:
+            try: f2 = check(nd, n, force=True)
+            except TypeError: pass
         if nd and not f2: d = nd; say("④ 보완본으로 교체")
         else: say(f"④ 보완본 형식 문제로 이전 대본 유지: {f2}")
     d = best[1]; d["plan"] = plan; d["reviews"] = reviews; d["ep_no"] = ep_no
