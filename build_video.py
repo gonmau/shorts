@@ -529,14 +529,29 @@ def _smooth(p):
     return p * p * (3 - 2 * p)
 
 
-def render_motion_frame(src, scene_index, p, zoom):
-    """src(PIL, 박스 크기)에서 진행도 p(0~1)에 해당하는 크롭 프레임을 만든다."""
+def render_motion_frame(src, scene_index, p, zoom, motion=None):
+    """src(PIL, 박스 크기)에서 진행도 p(0~1)에 해당하는 크롭 프레임을 만든다.
+    motion(dict, camera.py)이 있으면 장면 내용에 맞춘 무빙, 없으면 예전 6가지 순환."""
     bw, bh = src.size
-    za, zb, pxa, pxb, pya, pyb = MOTIONS[scene_index % len(MOTIONS)]
-    e = _smooth(p)
-    s = 1.0 + zoom * (za + (zb - za) * e)
-    px = pxa + (pxb - pxa) * e
-    py = pya + (pyb - pya) * e
+    if motion:
+        import camera as CAM
+        e = CAM.ease(motion.get("ease"), p)
+        za, zb = motion["z"]
+        s = 1.0 + zoom * motion.get("gain", 1.0) * (za + (zb - za) * e)
+        px = motion["px"][0] + (motion["px"][1] - motion["px"][0]) * e
+        py = motion["py"][0] + (motion["py"][1] - motion["py"][0]) * e
+        sh = motion.get("shake", 0.0)
+        if sh:                                  # 미세 핸드헬드: 서로 다른 주기의 사인 합 (결정적이라 재생성해도 같음)
+            import math
+            px += sh * 20 * (math.sin(p * 53.0 + scene_index) * 0.6 + math.sin(p * 97.0) * 0.4)
+            py += sh * 20 * (math.sin(p * 61.0 + 1.3) * 0.6 + math.sin(p * 113.0) * 0.4)
+            px, py = max(-1, min(1, px)), max(-1, min(1, py))
+    else:
+        za, zb, pxa, pxb, pya, pyb = MOTIONS[scene_index % len(MOTIONS)]
+        e = _smooth(p)
+        s = 1.0 + zoom * (za + (zb - za) * e)
+        px = pxa + (pxb - pxa) * e
+        py = pya + (pyb - pya) * e
 
     cw, ch = bw / s, bh / s
     sx, sy = (bw - cw) / 2, (bh - ch) / 2
@@ -713,7 +728,7 @@ def scene_starts(narration, timings, audio_duration, n=6, min_len=1.6, n_img=Non
     return starts
 
 
-def make_image_box_clip(srcs, audio_duration, zoom=None, xfade=None, starts=None):
+def make_image_box_clip(srcs, audio_duration, zoom=None, xfade=None, starts=None, scene_texts=None):
     """장면 전체를 하나의 클립으로 만든다 (장면별 모션 + 장면 전환 크로스페이드).
     starts가 있으면 그 시각에 장면이 바뀌고, 없으면 같은 길이로 나눈다."""
     zoom = ZOOM if zoom is None else zoom
@@ -726,6 +741,12 @@ def make_image_box_clip(srcs, audio_duration, zoom=None, xfade=None, starts=None
         starts = [i * audio_duration / n for i in range(n)]
     starts = list(starts[:n])
     ends = starts[1:] + [audio_duration]
+    motions = None
+    if scene_texts is not None:
+        import camera as CAM
+        if CAM.smart():
+            motions = CAM.plan([scene_texts[k] if k < len(scene_texts) else "" for k in range(n)], [ends[k] - starts[k] for k in range(n)])
+            print("카메라 무빙: " + ", ".join(f"{k + 1}:{m['name']}" for k, m in enumerate(motions)))
 
     def frame(t):
         i = n - 1
@@ -736,10 +757,10 @@ def make_image_box_clip(srcs, audio_duration, zoom=None, xfade=None, starts=None
         sd = max(ends[i] - starts[i], 0.01)
         local = t - starts[i]
         xf = min(max(xfade, 0.0), sd * 0.4)
-        cur = render_motion_frame(srcs[i], i, min(local / sd, 1.0), zoom)
+        cur = render_motion_frame(srcs[i], i, min(local / sd, 1.0), zoom, motions[i] if motions else None)
         if i > 0 and xf > 0 and local < xf:
             w = _smooth(local / xf)
-            prev = render_motion_frame(srcs[i - 1], i - 1, 1.0, zoom)
+            prev = render_motion_frame(srcs[i - 1], i - 1, 1.0, zoom, motions[i - 1] if motions else None)
             cur = Image.blend(prev, cur, w)
         return np.asarray(cur, dtype=np.uint8)
 
@@ -849,7 +870,9 @@ def build_one(idx, item):
         end = audio_duration if i == n_scenes - 1 else starts[i + 1]
         print(f"  장면 {i+1}: {start:.2f}s ~ {end:.2f}s")
 
-    scene_clips = [make_image_box_clip(srcs, audio_duration, starts=starts)]
+    _ends = list(starts[1:]) + [audio_duration]
+    _stexts = [" ".join(str(t_["text"]) for t_ in timings if t_["start"] < _ends[k] - 0.05 and t_["end"] > starts[k] + 0.05) for k in range(len(starts))]
+    scene_clips = [make_image_box_clip(srcs, audio_duration, starts=starts, scene_texts=_stexts)]
 
     # 편집 포인트(UI '편집 포인트' 탭): 지정한 문장이 읽히는 동안 지정한 이미지를 크게 보여주거나 여러 이미지를 번갈아(교차 편집) 보여줌
     try:
