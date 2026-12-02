@@ -95573,7 +95573,7 @@
     "verify_note": "George Pickett",
     "confidence": "source",
     "created_at": "2026-12-01T21:32:35.798984+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -95585,7 +95585,75 @@
       "flags": []
     },
     "need": "curiosity",
-    "emotion": "surprise"
+    "emotion": "surprise",
+    "source_text": "George Edward Pickett (January 16, 1825 – July 30, 1875) was an American military officer who became a major general in the Confederate States Army during the American Civil War. He is best remembered for being one of the commanders at Pickett's Charge, the futile and bloody Confederate offensive on the third day of the Battle of Gettysburg that bears his name.\nPickett graduated last out of 59 cadets in the United States Military Academy class of 1846. He served as a second lieutenant in the United States Army during the Mexican–American War and is noted for his service in the Battle of Chapultepec in September 1847. After this, he served in the Washington Territory and eventually reached the rank of captain. Pickett participated in the Pig War of 1859. Near the beginning of the American Civil War, he was commissioned in the Confederate States Army, and attained the rank of brigadier general in January 1862. He commanded a brigade that saw heavy action during the Peninsula Campaign of 1862. Pickett was wounded at the Battle of Gaines's Mill on June 27.\nHe returned to command in September, following the Battle of Antietam, when he was given command of a division in the Right Wing of the Army of Northern Virginia, in the command of Major General James Longstreet, which became the I Corps that December. His division was lightly engaged at the Battle of Fredericksburg and, along with most of Longstreet's Corps, missed the Battle of Chancellorsville while participating in the Suffolk Campaign in 1863. During the Gettysburg campaign, his division was, much to Pickett's frustration, the last to arrive on the field. However, it was one of three divisions under the command of General Longstreet to participate in a disastrous assault on Union positions on July 3, the final day of the battle. The attack has been given the name \"Pickett's Charge\". In February 1864, Pickett ordered 22 North Carolinians in Union uniform hanged as deserters after a failed assault on New Bern. His military career came to an inglorious end when his division was overwhelmed and defeated at the Battle of Five Forks.\nFollowing the war, Pickett feared prosecution for his execution of deserters and temporarily fled to Canada. An old Army friend, Ulysses S. Grant, interceded on his behalf, and he returned to Virginia in 1866. He could not rejoin the Army, so he tried his hand at farming, then selling insurance. He died at age 50 in July 1875 from an \"abscess of the liver\".\n== Early life and education ==\nGeorge Edward Pickett was born in his grandfather's shop in Richmond, Virginia, on January 16, 1825, and raised on his family's plantation at Turkey Island, where dozens of people enslaved by the Pickett family worked. He was the first of the eight children of Robert and Mary Pickett, a prominent old Virginia family of English and French Huguenot origins. He was a cousin of future Confederate general Henry Heth.\nFor a time in the 1840s, Pickett lived and served as a law clerk for his uncle Andrew Johnston in Quincy, Illinois. He went to Springfield, Illinois, to study law, but at the age of 17 he was appointed to the United States Military Academy. Legend has it that Pickett's appointment was secured for him by Abraham Lincoln, but this is largely believed to be a story circulated by his widow following his death. Lincoln, as an Illinois state legislator at the time, could not nominate candidates, although he did give the young man advice after he was accepted. In fact, Pickett was appointed by Illinois Congressman John T. Stuart, a friend of Pickett's uncle and a law partner of Lincoln.\nPickett was popular as a cadet at West Point. He was mischievous and a player of pranks, \"a man of ability, but belonging to a cadet set that appeared to have no ambition for class stand",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)",
+        "근거 없음/틀림: 4번 문장 '그런데 이 차지는 역사상 가장 많은 사상자를 낸 무모한…' — 최다 사상자 주장 근거 없음",
+        "근거 없음/틀림: 5번 문장 '연합군이 방어선을 뚫지 못하고 수천 명이 전사하거나 부…' — 전투 흐름 전환 주장 근거 부족"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "59명 중 최하위 졸업생이…게티즈버그에서 가장 비극적인 돌격을 지휘한다!",
+      "sentences": 7
+    },
+    "review_needed": true,
+    "narration": "59명 중 최하위 졸업생이…게티즈버그에서 가장 비극적인 돌격을 지휘한다!  \n\n1846년 미국 육군 사관학교를 마지막 순서로 졸업한 조지 에드워드 피켓은 멕시코‑미국 전쟁에 참전해 1847년 차풀테펙 전투에 참여했습니다. 전쟁 경험을 바탕으로 남북전쟁이 발발하자 남부 연합군 장군이 되었고, 1863년 7월 3일 게티즈버그 전투 3일째에 ‘피켓 차지’를 명령했습니다.  \n\n그런데 이 차지는 역사상 가장 많은 사상자를 낸 무모한 공격으로 기억됩니다. 연합군이 방어선을 뚫지 못하고 수천 명이 전사하거나 부상당했으며, 전투의 흐름을 뒤바꾸는 결정적 계기가 되었습니다.  \n\n피켓 장군의 전체 군사 경력에 대한 평가는 전쟁 전후로 엇갈리지만, 그 비극적인 돌격은 여전히 남북전쟁의 가장 충격적인 순간 중 하나로 남아 있습니다. 결국 최하위 졸업생이 만든 이 돌격은 ‘최악의 교훈’이라는 여운을 남기며 역사의 한 페이지에 새겨졌습니다.",
+    "title_line1": "최하위졸업생피켓",
+    "title_line2": "게티즈버그비극지휘",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "최하위 *피켓* 돌격"
+      },
+      {
+        "s": 3,
+        "text": "*피켓 차지* 명령"
+      },
+      {
+        "s": 4,
+        "text": "역사 최다 *사상자*"
+      }
+    ],
+    "image_queries": [
+      "Pickett charge illustration",
+      "United States West Point graduation",
+      "Pickett charge command",
+      "United States battlefield casualties",
+      "United States Union army line",
+      "United States Civil war artillery",
+      "United States war memorial"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "조지에드워드피켓",
+      "게티즈버그전투",
+      "멕시코미국전쟁",
+      "남북전쟁"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "피켓 장군 연대기",
+      "s": 2,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1846년",
+          "value": null,
+          "text": "미육사 졸업"
+        },
+        {
+          "label": "1847년",
+          "value": null,
+          "text": "차풀테펙 전투"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "아이슬란드와 영국·서독의 어업 전쟁, 작은 섬이 대승",
