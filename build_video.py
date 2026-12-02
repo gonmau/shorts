@@ -767,8 +767,14 @@ def infographic_overlay(idx, item, script, timings, audio_duration):
         sents = split_sentences(script)
         total = sum(_nospace(x) for x in sents) or 1
         n = min(max(1, int(g.get("s") or 1)), max(1, len(sents)))
-        before = sum(_nospace(x) for x in sents[:n - 1])
-        st = time_at_fraction(before / total, timings) + 0.15
+        _pos = os.environ.get("INFOGRAPHIC_POS", "corner").lower()      # corner(기본: 작게 우측 상단, 그 문장을 다 읽은 뒤) / center(예전: 가운데 크게, 그 문장 시작에)
+        if _pos == "center":
+            before = sum(_nospace(x) for x in sents[:n - 1])
+            st = time_at_fraction(before / total, timings) + 0.15
+        else:
+            after = sum(_nospace(x) for x in sents[:n])
+            st = time_at_fraction(after / total, timings) + 0.2             # 말이 끝난 뒤에 보여 준다 (말하는 동안 화면을 가리지 않음)
+            st = max(st, audio_duration * 0.22)                           # 영상 첫 22%(대개 훅)는 항상 비움
         dur = float(g.get("dur") or 5.0)
         dur = max(2.0, min(dur, audio_duration - 0.5))
         st = max(0.0, min(st, audio_duration - 0.4 - dur))
@@ -776,9 +782,16 @@ def infographic_overlay(idx, item, script, timings, audio_duration):
         out.mkdir(exist_ok=True)
         path = out / f"{idx}.png"
         IG.render(g, 960, 560).save(path)
-        yc = (IMG_BOX[1] + IMG_BOX[3]) / 2 / 1920 * 100
-        print(f"인포그래픽 적용: {IG.KINDS.get(g.get('kind'), g.get('kind'))} '{g.get('title', '')}' ({st:.1f}초부터 {dur:.1f}초)")
-        return {"image": str(path), "start": st, "dur": dur, "x": 50, "y": yc, "width": 89, "effect": "팝", "radius": 30, "shadow": True, "border": "#FFFFFF", "bw": 5}
+        print(f"인포그래픽 적용({'가운데' if _pos == 'center' else '우측 상단'}): {IG.KINDS.get(g.get('kind'), g.get('kind'))} '{g.get('title', '')}' ({st:.1f}초부터 {dur:.1f}초)")
+        if _pos == "center":
+            yc = (IMG_BOX[1] + IMG_BOX[3]) / 2 / 1920 * 100
+            return {"image": str(path), "start": st, "dur": dur, "x": 50, "y": yc, "width": 89, "effect": "팝", "radius": 30, "shadow": True, "border": "#FFFFFF", "bw": 5}
+        wpct = 52                                                           # 화면 폭의 52% (약 560px), 이미지 영역의 오른쪽 위 모서리
+        cw = 1080 * wpct / 100
+        ch = cw * 560 / 960
+        xc = (IMG_BOX[2] - 14 - cw / 2) / 1080 * 100
+        yc = (IMG_BOX[1] + 14 + ch / 2) / 1920 * 100
+        return {"image": str(path), "start": st, "dur": dur, "x": xc, "y": yc, "width": wpct, "effect": "팝", "radius": 22, "shadow": True, "border": "#FFFFFF", "bw": 4}
     except Exception as e:
         print(f"  인포그래픽 건너뜀 ({type(e).__name__}: {e})")
         return None
