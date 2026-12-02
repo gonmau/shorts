@@ -97561,7 +97561,7 @@
     "verify_note": "USS Cod",
     "confidence": "source",
     "created_at": "2026-12-01T21:55:35.641905+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -97571,7 +97571,195 @@
       "reason": "USS Cod의 진수·취역·현재 박물관·위치·운영 기간 등 상세 정보 제공, 미국 해군 공식 기록과 일치해 높은 점수",
       "avg": 8.7,
       "flags": []
-    }
+    },
+    "need": "curiosity",
+    "emotion": "wonder",
+    "source_text": "USS Cod (SS/AGSS/IXSS-224) is a Gato-class submarine, the only vessel of the United States Navy to be named for the cod, an important and very popular food fish of the North Atlantic and North Pacific oceans. She was launched on 21 March 1943, and commissioned on 21 June 1943.\nCod is now a National Historic Landmark, preserved as a museum ship and memorial permanently moored in Cleveland, Ohio, and is open to visitors daily from May to November.\n== Construction and commissioning ==\nCod's keel was laid down by the Electric Boat Company at Groton, Connecticut, on 21 July 1942. The submarine's four main Cleveland Model 16-248 V16 diesel engines and one Cleveland Model 8-268 auxiliary diesel engine were built by General Motors Cleveland Diesel Engine Division on Cleveland's west side. She was launched on 21 March 1943, sponsored by Mrs. G.M. Mahoney, and commissioned on 21 June 1943 with Commander James C. Dempsey, USN in command. Commander Dempsey had already won fame by sinking the first Japanese destroyer lost in World War II while in command of the submarine USS S-37 (SS-142).\n== World War II ==\nOn 30 August 1943, the American Type C1-B cargo ship SS Alcoa Patriot opened gunfire on Cod in the Caribbean Sea at 12°25′N 076°03′W, about 120 nautical miles (220 km; 140 mi) north-northwest of Barranquilla, Colombia, and 330 nautical miles (610 km; 380 mi) east of the northern entrance to the Panama Canal. Less than three hours later, Alcoa Patriot again sighted Cod and fired on her at 12°02′N 076°04′W, about 105 nautical miles (194 km; 121 mi) northwest of Barranquilla and 310 nautical miles (570 km; 360 mi) east of the northern entrance to the Panama Canal. Cod suffered no damage or casualties in either incident.\n=== First patrol, October 1943 – January 1944 ===\nCod arrived in Brisbane, Australia, on 2 October 1943 to prepare for her first war patrol. She sailed from there 20 days later. Penetrating the South China Sea, she contacted few targets, and launched an attack only once, on 29 November, with unobserved results. She returned to Fremantle, Australia, to refit from 16 December 1943 to 11 January 1944.\n=== Second patrol, February 1944 – March 1944 ===\nCod put to sea for her second war patrol in the South China Sea, off Java, and off Halmahera. On 16 February, she surfaced to sink a sampan by gunfire, and on 23 February, torpedoed a Japanese merchantman. She sent another to the bottom on 27 February, Taisoku Maru (2,473 tons) and two days later attacked a third, only to be forced deep by a concentrated depth charging delivered by a Japanese escort ship.\n=== Third patrol, March 1944 – June 1944 ===\nRefitting at Fremantle again from 13 March – 6 April 1944, Cod sailed to the Sulu Sea and the South China Sea off Luzon for her third war patrol. On 10 May, she attacked a heavily escorted convoy of 32 ships and sank the destroyer Karukaya and cargo merchantman Shohei Maru (7,256 tons) before the escorts drove her down with depth charges. She returned to Fremantle to replenish on 1 June 1944.\n=== Fourth patrol, July 1944  – August 1944 ===\nCod was put to sea again 3 July on her fourth war patrol. She ranged from the coast of Luzon to Java. She sank the converted net tender, Seiko Maru (708 tons) on 3 August, and a landing craft, LSV-129, on 14 August, and, once more successful, she returned to Fremantle 25 August.\n=== Fifth patrol, September 1944  – November 1944 ===\nCod put to sea on her fifth war patrol 18 September 1944, bound for Philippine waters. She made her first contact, a cargo ship, Tatsushiro Maru (6,886 tons) on 5 October, and sank it. Two days later, she inflicted heavy damage on a tanker. Contacting a large convoy on 25 October, Cod launched several attacks without success. With all her torpedoes expended, she continued to ",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "1943년 물속에서 탄생한 잠수함이 오늘은 호수 위 박물관이라면?",
+      "sentences": 5
+    },
+    "narration": "1943년 물속에서 탄생한 잠수함이 오늘은 호수 위 박물관이라면? 가토급 잠수함 USS Cod는 1943년 3월 21일에 진수하고 6월 21일에 정식 취역했습니다. 전쟁이 끝난 뒤에도 그 모습은 보존돼 현재 오하이오 주 클리버랜드에 있는 이리 호수에 영구 정박 중이며, 매년 5월부터 11월까지 매일 개방되는 국가 사적지(National Historic Landmark)로 운영됩니다. 그런데 미국 해군에서 물고기 이름을 딴 잠수함은 이 선박 하나뿐이라는 점도 흥미롭습니다. 물속에서 활약하던 전쟁 무기가 이제는 평화로운 호수 위에서 방문객을 맞이한다는 사실, 생각보다 더 특별하지 않나요?",
+    "title_line1": "잠수함, 호수 박물관",
+    "title_line2": "전쟁 무기, 평화로?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "1943년 물속 *탄생*"
+      },
+      {
+        "s": 3,
+        "text": "클리블랜드 *호수* 박물관"
+      },
+      {
+        "s": 4,
+        "text": "*물고기* 이름 잠수함"
+      },
+      {
+        "s": 5,
+        "text": "전쟁 무기 *평화* 호수"
+      }
+    ],
+    "image_queries": [
+      "1943 submarine launch",
+      "USS Cod launch",
+      "Cleveland Lake museum",
+      "fish named submarine",
+      "war weapon peace lake",
+      "USS Cod",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "USSCod",
+      "Gato급잠수함",
+      "클리블랜드호수",
+      "전쟁잠수함"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "잠수함 USS Cod 역사",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1943년 3월 21일",
+          "value": null,
+          "text": "진수"
+        },
+        {
+          "label": "1943년 6월 21일",
+          "value": null,
+          "text": "취역"
+        },
+        {
+          "label": "현재",
+          "value": null,
+          "text": "이리 호수 정박"
+        },
+        {
+          "label": "5월-11월",
+          "value": null,
+          "text": "개방"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "1943 submarine launch, documentary scene",
+      "USS Cod launch, documentary scene",
+      "Cleveland Lake museum, documentary scene",
+      "fish named submarine, documentary scene",
+      "war weapon peace lake, documentary scene",
+      "USS Cod, documentary scene",
+      "United States landmark, documentary scene",
+      "United States culture, documentary scene",
+      "United States street, documentary scene",
+      "United States people, documentary scene"
+    ],
+    "ai_prompts_done": [
+      "1943 submarine launch, documentary scene",
+      "USS Cod launch, documentary scene",
+      "Cleveland Lake museum, documentary scene",
+      "fish named submarine, documentary scene",
+      "war weapon peace lake, documentary scene",
+      "USS Cod, documentary scene",
+      "United States landmark, documentary scene",
+      "United States culture, documentary scene",
+      "United States street, documentary scene",
+      "United States people, documentary scene"
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "1943 submarine launch, documentary scene"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "USS Cod launch, documentary scene"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Cleveland Lake museum, documentary scene"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "fish named submarine, documentary scene"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "war weapon peace lake, documentary scene"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "USS Cod, documentary scene"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "United States landmark, documentary scene"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "United States culture, documentary scene"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "United States street, documentary scene"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "United States people, documentary scene"
+      }
+    ],
+    "image_queries_done": [
+      "1943 submarine launch",
+      "USS Cod launch",
+      "Cleveland Lake museum",
+      "fish named submarine",
+      "war weapon peace lake",
+      "USS Cod",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0852_미국_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0852_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0852_미국.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0852_미국.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "히람 T. 스미스(Hiram T. Smith)가 메인 주 아루스토크 전쟁에서 유일한 사망자로 기억되는 이유",
