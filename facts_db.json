@@ -69262,7 +69262,7 @@
     "verify_note": "Aegean dispute",
     "confidence": "source",
     "created_at": "2026-11-08T07:43:46.508145+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "narration": "에게해 작은 암초 ‘이미아’가 1996년 양국 군함을 맞대고 대치하게 만든 이유, 궁금하지 않으신가요? 그리스와 터키는 1970년대부터 영해·공역·배타적경제수역(EEZ)·섬 영유권을 놓고 갈등해 왔습니다. 1987년에는 에게해 해저 석유 탐사권을 두고 군사적 긴장이 최고조에 달했고, 1996년 초에는 이미아 암초를 두고 양국 함정이 직접 마주했습니다. 국제사회와 외교적 개입으로 전면 충돌은 피했지만, 영해·공역·해저 자원 문제는 해결되지 않은 채 남아 있습니다. 2026년 현재도 양 정상은 대화를 이어가지만, 섬 주변 해역을 둘러싼 대립은 여전히 지속되고 있습니다.",
     "title_line1": "그리스·터키, 전쟁 직전",
     "title_line2": "작은 암초가 부른 전쟁 위기",
@@ -69303,7 +69303,10 @@
       "naval vessels confrontation",
       "diplomatic mediation meeting",
       "Erdogan Mitsotakis bilateral talks Turkish Greek flags 2026",
-      "handshake over map"
+      "handshake over map",
+      "Aegean dispute",
+      "Turkey landmark",
+      "Turkey culture"
     ],
     "scene_count": 10,
     "narration_original": "1987년과 1996년에 전쟁 한 걸음만 남겨두고 멈췄다는 사실, 알고 계셨나요? 그리스와 터키는 에게해에서 영해·공역·배타적 경제수역·대륙붕·비행정보구역·비무장지대까지 여러 영역을 두고 끊임없이 마찰을 빚어 왔습니다. 양국은 각각 해상 경계선을 다르게 주장하고, 항공권한을 서로 침범한다는 이유로 군용기를 격돌시키기도 했죠.  \n\n그런데 1970년대 이후 이 갈등이 지속되면서, 두 나라 사이의 신뢰는 크게 흔들렸습니다. 에게해의 섬들에 대한 주권 문제와 해저 자원 탐사권이 얽히면서, 매번 외교적 협상으로 위기를 모면했지만 전쟁 직전까지 치닫는 순간도 몇 차례 있었습니다.  \n\n이러한 긴장은 국제 관계 연구와 양국 정부 발표를 토대로 정리된 것이며, 실제 상황은 여전히 복잡합니다. 결국, 에게해는 오늘도 평화와 전쟁 사이의 얇은 선 위에 서 있습니다.",
@@ -69316,12 +69319,58 @@
       "rocky islet sovereignty",
       "naval vessels confrontation",
       "diplomatic mediation meeting",
-      "modern naval patrol Aegean",
-      "handshake over map"
+      "Erdogan Mitsotakis bilateral talks Turkish Greek flags 2026",
+      "handshake over map",
+      "Aegean dispute",
+      "Turkey landmark",
+      "Turkey culture"
     ],
     "image_credits": [
       {
         "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aerial view of the tiny Imia islet in the Aegean Sea with two naval warships fro"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close-up low-angle shot of the rocky Imia islet with Greek and Turkish destroyer"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide panoramic scene of the Aegean Sea in the 1970s showing Greek and Turkish co"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Overhead satellite-style view of the Aegean archipelago in the 1970s, highlighti"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dramatic dusk scene of 1987 offshore drilling rigs near the Aegean seabed, with "
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "geralt",
+        "page": "https://pixabay.com/photos/erdogan-turkey-president-politician-2537864/",
+        "id": 2537864
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dynamic mid‑air shot of Greek and Turkish naval vessels circling Imia islet in 1"
+      },
+      {
+        "scene": 8,
         "source": "commons",
         "user": "Public domain / CC0",
         "license": "Public domain",
@@ -69330,50 +69379,18 @@
         "id": "c:37379"
       },
       {
-        "scene": 2,
+        "scene": 9,
         "source": "pixabay",
-        "user": "ambquinn",
-        "page": "https://pixabay.com/photos/oil-rig-oil-platform-oil-rig-2205542/",
-        "id": 2205542
+        "user": "Konevi",
+        "page": "https://pixabay.com/photos/turkey-istanbul-prayer-mosque-10476496/",
+        "id": 10476496
       },
       {
-        "scene": 3,
+        "scene": 10,
         "source": "pixabay",
-        "user": "Sonyuser",
-        "page": "https://pixabay.com/photos/lake-mountains-banff-national-park-5961239/",
-        "id": 5961239
-      },
-      {
-        "scene": 4,
-        "source": "pixabay",
-        "user": "sunu_dhadho",
-        "page": "https://pixabay.com/photos/warship-navy-battleship-submarine-5412870/",
-        "id": 5412870,
-        "type": "photo"
-      },
-      {
-        "scene": 5,
-        "source": "pixabay",
-        "user": "mary1826",
-        "page": "https://pixabay.com/illustrations/reconciler-ombudsman-conciliator-1906385/",
-        "id": 1906385,
-        "type": "illustration"
-      },
-      {
-        "scene": 6,
-        "source": "pixabay",
-        "user": "geralt",
-        "page": "https://pixabay.com/illustrations/erdogan-turkey-democracy-politician-2155938/",
-        "id": 2155938,
-        "type": "illustration"
-      },
-      {
-        "scene": 7,
-        "source": "pixabay",
-        "user": "MasterTux",
-        "page": "https://pixabay.com/photos/adventure-treasure-map-old-world-map-2528477/",
-        "id": 2528477,
-        "type": "photo"
+        "user": "nehayaldesin",
+        "page": "https://pixabay.com/photos/sultan-ahmet-mosque-cami-mosque-6604492/",
+        "id": 6604492
       }
     ],
     "image_source": "pixabay",
@@ -69506,7 +69523,79 @@
     },
     "redo_ts": 1795474750.5690885,
     "narration_before_fix": "에게해 작은 암초 ‘이미아’가 1996년 양국 군함을 맞대고 대치하게 만든 이유, 궁금하지 않으신가요? 그리스와 터키는 1970년대부터 영해·공역·배타적경제수역(EEZ)·섬 영유권을 놓고 갈등해 왔습니다. 1987년에는 에게해 해저 석유 탐사권을 두고 군사적 긴장이 최고조에 달했고, 1996년 초에는 이미아 암초를 두고 양국 함정이 직접 마주했습니다. 터키는 그리스 섬을 기준으로 한 EEZ를 인정하지 않아 해양 경계가 겹쳤고, 양측은 각각 6해리 영해와 그에 따른 공역을 주장했습니다. 국제사회와 외교적 개입으로 전면 충돌은 피했지만, 영해·공역·해저 자원 문제는 해결되지 않은 채 남아 있습니다. 2026년 현재도 양 정상은 대화를 이어가지만, 섬 주변 해역을 둘러싼 대립은 여전히 지속되고 있습니다. 결국 이미아 하나가 두 차례 전쟁 위기의 불씨가 되었던 것이죠.",
-    "review_ok": true
+    "review_ok": true,
+    "hashtags": [
+      "이미아암초",
+      "에게해분쟁",
+      "터키그리스",
+      "EEZ분쟁",
+      "해저석유"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "에게해 갈등 연대기",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1970년대",
+          "value": null,
+          "text": "영해·공역·EEZ·섬 영유권 갈등"
+        },
+        {
+          "label": "1987년",
+          "value": null,
+          "text": "해저 석유 탐사 긴장 최고조"
+        },
+        {
+          "label": "1996년",
+          "value": null,
+          "text": "이미아 암초 대치"
+        },
+        {
+          "label": "2026년",
+          "value": null,
+          "text": "정상 대화·해역 대립 지속"
+        }
+      ],
+      "none": false
+    },
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0579_터키_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0579_터키_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "Aerial view of the tiny Imia islet in the Aegean Sea with two naval warships from Greece and Turkey facing each other across the water, 1996 era, dramatic sunrise lighting.",
+      "Close-up low-angle shot of the rocky Imia islet with Greek and Turkish destroyers anchored nearby, their hulls parallel, 1996, tense atmosphere, clear sky.",
+      "Wide panoramic scene of the Aegean Sea in the 1970s showing Greek and Turkish coast guard vessels patrolling near disputed islands, with distant horizon and calm waters.",
+      "Overhead satellite-style view of the Aegean archipelago in the 1970s, highlighting overlapping maritime boundaries and contested islands between Greece and Turkey, illustrated with colored zones.",
+      "Dramatic dusk scene of 1987 offshore drilling rigs near the Aegean seabed, with Greek and Turkish fighter jets soaring overhead, tension evident in the sky.",
+      "Side view of two modern warships from Greece and Turkey side by side at Imia in early 1996, waves crashing, clouds gathering, showing direct confrontation.",
+      "Dynamic mid‑air shot of Greek and Turkish naval vessels circling Imia islet in 1996, smoke plumes from cannons, turbulent sea, emphasizing peak military tension.",
+      "Bird's‑eye view of a diplomatic conference room in the early 2000s, with empty chairs around a round table, maps of the Aegean spread, symbolizing international mediation without text.",
+      "Sunset silhouette of a Greek and a Turkish ship anchored far apart in the Aegean, with a faint glow of distant diplomatic lights on the horizon, indicating unresolved disputes.",
+      "Contemporary 2026 scene of two leaders' silhouettes in a modern conference hall, with a large window showing the Aegean Sea and Imia islet in the background, ongoing dialogue implied."
+    ],
+    "ai_prompts_done": [
+      "Aerial view of the tiny Imia islet in the Aegean Sea with two naval warships from Greece and Turkey facing each other across the water, 1996 era, dramatic sunrise lighting.",
+      "Close-up low-angle shot of the rocky Imia islet with Greek and Turkish destroyers anchored nearby, their hulls parallel, 1996, tense atmosphere, clear sky.",
+      "Wide panoramic scene of the Aegean Sea in the 1970s showing Greek and Turkish coast guard vessels patrolling near disputed islands, with distant horizon and calm waters.",
+      "Overhead satellite-style view of the Aegean archipelago in the 1970s, highlighting overlapping maritime boundaries and contested islands between Greece and Turkey, illustrated with colored zones.",
+      "Dramatic dusk scene of 1987 offshore drilling rigs near the Aegean seabed, with Greek and Turkish fighter jets soaring overhead, tension evident in the sky.",
+      "Side view of two modern warships from Greece and Turkey side by side at Imia in early 1996, waves crashing, clouds gathering, showing direct confrontation.",
+      "Dynamic mid‑air shot of Greek and Turkish naval vessels circling Imia islet in 1996, smoke plumes from cannons, turbulent sea, emphasizing peak military tension.",
+      "Bird's‑eye view of a diplomatic conference room in the early 2000s, with empty chairs around a round table, maps of the Aegean spread, symbolizing international mediation without text.",
+      "Sunset silhouette of a Greek and a Turkish ship anchored far apart in the Aegean, with a faint glow of distant diplomatic lights on the horizon, indicating unresolved disputes.",
+      "Contemporary 2026 scene of two leaders' silhouettes in a modern conference hall, with a large window showing the Aegean Sea and Imia islet in the background, ongoing dialogue implied."
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0579_터키.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0579_터키.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "qzPvomj-irs",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-02T17:47:01.544134+09:00"
   },
   {
     "topic": "인도 승려 프레마난드 마하라지(Premanand Maharaj)의 영적 일상",
@@ -77558,40 +77647,8 @@
     "emotion": "surprise",
     "source_text": "The People's Republic of China (PRC) has a number of territorial disputes. Many of these disputes are almost identical to those that the Republic of China historically had with other countries prior to its retreat to Taiwan. Certain Chinese claims to disputed maritime territories date from prior to the 1949 proclamation of the People's Republic of China.\n== Background ==\nThe asserted territory of China largely corresponds to that of the Qing empire. Many of the PRC's disputes are also almost identical to those that the Republic of China historically had with other countries prior to its retreat to Taiwan. In its 1914 constitution, the Republic of China had asserted, \"The territory of the Chinese Republic continues the same as that of the former empire.\" The 1931 provisional constitution of the Republic of China stated, \"The territory of the Republic of China includes all the provinces, Mongolia, and Tibet.\" Certain Chinese claims to disputed maritime territories also predate the 1949 proclamation of the People's Republic of China.\n== Current disputes ==\n=== Bhutan ===\nBhutan's border with Tibet has never been officially recognized, much less demarcated. The Republic of China based in Taiwan officially maintains a territorial claim on parts of Bhutan to this day. The territorial claim was maintained by the People's Republic of China after the Chinese Communist Party took control of mainland China in the Chinese Civil War.\nThe 1959 Tibetan Rebellion and the 14th Dalai Lama's arrival in neighboring India made the security of Bhutan's border with China a necessity for Bhutan. An estimated 6,000 Tibetans fled to Bhutan and were granted asylum, although Bhutan subsequently closed its border to China, fearing more refugees to come. In July 1959, along with the occupation of Tibet, the Chinese People's Liberation Army occupied several Bhutanese exclaves in western Tibet which were under Bhutanese administration for more than 300 years and had been given to Bhutan by Ngawang Namgyal in the 17th century. These included Darchen, Labrang Monastery, Gartok and several smaller monasteries and villages near Mount Kailas.\nIn 1983, the Chinese Foreign Minister Wu Xueqian and the Bhutanese Foreign Minister Dawa Tsering held talks on establishing bilateral relations in New York. In 1984, China and Bhutan began annual, direct talks over the border dispute. In 1998, China and Bhutan signed a bilateral agreement for maintaining peace on the border. In the agreement, China affirmed its respect for Bhutan's sovereignty and territorial integrity and both sides sought to build ties based on the Five Principles of Peaceful Co-existence. However, China's building of roads on what Bhutan asserts to be Bhutanese territory, allegedly in violation of the 1998 agreement, has provoked tensions. In 2002, however, China presented what it claimed to be 'evidence', asserting its ownership of disputed tracts of land; after negotiations, an interim agreement was reached.\nOn 11 August 2016, Bhutan Foreign Minister Damcho Dorji visited Beijing, the capital of China, for the 24th round of boundary talks with Chinese Vice President Li Yuanchao. Both sides made comments to show their readiness to strengthen cooperation in various fields and their hope of settling the boundary issues. In 2024, The New York Times reported that, according to satellite imagery, China had constructed villages inside of disputed territory within Bhutan. Chinese individuals, called \"border guardians,\" received annual subsidies to relocate to newly built villages and paid to conduct border patrols.\n=== India ===\nChina and India have various ongoing territorial disputes. The disputes stem from the historical consequences of colonialism in Asia and the lack of clear historical boundary demarcations. T",
     "scene_count": 10,
-    "hashtags": [
-      "중화민국헌법",
-      "청조영토",
-      "몽골티베트",
-      "해양영유권",
-      "역사적연속성"
-    ],
-    "infographic": {
-      "on": true,
-      "kind": "timeline",
-      "title": "영해 주장 연대기",
-      "s": 1,
-      "dur": 5.0,
-      "unit": "",
-      "rows": [
-        {
-          "label": "1914년",
-          "value": null,
-          "text": "중화민국 헌법 영토 선언"
-        },
-        {
-          "label": "1931년",
-          "value": null,
-          "text": "임시 헌법 영토 포함"
-        },
-        {
-          "label": "1949년",
-          "value": null,
-          "text": "PRC 건국 후 연속"
-        }
-      ],
-      "none": false
-    },
-    "prev_narration": "청나라 영토를 근거로, 중국은 1914년 ‘전제국과 동일’이라는 헌법 조항부터 해양 영유권을 주장해 왔습니다. 1931년 임시 헌법에서도 ‘전 지방·몽골·티베트 포함’이라고 명시돼, 청조 영토 개념이 공식화됐습니다. 이 선언은 1949년 중화인민공화국이 수립되기 전, 이미 중화민국이 동일하게 제기했으며, 건국 후에도 그대로 이어졌습니다. 따라서 “1949년 이전부터 영해를 주장했다”는 사실은 PRC만의 새로운 주장이라기보다, 청나라 시대부터 두 차례 반복된 역사적 선언의 연속임을 알 수 있습니다. 이 연속성이 오늘날 남중국해·동중국해 분쟁을 이해하는 핵심 단서가 됩니다."
+    "prev_narration": "중화인민공화국이 오늘도 주장하는 해양 영유권, 그 중 절반은 1949년 이전부터 이미 “중화민국”이 선언한 것이었습니다.  \n\n1914년 중화민국 헌법은 “중화민국 영토는 옛 제국과 같다”고 명시했고, 1931년 임시 헌법은 “전 지방·몽골·티베트를 포함한다”고 적었습니다. 이때부터 남중국해·동해·남해 등 해역을 자국 영해로 기록했으며, 지도와 조약에 표기된 바 있습니다.  \n\n공산당이 1949년 정권을 차지해 중화인민공화국이 되면서, 기존의 영유권 주장은 그대로 이어졌고, 현재 국제 분쟁에 등장하는 대부분의 해양 주장 역시 그 연장선에 있습니다. 즉, 오늘날 중국이 새로 만든 주장이라기보다, 100여 년 전부터 이어온 ‘역사적 연속성’이 그대로 재현된 것입니다.  \n\n역사는 반복됩니다. 오늘도 그 흔적은 바다 위에 남아 있습니다.",
+    "resolve_n": 1
   },
   {
     "topic": "일본(Japan)의 영토, 75%가 산악지대",
