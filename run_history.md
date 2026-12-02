@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-02 21:06:31 (KST) · 기록 2556건 · 소재 870개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-02 21:50:27 (KST) · 기록 2557건 · 소재 871개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -31,7 +31,7 @@
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 127 | 0 | 3분 15초 |
 | promote_ready | 227 | 0 | 53초 |
-| rap_short | 119 | 4 | 37분 57초 |
+| rap_short | 120 | 4 | 38분 31초 |
 | redo_videos | 42 | 0 | 14초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 21:48 | PC | rap_short | rap_short.py make --index 852 | ✅ | 33초 |  |
 | 21:06 | PC | upload_to_youtube | upload_to_youtube.py --indexes 852 --daily-max 20 | ✅ | 1분 53초 |  |
 | 21:04 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 852 | ✅ | 1초 |  |
 | 20:49 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 851 | ✅ | 1초 |  |
