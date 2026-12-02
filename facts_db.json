@@ -62822,7 +62822,7 @@
     "verify_note": "Mohammad Reza Pahlavi",
     "confidence": "source",
     "created_at": "2026-11-03T17:55:48.949357+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-11-11",
@@ -62844,7 +62844,50 @@
     "scene_count": 10,
     "prev_status": "scripted",
     "prev_narration": "‘왕중의왕’이라 스스로 부른 이유가 궁금하지 않으신가요? 이란의 마지막 샤, 모하마드 레자 팔라비는 1941년부터 1979년까지 통치하면서 ‘샤왕왕(شاهنشاه)’, ‘아리아메흐르(آریامهر)’, ‘보즈르고 아르테시탄(بزرگ ارتشداران)’이라는 세 가지 칭호를 동시에 사용했습니다. 그는 자신을 단순 군주가 아니라 ‘대군대장’에 버금가는 존재로 만들고 싶었습니다. 그런데 실제로 그는 군대 장군까지 자처하며, ‘보즈르고 아르테시탄’이라는 명칭으로 군대 최고 지휘관임을 강조했습니다. 이러한 다중 칭호는 그의 통치 기간에만 공식적으로 쓰였으며, 그가 사라진 뒤에는 더 이상 사용되지 않았습니다. 결국 ‘왕중의왕’이라는 자칭은 권위와 군사력을 동시에 과시하려는 그의 의도였던 셈이죠.",
-    "resolve_n": 2
+    "resolve_n": 2,
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [3] 삭제(근거 없음 지적)",
+      "ground_done": true
+    },
+    "narration": "샤왕왕은 1941년부터 1979년까지 38년간 ‘왕 중의 왕’이라는 칭호를 스스로 사용했습니다. 모하마드 레자 팔라비는 즉위와 동시에 ‘샤왕왕(Shah Shah)’, ‘아리아메흐르(Aryamehr)’, ‘보즈르고 아르테시탄(Bozorg Arteshtaran)’이라는 세 가지 명칭을 공식적으로 채택했으며, 각각 ‘왕 중의 왕’, ‘아리아인의 빛’, ‘대군대장’이라는 뜻을 담고 있습니다. 이 칭호들은 그의 통치 기간 동안만 인정됐고, 1979년 혁명 이후 사라졌습니다. 결국 ‘왕 중의 왕’이라는 자칭은 그의 절대 권력과 군사적 위상을 동시에 과시하려는 의도였다고 볼 수 있습니다.",
+    "title_line1": "이란 샤의 다중 칭호",
+    "title_line2": "왜 왕중의왕이라?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "왕 중의 왕 *왕*"
+      },
+      {
+        "s": 2,
+        "text": "삼중 칭호 *삼중*"
+      },
+      {
+        "s": 3,
+        "text": "군사 권위 *군사*"
+      },
+      {
+        "s": 5,
+        "text": "혁명 후 사라짐 *혁*"
+      }
+    ],
+    "image_queries": [
+      "king of kings",
+      "three titles",
+      "military authority",
+      "Iranian palace",
+      "disappeared after revolution"
+    ],
+    "hashtags": [
+      "샤왕왕",
+      "아리아메흐르",
+      "보즈르고아르테시탄",
+      "모하마드레자팔라비",
+      "이란혁명"
+    ],
+    "narration_before_fix": "샤왕왕은 1941년부터 1979년까지 38년간 ‘왕 중의 왕’이라는 칭호를 스스로 사용했습니다. 모하마드 레자 팔라비는 즉위와 동시에 ‘샤왕왕(Shah Shah)’, ‘아리아메흐르(Aryamehr)’, ‘보즈르고 아르테시탄(Bozorg Arteshtaran)’이라는 세 가지 명칭을 공식적으로 채택했으며, 각각 ‘왕 중의 왕’, ‘아리아인의 빛’, ‘대군대장’이라는 뜻을 담고 있습니다. 그는 군인 출신으로 장군 직함까지 자처해 군 최고위층의 권위를 자신에게 집중시켰습니다. 이 칭호들은 그의 통치 기간 동안만 인정됐고, 1979년 혁명 이후 사라졌습니다. 결국 ‘왕 중의 왕’이라는 자칭은 그의 절대 권력과 군사적 위상을 동시에 과시하려는 의도였다고 볼 수 있습니다.",
+    "review_ok": true
   },
   {
     "topic": "인형 전시로 전해지는 남인도 신화",
@@ -88652,7 +88695,7 @@
     "caveat": "이 내용은 영국 중세 의회 기록에 근거한 것이며, 일부 해석은 학자마다 차이가 있을 수 있습니다.",
     "confidence": "source",
     "verify_note": "1327년 의회",
-    "status": "scripted",
+    "status": "video_done",
     "created_at": "2026-11-28T01:08:47.884369+00:00",
     "theme": "키워드",
     "source_url": "https://ko.wikipedia.org/wiki/1327%EB%85%84_%EC%9D%98%ED%9A%8C",
@@ -88701,7 +88744,11 @@
       "parliament new king proclamation",
       "medieval parliament chamber",
       "parliament ruling without king",
-      "medieval council decision"
+      "medieval council decision",
+      "1327년 의회",
+      "United Kingdom landmark",
+      "United Kingdom culture",
+      "United Kingdom street"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -88755,7 +88802,121 @@
     },
     "narration_before_fix": "왕이 사라진 1327년, 웨스트민스터 의회는 과연 어떤 결정을 내렸을까요? 1월 7일 에드워드 2세가 폐위된 뒤, 14세 에드워드 왕자는 “왕국 수호자”로 임명됐지만 아직 왕위에 오르지 않았습니다. 같은 날 의회는 2개월간 진행된 회의 끝에 새 군주, 에드워드 3세를 공식 선포했습니다. 이때 의회는 왕이 직접 참석하지 않은 중세 영국 의회로는 드물었으며, 왕위 계승 절차와 함께 즉각적인 왕권 교체를 확정했습니다. 국왕이 부재한 상황에서도 귀족과 신하들은 회의장을 채우고, 새로운 왕을 선포함으로써 권력 공백을 메웠습니다. 결국 왕이 없었음에도 의회는 단순 보조를 넘어 실제 정치 무대로서 역할을 완수했으며, 그 순간 영국 왕권 체제는 의회의 힘으로 유지되었습니다.",
     "review_ok": true,
-    "review_needed": true
+    "review_needed": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0748_잉글랜드_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0748_잉글랜드_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "1327 empty parliament, documentary scene",
+      "prince appointment ceremony, documentary scene",
+      "parliament new king proclamation, documentary scene",
+      "medieval parliament chamber, documentary scene",
+      "parliament ruling without king, documentary scene",
+      "medieval council decision, documentary scene",
+      "1327년 의회, documentary scene",
+      "United Kingdom landmark, documentary scene",
+      "United Kingdom culture, documentary scene",
+      "United Kingdom street, documentary scene"
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "commons",
+        "user": "Rs-nourse",
+        "license": "CC BY-SA 4.0",
+        "title": "Armorial Bearings of the DE LA LEEs (or Lallee) of Herefordshire.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Armorial_Bearings_of_the_DE_LA_LEEs_(or_Lallee)_of_Herefordshire.png",
+        "id": "c:42357923"
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "U.S. Army photo by Spc. Elijah Campbell",
+        "license": "Public domain",
+        "title": "Command Sgt Maj Daniel Wallace Promotion Ceremony (9690403).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Command_Sgt_Maj_Daniel_Wallace_Promotion_Ceremony_(9690403).jpg",
+        "id": "c:192399999"
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Squirrel_photos",
+        "page": "https://pixabay.com/photos/the-beehive-new-zealand-wellington-5489698/",
+        "id": 5489698
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "ClickerHappy",
+        "page": "https://pixabay.com/photos/binnenhof-the-hague-politics-1453078/",
+        "id": 1453078
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "bubbiomarco",
+        "page": "https://pixabay.com/photos/parliament-building-illuminated-5960363/",
+        "id": 5960363
+      },
+      {
+        "scene": 6,
+        "source": "commons",
+        "user": "Lincolnshire County Council, Adam Daubney, 2018-09-20 16:06:07",
+        "license": "CC BY 2.0",
+        "title": "Medieval silver dice (FindID 902773-1028199).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Medieval_silver_dice_(FindID_902773-1028199).jpg",
+        "id": "c:97360011"
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "Felix-Mittermeier",
+        "page": "https://pixabay.com/photos/bundestag-german-flag-parliament-2463236/",
+        "id": 2463236
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "Julius_Silver",
+        "page": "https://pixabay.com/photos/london-landmark-tower-bridge-3078109/",
+        "id": 3078109
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "hurk",
+        "page": "https://pixabay.com/photos/museum-architecture-london-landmark-458321/",
+        "id": 458321
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "eduardovieiraphoto",
+        "page": "https://pixabay.com/photos/york-minster-road-town-street-5950966/",
+        "id": 5950966
+      }
+    ],
+    "image_queries_done": [
+      "1327 empty parliament",
+      "prince appointment ceremony",
+      "parliament new king proclamation",
+      "medieval parliament chamber",
+      "parliament ruling without king",
+      "medieval council decision",
+      "1327년 의회",
+      "United Kingdom landmark",
+      "United Kingdom culture",
+      "United Kingdom street"
+    ],
+    "image_source": "pixabay",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0748_잉글랜드.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0748_잉글랜드.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "Cs6W6B0vnqY",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-03T07:48:42.399159+09:00"
   },
   {
     "topic": "선사시대 석조 예술의 발견",
