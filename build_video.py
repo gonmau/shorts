@@ -1088,6 +1088,8 @@ def main():
             item = items[idx]
             if idx < args.start:
                 continue
+            if item.get("rap") or item.get("status") == "rejected":
+                continue      # 랩 복제·폐기 소재는 일반 제작 대상이 아님 (랩은 rap_short 흐름에서 --index 로 만든다)
             if (
                 item.get("status_tts_v2") == "done"
                 and item.get("status_v6") != "video_done"
@@ -1097,7 +1099,8 @@ def main():
                 targets.append((idx, item))
 
         if args.limit:
-            targets = targets[:args.limit]
+            _want = args.limit
+            targets = targets[:_want + 5]      # 앞 소재가 실패해도(이미지 누락 등) 다음 소재로 넘어가 limit 개를 채운다
 
     if not targets:
         print("처리할 항목이 없습니다.")
@@ -1105,7 +1108,10 @@ def main():
 
     success = 0
 
+    _lim = args.limit if (args.index is None and args.limit) else None
     for idx, item in targets:
+        if _lim and success >= _lim:
+            break
         try:
             out = build_one(idx, item)
             save_db(db)

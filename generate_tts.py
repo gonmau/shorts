@@ -230,6 +230,8 @@ def main():
             f = db[i]
             if i < args.start:
                 continue
+            if f.get("rap") or f.get("status") == "rejected":
+                continue  # 랩 복제 소재는 랩 전용 흐름에서만 만든다(일반 제작에 섞이면 이미지가 없어 실패해 자리만 차지함)
             if f.get("video_path_v6"):
                 continue  # 영상이 이미 만들어진 소재
             if f.get("status") not in ("scripted", "tts_done"):
