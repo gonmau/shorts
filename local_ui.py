@@ -79,6 +79,8 @@ TTS_CFG.setdefault("voice", "M1" if EN else "F1")
 TTS_CFG.setdefault("rate", 8 if EN else -3)
 TTS_CFG.setdefault("edge", EDGE_VOICES[0])
 TTS_CFG.setdefault("caption", "script")
+TTS_CFG.setdefault("reveal", "karaoke")
+REVEAL_LABELS = {"karaoke": "읽은 만큼 노랗게 (기본)", "word": "단어가 한 개씩 쌓임 (랩 방식)", "type": "타자기 (글자 단위)", "off": "효과 없음"}
 TTS_CFG.setdefault("engine", "auto")
 TTS_CFG.setdefault("target_sec", 0)
 TTS_CFG.setdefault("tv_fx", False)         # 영상 처음/끝에 옛날 TV 켜짐·꺼짐 효과
@@ -189,7 +191,7 @@ if TTS_CFG.get("gh_auto") and _gh_token() and "hist_boot" not in st.session_stat
 
 def tts_env():
     return {f"SUPERTONIC_VOICE_{LANG.upper()}": TTS_CFG["voice"], "TTS_RATE": f"{int(TTS_CFG['rate']):+d}%",
-            "TTS_EDGE_VOICE": TTS_CFG["edge"], "CAPTION_MODE": TTS_CFG["caption"],
+            "TTS_EDGE_VOICE": TTS_CFG["edge"], "CAPTION_MODE": TTS_CFG["caption"], "CAPTION_REVEAL": TTS_CFG.get("reveal", "karaoke"),
             "TTS_ORDER": ENGINE_ORDER.get(TTS_CFG["engine"], ENGINE_ORDER["auto"]),
             "SCENE_COUNT": str(int(TTS_CFG.get("scenes") or 10)),
             "CROSS_CHECK": "1" if TTS_CFG.get("cross") else "0",
@@ -401,6 +403,10 @@ with T4a:
     TTS_CFG["caption"] = st.radio("자막 방식", _ck, _ck.index(TTS_CFG["caption"]) if TTS_CFG["caption"] in _ck else 0, horizontal=True, key="v_caption",
                                   format_func=lambda k: CAP_LABELS[k],
                                   help="대본 자막: 음성 속도에 맞춰 대본을 보여줌 / 핵심 문구: 대본 중 강조 문구만 (review.txt의 핵심 줄 사용) / SRT만: 영상엔 자막 없이 .srt 파일만 (유튜브 스튜디오에서 올리면 시청자가 켜고 끌 수 있음). .srt 파일은 어떤 방식이든 같이 만들어집니다. 롱폼은 핵심 문구 방식이 없어 대본 자막으로 나옵니다. 둘 다: 아래엔 대본 자막, 이미지 위쪽엔 핵심 문구(쇼츠만)")
+    _rk = list(REVEAL_LABELS)
+    TTS_CFG["reveal"] = st.radio("자막 효과 (일반 영상, 대본 자막일 때)", _rk, _rk.index(TTS_CFG.get("reveal")) if TTS_CFG.get("reveal") in _rk else 0, horizontal=True, key="v_reveal",
+                                 format_func=lambda k: REVEAL_LABELS[k],
+                                 help="무음으로 보는 시청자를 위한 효과. 읽은 만큼 노랗게: 줄 전체를 보여주고 읽는 부분이 노랗게 물듦 / 한 개씩 쌓임: 단어가 나올 때마다 늘어남(랩 방식) / 타자기: 글자 하나씩. 단어 시각은 글자 수로 추정합니다. 이미 만든 영상엔 redo 후 5단계 렌더링으로 적용. 랩 영상은 항상 단어 쌓기")
     TTS_CFG["tv_fx"] = st.checkbox("📺 영상 처음·끝에 옛날 TV 켜짐/꺼짐 효과", bool(TTS_CFG.get("tv_fx")), key="tv_fx_cb",
                                    help="시작: 가운데 빛줄이 위아래로 열리며 켜짐(0.5초) / 끝: 줄로 닫혔다 점으로 꺼짐(0.55초). 음성은 그대로. 이미 만든 영상엔 redo 후 5단계 렌더링으로 적용")
     TTS_CFG["info_off"] = not st.checkbox("📊 대본에 맞는 인포그래픽 자동 넣기 (수치·순서·비교가 있는 대본만)", not TTS_CFG.get("info_off"), key="info_cb",

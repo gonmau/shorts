@@ -35,6 +35,8 @@ def env_from(s, is_en=IS_EN):
         e["TTS_EDGE_VOICE"] = str(s["edge"])
     if s.get("caption"):
         e["CAPTION_MODE"] = str(s["caption"])
+    if s.get("reveal"):
+        e["CAPTION_REVEAL"] = str(s["reveal"])
     if s.get("engine"):
         e["TTS_ORDER"] = ENGINE_ORDER.get(s["engine"], ENGINE_ORDER["auto"])
     try:

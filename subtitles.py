@@ -113,21 +113,76 @@ def split_chunks(sentence, max_lines=MAX_LINES):
 FULL = {}      # (시작시각, 부분 텍스트) -> 전체 줄 텍스트. 랩 자막 '한 단어씩 박기' 때 자리를 고정하려고 쓴다
 
 
-def make_cues(timings, audio_duration, reveal=False):
+def reveal_style():
+    """일반(비랩) 영상의 자막 효과. CAPTION_REVEAL: karaoke(기본: 줄 전체를 보여주고 읽은 부분이 노랗게 물듦, 무음 시청자도 미리 읽을 수 있음) /
+    word(랩처럼 단어가 나올 때마다 한 단어씩 쌓임) / type(타자기: 음절 단위로 한 글자씩) / off(예전 방식: 조각 통째로)"""
+    import os
+    m = (os.environ.get("CAPTION_REVEAL") or "karaoke").strip().lower()
+    return m if m in ("karaoke", "word", "type", "off") else "karaoke"
+
+
+def estimate_words(timings):
+    """단어별 시작 시각이 없는 문장(일반 TTS)에 글자 수 비례로 단어 시작 시각을 추정해 넣는다. 쉼표·마침표 뒤에는 짧은 쉼을 더한다."""
+    out = []
+    for t in timings:
+        t = dict(t)
+        toks = str(t.get("text", "")).split()
+        if toks and not t.get("words"):
+            st, en = float(t["start"]), float(t["end"])
+            w = []
+            for k, tok in enumerate(toks):
+                n = max(1.0, sum(2.0 if ch.isdigit() else 1.0 for ch in tok if not re.match(r"[.,!?…~\-—·'\"“”‘’()]", ch)))
+                pause = 1.6 if (re.search(r"[,，]$", tok) and k + 1 < len(toks)) else (2.4 if re.search(r"[.!?]$", tok) and k + 1 < len(toks) else 0.0)
+                w.append((n, pause))
+            tot = sum(n + p for n, p in w) or 1.0
+            acc, ws = 0.0, []
+            for n, p in w:
+                ws.append({"start": st + (en - st) * acc / tot})
+                acc += n + p
+            t["words"] = ws
+        out.append(t)
+    return out
+
+
+def make_cues(timings, audio_duration, reveal=False, chars=False):
     """[(시작, 끝, 텍스트)]. timings = [{start,end,text}] (TTS 문장 시간).
-    reveal=True 이고 문장에 words(단어별 시작 시각)가 있으면 단어가 나올 때마다 한 단어씩 늘어나는 조각으로 만든다(랩 자막)."""
+    reveal=True 이고 문장에 words(단어별 시작 시각)가 있으면 단어가 나올 때마다 한 단어씩 늘어나는 조각으로 만든다(랩 자막, 일반 영상의 karaoke/word).
+    chars=True 면 단어 안을 글자(음절) 단위로 쪼개 타자기처럼 한 글자씩 늘어나게 한다. 2줄을 넘는 긴 문장은 자막 조각 단위로 나눠 같은 방식으로 처리한다."""
     cues = []
     for t in timings:
         st, en = float(t["start"]), float(t["end"])
         if en <= st or not str(t["text"]).strip():
             continue
         ws = t.get("words") or []
-        if reveal and ws and len(wrap(t["text"])) <= MAX_LINES:
-            toks = str(t["text"]).split()
-            if len(toks) == len(ws):
-                for k, w in enumerate(ws):
-                    a = float(w["start"]); b = float(ws[k + 1]["start"]) if k + 1 < len(ws) else en
-                    cues.append([a, b, " ".join(toks[:k + 1]), st, en, "R", str(t["text"]).strip(), k + 1 == len(ws)])
+        toks = str(t["text"]).split()
+        if reveal and ws and len(toks) == len(ws):
+            if len(wrap(t["text"])) <= MAX_LINES:
+                parts = [toks]
+            else:
+                parts = split_chunks(t["text"])
+                parts = [p.split() if isinstance(p, str) else list(p) for p in parts]
+            if sum(len(p) for p in parts) == len(toks) and [x for p in parts for x in p] == toks:
+                base = 0
+                for p in parts:
+                    full = " ".join(p)
+                    for k in range(len(p)):
+                        g = base + k
+                        a = float(ws[g]["start"]); b = float(ws[g + 1]["start"]) if g + 1 < len(ws) else en
+                        last_part = base + len(p) == len(toks)
+                        if chars:
+                            word = p[k]; pre = " ".join(p[:k]) + (" " if k else "")
+                            m = len(word); step = (b - a) / max(1, m)
+                            # 너무 짧은 조각을 피하려고 0.12초 이상이 되도록 글자를 묶는다
+                            grp = max(1, int(0.12 / step + 0.999)) if step > 0 else m
+                            idx = list(range(grp, m, grp)) + [m]
+                            prev = 0
+                            for j in idx:
+                                ca = a + step * prev; cb = a + step * j
+                                cues.append([ca, cb, pre + word[:j], st, en, "R", full, bool(last_part and k + 1 == len(p) and j == m)])
+                                prev = j
+                        else:
+                            cues.append([a, b, " ".join(p[:k + 1]), st, en, "R", full, bool(last_part and k + 1 == len(p))])
+                    base += len(p)
                 continue
         chunks = split_chunks(t["text"])
         weights = [max(1, _nospace(c)) for c in chunks]
@@ -185,7 +240,7 @@ def panel_alpha(luma, std):
     return max(0.5, min(0.86, a))
 
 
-def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0):
+def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0, style="word"):
     """BOX_W x CAP_H RGBA 배열. 패널은 아래쪽 기준으로 놓여 1줄/2줄 모두 바닥선이 같다.
     full 이 있으면(랩 자막) 전체 줄의 자리를 기준으로 패널/줄바꿈을 잡고 text(앞부분)의 단어만 보여준다. 가장 나중에 나온 단어는 노란색."""
     font = _font()
@@ -207,6 +262,28 @@ def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0):
     img.alpha_composite(shade, (x0, y0))
     d = ImageDraw.Draw(img)
     y = y0 + PAD_Y
+    if full and style == "type":          # 타자기: 읽은 글자까지만 보이고 마지막 글자는 노랑
+        shown = len(str(text).replace(" ", "")); n = 0
+        for l in lines:
+            x = (BOX_W - _w(l, font)) / 2
+            for ch in l:
+                if ch != " ":
+                    n += 1
+                    if n <= shown:
+                        d.text((x, y), ch, font=font, fill=(255, 214, 10, 255) if n == shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+                x += _w(ch, font)
+            y += lh
+        return np.asarray(img, dtype=np.uint8).copy()
+    if full and style == "karaoke":       # 줄 전체를 보여주고(무음 시청자가 미리 읽도록) 읽은 단어까지 노랗게
+        shown = len(str(text).split()); n = 0
+        for l in lines:
+            x = (BOX_W - _w(l, font)) / 2
+            for wd in l.split():
+                n += 1
+                d.text((x, y), wd, font=font, fill=(255, 214, 10, 255) if n <= shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+                x += _w(wd + " ", font)
+            y += lh
+        return np.asarray(img, dtype=np.uint8).copy()
     if full:
         shown = len(str(text).split()); n = 0
         pop_item = None

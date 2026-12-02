@@ -930,8 +930,16 @@ def build_one(idx, item):
     caption_clips = []
     all_cues = subtitles.make_cues(timings, audio_duration)   # 대본 자막 조각 (SRT는 어떤 방식이든 같이 만든다)
     srt_text = subtitles.to_srt(all_cues)
+    _rv = "word" if item.get("rap") else subtitles.reveal_style()      # 랩=단어 박기 / 일반=karaoke(기본)·word·type·off
     if item.get("rap"):                # 랩 소재: 단어가 나올 때마다 한 단어씩 박히는 자막 (SRT 는 위의 일반 문장 자막 그대로)
         all_cues = subtitles.make_cues(timings, audio_duration, reveal=True)
+    elif _rv != "off":                 # 일반 소재: 단어 시각을 글자 수로 추정해 읽는 만큼 색이 물들거나(karaoke) 타자기처럼(type) 나타남
+        try:
+            all_cues = subtitles.make_cues(subtitles.estimate_words(timings), audio_duration, reveal=True, chars=(_rv == "type"))
+            print(f"자막 효과: {_rv} ({len(all_cues)}조각)")
+        except Exception as e:
+            print(f"  자막 효과 건너뜀({type(e).__name__}: {e}) → 일반 자막")
+            all_cues = subtitles.make_cues(timings, audio_duration)
     if caption_mode in ("highlight", "script_hl"):
         # 핵심 문구 (예전 방식). script_hl 이면 대본 자막과 겹치지 않게 이미지 위쪽에 표시
         cues = highlight_cues(item, timings, audio_duration, script)
@@ -957,14 +965,14 @@ def build_one(idx, item):
             print(f"  자막 {start:5.1f}s~{end:5.1f}s (밝기 {luma:3.0f}): {text}")
             _full = subtitles.FULL.get((round(start, 3), text))
             _t = start
-            if _full and os.environ.get("RAP_POP", "1") != "0" and end - start > 0.25:
+            if _full and item.get("rap") and os.environ.get("RAP_POP", "1") != "0" and end - start > 0.25:
                 for _sc in (1.5, 1.25, 1.1):         # 단어가 나올 때 3프레임 동안 크게→작게 (팡!)
                     _d = min(1 / 24.0, end - _t)
-                    caption_clips.append(ImageClip(subtitles.render_caption(text, luma, std, full=_full, pop=_sc))
+                    caption_clips.append(ImageClip(subtitles.render_caption(text, luma, std, full=_full, pop=_sc, style=_rv))
                                          .set_start(_t).set_duration(_d).set_position((IMG_BOX[0], cap_y)))
                     _t += _d
             cc = (
-                ImageClip(subtitles.render_caption(text, luma, std, full=_full))
+                ImageClip(subtitles.render_caption(text, luma, std, full=_full, style=_rv))
                 .set_start(_t)
                 .set_duration(max(0.02, end - _t))
                 .set_position((IMG_BOX[0], cap_y))
