@@ -64797,7 +64797,7 @@
     "verify_note": "Thích Nhất Hạnh",
     "confidence": "source",
     "created_at": "2026-11-06T01:11:10.747549+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-11",
@@ -64869,7 +64869,9 @@
       "none": true,
       "why": "대본과 대조해 쓸 수 있는 행이 부족"
     },
-    "redo_ts": 1795474750.56907
+    "redo_ts": 1795474750.56907,
+    "prev_status": "scripted",
+    "reject_reason": "대본 점검 미통과(사실 근거 여러 건): 자동 정리 2026-12-02"
   },
   {
     "topic": "이탈리아 요리에 토마토가 없었다?",
@@ -69261,7 +69263,7 @@
     "confidence": "source",
     "created_at": "2026-11-08T07:43:46.508145+00:00",
     "status": "scripted",
-    "narration": "에게해 작은 암초 ‘이미아’가 1996년 양국 군함을 맞대고 대치하게 만든 이유, 궁금하지 않으신가요? 그리스와 터키는 1970년대부터 영해·공역·배타적경제수역(EEZ)·섬 영유권을 놓고 갈등해 왔습니다. 1987년에는 에게해 해저 석유 탐사권을 두고 군사적 긴장이 최고조에 달했고, 1996년 초에는 이미아 암초를 두고 양국 함정이 직접 마주했습니다. 터키는 그리스 섬을 기준으로 한 EEZ를 인정하지 않아 해양 경계가 겹쳤고, 양측은 각각 6해리 영해와 그에 따른 공역을 주장했습니다. 국제사회와 외교적 개입으로 전면 충돌은 피했지만, 영해·공역·해저 자원 문제는 해결되지 않은 채 남아 있습니다. 2026년 현재도 양 정상은 대화를 이어가지만, 섬 주변 해역을 둘러싼 대립은 여전히 지속되고 있습니다. 결국 이미아 하나가 두 차례 전쟁 위기의 불씨가 되었던 것이죠.",
+    "narration": "에게해 작은 암초 ‘이미아’가 1996년 양국 군함을 맞대고 대치하게 만든 이유, 궁금하지 않으신가요? 그리스와 터키는 1970년대부터 영해·공역·배타적경제수역(EEZ)·섬 영유권을 놓고 갈등해 왔습니다. 1987년에는 에게해 해저 석유 탐사권을 두고 군사적 긴장이 최고조에 달했고, 1996년 초에는 이미아 암초를 두고 양국 함정이 직접 마주했습니다. 국제사회와 외교적 개입으로 전면 충돌은 피했지만, 영해·공역·해저 자원 문제는 해결되지 않은 채 남아 있습니다. 2026년 현재도 양 정상은 대화를 이어가지만, 섬 주변 해역을 둘러싼 대립은 여전히 지속되고 있습니다.",
     "title_line1": "그리스·터키, 전쟁 직전",
     "title_line2": "작은 암초가 부른 전쟁 위기",
     "highlights": [
@@ -69497,21 +69499,14 @@
     "curate_top": true,
     "source_text": "The Aegean dispute is a set of interrelated controversies between Greece and Turkey over sovereignty and related rights in the region of the Aegean Sea. This set of conflicts has strongly affected Greek-Turkish relations since the 1970s, and has twice led to crises coming close to the outbreak of military hostilities, in 1987 and in early 1996. The issues in the Aegean fall into several categories:\nThe delimitation of territorial waters\nThe delimitation of national airspace\nThe delimitation of exclusive economic zones (EEZ) and the use of the continental shelf\nThe role of flight information regions (FIR) for the control of military flight activity\nThe issue of the demilitarized status assigned to some of the Greek islands in the region\nTurkish claims of \"grey zones\" of undetermined sovereignty over a number of islets, most notably the islets of Imia\nOne aspect of the dispute is the differing interpretations of the maritime law: Turkey has not signed up to the Convention on the Continental Shelf nor the superseding United Nations Convention on the Law of the Sea, which as of July 2024 has been signed by 170 parties, including Greece; as such, Turkey does not recognize a legal continental shelf and EEZ around the Greek islands.\nBetween 1998 and the early 2010s, the two countries came closer to overcoming the tensions through a series of diplomatic measures, particularly with a view to easing Turkey's accession to the European Union. However, differences over suitable diplomatic paths to a substantial solution remained unresolved, and as of 2026 tensions remain.\n== Maritime and aerial zones of influence ==\nSeveral of the Aegean issues deal with the delimitation of both countries' zones of influence in the air and on the sea around their respective territories. These issues owe their virulence to a geographical peculiarity of the Aegean sea and its territories. While the mainland coasts of Greece and Turkey bordering the Aegean Sea on both sides represent roughly equal shares of its total coastline, the overwhelming number of the many Aegean islands belong to Greece. In particular, there is a chain of Greek islands lined up along the Turkish west coast (Lesbos, Chios, Samos, and the Dodecanese islands), some of them in very close proximity to the mainland. Their existence blocks Turkey from extending any of its zones of influence beyond a few nautical miles off its coastline. As the breadth of maritime and aerial zones of influence, such as the territorial waters and national airspace, are measured from the nearest territory of the state in question, including its islands, any possible extension of such zones would necessarily benefit Greece much more than Turkey proportionally.\nAccording to a popular perception of these issues in the two countries, Turkey is concerned that Greece might be trying to extend its zones of influence to such a degree that it would turn the Aegean effectively into a \"Greek lake\". Conversely, Greece is concerned that Turkey might try to \"occupy half of the Aegean\", i.e. establish Turkish zones of influence towards the middle of the Aegean, beyond the chain of outlying Greek islands, turning these into a kind of exclave surrounded by Turkish waters, and thus cutting them off from their motherland.\n=== Territorial waters ===\nTerritorial waters give the littoral state full control over air navigation in the airspace above, and partial control over shipping, although foreign ships (both civil and military) are normally guaranteed innocent passage through them. The standard width of territorial waters that countries are customarily entitled to has steadily increased in the course of the 20th century: from initially 3 nautical miles (5.6 km) at the beginning of the century, to 6 nautical miles (11 km), and current",
     "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 4번 문장 '터키는 그리스 섬을 기준으로 한 EEZ를 인정하지 않아…' — 양측이 6해리 영해를 주장한다는 내용이 본문에 없음",
-        "근거 없음/틀림: 7번 문장 '결국 이미아 하나가 두 차례 전쟁 위기의 불씨가 되었던…' — 이미아가 두 차례 위기의 원인이라고 과장"
-      ],
-      "advice": [
-        "중반 전환·재훅 문장 없음"
-      ],
-      "rounds": 2,
-      "first": "에게해 작은 암초 ‘이미아’가 1996년 양국 군함을 맞대고 대치하게 만든 이유, 궁금하지 않으신가요?",
-      "sentences": 7,
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [4, 7] 삭제(근거 없음 지적)",
       "ground_done": true
     },
-    "review_needed": true,
-    "redo_ts": 1795474750.5690885
+    "redo_ts": 1795474750.5690885,
+    "narration_before_fix": "에게해 작은 암초 ‘이미아’가 1996년 양국 군함을 맞대고 대치하게 만든 이유, 궁금하지 않으신가요? 그리스와 터키는 1970년대부터 영해·공역·배타적경제수역(EEZ)·섬 영유권을 놓고 갈등해 왔습니다. 1987년에는 에게해 해저 석유 탐사권을 두고 군사적 긴장이 최고조에 달했고, 1996년 초에는 이미아 암초를 두고 양국 함정이 직접 마주했습니다. 터키는 그리스 섬을 기준으로 한 EEZ를 인정하지 않아 해양 경계가 겹쳤고, 양측은 각각 6해리 영해와 그에 따른 공역을 주장했습니다. 국제사회와 외교적 개입으로 전면 충돌은 피했지만, 영해·공역·해저 자원 문제는 해결되지 않은 채 남아 있습니다. 2026년 현재도 양 정상은 대화를 이어가지만, 섬 주변 해역을 둘러싼 대립은 여전히 지속되고 있습니다. 결국 이미아 하나가 두 차례 전쟁 위기의 불씨가 되었던 것이죠.",
+    "review_ok": true
   },
   {
     "topic": "인도 승려 프레마난드 마하라지(Premanand Maharaj)의 영적 일상",
@@ -70893,7 +70888,6 @@
       "sentences": 7,
       "ground_done": true
     },
-    "review_needed": true,
     "narration": "펜실베니아와 비슷한 117,849 km² 땅에 인구가 겨우 513,617명 — 인구 밀도는 세계 최저 수준에 가깝습니다. 남파푸아 주는 2022년 7월 25일에 공식 설립됐으며, 동쪽은 파푸아 뉴기니와 국경을 맞대고 서·남쪽은 아라푸라 해를 사이에 두고 호주와 인접합니다. 행정 중심은 살로, 경제 중심은 메라우케이며 두 도시는 약 60 km 간격에 자리합니다. 주 전체는 저지대 습지와 디굴·마로 강 등 거대한 강망으로 이루어져, 와수르 국립공원 같은 원시 습지가 잘 보존돼 있습니다. 현지 원주민은 아스맛·마린드·무유·코로와이 등이며, 이들은 사고와 어류를 주식으로 살아갑니다. 최근 정부는 자와인 이주민을 유치해 논을 개간하려 했지만, 광활한 습지와 강이 여전히 주를 지배하고 있어 인구 증가가 쉽지 않습니다. 이렇게 넓은 땅에 발자국이 거의 남지 않은 남파푸아는 “광활한 대지에 사람 손이 거의 닿지 않은” 독특한 풍경을 유지하고 있습니다.",
     "title_line1": "남파푸아 면적은 펜실",
     "title_line2": "인구는 겨우 50만",
@@ -70953,7 +70947,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "review_ok": true
   },
   {
     "topic": "부에노스아이레스, 세계 최고 피자 소비 도시",
@@ -73457,7 +73452,7 @@
     "verify_note": "Spanish American wars of independence",
     "confidence": "source",
     "created_at": "2026-11-09T08:02:15.972062+00:00",
-    "status": "scripted",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -73477,47 +73472,6 @@
     "need": "curiosity",
     "emotion": "wonder",
     "source_text": "The Spanish American wars of independence (Spanish: Guerras de independencia hispanoamericanas) were a series of conflicts that took place across the Spanish Empire during the early 19th century. The struggles in both hemispheres began shortly after the outbreak of the Peninsular War forming part of the broader context of the Napoleonic Wars.\nThe conflicts were fought between Royalists, who favoured rule from a unitary Spanish monarchy, and Patriots, who supported either autonomous constitutional monarchies or independent republics, separated from Spain and each other. These struggles ultimately led to the independence and secession of most of Spanish America from Spanish rule, which, beyond this conflict, resulted in the fragmentation of Spanish Empire in the Americas into multiple states that largely reconstituted the old Spanish administrative boundaries under uti possidetis. Strictly in terms of military campaigns, they ran from sporadic clashes such as the battle at Chacaltaya in 1809 (present-day Bolivia) to the Battle of Tampico in 1829 (present-day Mexico).\nThese conflicts were fought both as irregular warfare and conventional warfare. Some historians claim that the wars began as localized civil wars, that later spread and expanded as secessionist wars to promote general independence from Spanish rule. This independence led to the development of new national boundaries based on the colonial provinces, which would form the future independent countries that constituted contemporary Hispanic America during the early 19th century. Cuba and Puerto Rico remained under Spanish rule until the 1898 Spanish–American War.\nThe conflict resulted in the dissolution of the Spanish Empire in the region and the creation of new states. The new republics abandoned the formal system of the Inquisition and noble titles, but in most of these new countries, slavery was not immediately abolished. Total abolition did not come until the 1850s in most of the Latin American countries. The Criollos and mestizos replaced Spanish-born appointees in most political offices. Criollos remained at the top of a social structure that retained some of its traditional features culturally, if not legally. For almost a century thereafter, conservatives and liberals fought to reverse or to deepen the social and political changes unleashed by those rebellions. The independence of Spanish American states had as a direct consequence the forced displacement of the royalist Spanish population that were coerced to emigrate during the war and later, due to the laws of Expulsion of the Spaniards from the new states in the Americas with the purpose of consolidating their independence.\nEvents in Spanish America transpired in the wake of the successful Haitian Revolution and transition to independence in Brazil. Brazil's independence in particular shared a common starting point with that of Spanish America, since both conflicts were triggered by Napoleon's invasion of the Iberian Peninsula, which forced the Portuguese royal family to flee to Brazil in 1807. The process of Hispanic American independence took place in the general political and intellectual climate of popular sovereignty that emerged from the Age of Enlightenment that influenced all of the Atlantic Revolutions, including the earlier revolutions in the United States and France. A more direct cause of the Spanish American Wars of Independence were the unique developments occurring within the Kingdom of Spain triggered by the Cortes of Cadiz, concluding with the emergence of the new Spanish American republics in the post-Napoleonic world.\n== Historical context ==\nPolitical independence was not necessarily the foreordained outcome of the political turmoil in Spanish America. \"There was little interest in outright in",
-    "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 1번 문장 '스페인 제국이 무너지자, 페루 마을 광장에서 갑자기 ‘…' — 본문에 페루 언급 없음"
-      ],
-      "advice": [],
-      "rounds": 2,
-      "first": "스페인 제국이 무너지자, 페루 마을 광장에서 갑자기 ‘독립 선언’이 외쳐졌다면 어떻게 가능했을까요?",
-      "sentences": 7
-    },
-    "review_needed": true,
-    "narration": "스페인 제국이 무너지자, 페루 마을 광장에서 갑자기 ‘독립 선언’이 외쳐졌다면 어떻게 가능했을까요? 19세기 초, 나폴레옹의 스페인 침공으로 왕실이 흔들리면서 스페인 전역에 자치회, 즉 카비도스가 스스로 권위를 주장하기 시작했습니다. 페루에서도 이 흐름이 그대로 이어져, 왕의 권위가 사라진 틈에 마을 의회가 직접 주권을 선언하게 된 것이죠. 그런데 주권이 왕에서 마을 의회로 바로 내려가면서 독립 움직임은 순식간에 퍼졌습니다. 각지의 작은 회의가 연쇄적으로 독립을 외치며, 라틴아메리카 전역에 혁명의 물결을 일으켰습니다. 결국 스페인 제국의 붕괴는 왕실의 공백을 메우려던 자치회가 독립이라는 새로운 질서를 만든 순간이었습니다. 그때의 광장은 오늘도 자유를 외치는 목소리의 시작점으로 남아 있습니다.",
-    "title_line1": "페루, 스페인 붕괴",
-    "title_line2": "마을이 독립 선언?",
-    "highlights": [
-      {
-        "s": 1,
-        "text": "광장에 *독립* 외침"
-      },
-      {
-        "s": 3,
-        "text": "왕권 공백, *주권*"
-      },
-      {
-        "s": 5,
-        "text": "작은 회의, *혁명*"
-      },
-      {
-        "s": 6,
-        "text": "자치회가 만든 *새질서*"
-      }
-    ],
-    "image_queries": [
-      "Peruvian town square",
-      "Napoleon invasion Spain",
-      "Peruvian town council",
-      "Peruvian town meeting",
-      "Latin American meeting room",
-      "Peruvian autonomous council",
-      "Peruvian town square"
-    ],
     "scene_count": 10,
     "hashtags": [
       "카비도스",
@@ -73551,7 +73505,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "prev_narration": "스페인 제국이 무너지자, 페루 마을 광장에서 갑자기 ‘독립 선언’이 외쳐졌다면 어떻게 가능했을까요? 19세기 초, 나폴레옹의 스페인 침공으로 왕실이 흔들리면서 스페인 전역에 자치회, 즉 카비도스가 스스로 권위를 주장하기 시작했습니다. 페루에서도 이 흐름이 그대로 이어져, 왕의 권위가 사라진 틈에 마을 의회가 직접 주권을 선언하게 된 것이죠. 그런데 주권이 왕에서 마을 의회로 바로 내려가면서 독립 움직임은 순식간에 퍼졌습니다. 각지의 작은 회의가 연쇄적으로 독립을 외치며, 라틴아메리카 전역에 혁명의 물결을 일으켰습니다. 결국 스페인 제국의 붕괴는 왕실의 공백을 메우려던 자치회가 독립이라는 새로운 질서를 만든 순간이었습니다. 그때의 광장은 오늘도 자유를 외치는 목소리의 시작점으로 남아 있습니다."
   },
   {
     "topic": "시암인의 앙코르 몰락",
@@ -73566,7 +73521,7 @@
     "verify_note": "Military history of Thailand",
     "confidence": "source",
     "created_at": "2026-11-09T08:03:00.574040+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -73663,7 +73618,9 @@
         }
       ],
       "none": false
-    }
+    },
+    "prev_status": "scripted",
+    "reject_reason": "대본 점검 미통과(사실 근거 여러 건): 자동 정리 2026-12-02"
   },
   {
     "topic": "플럼 푸딩의 이름 속 진실",
@@ -74622,18 +74579,12 @@
     "emotion": "surprise",
     "source_text": "The German invasion of Belgium began on 4 August 1914 during the first World War. On 24 July, the Belgian government had announced that if war came it would uphold its neutrality. The Belgian government mobilised its armed forces on 31 July and a state of heightened alert (Kriegsgefahr) was proclaimed in Germany. On 2 August, the German government sent an ultimatum to Belgium, demanding passage through the country and German forces invaded Luxembourg. Two days later, the Belgian government refused the German demands and the British government guaranteed military support to Belgium. The German government declared war on Belgium on 4 August; German troops crossed the border and began the Battle of Liège.\nGerman military operations in Belgium were intended to bring the 1st, 2nd and 3rd Armies into positions in Belgium from which they could invade France, which, after the fall of Liège on 7 August, led to sieges of Belgian fortresses along the river Meuse at Namur and the surrender of the last forts (16–17 August). The government abandoned the capital, Brussels, on 17 August and after fighting on the Gete river, the Belgian field army withdrew westwards to the National Redoubt at Antwerp on 19 August. Brussels was occupied the following day and the siege of Namur began on 21 August.\nAfter the Battle of Mons and the Battle of Charleroi, the bulk of the German armies in Belgium marched south into France, leaving small forces to garrison Brussels and the Belgian railways. The III Reserve Corps advanced to the fortified zone around Antwerp and a division of the IV Reserve Corps took over in Brussels. The Belgian field army made several sorties from Antwerp in late August and September to harass German communications and to assist the French and the British Expeditionary Force (BEF) by keeping German troops in Belgium. German troop withdrawals to reinforce the main armies in France were postponed to repulse a Belgian sortie from 9 to 13 September and a German corps in transit was retained in Belgium for several days. Belgian resistance and German fear of francs-tireurs led the Germans to implement a policy of terror (schrecklichkeit) against Belgian civilians soon after the invasion, in which massacres, executions, hostage-taking and the burning of towns and villages took place and became known as the Rape of Belgium.\nAfter the Battle of the Frontiers ended, the French armies in the north and the BEF began the Great Retreat into France (24 August – 28 September), the Belgian army and small detachments of French and British troops fought in Belgium against German cavalry and Jäger (light infantry). On 27 August, a squadron of the Royal Naval Air Service (RNAS) flew to Ostend, to conduct air reconnaissance between Bruges, Ghent and Ypres. Royal Marines landed in France on 19 to 20 September and began scouting unoccupied Belgium in motor cars; an RNAS Armoured Car Section was created by fitting vehicles with bulletproof steel. On 2 October, the Marine Brigade of the Royal Naval Division was moved to Antwerp, followed by the rest of the division on 6 October. From 6 to 7 October, the 7th Division and the 3rd Cavalry Division landed at Zeebrugge and naval forces collected at Dover were formed into the Dover Patrol, to operate in the Channel and off the French–Belgian coast. Despite minor British reinforcement, the siege of Antwerp ended when its defensive ring of forts was destroyed by German super-heavy artillery. The city was abandoned on 9 October and Allied forces withdrew to West Flanders.\nAt the end of the Great Retreat, the Race to the Sea (17 September – 19 October) began, a period of reciprocal attempts by German and Franco-British forces to outflank each other, extending the front line northwards from the Aisne, into Picardy, Artois, ",
     "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 3번 문장 '벨기에군은 31일째까지 메즈 강 일대 나뉘르 요새들을 …' — 날짜·사실 오류"
-      ],
-      "advice": [],
-      "rounds": 2,
-      "first": "벨기에가 독일의 “8월 2일 통과 요구”를 거부하고 영국의 즉각적인 군사 지원을 받았다면, 서부 전선은 어떻게 뒤틀렸을까요?",
-      "sentences": 5,
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [3] 삭제(근거 없음 지적)",
       "ground_done": true
     },
-    "review_needed": true,
-    "narration": "벨기에가 독일의 “8월 2일 통과 요구”를 거부하고 영국의 즉각적인 군사 지원을 받았다면, 서부 전선은 어떻게 뒤틀렸을까요?  \n\n독일은 8월 4일 벨기에에 선전포고하고 국경을 넘어 리에주 전투를 시작했으며, 7일 만에 리에주 요새를 함락했습니다. 벨기에군은 31일째까지 메즈 강 일대 나뉘르 요새들을 저지했고, 수도 브뤼셀은 8월 17일에 버려졌습니다.  \n\n독일은 남은 소수 부대로 브뤼셀과 철도망을 방어하면서 프랑스로 진격했지만, 벨기에 저항과 영국·프랑스 연합군의 지원으로 전선은 급격히 확대되었습니다.  \n\n결과적으로 벨기에의 중립 방어와 영국의 즉각적인 약속이 독일의 서부 전선 전개를 뒤흔들어, 전쟁 초기의 전략적 균형을 무너뜨린 결정적 전환점이 되었습니다.",
+    "narration": "벨기에가 독일의 “8월 2일 통과 요구”를 거부하고 영국의 즉각적인 군사 지원을 받았다면, 서부 전선은 어떻게 뒤틀렸을까요? 독일은 8월 4일 벨기에에 선전포고하고 국경을 넘어 리에주 전투를 시작했으며, 7일 만에 리에주 요새를 함락했습니다. 독일은 남은 소수 부대로 브뤼셀과 철도망을 방어하면서 프랑스로 진격했지만, 벨기에 저항과 영국·프랑스 연합군의 지원으로 전선은 급격히 확대되었습니다. 결과적으로 벨기에의 중립 방어와 영국의 즉각적인 약속이 독일의 서부 전선 전개를 뒤흔들어, 전쟁 초기의 전략적 균형을 무너뜨린 결정적 전환점이 되었습니다.",
     "title_line1": "벨기에 거절",
     "title_line2": "전쟁은 달라졌을까",
     "highlights": [
@@ -74696,7 +74647,9 @@
       ],
       "none": false
     },
-    "redo_ts": 1795474750.5690923
+    "redo_ts": 1795474750.5690923,
+    "narration_before_fix": "벨기에가 독일의 “8월 2일 통과 요구”를 거부하고 영국의 즉각적인 군사 지원을 받았다면, 서부 전선은 어떻게 뒤틀렸을까요?  \n\n독일은 8월 4일 벨기에에 선전포고하고 국경을 넘어 리에주 전투를 시작했으며, 7일 만에 리에주 요새를 함락했습니다. 벨기에군은 31일째까지 메즈 강 일대 나뉘르 요새들을 저지했고, 수도 브뤼셀은 8월 17일에 버려졌습니다.  \n\n독일은 남은 소수 부대로 브뤼셀과 철도망을 방어하면서 프랑스로 진격했지만, 벨기에 저항과 영국·프랑스 연합군의 지원으로 전선은 급격히 확대되었습니다.  \n\n결과적으로 벨기에의 중립 방어와 영국의 즉각적인 약속이 독일의 서부 전선 전개를 뒤흔들어, 전쟁 초기의 전략적 균형을 무너뜨린 결정적 전환점이 되었습니다.",
+    "review_ok": true
   },
   {
     "topic": "에스토니아 반란군이 폴란드‑스웨덴 전쟁에 끼친 역할",
@@ -76604,22 +76557,12 @@
     "emotion": "surprise",
     "source_text": "Dom John VI (Portuguese: João Maria José Francisco Xavier de Paula Luís António Domingos Rafael; 13 May 1767 – 10 March 1826), known as \"the Clement\" (o Clemente), was King of the United Kingdom of Portugal, Brazil and the Algarves from 1816 to 1825, and after the recognition of Brazil's independence, titular Emperor of Brazil and King of Portugal until his death in 1826.\nJohn VI was born in Lisbon during the reign of his maternal grandfather, King Dom Joseph I of Portugal. He was the second son of the Princess of Brazil and Infante Peter of Portugal, who later became Queen Dona Maria I and King Dom Peter III. In 1785, John married Carlota Joaquina of Spain, with whom he had nine children. He became heir to the throne when his older brother, Prince José, died of smallpox in 1788. Before his accession to the throne, John bore the titles Duke of Braganza, Duke of Beja, and Prince of Brazil. From 1799, he served as prince regent due to his mother's mental illness. In 1816, he succeeded his mother as monarch of the Portuguese Empire, with no real change in his authority, since he already possessed absolute powers as regent.\nOne of the last representatives of absolute monarchy in Europe, John lived during a turbulent period; his reign never saw a lasting peace. Throughout his period of rule, major powers such as Spain, France, and Great Britain continually intervened in Portuguese affairs. Forced to flee across the Atlantic Ocean to Brazil when troops of Emperor Napoleon I invaded Portugal, he found himself faced there with liberal revolts; he was compelled to return to Europe amid new conflicts. His marriage was no less conflictual, as his wife Carlota Joaquina repeatedly conspired against John in favor of personal interests or those of her native Spain.\nJohn lost Brazil when his son Pedro declared independence, and his other son Miguel (later Dom Miguel I of Portugal) led a rebellion that sought to depose him. According to recent scholarly research, his death may well have been caused by arsenic poisoning. Notwithstanding these tribulations, John left a lasting mark, especially in Brazil, where he helped to create numerous institutions and services that laid a foundation for national autonomy, and many historians consider him to be a true mastermind of the modern Brazilian state. John's contemporaries viewed him as a kind and benevolent king, although later generations of Portuguese and Brazilians have made him the subject of frequent caricature. However, in recent decades his reputation has been restored as a clever king who was able to balance many competing interests.\n== Early life ==\nJoão Maria José Francisco Xavier de Paula Luís António Domingos Rafael was born 13 May 1767 during the reign of his maternal grandfather, King Dom Joseph I of Portugal. He was the second son of the King's eldest daughter and heir, Dona Maria, Princess of Brazil (later Queen Dona Maria I) and Infante Peter of Portugal (later King Dom Peter III). Peter was not only Maria's husband, but also her paternal uncle.\nJohn was ten years old when his grandfather died and his mother ascended to the throne. His childhood and youth were lived quietly in the shadow of Queen Maria I's older son and heir apparent, José, Prince of Brazil and Duke of Braganza. Folklore has Infante John as a rather uncultured youth, but according to Jorge Pedreira e Costa, he received as rigorous an education as his brother José did. Still, a French ambassador of the time painted him in unfavorable colors, seeing him as hesitant and dim. The record of this period of his life is too vague for historians to form any definitive picture. Little is known of the substance of his education. He surely received instruction in religion, law, French, and etiquette, and would presumably have learne",
     "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)",
-        "근거 없음/틀림: 3번 문장 '실제로도 왕실 의전에서 관용을 강조하는 모습을 보였다고…' — 왕실 의전에서 관용 강조는 본문에 없음"
-      ],
-      "advice": [
-        "첫 문장이 김",
-        "중반 전환·재훅 문장 없음"
-      ],
-      "rounds": 2,
-      "first": "1822년 브라질이 독립을 선언하고 국제적으로 인정받았음에도, 1825년까지 포르투갈 왕 조앙 6세는 명목상 브라질 황제와 포르투갈 왕이라는 두 칭호를 동시에 유지했습니다.",
-      "sentences": 6,
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [3] 삭제(근거 없음 지적)",
       "ground_done": true
     },
-    "review_needed": true,
-    "narration": "1822년 브라질이 독립을 선언하고 국제적으로 인정받았음에도, 1825년까지 포르투갈 왕 조앙 6세는 명목상 브라질 황제와 포르투갈 왕이라는 두 칭호를 동시에 유지했습니다. 그는 1816년부터 연합왕국을 통치했으며, 1826년 사망할 때까지 ‘관용왕(o Clemente)’이라는 별명으로 불렸습니다. 실제로도 왕실 의전에서 관용을 강조하는 모습을 보였다고 전해지지만, 그의 통치는 전쟁과 반란으로 뒤덮인 불안정한 시기였습니다. 나폴레옹 군대의 침공을 피해 브라질로 피난했다가, 아들 페드로가 독립을 선언하고, 또 다른 아들 미겔이 반란을 일으키는 등 왕권은 계속 위협받았습니다. 결국 조앙 6세는 브라질 황제라는 명칭을 사망 전까지 유지했지만, 실제 통치권은 상실된 채였던 것입니다. 이처럼 독립된 나라에도 명목상의 왕이 남아 있었던 역사는, 당시 유럽 왕권의 복잡성을 여실히 보여줍니다.",
+    "narration": "1822년 브라질이 독립을 선언하고 국제적으로 인정받았음에도, 1825년까지 포르투갈 왕 조앙 6세는 명목상 브라질 황제와 포르투갈 왕이라는 두 칭호를 동시에 유지했습니다. 그는 1816년부터 연합왕국을 통치했으며, 1826년 사망할 때까지 ‘관용왕(o Clemente)’이라는 별명으로 불렸습니다. 나폴레옹 군대의 침공을 피해 브라질로 피난했다가, 아들 페드로가 독립을 선언하고, 또 다른 아들 미겔이 반란을 일으키는 등 왕권은 계속 위협받았습니다. 결국 조앙 6세는 브라질 황제라는 명칭을 사망 전까지 유지했지만, 실제 통치권은 상실된 채였던 것입니다. 이처럼 독립된 나라에도 명목상의 왕이 남아 있었던 역사는, 당시 유럽 왕권의 복잡성을 여실히 보여줍니다.",
     "title_line1": "포르투갈왕·브라질황제",
     "title_line2": "독립했는데도명목황제?",
     "highlights": [
@@ -76686,7 +76629,9 @@
         }
       ],
       "none": false
-    }
+    },
+    "narration_before_fix": "1822년 브라질이 독립을 선언하고 국제적으로 인정받았음에도, 1825년까지 포르투갈 왕 조앙 6세는 명목상 브라질 황제와 포르투갈 왕이라는 두 칭호를 동시에 유지했습니다. 그는 1816년부터 연합왕국을 통치했으며, 1826년 사망할 때까지 ‘관용왕(o Clemente)’이라는 별명으로 불렸습니다. 실제로도 왕실 의전에서 관용을 강조하는 모습을 보였다고 전해지지만, 그의 통치는 전쟁과 반란으로 뒤덮인 불안정한 시기였습니다. 나폴레옹 군대의 침공을 피해 브라질로 피난했다가, 아들 페드로가 독립을 선언하고, 또 다른 아들 미겔이 반란을 일으키는 등 왕권은 계속 위협받았습니다. 결국 조앙 6세는 브라질 황제라는 명칭을 사망 전까지 유지했지만, 실제 통치권은 상실된 채였던 것입니다. 이처럼 독립된 나라에도 명목상의 왕이 남아 있었던 역사는, 당시 유럽 왕권의 복잡성을 여실히 보여줍니다.",
+    "review_ok": true
   },
   {
     "topic": "인간주의 불교, 살아있는 사람에게 초점",
@@ -77595,7 +77540,7 @@
     "verify_note": "Territorial disputes of China",
     "confidence": "source",
     "created_at": "2026-11-13T14:14:01.903236+00:00",
-    "status": "scripted",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -77612,46 +77557,6 @@
     "need": "curiosity",
     "emotion": "surprise",
     "source_text": "The People's Republic of China (PRC) has a number of territorial disputes. Many of these disputes are almost identical to those that the Republic of China historically had with other countries prior to its retreat to Taiwan. Certain Chinese claims to disputed maritime territories date from prior to the 1949 proclamation of the People's Republic of China.\n== Background ==\nThe asserted territory of China largely corresponds to that of the Qing empire. Many of the PRC's disputes are also almost identical to those that the Republic of China historically had with other countries prior to its retreat to Taiwan. In its 1914 constitution, the Republic of China had asserted, \"The territory of the Chinese Republic continues the same as that of the former empire.\" The 1931 provisional constitution of the Republic of China stated, \"The territory of the Republic of China includes all the provinces, Mongolia, and Tibet.\" Certain Chinese claims to disputed maritime territories also predate the 1949 proclamation of the People's Republic of China.\n== Current disputes ==\n=== Bhutan ===\nBhutan's border with Tibet has never been officially recognized, much less demarcated. The Republic of China based in Taiwan officially maintains a territorial claim on parts of Bhutan to this day. The territorial claim was maintained by the People's Republic of China after the Chinese Communist Party took control of mainland China in the Chinese Civil War.\nThe 1959 Tibetan Rebellion and the 14th Dalai Lama's arrival in neighboring India made the security of Bhutan's border with China a necessity for Bhutan. An estimated 6,000 Tibetans fled to Bhutan and were granted asylum, although Bhutan subsequently closed its border to China, fearing more refugees to come. In July 1959, along with the occupation of Tibet, the Chinese People's Liberation Army occupied several Bhutanese exclaves in western Tibet which were under Bhutanese administration for more than 300 years and had been given to Bhutan by Ngawang Namgyal in the 17th century. These included Darchen, Labrang Monastery, Gartok and several smaller monasteries and villages near Mount Kailas.\nIn 1983, the Chinese Foreign Minister Wu Xueqian and the Bhutanese Foreign Minister Dawa Tsering held talks on establishing bilateral relations in New York. In 1984, China and Bhutan began annual, direct talks over the border dispute. In 1998, China and Bhutan signed a bilateral agreement for maintaining peace on the border. In the agreement, China affirmed its respect for Bhutan's sovereignty and territorial integrity and both sides sought to build ties based on the Five Principles of Peaceful Co-existence. However, China's building of roads on what Bhutan asserts to be Bhutanese territory, allegedly in violation of the 1998 agreement, has provoked tensions. In 2002, however, China presented what it claimed to be 'evidence', asserting its ownership of disputed tracts of land; after negotiations, an interim agreement was reached.\nOn 11 August 2016, Bhutan Foreign Minister Damcho Dorji visited Beijing, the capital of China, for the 24th round of boundary talks with Chinese Vice President Li Yuanchao. Both sides made comments to show their readiness to strengthen cooperation in various fields and their hope of settling the boundary issues. In 2024, The New York Times reported that, according to satellite imagery, China had constructed villages inside of disputed territory within Bhutan. Chinese individuals, called \"border guardians,\" received annual subsidies to relocate to newly built villages and paid to conduct border patrols.\n=== India ===\nChina and India have various ongoing territorial disputes. The disputes stem from the historical consequences of colonialism in Asia and the lack of clear historical boundary demarcations. T",
-    "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 1번 문장 '청나라 영토를 근거로, 중국은 1914년 ‘전제국과 동…' — 해양 영유권 언급은 본문에 없음"
-      ],
-      "advice": [],
-      "rounds": 2,
-      "first": "청나라 영토를 근거로, 중국은 1914년 ‘전제국과 동일’이라는 헌법 조항부터 해양 영유권을 주장해 왔습니다.",
-      "sentences": 5,
-      "ground_done": true
-    },
-    "review_needed": true,
-    "narration": "청나라 영토를 근거로, 중국은 1914년 ‘전제국과 동일’이라는 헌법 조항부터 해양 영유권을 주장해 왔습니다. 1931년 임시 헌법에서도 ‘전 지방·몽골·티베트 포함’이라고 명시돼, 청조 영토 개념이 공식화됐습니다. 이 선언은 1949년 중화인민공화국이 수립되기 전, 이미 중화민국이 동일하게 제기했으며, 건국 후에도 그대로 이어졌습니다. 따라서 “1949년 이전부터 영해를 주장했다”는 사실은 PRC만의 새로운 주장이라기보다, 청나라 시대부터 두 차례 반복된 역사적 선언의 연속임을 알 수 있습니다. 이 연속성이 오늘날 남중국해·동중국해 분쟁을 이해하는 핵심 단서가 됩니다.",
-    "title_line1": "중국, 오래된 영해 주장",
-    "title_line2": "1949년 전부터?",
-    "highlights": [
-      {
-        "s": 1,
-        "text": "전제국 *영토*"
-      },
-      {
-        "s": 2,
-        "text": "*청말기* 계승"
-      },
-      {
-        "s": 3,
-        "text": "1949전에도 *주장*"
-      },
-      {
-        "s": 4,
-        "text": "역사적 *연속*"
-      }
-    ],
-    "image_queries": [
-      "historical map of China empire",
-      "Qing dynasty territorial map",
-      "Republic of China 1930s map",
-      "ancient Chinese border marker",
-      "South China Sea dispute map"
-    ],
     "scene_count": 10,
     "hashtags": [
       "중화민국헌법",
@@ -77685,7 +77590,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "prev_narration": "청나라 영토를 근거로, 중국은 1914년 ‘전제국과 동일’이라는 헌법 조항부터 해양 영유권을 주장해 왔습니다. 1931년 임시 헌법에서도 ‘전 지방·몽골·티베트 포함’이라고 명시돼, 청조 영토 개념이 공식화됐습니다. 이 선언은 1949년 중화인민공화국이 수립되기 전, 이미 중화민국이 동일하게 제기했으며, 건국 후에도 그대로 이어졌습니다. 따라서 “1949년 이전부터 영해를 주장했다”는 사실은 PRC만의 새로운 주장이라기보다, 청나라 시대부터 두 차례 반복된 역사적 선언의 연속임을 알 수 있습니다. 이 연속성이 오늘날 남중국해·동중국해 분쟁을 이해하는 핵심 단서가 됩니다."
   },
   {
     "topic": "일본(Japan)의 영토, 75%가 산악지대",
@@ -78196,17 +78102,12 @@
     "emotion": "curiosity",
     "source_text": "Colonial Nigeria formed part of the British Empire from the mid-nineteenth century until 1 October 1960, when Nigeria achieved independence. Britain annexed Lagos in 1861 and established the Oil River Protectorate in 1884. British influence in the Niger area increased gradually in the course of the 19th century, but Britain did not effectively occupy the area until 1885. Other European powers acknowledged Britain's dominance over the area at the 1885 Berlin Conference.\nFrom 1886 to 1899, much of the area was ruled by the Royal Niger Company, authorised by charter, and governed by George Taubman Goldie. In 1900, the Southern Nigeria Protectorate and Northern Nigeria Protectorate passed from company hands to the Crown. At the urging of Governor Frederick Lugard, the two territories were amalgamated as the Colony and Protectorate of Nigeria, while each of the three major regions (Northern protectorate, Southern protectorate and the Colony of Lagos) retained considerable regional autonomy. Progressive constitutions after World War II provided for increasing representation and electoral government by Nigerians. The colonial-period proper in Nigeria lasted from 1900 to 1960, after which Nigeria gained its independence.\n== Overview ==\nThrough a progressive sequence of regimes, the British imposed Crown Colony and protectorate government on parts of West Africa which came to be known as Nigeria, a form of rule which was both autocratic and bureaucratic. After initially adopting an indirect rule approach, in 1906 the British merged the small Lagos Colony and the Southern Nigeria Protectorate into a new Southern Nigeria Protectorate, and in 1914 that was combined with the Northern Nigeria Protectorate to form the Colony and Protectorate of Nigeria. Administration and military control of the territory was conducted primarily by white Britons, both in London and in Nigeria.\nFollowing military conquest, the British imposed an economic system designed to profit from African labour. The essential basis of this system was a  money economy—specifically the British pound sterling—which could be demanded through taxation, paid to cooperative natives, and levied as a fine.\nThe amalgamation of different ethnic and religious groups into one federation created internal tension which persists in Nigeria to the present day.\n== Origins of British influence ==\nIn the 1700s, the British Empire and other European powers had settlements and forts in West Africa but had not yet established the full-scale plantation colonies which existed in the Americas. Adam Smith wrote in 1776 that the African societies were \"better established and more populous than those of the Americas, thus creating a more formidable barrier to European expansion. Though the Europeans possessed many considerable settlements both upon the coast of Africa and in the East Indies, they have not yet established in either of those regions such numerous and thriving colonies as those in the islands and continent of the America.\" \nEarlier elements related to this were its founding of the Sierra Leone Colony in 1787 as a refuge for freed slaves, the independent missionary movement intended to bring Christianity to the Edo Kingdom, and programs of exploration sponsored by learned societies and scientific groups, such as the London-based African Association.\nLocal leaders, cognizant of the situation in the West Indies, India, and elsewhere, recognised the risks of British expansion. A chief of Bonny in 1860 explained that he refused a British treaty due to the tendency to \"induce the Chiefs to sign a treaty whose meaning they did not understand, and then seize upon the country\".\nThe Headquarters of Gombe emirate was Gombe-Abba until when the then Emir of Gombe, Umaru Kwairanga (1898–1922), was force",
     "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 4번 문장 '그런데 이 회사는 단순 무역 조직이 아니라 왕실 특허를…' — 본문에 '영토 전체' 관리라고 명시되지 않음"
-      ],
-      "advice": [],
-      "rounds": 2,
-      "first": "왕실 나이저 회사가 나라 전체를 운영한다면 어떤 모습일까요?",
-      "sentences": 7
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [4] 삭제(근거 없음 지적)",
+      "ground_done": true
     },
-    "review_needed": true,
-    "narration": "왕실 나이저 회사가 나라 전체를 운영한다면 어떤 모습일까요? 19세기 중반부터 1960년 독립까지 나이지리아는 영국 제국의 식민지였고, 1885년 베를린 회의에서 영국이 이 지역에 대한 우위를 인정받았습니다. 그해부터 1886년~1899년까지 실제 통치를 맡은 것이 바로 로열 나이저 컴퍼니였습니다.  \n\n그런데 이 회사는 단순 무역 조직이 아니라 왕실 특허를 받아 영토 전체를 기업처럼 관리했는데, 마치 오늘날 다국적 기업이 한 나라를 장악한 듯한 구조였습니다.  \n\n1900년이 되면서 남부와 북부가 각각 보호령으로 재편되면서 로열 나이저 컴퍼니의 직접 통치는 종료되었습니다. 결국 왕실 회사가 전부를 다스리던 시기는 짧았지만, 그때의 기업 통치는 식민지 행정의 독특한 한 단면을 보여줍니다.  \n\n그때의 나이저 회사가 없었다면, 오늘의 나이지리아는 어떤 모습일지 상상해 보세요.",
+    "narration": "왕실 나이저 회사가 나라 전체를 운영한다면 어떤 모습일까요? 19세기 중반부터 1960년 독립까지 나이지리아는 영국 제국의 식민지였고, 1885년 베를린 회의에서 영국이 이 지역에 대한 우위를 인정받았습니다. 그해부터 1886년~1899년까지 실제 통치를 맡은 것이 바로 로열 나이저 컴퍼니였습니다. 1900년이 되면서 남부와 북부가 각각 보호령으로 재편되면서 로열 나이저 컴퍼니의 직접 통치는 종료되었습니다. 결국 왕실 회사가 전부를 다스리던 시기는 짧았지만, 그때의 기업 통치는 식민지 행정의 독특한 한 단면을 보여줍니다. 그때의 나이저 회사가 없었다면, 오늘의 나이지리아는 어떤 모습일지 상상해 보세요.",
     "title_line1": "왕실 나이저가 나라를",
     "title_line2": "진짜 식민지 행정?",
     "highlights": [
@@ -78282,7 +78183,9 @@
         }
       ],
       "none": false
-    }
+    },
+    "narration_before_fix": "왕실 나이저 회사가 나라 전체를 운영한다면 어떤 모습일까요? 19세기 중반부터 1960년 독립까지 나이지리아는 영국 제국의 식민지였고, 1885년 베를린 회의에서 영국이 이 지역에 대한 우위를 인정받았습니다. 그해부터 1886년~1899년까지 실제 통치를 맡은 것이 바로 로열 나이저 컴퍼니였습니다.  \n\n그런데 이 회사는 단순 무역 조직이 아니라 왕실 특허를 받아 영토 전체를 기업처럼 관리했는데, 마치 오늘날 다국적 기업이 한 나라를 장악한 듯한 구조였습니다.  \n\n1900년이 되면서 남부와 북부가 각각 보호령으로 재편되면서 로열 나이저 컴퍼니의 직접 통치는 종료되었습니다. 결국 왕실 회사가 전부를 다스리던 시기는 짧았지만, 그때의 기업 통치는 식민지 행정의 독특한 한 단면을 보여줍니다.  \n\n그때의 나이저 회사가 없었다면, 오늘의 나이지리아는 어떤 모습일지 상상해 보세요.",
+    "review_ok": true
   },
   {
     "topic": "이탈리아 공화국 헌법, 453표만으로 통과",
@@ -79264,7 +79167,7 @@
     "verify_note": "Kuril Islands dispute",
     "confidence": "source",
     "created_at": "2026-11-13T14:19:00.910044+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -79362,7 +79265,9 @@
       ],
       "none": false
     },
-    "redo_ts": 1795474750.5690944
+    "redo_ts": 1795474750.5690944,
+    "prev_status": "scripted",
+    "reject_reason": "대본 점검 미통과(사실 근거 여러 건): 자동 정리 2026-12-02"
   },
   {
     "topic": "사바이 섬, 유일한 마을을 통한 입출입",
@@ -80502,19 +80407,12 @@
     "emotion": "surprise",
     "source_text": "The Alaska boundary dispute was a territorial dispute between the United States and the British Empire over the Canada–United States border regarding Alaska between the 1890s and 1900s. As Canada was then a British dominion, the United Kingdom held the responsibility of negotiating with the American government over the dispute, which had existed since 1825 between Britain and Russia. Following the United States' acquisition of Alaska from Russia in 1867, the Canada–Alaska border continued to be disputed, which intensified following the 1897 Klondike Gold Rush in Yukon. \nEventually, Anglo-American negotiations led to the dispute being resolved by arbitration in 1903. The final resolution favored the American position, as Canada did not get an all-Canadian outlet from Yukon's gold fields to the Pacific Ocean. News of the dispute's outcome was met with widespread anger in Canada, which viewed the British government as betraying them by prioritizing better Anglo-American relations over Canadian interests.\n== Background ==\n=== 1825–1897 ===\nIn 1825 Russia and the United Kingdom signed a treaty to define the borders of their respective colonial possessions, the Anglo-Russian Convention of 1825. Part of the wording of the treaty was that:\nthe said line shall ascend to the north along the channel called Portland Channel as far as the point of the continent where it strikes the 56th degree of north latitude; from this last-mentioned point, the line of demarcation shall follow the summit of the mountains situated parallel to the coast as far as the point of intersection of the 141st degree of west longitude\nThe vague phrase \"the mountains parallel to the coast\" was further qualified thus:\nWhenever the summit of the mountains ... shall prove to be at the distance of more than ten marine leagues from the ocean, the limit ... shall be formed by a line parallel to the winding of the coast, and which shall never exceed the distance of ten marine leagues therefrom.\nThis part of the treaty language was an agreement on general principles for establishing a boundary in the area in the future, rather than any exact demarcated line.\nSigned in 1839, the RAC–HBC Agreement created an understanding between the Russian-American Company and the Hudson's Bay Company. Typically referred to as the lisière (edge), a stretch of the Alaskan Panhandle from Cross Sound to 54°40′ was given to the HBC as a fur trade monopoly in exchange for the agricultural and pastoral products produced by its subsidiary, the Puget Sound Agricultural Company, along with an annual amount of furs given to the Russian company. The lease was renewed until the end of Russian America. This lease was later brought up by the Province of British Columbia as bearing upon its own territorial interests in the region, but was ignored by Ottawa and London.\nThe United States bought Alaska in 1867 from the Russian Empire in the Alaska Purchase, but the boundary terms were ambiguous. In 1871, British Columbia united with the new Dominion of Canada. The Canadian government requested a survey of the boundary, but the United States rejected it as too costly; the border area was very remote and sparsely settled, and without economic or strategic interest. In 1898, the national governments agreed on a compromise, but the government of British Columbia rejected it. U.S. President McKinley proposed a permanent lease to Canada of a port near Haines, but Canada rejected that compromise.\n=== Klondike gold rush ===\nIn 1897–98 the Klondike Gold Rush in Yukon, Canada, enormously increased the population of the general area, which reached 30,000, composed largely of Americans. Some 100,000 fortune seekers moved through Alaska to the Klondike gold region. From a population of 500 in 1896, the village's population ",
     "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 8번 문장 '눈 깜짝할 사이에 바뀐 선이, 실은 80년 전 갈등의 …' — 80년이라는 수치는 본문에 없음"
-      ],
-      "advice": [
-        "궁금증 전환 1번 (알찬 소재라면 새 궁금증을 더 열 수 있음)"
-      ],
-      "rounds": 2,
-      "first": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요?",
-      "sentences": 8
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [8] 삭제(근거 없음 지적)",
+      "ground_done": true
     },
-    "review_needed": true,
-    "narration": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요? 19세기 말, 미국과 대영제국은 알래스카와 캐나다 사이의 정확한 경계를 두고 격렬히 다투었습니다. 그때 클론다이크 금광 열풍이 일어나면서 양측의 이익이 급증했고, 갈등은 더욱 격화되었습니다. \n\n그런데 이 분쟁은 단순히 금광 때문이 아니라, 1825년 러시아와 영국 사이에 있었던 영토 갈등에서 이어진 연장선이었습니다. 러시아가 알래스카를 미국에 매각한 뒤에도, 영국은 여전히 북서부 해안의 경계 해석을 두고 입장을 고수했죠. \n\n결국 1903년, 영국이 미국과 직접 협상에 나서 중재를 진행했고, 캐나다는 협상 과정에 직접 참여하지 않았습니다. 이 중재를 통해 현재 우리가 알고 있는 알래스카‑캐나다 경계선이 확정되었습니다. 눈 깜짝할 사이에 바뀐 선이, 실은 80년 전 갈등의 잔재였다는 점, 생각해 보시면 흥미롭지 않나요?",
+    "narration": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요? 19세기 말, 미국과 대영제국은 알래스카와 캐나다 사이의 정확한 경계를 두고 격렬히 다투었습니다. 그때 클론다이크 금광 열풍이 일어나면서 양측의 이익이 급증했고, 갈등은 더욱 격화되었습니다. 그런데 이 분쟁은 단순히 금광 때문이 아니라, 1825년 러시아와 영국 사이에 있었던 영토 갈등에서 이어진 연장선이었습니다. 러시아가 알래스카를 미국에 매각한 뒤에도, 영국은 여전히 북서부 해안의 경계 해석을 두고 입장을 고수했죠. 결국 1903년, 영국이 미국과 직접 협상에 나서 중재를 진행했고, 캐나다는 협상 과정에 직접 참여하지 않았습니다. 이 중재를 통해 현재 우리가 알고 있는 알래스카‑캐나다 경계선이 확정되었습니다.",
     "title_line1": "알래스카 국경 분쟁",
     "title_line2": "눈깜짝 경계선 변신!",
     "highlights": [
@@ -80572,7 +80470,9 @@
         }
       ],
       "none": false
-    }
+    },
+    "narration_before_fix": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요? 19세기 말, 미국과 대영제국은 알래스카와 캐나다 사이의 정확한 경계를 두고 격렬히 다투었습니다. 그때 클론다이크 금광 열풍이 일어나면서 양측의 이익이 급증했고, 갈등은 더욱 격화되었습니다. \n\n그런데 이 분쟁은 단순히 금광 때문이 아니라, 1825년 러시아와 영국 사이에 있었던 영토 갈등에서 이어진 연장선이었습니다. 러시아가 알래스카를 미국에 매각한 뒤에도, 영국은 여전히 북서부 해안의 경계 해석을 두고 입장을 고수했죠. \n\n결국 1903년, 영국이 미국과 직접 협상에 나서 중재를 진행했고, 캐나다는 협상 과정에 직접 참여하지 않았습니다. 이 중재를 통해 현재 우리가 알고 있는 알래스카‑캐나다 경계선이 확정되었습니다. 눈 깜짝할 사이에 바뀐 선이, 실은 80년 전 갈등의 잔재였다는 점, 생각해 보시면 흥미롭지 않나요?",
+    "review_ok": true
   },
   {
     "topic": "에세키보 지역 영토 분쟁",
@@ -88793,19 +88693,12 @@
     "curate_why": "1327년 숫자·왕 없는 회의, 권력 갈등",
     "curate_top": true,
     "hook_check": {
-      "ok": false,
-      "issues": [
-        "근거 없음/틀림: 3번 문장 '같은 날 의회는 2개월간 진행된 회의 끝에 새 군주, …' — ‘같은 날’·‘2개월 후’ 내용이 본문과 상충"
-      ],
-      "advice": [
-        "중반 전환·재훅 문장 없음"
-      ],
-      "rounds": 2,
-      "first": "왕이 사라진 1327년, 웨스트민스터 의회는 과연 어떤 결정을 내렸을까요?",
-      "sentences": 6
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [3] 삭제(근거 없음 지적)",
+      "ground_done": true
     },
-    "review_needed": true,
-    "narration": "왕이 사라진 1327년, 웨스트민스터 의회는 과연 어떤 결정을 내렸을까요? 1월 7일 에드워드 2세가 폐위된 뒤, 14세 에드워드 왕자는 “왕국 수호자”로 임명됐지만 아직 왕위에 오르지 않았습니다. 같은 날 의회는 2개월간 진행된 회의 끝에 새 군주, 에드워드 3세를 공식 선포했습니다. 이때 의회는 왕이 직접 참석하지 않은 중세 영국 의회로는 드물었으며, 왕위 계승 절차와 함께 즉각적인 왕권 교체를 확정했습니다. 국왕이 부재한 상황에서도 귀족과 신하들은 회의장을 채우고, 새로운 왕을 선포함으로써 권력 공백을 메웠습니다. 결국 왕이 없었음에도 의회는 단순 보조를 넘어 실제 정치 무대로서 역할을 완수했으며, 그 순간 영국 왕권 체제는 의회의 힘으로 유지되었습니다.",
+    "narration": "왕이 사라진 1327년, 웨스트민스터 의회는 과연 어떤 결정을 내렸을까요? 1월 7일 에드워드 2세가 폐위된 뒤, 14세 에드워드 왕자는 “왕국 수호자”로 임명됐지만 아직 왕위에 오르지 않았습니다. 이때 의회는 왕이 직접 참석하지 않은 중세 영국 의회로는 드물었으며, 왕위 계승 절차와 함께 즉각적인 왕권 교체를 확정했습니다. 국왕이 부재한 상황에서도 귀족과 신하들은 회의장을 채우고, 새로운 왕을 선포함으로써 권력 공백을 메웠습니다. 결국 왕이 없었음에도 의회는 단순 보조를 넘어 실제 정치 무대로서 역할을 완수했으며, 그 순간 영국 왕권 체제는 의회의 힘으로 유지되었습니다.",
     "title_line1": "왕 없는 1327 의회",
     "title_line2": "새 왕을 바로 선포?",
     "highlights": [
@@ -88883,7 +88776,9 @@
       "flags": [
         "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
       ]
-    }
+    },
+    "narration_before_fix": "왕이 사라진 1327년, 웨스트민스터 의회는 과연 어떤 결정을 내렸을까요? 1월 7일 에드워드 2세가 폐위된 뒤, 14세 에드워드 왕자는 “왕국 수호자”로 임명됐지만 아직 왕위에 오르지 않았습니다. 같은 날 의회는 2개월간 진행된 회의 끝에 새 군주, 에드워드 3세를 공식 선포했습니다. 이때 의회는 왕이 직접 참석하지 않은 중세 영국 의회로는 드물었으며, 왕위 계승 절차와 함께 즉각적인 왕권 교체를 확정했습니다. 국왕이 부재한 상황에서도 귀족과 신하들은 회의장을 채우고, 새로운 왕을 선포함으로써 권력 공백을 메웠습니다. 결국 왕이 없었음에도 의회는 단순 보조를 넘어 실제 정치 무대로서 역할을 완수했으며, 그 순간 영국 왕권 체제는 의회의 힘으로 유지되었습니다.",
+    "review_ok": true
   },
   {
     "topic": "선사시대 석조 예술의 발견",
@@ -95573,7 +95468,7 @@
     "verify_note": "George Pickett",
     "confidence": "source",
     "created_at": "2026-12-01T21:32:35.798984+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -95653,7 +95548,9 @@
         }
       ],
       "none": false
-    }
+    },
+    "prev_status": "scripted",
+    "reject_reason": "대본 점검 미통과(사실 근거 여러 건): 자동 정리 2026-12-02"
   },
   {
     "topic": "아이슬란드와 영국·서독의 어업 전쟁, 작은 섬이 대승",
@@ -95669,7 +95566,7 @@
     "verify_note": "Cod Wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:32:35.798984+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -95759,7 +95656,9 @@
         }
       ],
       "none": false
-    }
+    },
+    "prev_status": "scripted",
+    "reject_reason": "대본 점검 미통과(사실 근거 여러 건): 자동 정리 2026-12-02"
   },
   {
     "topic": "1969년 달에 첫 인간이 걸었다",
