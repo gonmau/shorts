@@ -10,7 +10,7 @@
 #
 #   count        : 이번에 만들 영상 개수
 #   start_index  : 이 번호 이후 소재만 처리 (PC에서 만든 옛 소재 건너뛰기)
-#   auto_verify  : true면 미검증 소재를 팩트체크 없이 자동 승인 (기본 false)
+#   auto_verify  : true면 미검증 소재를 팩트체크 없이 자동 승인 (기본 true: 자동 승인 모드. 검수 보류·대본 수정·폐기는 auto_resolve.py 가 자동 처리, 끄려면 저장소 변수 AUTO_RESOLVE=off)
 #
 # Secrets: GROQ_API_KEY (필수)
 #          PIXABAY_API_KEY (장면 이미지, 없으면 색 카드로 대체)
@@ -52,7 +52,7 @@ on:
       auto_verify:
         description: "미검증 소재 자동 승인 (팩트체크 생략)"
         type: boolean
-        default: false
+        default: true
       pick:
         description: "후보 사진 고르기 (cuts 결과의 번호. 예: 117_3=2, 118_1=5 / 비우면 안 함). my_images에 저장되어 영상 제작 때 먼저 쓰임"
         default: ""
@@ -193,6 +193,11 @@ jobs:
         if: ${{ env.STAGE != 'render' && env.GROUNDING != 'off' }}
         run: python grounding.py --llm ${{ env.GROUNDING == 'apply' && '--apply' || '' }} || echo "근거 점검 실패 - 계속 진행합니다"
 
+      - name: 자동 정리 (검수 보류 풀기·대본 문장 삭제/재작성/폐기·랩 초안 중복·반복 실패 소재)
+        env:
+          AUTO_RESOLVE: ${{ vars.AUTO_RESOLVE || 'on' }}
+        run: python auto_resolve.py || echo "자동 정리 실패 - 계속 진행합니다"
+
       - name: 자동 승인 (선택)
         if: ${{ env.STAGE != 'render' && (github.event_name == 'schedule' || github.event.inputs.auto_verify == 'true') }}
         run: python approve.py --limit "$COUNT" --start "$START"
@@ -218,6 +223,11 @@ jobs:
       - name: 빠진 제목/핵심 문구/이미지 검색어 보충 (대본 기준)
         if: ${{ env.STAGE == 'render' }}
         run: python generate_script.py --extras-only --limit "$COUNT" --start "$START"
+
+      - name: 자동 정리 2차 (방금 만든 대본의 점검 결과 처리)
+        env:
+          AUTO_RESOLVE: ${{ vars.AUTO_RESOLVE || 'on' }}
+        run: python auto_resolve.py || echo "자동 정리 실패 - 계속 진행합니다"
 
       - name: 음성(TTS)
         if: ${{ env.STAGE != 'prepare' && env.STAGE != 'cuts' }}

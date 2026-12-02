@@ -1116,9 +1116,12 @@ def main():
             out = build_one(idx, item)
             save_db(db)
             print(f"성공: {idx} / {out}")
+            item.pop("render_fail", None); item.pop("render_fail_why", None)
             success += 1
         except Exception as e:
             print(f"실패: {idx} / {type(e).__name__}: {e}")
+            item["render_fail"] = int(item.get("render_fail") or 0) + 1      # auto_resolve 가 3회 연속 실패하면 폐기해 자리를 비운다
+            item["render_fail_why"] = f"{type(e).__name__}: {str(e)[:120]}"
 
     save_db(db)
     print(f"\n완료: {success} / {len(targets)}")

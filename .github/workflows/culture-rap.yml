@@ -99,6 +99,11 @@ jobs:
           [ -n "$NEW" ] || { echo "랩 소재 번호를 찾지 못했습니다"; exit 1; }
           echo "NEW=$NEW" >> "$GITHUB_ENV"
           echo "TTS_RATE=$SPEED" >> "$GITHUB_ENV"
+      - name: 이전에 남은 랩 초안 중복 정리
+        env:
+          AUTO_RESOLVE: ${{ vars.AUTO_RESOLVE || 'on' }}
+        run: python auto_resolve.py || true
+
       - name: 장면 이미지 (원본/이전 실행 이미지가 있으면 재사용, 없을 때만 새로 받음)
         run: |
           python fetch_images.py --index "$NEW"
