@@ -96313,7 +96313,7 @@
     "verify_note": "Incident at Petrich",
     "confidence": "source",
     "created_at": "2026-12-01T21:33:36.225991+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -96323,7 +96323,87 @@
       "reason": "‘길 잃은 개 전쟁’이라는 독특한 사건명과 연도·위치·국제연맹 개입 등 구체적 정보가 풍부해 지역·시대 특수성이 강하고, 인용문과 일치하는 사실이 충분히 뒷받침된다.",
       "avg": 8.3,
       "flags": []
-    }
+    },
+    "narration": "개 한 마리를 쫓던 군인 때문에, 그리스가 이웃 나라를 침공했습니다. 1925년 10월, 불가리아 쪽 설명에 따르면 도망친 개를 쫓던 그리스 병사가 국경을 넘다가 불가리아 초병의 총에 맞았습니다. 그리스 정부는 48시간 안에 책임자 처벌과 공식 사과, 그리고 2백만 프랑의 배상금을 내놓으라고 최후통첩했습니다. 시한이 지나자 10월 22일, 그리스군이 국경 도시 페트리치를 차지하려고 불가리아 땅으로 들어갔습니다. 이 충돌로 불가리아에서만 50명이 숨졌고, 대부분이 민간인이었습니다. 결국 국제연맹이 휴전과 철수를 명령했고, 그리스는 4만 5천 파운드를 물어야 했습니다. 개 한 마리가 불러온 열흘의 위기는, 결국 불가리아의 외교적 승리로 끝났습니다.",
+    "title_line1": "개 한 마리 때문에",
+    "title_line2": "일어난 침공",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*개 한 마리*가 부른 침공"
+      },
+      {
+        "s": 3,
+        "text": "*48시간* 최후통첩"
+      },
+      {
+        "s": 4,
+        "text": "10월 22일 *페트리치* 진격"
+      },
+      {
+        "s": 5,
+        "text": "*50명* 사망, 대부분 민간인"
+      },
+      {
+        "s": 6,
+        "text": "국제연맹, *철수* 명령"
+      }
+    ],
+    "image_queries": [
+      "Petrich Bulgaria town",
+      "Greek soldiers 1925",
+      "Bulgarian Greek border mountains",
+      "League of Nations Geneva 1925",
+      "stray dog street",
+      "Greek army officer 1920s"
+    ],
+    "hashtags": [
+      "개전쟁",
+      "그리스",
+      "불가리아",
+      "국제연맹",
+      "1925년"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "열흘의 위기",
+      "s": 5,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "48시간",
+          "value": null,
+          "text": "그리스 최후통첩"
+        },
+        {
+          "label": "10월 22일",
+          "value": null,
+          "text": "그리스군 진입"
+        },
+        {
+          "label": "50명",
+          "value": null,
+          "text": "불가리아 사망자"
+        }
+      ],
+      "none": false
+    },
+    "scene_count": 10,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "curate_score": 9,
+    "curate_top": true,
+    "curate_why": "개 한 마리·국제연맹·숫자·황당 사건형(돼지 전쟁과 같은 구조)",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "ground_done": true,
+      "note": "위키 본문(Incident at Petrich) 기준으로 직접 작성·대조"
+    },
+    "review_ok": true,
+    "script_by": "claude-직접작성 2026-12-03"
   },
   {
     "topic": "1282년 시칠리아 반란, 6주 만에 13,000명 프랑스인 사망·추방",
