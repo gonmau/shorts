@@ -98120,7 +98120,7 @@
     "verify_note": "Hundred Days",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:52.291405+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -98132,7 +98132,194 @@
       "flags": [
         "근거 문서에 나라 언급 없음"
       ]
-    }
+    },
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "source_text": "The Hundred Days, commonly referred to as The War of The Seventh Coalition or Napoleon’s Hundred days (French: les Cent-Jours IPA: [le sɑ̃ ʒuʁ]) marked the period between Napoleon's return from ten months of exile on the island of Elba to Paris on 20 March 1815 and the second restoration of King Louis XVIII on 8 July 1815 (a period of 110 days). This period saw the War of the Seventh Coalition (French: Guerre de la Septième Coalition), a commonly-used name for the Hundred Days, which includes the Waterloo campaign and the Neapolitan War (Naples and Austria) as well as several other minor campaigns. The phrase les Cent Jours (the Hundred Days) was first used by the prefect of Paris, Gaspard, count of Chabrol, in his speech welcoming the king back to Paris on 8 July.\nNapoleon returned while the Congress of Vienna was sitting. On 13 March, seven days before Napoleon reached Paris, the powers at the Congress of Vienna declared him an outlaw, and on 25 March, Austria, Prussia, Russia, and the United Kingdom, the four Great Powers and key members of the Seventh Coalition, bound themselves to put 150,000 men each into the field to end his rule. This set the stage for the last conflict of the Napoleonic Wars, the defeat of Napoleon at the Battle of Waterloo, the second restoration of the French kingdom, and the permanent exile of Napoleon to the distant island of Saint Helena, where he died in 1821.\n== Background ==\n=== Napoleon's rise and fall ===\nThe French Revolutionary and Napoleonic Wars pitted France against various coalitions of other European nations nearly continuously from 1792 onward. The overthrow and subsequent public execution of Louis XVI in France had greatly disturbed other European leaders, who vowed to crush the French Republic. Rather than leading to France's defeat, the wars allowed the revolutionary regime to expand beyond its borders and create client republics. The success of the French forces made a hero out of their best commander, Napoleon Bonaparte. In 1799, Napoleon staged a successful coup d'état and became First Consul of the new French Consulate. Five years later, he crowned himself Emperor Napoleon I.\nThe rise of Napoleon troubled the other European powers as much as the earlier revolutionary regime had. Despite the formation of new coalitions against him, Napoleon's forces continued to conquer much of Europe. The tide of war began to turn after a disastrous French invasion of Russia in 1812 that resulted in the loss of much of Napoleon's army. The following year, during the War of the Sixth Coalition, Coalition forces defeated the French in the Battle of Leipzig.\nFollowing its victory at Leipzig, the Coalition vowed to press on to Paris and depose Napoleon. In the last week of February 1814, Prussian Field Marshal Gebhard Leberecht von Blücher advanced on Paris. After multiple attacks, manoeuvring, and reinforcements on both sides, Blücher won the Battle of Laon in early March 1814; this victory prevented the Coalition army from being pushed north out of France. The Battle of Reims went to Napoleon, but this victory was followed by successive defeats in the 1814 campaign in France, with the French facing increasingly overwhelming odds. Coalition forces entered Paris after the Battle of Montmartre on 30 March 1814.\nOn 6 April 1814, Napoleon abdicated his throne, leading to the accession of Louis XVIII and the first Bourbon Restoration a month later. The defeated Napoleon was exiled to the island of Elba off the coast of Tuscany, while the victorious Coalition sought to redraw the map of Europe at the Congress of Vienna.\n=== Exile in Elba ===\nNapoleon spent only 9 months and 21 days in an uneasy forced retirement on Elba (1814–1815), watching events in France with great interest as the Congress of Vienna gr",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "110일 안에 나폴레옹이 두 차례 전쟁을 일으켰다고요?",
+      "sentences": 7
+    },
+    "narration": "110일 안에 나폴레옹이 두 차례 전쟁을 일으켰다고요? 그는 10개월간 엘바 섬 유배를 마치고 1815년 3월 20일 파리로 귀환했습니다. 복귀 직후 왕정 복구를 꿈꾸던 루이 18세가 7월 8일 즉위할 때까지, 나폴레옹은 전쟁을 연속으로 벌였는데, 바로 ‘백일 전쟁’이라 불리는 기간입니다. 처음엔 엘바 섬에서 탈출한 뒤 파리에서 군대를 재편성하고, 6월에 워털루 전투를 치르며 나폴레옹 군대는 크게 패배했습니다. 그런데 이 ‘백일 전쟁’이라는 명칭은 파리 현지청장 가스파르가 처음 사용한 것으로 알려져 있습니다. 프랑스 파리의 현지 기록에 근거한 이 이야기는, 짧은 110일 안에 한 사람이 두 차례 전쟁을 일으키고, 결국 왕정 복위까지 맞이한 드라마틱한 역사를 보여줍니다. 결국 나폴레옹의 마지막 전쟁은 110일이라는 짧은 시간 안에 끝났다는 사실, 생각보다 놀랍지 않나요?",
+    "title_line1": "나폴레옹복귀후110일",
+    "title_line2": "두번전쟁왕정복위?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "110일에 *두 전쟁*?"
+      },
+      {
+        "s": 3,
+        "text": "백일 전쟁, *왕정* 위기"
+      },
+      {
+        "s": 4,
+        "text": "워털루에서 *대패*!"
+      }
+    ],
+    "image_queries": [
+      "two battlefields 110 days",
+      "Elba island exile return",
+      "French monarchy crisis 1815",
+      "Waterloo battlefield defeat",
+      "Paris newspaper headline",
+      "French historical archive documents",
+      "short war timeline 110 days",
+      "Hundred Days",
+      "France landmark",
+      "France culture"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "나폴레옹",
+      "엘바섬",
+      "백일전쟁",
+      "워털루전투",
+      "루이18세"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "백일 전쟁 연표",
+      "s": 2,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1815년 3월 20일",
+          "value": null,
+          "text": "파리 귀환"
+        },
+        {
+          "label": "6월",
+          "value": null,
+          "text": "워털루 전투"
+        },
+        {
+          "label": "7월 8일",
+          "value": null,
+          "text": "루이 18세 즉위"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "A dramatic illustration of a map of Europe with two red arrows indicating Napoleon's two wars within 110 days, viewed from a bird's-eye perspective.",
+      "Napoleon stepping off a small boat onto the banks of the Seine in Paris, early morning light, low-angle view showing his coat and the distant city skyline.",
+      "Louis XVIII seated on a throne in a grand palace hall, while a ghostly silhouette of Napoleon rides a horse through the foreground, captured from a side profile angle.",
+      "A close-up from behind Louis XVIII's throne showing the ornate crown and a calendar page flipping to July 8, with a blurred battlefield scene in the background.",
+      "Napoleon hastily organizing troops on a Paris street, soldiers gathering around a makeshift table of maps, captured from a high-angle street view.",
+      "The Battle of Waterloo depicted with smoky fields, cavalry clashing, and Napoleon on a hill observing, shown from a dramatic low-angle perspective.",
+      "A 19th‑century Parisian newspaper office where a clerk writes the term \"Hundred Days\" on a ledger, viewed over the shoulder with a vintage desk lamp glow.",
+      "A bustling Parisian square filled with citizens reading pamphlets about Napoleon's rapid wars, seen from a wide-angle street level view.",
+      "An intimate interior of a Parisian salon where aristocrats discuss the restoration of the monarchy, illuminated by candlelight, captured from a corner angle.",
+      "A fading sunrise over the French countryside with a lone cannon silhouette, symbolizing the end of Napoleon's final war, viewed from a distant horizon perspective."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "commons",
+        "user": "Ministry of Foreign Affairs; Somali Democratic Republic",
+        "license": "Public domain",
+        "title": "Ethiopian armored vehicles captured by the Somali army.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_armored_vehicles_captured_by_the_Somali_army.jpg",
+        "id": "c:148166056"
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "anncapictures",
+        "page": "https://pixabay.com/photos/sunset-landscape-sea-ship-orange-1076414/",
+        "id": 1076414
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "Eusebius",
+        "license": "CC BY 3.0",
+        "title": "Grenoble - plaque de la route Napoléon.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Grenoble_-_plaque_de_la_route_Napol%C3%A9on.JPG",
+        "id": "c:5844227"
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "Ben_Kerckx",
+        "page": "https://pixabay.com/photos/waterloo-monument-building-napoleon-4250929/",
+        "id": 4250929
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "AbsolutVision",
+        "page": "https://pixabay.com/photos/business-background-blog-2651346/",
+        "id": 2651346
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/archive-boxes-shelf-folders-1850170/",
+        "id": 1850170
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Ruedi33a",
+        "license": "CC BY-SA 4.0",
+        "title": "The battles of Napoleon's hundred days.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_battles_of_Napoleon%27s_hundred_days.jpg",
+        "id": "c:117622923"
+      },
+      {
+        "scene": 8,
+        "source": "openverse",
+        "user": "Don Komarechka",
+        "license": "CC0",
+        "title": "Crystal of Ukraine",
+        "page": "https://www.flickr.com/photos/35693660@N03/51962807415",
+        "id": "o:672e43ed-912f-44dd-9e0b-ad18228743d0"
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/plouzane-lighthouse-france-landmark-1758197/",
+        "id": 1758197
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "derwiki",
+        "page": "https://pixabay.com/photos/louvre-glass-pyramid-paris-pyramid-530058/",
+        "id": 530058
+      }
+    ],
+    "image_queries_done": [
+      "two battlefields 110 days",
+      "Elba island exile return",
+      "French monarchy crisis 1815",
+      "Waterloo battlefield defeat",
+      "Paris newspaper headline",
+      "French historical archive documents",
+      "short war timeline 110 days",
+      "Hundred Days",
+      "France landmark",
+      "France culture"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0844_프랑스(France)_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0844_프랑스(France)_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0844_프랑스(France).srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0844_프랑스(France).mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "제2차 세계대전 태평양 전역을 두 명의 장군이 지휘",
