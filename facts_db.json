@@ -99100,5 +99100,229 @@
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0872_미국.mp4",
     "youtube_id": "e_SAS5pRYi0",
     "uploaded_at": "2026-12-03T08:34:30.445222+09:00"
+  },
+  {
+    "topic": "한 마리 개가 발단이 된 1925년 그리스·불가리아 위기",
+    "hook": "한 마리 개가 국경을 넘자, 양쪽 군대가 바로 총을 겨눴다!",
+    "body": "1925년, 그리스(Greek)와 불가리아(Bulgarian) 사이에 페트리치(Petrich) 인근에서 짧은 침공이 발생했다. 이 사건은 ‘길 잃은 개 전쟁’이라 불리며, 결국 국제연맹(League of Nations)의 결정으로 종결되었다.",
+    "twist": "국제연맹이 개 한 마리 때문에 양국에 중재에 나선 최초 사례 중 하나다.",
+    "caveat": "이 사건은 1925년 국경 지역에서 일어난 제한된 군사 충돌이다.",
+    "country": "그리스·불가리아",
+    "theme": "역사",
+    "wiki_title": "Incident at Petrich",
+    "source_url": "https://en.wikipedia.org/wiki/Incident_at_Petrich",
+    "source_excerpt": "The Incident at Petrich (Greek: Επεισόδιο του Πετριτσίου; Bulgarian: Петрички инцидент), or the War of the Stray Dog (Greek: Πόλεμος του αδέσποτου σκύλου; Bulgarian: Войната на бездомното куче), was a Greek–Bulgarian crisis in 1925 that resulted in a brief invasion of Bulgaria by Greece near the Bulgarian border town of Petrich. The incident ended after a decision by the League of Nations.",
+    "verify_note": "Incident at Petrich",
+    "confidence": "source",
+    "created_at": "2026-12-01T21:33:36.225991+00:00",
+    "status": "video_done",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "‘길 잃은 개 전쟁’이라는 독특한 사건명과 연도·위치·국제연맹 개입 등 구체적 정보가 풍부해 지역·시대 특수성이 강하고, 인용문과 일치하는 사실이 충분히 뒷받침된다.",
+      "avg": 8.3,
+      "flags": []
+    },
+    "narration": "Yo, 개 한 마리 쫓다 군인, 그리스가 이웃 땅 침공.\n1925년 10월, 도망친 개 쫓다 국경 넘어, 불가리아 초병 총에 맞아 침공.\n그리스 정부, 48시간 안에 책임자 처벌·사과·2백만 프랑 배상 통첩.\n시한 지나 10월 22일, 페트리치 차지하려 불가리아 땅 들어가 통첩.\n이 충돌로 불가리아서 50명 사망, 대부분 민간인 승리.\n국제연맹 휴전·철수 명령, 그리스 4만5천 파운드 내고 승리.\n개 한 마리 열흘 위기, 불가리아 외교 승리 위기.",
+    "title_line1": "개 한 마리 때문에",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*개 한 마리*가 부른 침공"
+      },
+      {
+        "s": 3,
+        "text": "*48시간* 최후통첩"
+      },
+      {
+        "s": 4,
+        "text": "10월 22일 *페트리치* 진격"
+      },
+      {
+        "s": 5,
+        "text": "*50명* 사망, 대부분 민간인"
+      },
+      {
+        "s": 6,
+        "text": "국제연맹, *철수* 명령"
+      }
+    ],
+    "image_queries": [
+      "Petrich Bulgaria town",
+      "Greek soldiers 1925",
+      "Bulgarian Greek border mountains",
+      "League of Nations Geneva 1925",
+      "stray dog street",
+      "Greek army officer 1920s",
+      "Incident at Petrich",
+      "Bulgaria landmark",
+      "Bulgaria culture",
+      "Bulgaria street"
+    ],
+    "hashtags": [
+      "개전쟁",
+      "그리스",
+      "불가리아",
+      "국제연맹",
+      "1925년"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "열흘의 위기",
+      "s": 5,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "48시간",
+          "value": null,
+          "text": "그리스 최후통첩"
+        },
+        {
+          "label": "10월 22일",
+          "value": null,
+          "text": "그리스군 진입"
+        },
+        {
+          "label": "50명",
+          "value": null,
+          "text": "불가리아 사망자"
+        }
+      ],
+      "none": false
+    },
+    "scene_count": 10,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "curate_top": true,
+    "curate_why": "개 한 마리·국제연맹·숫자·황당 사건형(돼지 전쟁과 같은 구조)",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "ground_done": true,
+      "note": "위키 본문(Incident at Petrich) 기준으로 직접 작성·대조"
+    },
+    "script_by": "claude-직접작성 2026-12-03",
+    "narration_original": "개 한 마리를 쫓던 군인 때문에, 그리스가 이웃 나라를 침공했습니다. 1925년 10월, 불가리아 쪽 설명에 따르면 도망친 개를 쫓던 그리스 병사가 국경을 넘다가 불가리아 초병의 총에 맞았습니다. 그리스 정부는 48시간 안에 책임자 처벌과 공식 사과, 그리고 2백만 프랑의 배상금을 내놓으라고 최후통첩했습니다. 시한이 지나자 10월 22일, 그리스군이 국경 도시 페트리치를 차지하려고 불가리아 땅으로 들어갔습니다. 이 충돌로 불가리아에서만 50명이 숨졌고, 대부분이 민간인이었습니다. 결국 국제연맹이 휴전과 철수를 명령했고, 그리스는 4만 5천 파운드를 물어야 했습니다. 개 한 마리가 불러온 열흘의 위기는, 결국 불가리아의 외교적 승리로 끝났습니다.",
+    "rap": true,
+    "rap_of": 797,
+    "review_ok": true,
+    "ai_prompts": [
+      "Low-angle view of a 1920s Greek soldier chasing a stray dog across a dusty border village road, early morning light, rugged terrain.",
+      "Wide shot of the same Greek soldier in a crisp uniform lunging after the dog, distant hills and barbed wire visible, 1920s style.",
+      "Mid‑closeup of a frightened dog sprinting across the Greece‑Bulgaria border fence, a Bulgarian border guard aiming a rifle, October 1925 autumn foliage.",
+      "Overhead perspective of a formal Greek government office interior, officials gathered around a wooden table with documents, solemn atmosphere, 1920s décor.",
+      "Side view of the same Greek officials signing a treaty, ink blotting on parchment, a somber chandelier casting soft light, 1920s diplomatic setting.",
+      "Dramatic low-angle of Bulgarian troops marching into Petrich at dusk, rifles raised, smoke rising from distant buildings, October 22 deadline looming.",
+      "Bird's‑eye view of Bulgarian soldiers entering the town of Petrich, streets illuminated by lanterns, civilians watching from windows, tension palpable.",
+      "Close-up of a chaotic street scene in Petrich, Bulgarian civilians fleeing, smoke and debris, a handful of bodies on the ground indicating casualties.",
+      "Panoramic view of a League of Nations conference hall, delegates seated around a large round table, a map of the Balkans displayed, 1920s attire, solemn mood.",
+      "Tilted angle of a lone stray dog perched on a ruined wall, sunrise behind it, symbolizing ten‑day crisis, distant Bulgarian hills under a hopeful sky."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "mgoraciaz0",
+        "page": "https://pixabay.com/photos/plovdiv-bulgaria-street-992306/",
+        "id": 992306
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "Nick115",
+        "page": "https://pixabay.com/photos/greece-athens-parliament-guard-4396370/",
+        "id": 4396370
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "Ellenapr",
+        "license": "CC BY-SA 4.0",
+        "title": "Bulgaria-Greekce border- Rhodope Mountains.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bulgaria-Greekce_border-_Rhodope_Mountains.jpg",
+        "id": "c:60338008"
+      },
+      {
+        "scene": 4,
+        "source": "commons",
+        "user": "Agence de presse Meurisse. Agence photographique (commanditaire)",
+        "license": "Public domain",
+        "title": "Congrès de la S.D.N. à Genève - vue de Genève - btv1b90248033.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Congr%C3%A8s_de_la_S.D.N._%C3%A0_Gen%C3%A8ve_-_vue_de_Gen%C3%A8ve_-_btv1b90248033.jpg",
+        "id": "c:161485606"
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "flutie8211",
+        "page": "https://pixabay.com/photos/dog-animal-nature-stray-dog-wet-10365575/",
+        "id": 10365575
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "AlLes",
+        "page": "https://pixabay.com/photos/military-uniform-peaked-cap-caps-1465449/",
+        "id": 1465449
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "From a variety of images credited above.",
+        "license": "CC0",
+        "title": "1925 Events Collage V 1.0.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:1925_Events_Collage_V_1.0.jpg",
+        "id": "c:141614008"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "wal_172619",
+        "page": "https://pixabay.com/photos/architecture-cathedral-10382134/",
+        "id": 10382134
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "derezina",
+        "page": "https://pixabay.com/photos/couple-traditional-clothing-hat-10543740/",
+        "id": 10543740
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "jdblack",
+        "page": "https://pixabay.com/photos/accordion-street-musician-bulgaria-4803200/",
+        "id": 4803200
+      }
+    ],
+    "image_queries_done": [
+      "Petrich Bulgaria town",
+      "Greek soldiers 1925",
+      "Bulgarian Greek border mountains",
+      "League of Nations Geneva 1925",
+      "stray dog street",
+      "Greek army officer 1920s",
+      "Incident at Petrich",
+      "Bulgaria landmark",
+      "Bulgaria culture",
+      "Bulgaria street"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "audio/0873_rap_v2.mp3",
+    "timing_path_v2": "audio/0873_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0873_그리스·불가리아.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0873_그리스·불가리아_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0873_그리스·불가리아.mp4"
   }
 ]
