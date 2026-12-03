@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-03 22:35:30 (KST) · 기록 2614건 · 소재 876개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-04 07:27:03 (KST) · 기록 2615건 · 소재 912개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 60 | 0 | 56분 4초 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
-| 쇼츠 | 138 | 6 | 12시간 17분 |
+| 쇼츠 | 139 | 6 | 12시간 17분 |
 | 코드업데이트 | 155 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-04
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 07:27 | Actions | 쇼츠 | culture-shorts-pipeline #145 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/47214892295 |
 
 ### 2026-12-03
 
@@ -1865,13 +1871,3 @@
 | 06:16 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 399 | ✅ | 0초 |  |
 | 06:15 | PC | 코드업데이트 | gonmau/shorts: 3개 (dashboard.py, local_ui.py, pipeline_settings.py) | ✅ |  |  |
 | 03:25 | Actions | 쇼츠 | culture-shorts-pipeline #117 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41882624659 |
-
-### 2026-11-04
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 21:44 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, pipeline_settings.py) | ✅ |  |  |
-| 21:39 | PC | check_uploads | check_uploads.py | ✅ | 7초 |  |
-| 18:34 | Actions | 쇼츠 | culture-shorts-pipeline #116 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41805283148 |
-| 11:10 | Actions | 쇼츠 | culture-shorts-pipeline #115 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41753920908 |
-| 03:27 | Actions | 쇼츠 | culture-shorts-pipeline #114 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/41688386390 |
