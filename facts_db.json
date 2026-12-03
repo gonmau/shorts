@@ -60427,7 +60427,8 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0502_라오스.mp4",
     "status_v6": "video_done",
     "youtube_id": "dPUASfM3Ovo",
-    "uploaded_at": "2026-12-01T21:09:58.999481+09:00"
+    "uploaded_at": "2026-12-01T21:09:58.999481+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "멕시코 거리에서 살아 숨쉬는 옛날 옥수수 처리법",
@@ -60632,7 +60633,8 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0503_멕시코.mp4",
     "status_v6": "video_done",
     "youtube_id": "RMyuonZt8LY",
-    "uploaded_at": "2026-12-01T21:12:11.954794+09:00"
+    "uploaded_at": "2026-12-01T21:12:11.954794+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "러시아 음식 이름은 소련 이전부터 그대로",
@@ -70550,7 +70552,8 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0584_이란.mp4",
     "status_v6": "video_done",
     "youtube_id": "iSvqqZHel7U",
-    "uploaded_at": "2026-12-01T21:14:22.164757+09:00"
+    "uploaded_at": "2026-12-01T21:14:22.164757+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "노바스코샤가 한때 두 나라까지 포함한 광대한 영토",
@@ -73428,7 +73431,9 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0604_스위스.mp4",
     "status_v6": "video_done",
     "youtube_id": "gGEnXm2-MNU",
-    "uploaded_at": "2026-12-01T21:16:33.690346+09:00"
+    "uploaded_at": "2026-12-01T21:16:33.690346+09:00",
+    "thumb_ok": false,
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=gGEnXm2-MNU&alt=json&uploadType=media returned \"The video"
   },
   {
     "topic": "법률에서 ‘유사 사건’으로 판결을 구하는 방법",
@@ -80196,7 +80201,8 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0666_아르헨티나.mp4",
     "status_v6": "video_done",
     "youtube_id": "n7DgYc4xJ3E",
-    "uploaded_at": "2026-12-01T21:18:44.374775+09:00"
+    "uploaded_at": "2026-12-01T21:18:44.374775+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "전 세계 의회의 절반이 두 회의실을 사용",
@@ -94447,7 +94453,9 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0781_칠레.mp4",
     "youtube_id": "9qpAznoa0g8",
-    "uploaded_at": "2026-11-30T20:54:43.877160+09:00"
+    "uploaded_at": "2026-11-30T20:54:43.877160+09:00",
+    "thumb_ok": false,
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=9qpAznoa0g8&alt=json&uploadType=media returned \"The video"
   },
   {
     "topic": "산 호세 광산 붕괴와 69일 뒤 구조",
@@ -94682,7 +94690,8 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0782_칠레.mp4",
     "youtube_id": "IOugR4PUi9I",
-    "uploaded_at": "2026-11-30T21:11:55.245109+09:00"
+    "uploaded_at": "2026-11-30T21:11:55.245109+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "산 호세 광산 붕괴와 69일 뒤 구조",
@@ -94917,7 +94926,9 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0783_칠레.mp4",
     "youtube_id": "l6MyfJH8Mik",
-    "uploaded_at": "2026-11-30T21:26:33.122293+09:00"
+    "uploaded_at": "2026-11-30T21:26:33.122293+09:00",
+    "thumb_ok": false,
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=l6MyfJH8Mik&alt=json&uploadType=media returned \"The video"
   },
   {
     "topic": "산 호세 광산 붕괴와 69일 뒤 구조",
@@ -95134,7 +95145,8 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0784_칠레.mp4",
     "youtube_id": "sYQngWV6OOU",
-    "uploaded_at": "2026-11-30T21:42:50.334239+09:00"
+    "uploaded_at": "2026-11-30T21:42:50.334239+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "태어날 때부터 정해지는 인도 카스트",
@@ -95312,7 +95324,8 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0785_인도.mp4",
     "youtube_id": "zUS9w1_bT3E",
-    "uploaded_at": "2026-11-30T22:16:39.341594+09:00"
+    "uploaded_at": "2026-11-30T22:16:39.341594+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -95764,7 +95777,8 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0785_이탈리아.mp4",
     "youtube_id": "Xl60lsBmCAs",
-    "uploaded_at": "2026-12-01T17:35:08.560258+09:00"
+    "uploaded_at": "2026-12-01T17:35:08.560258+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "벨기에(Belgium), 독일(Germany)의 통과 요구를 거절한 순간",
@@ -95986,7 +96000,8 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0786_벨기에.mp4",
     "youtube_id": "OTqMY9GI7eA",
-    "uploaded_at": "2026-12-01T17:46:51.296253+09:00"
+    "uploaded_at": "2026-12-01T17:46:51.296253+09:00",
+    "thumb_ok": true
   },
   {
     "topic": "인디애나 대학교와 퍼듀 대학교의 ‘오큰 버킷’ 전통",
