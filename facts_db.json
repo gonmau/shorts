@@ -98014,7 +98014,7 @@
     "verify_note": "Frankfurt proposals",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:47.979668+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -98026,6 +98026,84 @@
       "flags": [
         "근거 문서에 나라 언급 없음"
       ]
+    },
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "source_text": "The Frankfurt proposals (also called the Frankfurt memorandum) were peace terms offered to Napoleon I by the Allies in November 1813 during the War of the Sixth Coalition. Drafted at Frankfurt under the direction of Austrian foreign minister Klemens von Metternich, they would have allowed Napoleon to remain emperor while reducing France to its so-called \"natural borders\". Napoleon delayed his response, and the offer was later withdrawn as Allied war aims hardened.\n== Origins ==\nThe proposals were a Coalition peace initiative designed by Austrian foreign minister Klemens von Metternich. They were offered to French Emperor Napoleon I in November 1813 after he had suffered a decisive defeat at the Battle of Leipzig. The goal was a peaceful end to the War of the Sixth Coalition. The Allies had recaptured most of Germany up to the Rhine, but they had not decided on the next step. Metternich took the initiative. The Allies, meeting in Frankfurt, drafted the proposals under Metternich's close supervision. The British diplomat in attendance, Lord Aberdeen, misunderstood London's position and accepted the moderate terms.\n== Terms offered ==\nThe proposal was that Napoleon would remain as Emperor of France, but France would be reduced to what the French revolutionaries claimed as France's \"natural borders.\" The Natural frontiers were the Pyrenees, the southwest border with Spain, the Alps, the southeast border with Italy, and the Rhine, the border with the German States. France would retain control of Belgium, Savoy, and the Rhineland (the west bank of the Rhine), conquered and annexed by the French Military during the early wars of the French Revolution, while giving up other occupied territories, including parts of Spain, Poland, and the Netherlands, as well as most of Italy and Germany east of the Rhine.\n== Meeting at Dresden ==\nAt a private meeting at Dresden in June, Napoleon and Metternich had already discussed the terms. The final version was relayed to Napoleon by the Baron de Saint-Aignon in November. Metternich told Napoleon that these were the best terms the Allies were likely to offer; after further victories, the terms would become harsher and harsher. Metternich's motivation was to maintain France as a balance against Russian threats, while ending the highly destabilizing series of wars.\n== Rejection of the proposals ==\nNapoleon, expecting to win the war, delayed too long and lost this opportunity. By December, Austria had signed treaties with the Allies, and London rejected the terms because they might allow Belgium to become a base for an invasion of Britain, and as a result the offer was withdrawn. When the Allies invaded France in late 1813, Napoleon was heavily outnumbered and tried to reopen peace negotiations on the basis of accepting the Frankfurt proposals. The Allies now had new, harsher terms that included the retreat of France to its 1791 boundaries, which meant the loss of Belgium and the Rhineland. Napoleon adamantly refused and after military defeats in France and Paris surrendering, he was finally forced to abdicate on 6 April 1814.\n== See also ==\nNapoleonic Wars\n== References ==\n== Further reading ==\nDwyer, Philip (2013). \"22\". Citizen Emperor: Napoleon in Power. Bloomsbury.\nDwyer, Philip G. (August 2008). \"Self-Interest versus the Common Cause: Austria, Prussia and Russia against Napoleon\". Journal of Strategic Studies. 31 (4): 605–632. doi:10.1080/01402390802088440. ISSN 0140-2390.\nEsdaile, Charles (2007). Napoleon's Wars: An International History 1803–1815. pp. 217–218.\nRoss, Steven T. (1969). European Diplomatic History 1789–1815: France against Europe. pp. 342–344.\nWard, A. W.; Gooch, G. P. (1921). Ward, A. W.; Gooch, G. P. (eds.). The Cambridge History of British Foreign Policy, 1783–1919:. Vol. I: 1783–1",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)"
+      ],
+      "advice": [
+        "첫 문장이 김"
+      ],
+      "rounds": 2,
+      "first": "프랑크푸르트에서 제시된 “프랑스는 자연 경계까지 축소하되 황제는 유지한다”는 평화 조건, 1813년 11월에 메테르니히가 이끌던 연합이 나폴레옹에게 보냈습니다.",
+      "sentences": 5
+    },
+    "review_needed": true,
+    "narration": "프랑크푸르트에서 제시된 “프랑스는 자연 경계까지 축소하되 황제는 유지한다”는 평화 조건, 1813년 11월에 메테르니히가 이끌던 연합이 나폴레옹에게 보냈습니다. 자연 경계란 피레네산맥·스페인·알프스·이탈리아·라인강을 의미했으며, 벨기에·사보이·라인강 서안은 그대로 유지됩니다. 나폴레옹은 전쟁이 아직 뒤집을 수 있다고 믿고 답변을 미루었고, 연합은 더 이상 완화된 제안을 내놓지 않겠다고 선언해 제안을 철회했습니다. 결국 나폴레옏은 1814년 퇴위까지 전쟁을 지속했으며, 프랑스는 1791년 경계로 강등되는 더 가혹한 조건을 맞이하게 되었습니다. 이 짧은 협상의 부재가 유럽 지형을 어떻게 바꾸었는지, 바로 그 순간이 역사의 전환점이었습니다.",
+    "title_line1": "프랑크푸르트 제안 도착",
+    "title_line2": "하지만 나폴레옹은?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*프랑크푸르트* 제안"
+      },
+      {
+        "s": 2,
+        "text": "*자연* 경계"
+      },
+      {
+        "s": 3,
+        "text": "*나폴레옹* 지연"
+      },
+      {
+        "s": 5,
+        "text": "*전환점*"
+      }
+    ],
+    "image_queries": [
+      "Frankfurt proposals document",
+      "Pyrenees mountain range",
+      "Napoleon delay letter",
+      "Frankfurt city skyline 1814",
+      "forked road intersection"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "프랑크푸르트제안",
+      "나폴레옹",
+      "연합군",
+      "자연경계",
+      "메테르니히"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "전쟁 전개 연표",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1813년",
+          "value": null,
+          "text": "연합 제안"
+        },
+        {
+          "label": "1814년",
+          "value": null,
+          "text": "퇴위"
+        },
+        {
+          "label": "1791년",
+          "value": null,
+          "text": "경계 강등"
+        }
+      ],
+      "none": false
     }
   },
   {
