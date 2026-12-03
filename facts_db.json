@@ -98034,7 +98034,7 @@
     "verify_note": "Sheep wars",
     "confidence": "source",
     "created_at": "2026-12-01T21:54:30.959834+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -98044,6 +98044,76 @@
       "reason": "양·소 목초지 전쟁은 미국 서부에 국한되지만, ‘5만~10만 마리 양 도살’이라는 수치는 출처가 불명확하고 과장 가능성이 있어 구체성과 신뢰성이 다소 낮다.",
       "avg": 5.3,
       "flags": []
+    },
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "The sheep wars, or the sheep and cattle wars, were a series of armed conflicts in the Western United States fought between sheepmen and cattlemen over grazing rights. Sheep wars occurred in many western states, though they were most common in Texas, Arizona, and the border region of Wyoming and Colorado. Generally, the cattlemen saw the sheepherders as invaders who destroyed the public grazing lands, which they had to share on a first-come, first-served basis. Between 1870 and 1920, approximately 120 engagements occurred in eight states or territories. At least 54 men were killed and some 50,000 to over 100,000 sheep were slaughtered.\n== History ==\n=== Texas ===\nCattle ranching was a well established trade in Texas by 1870, when sheepherding was starting to become popular in other parts of the Old West. Because of this, in Texas and elsewhere, many cattlemen had close relationships with local government figures and were able to use this influence to their advantage. According to one unnamed Texas historian, \"In court action, the cowboy [cattleman] usually won.\" The sheepherders were always the weaker of the antagonists. They were often advocates of free grazing on public land, while the cattlemen typically fenced off the territory, whether it was public or private land. There were many reasons why cattle ranchers built fences. Mostly it was to mark boundaries, prevent rustling, and keep others from grazing their animals there. There was also the threat of sheep scab. Building fences across the range infuriated the sheepherders, as well as open range cattlemen, so conflicts like the Fence Cutting War became almost inevitable. One of the earliest sheep wars was fought in 1875, in the Charles Goodnight range along the Texas-New Mexico border. Later, sheep wars occurred in the central and West Texas counties of Schleicher, Nolan, Brown, Crane, Tom Green, San Saba and Coleman.\nOn March 9, 1881, the state of Texas passed a law authorizing the appointment of sheep inspectors, who were to quarantine sheep infected with sheep scab (mange).  However, the law only drove the sheepherders \"under cover.\" There were also laws passed that prevented sheepherders from grazing on public land entirely. Enforcement was largely ineffective though, because there were no representatives of the United States General Land Office in West Texas. In April 1883, another law was passed that called for sheepherders to present a certificate showing that their herd had been inspected for scabies before crossing any county borders. Cutting fences became a felony in 1884 and, around the same time, West Texas experienced a land rush, which sealed off many sheep and cattlemen from accessing public land. In some cases, sheepherders were forced to cut fences and cross into private property in order to reach public land but, eventually, \"a type of code was evolved that required the herder to drive his flocks at least five miles a day on level terrain or at least three miles a day in rougher country [when crossing private land].\" Compared to other American states, the level of violence in the Texas sheep wars was minimal.\n=== Arizona ===\nOf all the range wars in American history, the Pleasant Valley War in Arizona was the most costly. It was fought between the families of John D. Tewksbury and Tom Graham. Though both the Tewksbury and Graham families were cattle ranchers, the former supported the sheepherders when they began entering Pleasant Valley in 1885. The sudden appearance of large flocks of sheep on public land, that had been previously used exclusively for cattle, was unnerving for many cowboys, so they \"began to unite in defending their range against the sheep.\" By 1886 it was illegal for sheepherders to move their herds within two miles of cattle grazing land a",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)",
+        "근거 없음/틀림: 1번 문장 '5만 마리에서 10만 마리 이상의 양이 한 번에 도살된…' — ‘한 번에’ 도살은 근거 없음"
+      ],
+      "advice": [
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "5만 마리에서 10만 마리 이상의 양이 한 번에 도살된 ‘양 전쟁’, 실제로 일어난 사건입니다.",
+      "sentences": 6
+    },
+    "review_needed": true,
+    "narration": "5만 마리에서 10만 마리 이상의 양이 한 번에 도살된 ‘양 전쟁’, 실제로 일어난 사건입니다.  \n\n1870년부터 1920년 사이, 텍사스·애리조나·와이오밍·콜로라도 경계 지역에서 양 목동과 소 목동이 목초지 권리를 놓고 약 120차례의 무력 충돌을 벌였습니다.  \n\n양을 방목하던 목동들은 소 목동이 울타리를 치고 공공 초원을 독점하려는 데 분노했고, 양 떼를 몰아내기 위해 총격과 사육장 파괴가 이어졌습니다.  \n\n이 과정에서 인간 사망자는 54명에 그쳤지만, 도살된 양은 최소 5만 마리, 최고 10만 마리 이상에 달했습니다.  \n\n양이 사라진 뒤 남은 초원은 소 목동이 차지했으며, 이후 서부의 목초지는 주로 소 사육지로 전환되었습니다.  \n\n양 전쟁은 인간보다 동물 피해가 훨씬 컸던, 서부 개척 시대의 잔혹한 갈등을 보여줍니다.",
+    "title_line1": "양과 소 목초지 전쟁",
+    "title_line2": "한 번에 5만 마리 양?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "양 전쟁, *수만* 마리 도살"
+      },
+      {
+        "s": 2,
+        "text": "*권리* 전쟁 120차"
+      },
+      {
+        "s": 4,
+        "text": "*5만* 양 도살"
+      },
+      {
+        "s": 6,
+        "text": "*동물* 피해가 막대"
+      }
+    ],
+    "image_queries": [
+      "sheep slaughter field",
+      "sheep cattle conflict",
+      "shepherd versus cowboy standoff",
+      "large sheep slaughter",
+      "cattle grazing on prairie",
+      "dead sheep on range"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "양전쟁",
+      "목초지분쟁",
+      "텍사스역사",
+      "소목동",
+      "양도살"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "bignum",
+      "title": "양 전쟁 최고 도살 수",
+      "s": 4,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "도살 양",
+          "value": null,
+          "text": "10만 마리"
+        }
+      ],
+      "none": false
     }
   },
   {
@@ -98142,7 +98212,7 @@
     "verify_note": "1925 serum run to Nome",
     "confidence": "source",
     "created_at": "2026-12-01T21:55:35.641905+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -98193,7 +98263,11 @@
       "150 sled dogs relay",
       "Alaska mountain sled team",
       "Alaska hero statue Anchorage",
-      "national teamwork sled relay"
+      "national teamwork sled relay",
+      "1925 serum run to",
+      "알래스카 landmark",
+      "알래스카 culture",
+      "알래스카 street"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -98239,7 +98313,114 @@
       "none": false
     },
     "review_ok": true,
-    "review_needed": true
+    "review_needed": true,
+    "ai_prompts": [
+      "A low-angle view of a dog sled team racing across snow-covered tundra, lead musher urging the dogs forward, distant mountains under a gray winter sky, 1920s clothing visible.",
+      "A bird's-eye view of a winding trail of sleds and dogs snaking through frozen forest, each relay team passing a lantern to the next, early 20th‑century gear evident.",
+      "A wide shot of the frozen harbor at Nome, ice blocking ships, a lone lighthouse glowing, snow blowing, 1925 winter atmosphere with bundled townspeople watching helplessly.",
+      "A dynamic side view of twenty musher figures loading fresh dogs onto sleds, the relay start at a small wooden cabin, steam from a pot of tea rising in the cold air.",
+      "An over‑the‑shoulder perspective of a musher gripping sled reins, a pack of 150 huskies straining forward, the endless white expanse stretching toward the horizon.",
+      "A dramatic low-angle of the Togo team climbing a steep, icy ridge, dogs leaping over crevasses, the longest 261‑mile segment illuminated by a pale sunrise.",
+      "A close‑up from behind the final sled, the Balto team sprinting the last 55 miles, breath visible, the distant lights of Nome's town emerging ahead.",
+      "A medium shot of a 1920s radio studio with a microphone and newspaper headlines scattered, a silhouette of a heroic dog statue being unveiled in a park, crowds cheering.",
+      "A panoramic view of a bronze statue of a sled dog on a pedestal in Central Park, autumn leaves falling, visitors taking photos, the statue’s plaque blurred to avoid text.",
+      "An aerial view of a relay map drawn in the snow, dotted with sled tracks forming a continuous line, illustrating teamwork across the 1,085 km route, sunrise casting long shadows."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "Michelle-Maria",
+        "page": "https://pixabay.com/photos/sled-dogs-alaska-dog-sled-sled-dog-363725/",
+        "id": 363725
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "8moments",
+        "page": "https://pixabay.com/photos/ice-iceberg-ice-floes-winter-cold-2062433/",
+        "id": 2062433
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "violetta",
+        "page": "https://pixabay.com/photos/huskies-dogs-race-sled-dog-racing-273409/",
+        "id": 273409
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "kaptenolengofficial",
+        "page": "https://pixabay.com/photos/sled-dog-nature-portrait-winter-10508430/",
+        "id": 10508430
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/anchorage-alaska-city-cities-urban-394719/",
+        "id": 394719
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "werdepate",
+        "page": "https://pixabay.com/photos/dog-sled-dog-snow-sleds-teamwork-4766406/",
+        "id": 4766406
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Copyright: Copyright © Carrie McLain Museum / AlaskaStock",
+        "license": "CC0",
+        "title": "Leonhard Seppala with dogs.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Leonhard_Seppala_with_dogs.jpg",
+        "id": "c:93981964"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "harrypham2000",
+        "page": "https://pixabay.com/photos/building-landmark-landscape-6043641/",
+        "id": 6043641
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "sasint",
+        "page": "https://pixabay.com/photos/children-fishing-teamwork-together-1807511/",
+        "id": 1807511
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/architecture-avenue-buildings-city-1846023/",
+        "id": 1846023
+      }
+    ],
+    "image_queries_done": [
+      "Alaska sled relay 5 days",
+      "Alaska winter ice blocked port",
+      "150 sled dogs relay",
+      "Alaska mountain sled team",
+      "Alaska hero statue Anchorage",
+      "national teamwork sled relay",
+      "1925 serum run to",
+      "알래스카 landmark",
+      "알래스카 culture",
+      "알래스카 street"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0851_알래스카_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0851_알래스카_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0851_알래스카.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0851_알래스카.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "USS 코드( USS Cod)는 1943년 잠수함으로 취역했으며, 현재 클리블랜드( Cleveland, Ohio) 호수 위 박물관으로 운영된다",
