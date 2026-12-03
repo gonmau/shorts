@@ -135,14 +135,30 @@ def _examples(db):
     return good, bad[-10:]
 
 
-def score_topics(client, models, db, cutoff, top_n, force, dry):
+def sync_stats(db):
+    """업로드된 영상의 최신 조회수·시청률(yt_stats.json)을 소재에 붙인다 (yt_views, yt_pct) → 점수와 실제 성과를 한 표에서 비교"""
+    import topic_class as tc
+    S, n = tc._stats(), 0
+    for f in db:
+        s = S.get(f.get("youtube_id"))
+        if s:
+            f["yt_views"] = int(float(s.get("views", 0))); f["yt_pct"] = round(float(s.get("averageViewPercentage", 0))); n += 1
+    print(f"[동기화] 업로드 영상 {n}개 조회수·시청률 반영")
+    return n
+
+
+def score_topics(client, models, db, cutoff, top_n, force, dry, all_items=False):
     pb = load_playbook()
     good, bad = _examples(db)
     from common import rap_covered
     _cov = rap_covered(db)
-    cand = [i for i, f in enumerate(db) if f.get("status") in ("unverified", "verified", "scripted")
-            and not f.get("rap") and i not in _cov
-            and not f.get("curate_keep") and (force or f.get("curate_score") is None)]
+    if all_items:      # 전체 점검: 영상 끝난 것·랩 버전이 있는 원본도 점수 채움 (상태는 안 바꿈)
+        cand = [i for i, f in enumerate(db) if f.get("status") != "rejected" and not f.get("rap")
+                and (force or f.get("curate_score") is None or f.get("rap_score") is None)]
+    else:
+        cand = [i for i, f in enumerate(db) if f.get("status") in ("unverified", "verified", "scripted")
+                and not f.get("rap") and i not in _cov
+                and not f.get("curate_keep") and (force or f.get("curate_score") is None or f.get("rap_score") is None)]
     print(f"[선별] 채점 대상 {len(cand)}개 (기준 {cutoff}점 미만 폐기)")
     traits = "\n".join("- " + x for x in (pb.get("topic") or []))
     stop = False
@@ -158,7 +174,8 @@ def score_topics(client, models, db, cutoff, top_n, force, dry):
 [후보]
 {lines}
 
-JSON 배열만 출력: [{{"i": 번호, "s": 1~10 정수, "why": "20자 이내 이유"}}] (모든 후보를 빠짐없이)"""
+각 후보에 점수 2개: s=일반 쇼츠 점수, r=랩 쇼츠 적합도(1~10: 사건의 기승전결·반전이 뚜렷하고 숫자·대비·반복 구절이 리듬에 실리며 한 문장씩 끊어 랩으로 읽기 좋은가. 설명형·풍습 소개는 낮게)
+JSON 배열만 출력: [{{"i": 번호, "s": 1~10 정수, "r": 1~10 정수, "why": "20자 이내 이유"}}] (모든 후보를 빠짐없이)"""
         res = gs.ask_models(client, models, "당신은 유튜브 쇼츠 소재 선별 담당입니다. JSON만 출력합니다.", prompt, 2500, 2,
                             lambda t: _json_from(t) if isinstance(_json_from(t), list) else None)
         if not res:
@@ -173,15 +190,20 @@ JSON 배열만 출력: [{{"i": 번호, "s": 1~10 정수, "why": "20자 이내 �
                 continue
             if i not in chunk:
                 continue
-            db[i]["curate_score"] = max(1, min(10, s))
-            db[i]["curate_why"] = str(r.get("why", ""))[:40]
+            if force or db[i].get("curate_score") is None:
+                db[i]["curate_score"] = max(1, min(10, s))
+                db[i]["curate_why"] = str(r.get("why", ""))[:40]
+            try:
+                db[i]["rap_score"] = max(1, min(10, int(r["r"])))
+            except Exception:
+                pass
             got += 1
         print(f"  묶음 {b // BATCH + 1}: {got}/{len(chunk)}개 채점")
     rejected = 0
     scored = [i for i in cand if db[i].get("curate_score") is not None]
     for i in scored:
         f = db[i]
-        if f["status"] in ("unverified", "verified") and f["curate_score"] < cutoff and not dry:
+        if f["status"] in ("unverified", "verified") and f["curate_score"] < cutoff and not dry and not f.get("curate_keep") and i not in _cov:
             f["prev_status"] = f["status"]
             f["status"] = "rejected"
             f["reject_reason"] = f"자동 선별 {f['curate_score']}점: {f.get('curate_why', '')}"
@@ -309,6 +331,8 @@ def main():
     ap.add_argument("--playbook", action="store_true")
     ap.add_argument("--score", action="store_true")
     ap.add_argument("--review", action="store_true")
+    ap.add_argument("--all", action="store_true", help="영상 끝난 소재 포함 전체에 일반·랩 점수 채우기 (폐기 없음)")
+    ap.add_argument("--sync", action="store_true", help="업로드 영상 조회수·시청률만 소재에 반영 (AI 호출 없음)")
     ap.add_argument("--prune", action="store_true", help="조건 미달 오래된 대기 소재 폐기(되살리기 가능)")
     ap.add_argument("--cutoff", type=int, default=7)
     ap.add_argument("--top", type=int, default=10)
@@ -327,6 +351,8 @@ def main():
                 print(f"검수 완료 처리: {i} {db[i].get('country', '')}")
         gs.save_db(db)
         return
+    if a.sync:
+        db = gs.load_db(); sync_stats(db); gs.save_db(db); return
     if a.prune:
         db = gs.load_db()
         ids = prune_old(db, a.cutoff, a.dry_run)
@@ -345,10 +371,11 @@ def main():
     models = gs.pick_models(client, None) if client else []
     if not client and (a.playbook or a.score):
         sys.exit("GROQ_API_KEY 가 없습니다 (채점·플레이북은 AI 호출이 필요합니다)")
+    sync_stats(db)
     try:
         if a.playbook:
             build_playbook(client, models, db)
-        stop = score_topics(client, models, db, a.cutoff, a.top, a.force, a.dry_run) if a.score else False
+        stop = score_topics(client, models, db, a.cutoff, a.top, a.force, a.dry_run, a.all) if a.score else False
         if a.review:
             review_scripts(client, models if not stop else [], db, a.review_max, a.dry_run or stop and False)
     finally:

@@ -66,7 +66,7 @@ def _score_table(st, db, start=0):
     """소재 점수(curate_score) 번호·순위 표: 전체 순위(점수순)와, 랩 버전을 아직 안 만든 것 중 순서(다음 랩 후보). 랩 복제 소재·폐기는 제외."""
     from common import rap_covered
     cov = rap_covered(db)
-    pool = [(i, f) for i, f in enumerate(db) if i >= start and not f.get("rap") and f.get("status") != "rejected"]
+    pool = [(i, f) for i, f in enumerate(db) if i >= start and not f.get("rap") and f.get("status") != "rejected"]  # 영상 올라간 것 포함
     pool.sort(key=lambda x: (-(x[1].get("curate_score") if x[1].get("curate_score") is not None else -1), x[0]))
     rk, rap_rk, rows, n_all, n_rap = {}, {}, [], 0, 0
     for i, f in pool:
@@ -78,13 +78,15 @@ def _score_table(st, db, start=0):
     with st.expander(f"🏅 소재 점수·순위 (점수 있는 소재 {n_all}개 · 랩 안 한 것 {n_rap}개)", expanded=False):
         only_todo = st.checkbox("랩 버전 안 한 것만 보기", True, key="dash_rap_only")
         only_scored = st.checkbox("점수 있는 것만 보기", True, key="dash_sc_only")
+        _nos = sum(1 for _, f in pool if f.get("curate_score") is None or f.get("rap_score") is None)
+        st.caption(f"일반·랩 점수 중 하나라도 비어 있는 소재 {_nos}개 → 깃허브 culture-curate 에서 'all_items' 체크 후 실행하면 채워집니다. 조회수는 업로드된 영상만.")
         for i, f in pool:
             if only_todo and i in cov: continue
             if only_scored and f.get("curate_score") is None: continue
-            rows.append({"전체 순위": rk.get(i), "랩 후보 순서": rap_rk.get(i), "번호": i, "점수": f.get("curate_score"),
+            rows.append({"전체 순위": rk.get(i), "랩 후보 순서": rap_rk.get(i), "번호": i, "점수": f.get("curate_score"), "랩점수": f.get("rap_score"),
                          "나라": f.get("country", ""), "소재": str(f.get("topic", ""))[:40],
                          "상태": "업로드됨" if f.get("youtube_id") else (f.get("status") or ""), "랩": "완료" if i in cov else "-",
-                         "이유": str(f.get("curate_why", ""))[:40]})
+                         "조회수": f.get("yt_views"), "시청률%": f.get("yt_pct"), "이유": str(f.get("curate_why", ""))[:40]})
         if not rows:
             st.info("표시할 소재가 없습니다. (점수는 소재 선별 점검의 '채점'을 돌리면 생깁니다)")
             return

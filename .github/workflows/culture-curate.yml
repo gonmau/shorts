@@ -23,6 +23,10 @@ on:
       ok_items:
         description: "검수 끝난 소재 번호 (쉼표, 예: 631,640). 넣으면 선별은 안 하고 '검수 필요' 표시만 풀어 영상 제작 대상으로 돌림"
         default: ""
+      all_items:
+        description: "영상 끝난 소재 포함 전체에 일반·랩 점수 채우기 (폐기 없음)"
+        type: boolean
+        default: false
       force:
         description: "이미 채점한 소재도 다시 채점"
         type: boolean
@@ -57,6 +61,7 @@ jobs:
           ARGS="--cutoff ${{ github.event.inputs.cutoff || '7' }} --top ${{ github.event.inputs.top || '10' }} --review-max ${{ github.event.inputs.review_max || '10' }}"
           [ "${{ github.event.inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
           [ "${{ github.event.inputs.force }}" = "true" ] && ARGS="$ARGS --force"
+          [ "${{ github.event.inputs.all_items }}" = "true" ] && ARGS="$ARGS --all --score"
           if [ -n "${{ github.event.inputs.ok_items }}" ]; then
             python curate.py --ok "${{ github.event.inputs.ok_items }}"
           else
