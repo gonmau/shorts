@@ -98319,7 +98319,38 @@
     "status_tts_v2": "done",
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0844_프랑스(France).srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0844_프랑스(France).mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "thumb_opts": {
+      "scale1": 1.0,
+      "scale2": 1.0,
+      "angle": 0.0,
+      "dy": 0,
+      "tag": true,
+      "tag_text": "",
+      "tag_color": "#EB1414",
+      "tag_fg": "#FFFFFF",
+      "font": "dokdo",
+      "band": "none",
+      "band_color": "#FFE200",
+      "band_opacity": 100,
+      "band_w": 90,
+      "band_h": 1.0,
+      "band_angle": -2.0,
+      "band_dy": 0,
+      "color1": "#ffffff",
+      "color2": "#000000",
+      "text1": "나폴레옹 복귀후 110일",
+      "text2": "",
+      "colors1": {
+        "0": "#16e2dc",
+        "2": "#e81818"
+      },
+      "sizes1": {},
+      "colors2": {
+        "0": "#ffffff"
+      },
+      "sizes2": {}
+    }
   },
   {
     "topic": "제2차 세계대전 태평양 전역을 두 명의 장군이 지휘",
