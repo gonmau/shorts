@@ -194,8 +194,7 @@ def main():
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
     c = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"], token_uri="https://oauth2.googleapis.com/token",
-                    client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
-                    scopes=["https://www.googleapis.com/auth/youtube"])
+                    client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"])
     yt = build("youtube", "v3", credentials=c, cache_discovery=False)
     vids = list_videos(yt)
     print(f"채널 영상 {len(vids)}개")
