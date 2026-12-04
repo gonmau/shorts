@@ -100187,7 +100187,8 @@
         }
       ],
       "none": false
-    }
+    },
+    "redo_ts": 1796384877.2712798
   },
   {
     "topic": "1893년 베링해 조정, 미국 해경이 캐나다 어선을 체포",
@@ -100523,7 +100524,7 @@
     "verify_note": "Battle of the Teutoburg Forest",
     "confidence": "source",
     "created_at": "2026-12-01T21:38:56.991093+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -100539,7 +100540,85 @@
     "curate_score": 8,
     "curate_why": "역대 전투·대규모",
     "rap_score": 7,
-    "curate_top": true
+    "curate_top": true,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "The Battle of the Teutoburg Forest, also called the Varian Disaster (Latin: Clades Variana) by Roman historians, was a major battle fought between an alliance of Germanic peoples and the Roman Empire between 8 and 11 September 9 AD, possibly near modern Kalkriese. Fighting began with an ambush by the Germanic alliance on three Roman legions being led by Publius Quinctilius Varus and their auxiliaries; the alliance was led by Arminius, a Germanic chieftain and officer of Varus's auxilia. Arminius had received Roman citizenship and a Roman military education, thus allowing him to deceive the Romans methodically and anticipate their tactical responses.\nTeutoburg Forest is considered one of the most important defeats in Roman history, bringing the triumphant period of expansion under Augustus to an abrupt end. It dissuaded the Romans from pursuing the conquest of the so called Magna Germania, and so can be considered one of the most important events in European history.\nThe provinces of Germania Superior and Germania Inferior, sometimes collectively referred to as Roman Germania, were established in northeast Roman Gaul, while territories beyond the Rhine remained independent. Retaliatory campaigns were commanded by Tiberius and Germanicus and enjoyed success, but the Rhine became the border between the Roman Empire and the rest of Germania. Rome then made no major incursion into Germania until Marcus Aurelius (r. 161–180) during the Marcomannic Wars.\nSome of the descendants of the vassal kingdoms, like the Suebi (by suzerainty), that Augustus tried to create in Germania to expand the romanitas and the Empire, were the ones that invaded Rome in the fourth and fifth centuries.\n== Background ==\n=== Geopolitical situation ===\nThe Roman Republic expanded rapidly in the first century BCE, most notably under Julius Caesar, who conquered most of western Europe and parts of the British Isles in the Gallic Wars (58–50 BCE). These mostly were against the Gauls but also included battles with various Germanic tribes. Caesar twice crossed the River Rhine but the engagements were inconclusive. His conquests ended as Caesar's civil war (49–45 BCE) drew near.\nContinental Europe was mostly neglected by Rome for the next two decades, as power struggles wracked the Republic. Troops previously garrisoned in Gaul were pulled out in 31 BCE for the showdown between Octavian and Mark Antony at the Battle of Actium. The Gauls promptly rebelled, and Roman control was not regained until 28 BCE.\n27 BCE saw drastic change for both Gaul and Rome as a whole. The Roman Republic reorganised into the Roman Empire, with Octavian as the first emperor. Octavian, now styled Augustus, aimed at solidifying control of Gaul by dividing the region into three smaller provinces that emphasised the strategic importance of the Rhine valley. Troops were kept near the Rhine, though policy towards the Germanic lands remains unclear. Two main theories exist. The first is that Augustus simply sought to cement the Rhine as the Northern border of the Empire; the second that the border was far more fluid, and that the troops were more focused on maintaining order in the Empire than on preventing Germanic intrusion. The Germans operated with apparent impunity anyway, as exemplified by the crushing defeat in the Lollian disaster in 16 BCE.\nThe Lollian disaster prompted a reorganisation of the legions in Gaul, which was completed by 12 BCE, when Emperor Augustus sought finally to tame the Germanic tribes. He began by making his stepson Drusus I governor of Gaul. Drusus campaigned against the Germans from 11–9 BCE, earning a series of victories, despite considerable obstacles, before his untimely death in a riding accident in 9 BCE. His elder brother and future emperor Tiberius was given comm",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)",
+        "근거 없음/틀림: 6번 문장 '이때 3군단은 약 2만 명이 넘는 병력이 전멸하거나 실…' — 병력 수 2만명 이상은 본문에 없음"
+      ],
+      "advice": [
+        "궁금증 전환 0번 (알찬 소재라면 새 궁금증을 더 열 수 있음)",
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "9년 9월 8일부터 11일, 로마 3군단이 테우토부르크 숲에서 전멸한 이유는 아르미니우스의 배신이었습니다.",
+      "sentences": 8
+    },
+    "review_needed": true,
+    "narration": "9년 9월 8일부터 11일, 로마 3군단이 테우토부르크 숲에서 전멸한 이유는 아르미니우스의 배신이었습니다.  \n\n아르미니우스는 독일족 족장일 뿐 아니라 로마 시민권을 얻고, 퀸틸리우스 바루스의 보조병으로 로마 군사 교육을 받았습니다. 그는 로마의 전술과 보병 진형을 몸에 익힌 뒤, 같은 방식을 적에게 적용할 계획을 세웠습니다.  \n\n9 AD 9월, 바루스가 이끄는 3군단이 라인강을 넘어 북쪽으로 진군하자, 아르미니우스는 숲속 협곡에 매복을 준비했습니다. 로마군이 좁은 길을 따라 전진하자, 독일 연합군이 기습적으로 돌격해 진형을 붕괴시켰습니다.  \n\n이때 3군단은 약 2만 명이 넘는 병력이 전멸하거나 실종했고, 로마는 대패를 기록했습니다. 이 패배는 아우구스투스 시기의 확장 정책을 급격히 멈추게 했으며, 라인강이 로마와 게르마니아의 실질적 경계가 되게 했습니다.  \n\n즉, 로마를 가장 잘 알던 아르미니우스가 로마 전술을 뒤집어 사용한 것이 테우토부르크 숲에서의 대패 원인이었습니다.",
+    "title_line1": "테우토부르크 숲전",
+    "title_line2": "아르미니우스 배신?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "아르미니우스 *배신*"
+      },
+      {
+        "s": 3,
+        "text": "로마 전술 *활용*"
+      },
+      {
+        "s": 5,
+        "text": "숲속 *기습* 돌격"
+      },
+      {
+        "s": 8,
+        "text": "*전술* 뒤집은 배신"
+      }
+    ],
+    "image_queries": [
+      "Arminius betrayal",
+      "Roman citizen soldier training",
+      "Roman tactics",
+      "Teutoburg Forest ambush site",
+      "forest ambush",
+      "Roman legion remains",
+      "Roman frontier Rhine",
+      "tactic reversal"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "아르미니우스",
+      "테우토부르크숲",
+      "로마3군단",
+      "게르마니아전쟁",
+      "라인강"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "테우토부르크 전투 연표",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "9년 9월 8일~11일",
+          "value": null,
+          "text": "로마 3군단 전멸"
+        },
+        {
+          "label": "9 AD 9월",
+          "value": null,
+          "text": "바루스 3군단 진군"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "형제 중 동생이 바이에른 왕이 된 뒤, 장남은 제브리푼크 공작으로 남았다",
@@ -101279,7 +101358,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0842_프랑스_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "render_fail": 1,
+    "render_fail": 2,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_"
   },
   {
@@ -101296,7 +101375,7 @@
     "verify_note": "Frankfurt proposals",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:47.979668+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -101495,7 +101574,14 @@
       "프랑크푸르트 street",
       "프랑크푸르트 people"
     ],
-    "image_source": "commons"
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0843_프랑크푸르트_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0843_프랑크푸르트_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0843_프랑크푸르트.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0843_프랑크푸르트.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "나폴레옹이 엘바 섬에서 복귀한 뒤 110일간 벌어진 전쟁",
