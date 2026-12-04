@@ -103689,5 +103689,208 @@
       "avg": 6.7,
       "flags": []
     }
+  },
+  {
+    "topic": "프랑스 혁명·나폴레옹 전쟁(French Revolutionary and Napoleonic Wars)은 7번의 연합 전쟁을 포함한 20년간의 대격돌",
+    "hook": "프랑스가 7번이나 연합에 맞섰다! 믿어지시나요?",
+    "body": "1792년부터 1815년까지 프랑스와 여러 유럽 군주국 사이에 일어난 전쟁은 프랑스 혁명 전쟁과 나폴레옹 전쟁을 아우른다. 이 기간 동안 유럽 연합(연합)들은 총 일곱 차례에 걸쳐 프랑스에 맞섰다.",
+    "twist": "전쟁 전체를 ‘대프랑스 전쟁(Great French War)’이라 부르기도 한다.",
+    "caveat": "유럽 중심의 전쟁이며, 비유럽 지역은 포함되지 않는다.",
+    "country": "프랑스",
+    "theme": "역사",
+    "wiki_title": "French Revolutionary and Napoleonic Wars",
+    "source_url": "https://en.wikipedia.org/wiki/French_Revolutionary_and_Napoleonic_Wars",
+    "source_excerpt": "The French Revolutionary and Napoleonic Wars (sometimes called the Great French War or the Wars of the Revolution and the Empire) were a series of conflicts between the French and several European monarchies between 1792 and 1815. They encompass first the French Revolutionary Wars against the newly declared French Republic and from 1803 onwards, the Napoleonic Wars against First Consul and later Emperor Napoleon Bonaparte. They include the Coalition Wars as a subset: seven wars waged by various military alliances of great European powers, known as Coalitions, against Revolutionary France – later the First French Empire – and its allies between 1792 and 1815: War of the First Coalition (April 1792 – October 1797) War of the Second Coalition (November 1798 – March 1802) War of the Third Coalition (April 1805 – July 1806) War of the Fourth Coalition (October 1806 – July 1807) War of the Fif",
+    "verify_note": "French Revolutionary and Napoleonic Wars",
+    "confidence": "source",
+    "created_at": "2026-12-01T21:53:47.979668+00:00",
+    "status": "video_done",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-01",
+      "distinct": 5,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "7번 연합 전쟁이라는 구체적 수치는 있지만, 전쟁 전체를 포괄하는 서술이라 일반적이며, 지역적 한계가 있어 구별성과 구체성이 다소 낮음.",
+      "avg": 6.7,
+      "flags": []
+    },
+    "need": "curiosity",
+    "emotion": "wonder",
+    "source_text": "The French Revolutionary and Napoleonic Wars (sometimes called the Great French War or the Wars of the Revolution and the Empire) were a series of conflicts between the French and several European monarchies between 1792 and 1815.  They encompass first the French Revolutionary Wars against the newly declared French Republic and from 1803 onwards, the Napoleonic Wars against First Consul and later Emperor Napoleon Bonaparte. They include the Coalition Wars as a subset: seven wars waged by various military alliances of great European powers, known as Coalitions, against Revolutionary France – later the First French Empire – and its allies between 1792 and 1815:\nWar of the First Coalition (April 1792 – October 1797)\nWar of the Second Coalition (November 1798 – March 1802)\nWar of the Third Coalition (April 1805 – July 1806)\nWar of the Fourth Coalition (October 1806 – July 1807)\nWar of the Fifth Coalition (April – October 1809)\nWar of the Sixth Coalition (March 1813 – May 1814)\nWar of the Seventh Coalition, also known as the Hundred Days (March – July 1815)\nAlthough the Coalition Wars are the most prominent subset of conflicts of this era, some French Revolutionary Wars such as the French invasion of Switzerland, and some Napoleonic Wars such as the French invasion of Russia and the Peninsular War, are not counted amongst the \"Coalition Wars\" proper.\n== Terminology ==\n=== Etymology of Coalition Wars ===\nOne of the first usages of the term \"Coalition Wars\" can be found in the 1803 Tribunat report, titled Résultats des guerres, des négociations et des traités qui ont préced́é et suivi la coalition contre la France (\"Results of the Wars, Negotiations and Treaties that preceded and followed the Coalition against France\"). About the situation in April 1793, when General Dumouriez had just been defeated at Neerwinden and defected to Austria, causing despair in France, it states: \"Les événements de cette époque sont les plus pénibles à décrire de tous ceux qui ont signalé les guerres de la coalition.\" (\"The events of that time are the most painful to describe of all those that marked the wars of the coalition.\" [emphasis added]).\nIn January 1805, the Salzburger Intelligenzblatt was one of the first to number the Coalition Wars when it discussed \"Das Staatsinteresse von Baiern bei dem dritten Koalitions-Kriege\" (\"The national interest of Bavaria in the Third Coalition War\"). Although the Third Coalition had been formed by that time, war had not yet broken out; the Austrian newspaper discussed why the neighbouring Electorate of Bavaria was likely to side with the French Empire rather than the Austrian-led Coalition. On 30 September 1805, a few days after the launch of the Ulm campaign, Emperor Napoleon addressed his troops in Strasbourg, starting his speech with the words: \"Soldats, la guerre de la troisième coalition est commencée.\" (\"Soldiers, the war of the third coalition has begun.\")\n=== Compared to other terms ===\nThe term is distinct from \"French Revolutionary Wars\", which covers any war involving Revolutionary France between 1792 and 1799, when Napoleon seized power with the Coup of 18 Brumaire (9 November 1799), which is usually considered the end of the French Revolution. Since the War of the Second Coalition (1798–1802) had already begun when Napoleon seized power, the war as a whole may or may not be counted amongst the French Revolutionary Wars, which therefore may end in 1799, 1801 (Treaty of Lunéville), or 1802 (Treaty of Amiens).\nIt also differs from \"Napoleonic Wars\", which is variously defined as covering any war involving France ruled by Napoleon between 1799 and 1815 (which includes the War of the Second Coalition, 1798–1802), or not commencing until the War of the Third Coalition (1803/05, depending on periodisation). In th",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "fixed": "문장 [3, 8] 삭제(근거 없음 지적)",
+      "ground_done": true
+    },
+    "narration": "Yo, 프랑스 일곱 번 연합 맞섰다, 전쟁.\n1792부터 1815까지, No way, 전쟁.\n혁명군 왕정 뒤엎고 공화국 세우려, 연합.\n오스트리아·프로이센·러시아 연합 뭉쳐, 연합.\n전체를 대프랑스 전쟁이라 부르지만, 흔적.\n유럽 땅에만 일었지만 파장 남은 흔적.\n그럼 이긴 비결은 뭘까, 비결.",
+    "title_line1": "프랑스, 7번 연합",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*7번* 연합 맞섰다"
+      },
+      {
+        "s": 3,
+        "text": "총 *일곱* 차례 충돌"
+      },
+      {
+        "s": 8,
+        "text": "7번 연합 *격파*"
+      },
+      {
+        "s": 9,
+        "text": "*비결*은?"
+      }
+    ],
+    "image_queries": [
+      "seven coalition flags",
+      "French Revolutionary war map",
+      "seven battlefields Europe",
+      "French revolutionary soldiers",
+      "Austrian Prussian Russian armies",
+      "Great French War illustration",
+      "European battlefield landscape",
+      "defeated seven coalitions",
+      "mysterious war strategy",
+      "French Revolutionary and Napoleonic"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "프랑스혁명전쟁",
+      "나폴레옹전쟁",
+      "연합전쟁",
+      "오스트리아",
+      "프로이센"
+    ],
+    "curate_why": "전쟁·연대·숫자",
+    "rap_score": 7,
+    "curate_top": true,
+    "narration_before_fix": "프랑스가 7번이나 연합에 맞섰다, 어떻게 가능했을까요? 1792년부터 1815년까지 이어진 전쟁은 프랑스 혁명 전쟁과 나폴레옹 전쟁을 모두 포함합니다. 이 20년 동안 유럽의 여러 군주국이 총 일곱 차례에 걸쳐 프랑스와 전면 충돌했죠. 처음 전쟁이 시작되면 혁명군은 왕정을 뒤엎고 새로운 공화국을 세우려 했습니다. 그 결과, 오스트리아, 프로이센, 러시아 등 강대국들이 연합을 결성해 프랑스를 제압하려 했습니다. 그런데 이 전쟁 전체를 ‘대프랑스 전쟁(Great French War)’이라고 부르기도 합니다. 전쟁은 주로 유럽 대륙에서 일었고, 비유럽 지역은 포함되지 않지만, 그 규모와 파장은 오늘날까지도 유럽 정치 지형에 큰 흔적을 남겼습니다. 결국 프랑스는 7번의 연합을 격파하며 유럽의 힘의 균형을 크게 뒤바꾸었습니다. 그럼, 7번의 연합을 이겨낸 비결은 무엇이었을까요?",
+    "narration_original": "프랑스가 7번이나 연합에 맞섰다, 어떻게 가능했을까요? 1792년부터 1815년까지 이어진 전쟁은 프랑스 혁명 전쟁과 나폴레옹 전쟁을 모두 포함합니다. 처음 전쟁이 시작되면 혁명군은 왕정을 뒤엎고 새로운 공화국을 세우려 했습니다. 그 결과, 오스트리아, 프로이센, 러시아 등 강대국들이 연합을 결성해 프랑스를 제압하려 했습니다. 그런데 이 전쟁 전체를 ‘대프랑스 전쟁(Great French War)’이라고 부르기도 합니다. 전쟁은 주로 유럽 대륙에서 일었고, 비유럽 지역은 포함되지 않지만, 그 규모와 파장은 오늘날까지도 유럽 정치 지형에 큰 흔적을 남겼습니다. 그럼, 7번의 연합을 이겨낸 비결은 무엇이었을까요?",
+    "rap": true,
+    "rap_of": 842,
+    "review_ok": true,
+    "ai_prompts": [
+      "A sweeping battlefield view from a low angle showing French infantry in 1792 uniforms clashing with a coalition of Austrian, Prussian, and Russian troops amid smoky haze.",
+      "A dramatic aerial shot over a 1793 siege, French artillery firing toward a fortified coalition encampment on a hilltop.",
+      "A close-up side view of a French revolutionary flag snapping in the wind beside a line of soldiers marching through a misty forest in 1794.",
+      "A high-angle perspective of a chaotic river crossing, French cavalry galloping across a wooden bridge while enemy cannon fire erupts behind them.",
+      "A tense night scene from behind a barricade, revolutionary soldiers preparing muskets as a royalist palace looms in the distance, 1795.",
+      "A wide panoramic view from a hilltop showing Austrian, Prussian, and Russian generals on horseback surveying the battlefield before the 1796 campaign.",
+      "A low ground shot of coalition troops in ornate uniforms forming a tight formation on a snow‑covered plain, early 1797.",
+      "An over‑the‑shoulder view of a French artillery crew loading a massive cannon, the smoke forming the shape of a distant map of Europe, symbolizing the ‘Great French War’.",
+      "A distant landscape shot of ruined villages and scattered cannonballs across a European countryside, evoking the lasting impact of the wars after 1815.",
+      "A dynamic tilted angle of a French officer consulting a detailed battle map with his aides, illuminated by candlelight, hinting at the strategic secrets behind their victories."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "commons",
+        "user": "U.S. Navy photo by Photographer's Mate 3rd Class Ramon Preciado.",
+        "license": "Public domain",
+        "title": "US Navy 030602-N-8029P-001 Children wave flags anxiously awaiting the arrival of their fat",
+        "page": "https://commons.wikimedia.org/wiki/File:US_Navy_030602-N-8029P-001_Children_wave_flags_anxiously_awaiting_the_arrival_of_their_fathers_assigned_to_Light_Helicopter_Anti-Submarine_Squadron_(HSL-43)_at_Naval_Air_Station_North_Island.jpg",
+        "id": "c:8178403"
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "ELG21",
+        "page": "https://pixabay.com/photos/flag-ukraine-war-peace-soldier-7036018/",
+        "id": 7036018
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "Staff Sgt. Brandon Ames",
+        "license": "Public domain",
+        "title": "10th Mountain, Senegalese Army Come Together for Training 180514-Z-HD557-002.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:10th_Mountain,_Senegalese_Army_Come_Together_for_Training_180514-Z-HD557-002.jpg",
+        "id": "c:185498022"
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "capecodprof",
+        "page": "https://pixabay.com/photos/revolutionary-war-historical-102237/",
+        "id": 102237
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "unknown photographer in 1915",
+        "license": "Public domain",
+        "title": "Wzdów 1915.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Wzd%C3%B3w_1915.png",
+        "id": "c:80779686"
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "Arcaion",
+        "page": "https://pixabay.com/photos/the-military-infantry-the-army-1819855/",
+        "id": 1819855
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/antietam-maryland-cannon-140321/",
+        "id": 140321
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "Ruedi33a",
+        "license": "CC BY-SA 4.0",
+        "title": "French Revolutionary Wars.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:French_Revolutionary_Wars.jpg",
+        "id": "c:117795335"
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "Joa70",
+        "page": "https://pixabay.com/photos/toy-soldiers-monochrome-map-5964490/",
+        "id": 5964490
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Lojalist",
+        "license": "CC BY-SA 3.0",
+        "title": "RevolutionaryandNapoleonicWars.png",
+        "page": "https://commons.wikimedia.org/wiki/File:RevolutionaryandNapoleonicWars.png",
+        "id": "c:26451488"
+      }
+    ],
+    "image_queries_done": [
+      "seven coalition flags",
+      "French Revolutionary war map",
+      "seven battlefields Europe",
+      "French revolutionary soldiers",
+      "Austrian Prussian Russian armies",
+      "Great French War illustration",
+      "European battlefield landscape",
+      "defeated seven coalitions",
+      "mysterious war strategy",
+      "French Revolutionary and Napoleonic"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "audio/0912_rap_v2.mp3",
+    "timing_path_v2": "audio/0912_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0912_프랑스.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0912_프랑스_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0912_프랑스.mp4",
+    "youtube_id": "E-7jjvfh90A",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-04T15:56:49.049859+09:00"
   }
 ]
