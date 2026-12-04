@@ -123,7 +123,9 @@
     "yt_pct": 3,
     "curate_score": 2,
     "curate_why": "법규지만 전쟁·군사 요소 부족",
-    "rap_score": 2
+    "rap_score": 2,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "country": "Finland",
@@ -230,7 +232,11 @@
     "curate_score": 1,
     "curate_why": "복지 정책, 흥미·반전 낮음",
     "rap_score": 1,
-    "yt_sec": 43
+    "yt_sec": 43,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "핀란드 -아기상자",
+    "yt_missing": false
   },
   {
     "country": "Singapore",
@@ -335,7 +341,11 @@
     "curate_score": 3,
     "curate_why": "금지 사건, 숫자·충격적",
     "rap_score": 4,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "싱가포르 - 껌 금지",
+    "yt_missing": false
   },
   {
     "country": "Iceland",
@@ -452,7 +462,11 @@
     "curate_score": 2,
     "curate_why": "이름 규제, 전쟁·권력 연관 적음",
     "rap_score": 2,
-    "yt_sec": 45
+    "yt_sec": 45,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "아이슬란드 - 이름 짓기",
+    "yt_missing": false
   },
   {
     "country": "스웨덴",
@@ -557,7 +571,11 @@
     "curate_score": 2,
     "curate_why": "자연 이용권, 전쟁·갈등 미흡",
     "rap_score": 2,
-    "yt_sec": 49
+    "yt_sec": 49,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "스웨덴 알렘스라텐(Allemansrätten) – 자연 자유 이용권",
+    "yt_missing": false
   },
   {
     "country": "일본",
@@ -863,7 +881,7 @@
     ],
     "youtube_id": "PBuCLp-sPkE",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-27",
+    "uploaded_at": "2026-09-21",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 1,
@@ -871,7 +889,11 @@
     "curate_score": 2,
     "curate_why": "교통 신호, 전쟁·폭력 요소 없음",
     "rap_score": 2,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "네덜란드 - 자전거 신호등",
+    "yt_missing": false
   },
   {
     "country": "Italy",
@@ -1107,7 +1129,11 @@
     "curate_score": 2,
     "curate_why": "벌금 제도, 충돌·권력 약함",
     "rap_score": 2,
-    "yt_sec": 51
+    "yt_sec": 51,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "이탈리아 (Italy) - 비둘기 먹이 벌금",
+    "yt_missing": false
   },
   {
     "country": "New Zealand",
@@ -1303,7 +1329,11 @@
     "curate_score": 1,
     "curate_why": "전통 의식, 전쟁·군사와 무관",
     "rap_score": 1,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "에티오피아 커피 의식",
+    "yt_missing": false
   },
   {
     "country": "Portugal",
@@ -1469,7 +1499,11 @@
     "curate_score": 1,
     "curate_why": "와인 규정, 갈등·숫자 미미",
     "rap_score": 1,
-    "yt_sec": 45
+    "yt_sec": 45,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "포르투갈 - 포트와인",
+    "yt_missing": false
   },
   {
     "country": "Germany",
@@ -1572,7 +1606,11 @@
     "curate_score": 1,
     "curate_why": "소음 규제, 전쟁·권력 요소 부족",
     "rap_score": 1,
-    "yt_sec": 49
+    "yt_sec": 49,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "독일의 밤 10시 규칙 일요일에도 조용해야 한다?",
+    "yt_missing": false
   },
   {
     "country": "Canada (Quebec)",
@@ -1797,7 +1835,11 @@
     "curate_score": 1,
     "curate_why": "표지판 언어, 충돌·극단성 낮음",
     "rap_score": 1,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "캐나다 퀘벡의 언어 표지판?",
+    "yt_missing": false
   },
   {
     "country": "Argentina",
@@ -2294,7 +2336,11 @@
     "curate_score": 1,
     "curate_why": "해변 개 금지, 갈등 요소 약함",
     "rap_score": 1,
-    "yt_sec": 43
+    "yt_sec": 43,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "오스트리아 해변에서의 개 출입 금지(거북이 보금자리 보호)",
+    "yt_missing": false
   },
   {
     "country": "Mongolia",
@@ -2509,7 +2555,11 @@
     "curate_score": 3,
     "curate_why": "어린 기수, 위험·극단성 있음",
     "rap_score": 5,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "몽골- 아이들 승마",
+    "yt_missing": false
   },
   {
     "country": "Spain",
@@ -3382,7 +3432,11 @@
     "curate_score": 2,
     "curate_why": "사후 결혼, 이색성·반전 가능",
     "rap_score": 3,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "프랑스 - 죽은사람과 결혼을?",
+    "yt_missing": false
   },
   {
     "country": "Uruguay",
@@ -3672,7 +3726,11 @@
     "yt_pct": 56,
     "curate_score": 1,
     "curate_why": "집 옮기기 전통, 전쟁·군사와 무관",
-    "rap_score": 1
+    "rap_score": 1,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "필리핀 - 이웃 집 옮겨주기",
+    "yt_missing": false
   },
   {
     "country": "Poland",
@@ -3806,7 +3864,9 @@
     "curate_score": 3,
     "curate_why": "숫자·벌금 강조하지만 전쟁·군사 아님",
     "rap_score": 2,
-    "yt_sec": 58
+    "yt_sec": 58,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "country": "Denmark",
@@ -3876,7 +3936,11 @@
     "uploaded_manually": true,
     "yt_views": 3,
     "yt_pct": 75,
-    "yt_sec": 68
+    "yt_sec": 68,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "아일랜드 세인트 스테판스 데이(위렌 데이) 전통",
+    "yt_missing": false
   },
   {
     "country": "Ghana",
@@ -3905,7 +3969,11 @@
     "curate_score": 2,
     "curate_why": "문화·이름 규칙, 전쟁·전략 요소 없음",
     "rap_score": 1,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "가나 - 요일 이름",
+    "yt_missing": false
   },
   {
     "country": "Costa Rica",
@@ -4160,7 +4228,11 @@
     "curate_score": 2,
     "curate_why": "전통 놀이, 전쟁·충돌 요소 없음",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "영국에서는 사람들이 치즈 하나 때문에 언덕에서 구릅니다",
+    "yt_missing": false
   },
   {
     "country": "Luxembourg",
@@ -4187,7 +4259,11 @@
     "curate_score": 2,
     "curate_why": "교통 정책, 전쟁·사기와 무관",
     "rap_score": 1,
-    "yt_sec": 63
+    "yt_sec": 63,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "룩셈부르크는 대중교통이 전국 무료라고?!",
+    "yt_missing": false
   },
   {
     "country": "Chile",
@@ -4396,7 +4472,11 @@
     "curate_score": 2,
     "curate_why": "전통 음료, 전쟁·군사 소재 부족",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "페루의 특별한 코카 차 차는 괜찮고, 해외 반출은?",
+    "yt_missing": false
   },
   {
     "country": "Latvia",
@@ -4517,7 +4597,11 @@
     "curate_score": 2,
     "curate_why": "축제·문화, 전쟁·분쟁 요소 없음",
     "rap_score": 1,
-    "yt_sec": 48
+    "yt_sec": 48,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "라트비아 불꽃 축제 연인이 불을 뛰어넘는 이유",
+    "yt_missing": false
   },
   {
     "country": "Austria",
@@ -4774,7 +4858,11 @@
     "curate_score": 2,
     "curate_why": "선물 금기, 전쟁·충돌 부재",
     "rap_score": 1,
-    "yt_sec": 56
+    "yt_sec": 56,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "중국에서는 시계를 선물하면 안 된다고? ⏰🇨🇳 #세계문화 #중국 #문화상식 #쇼츠",
+    "yt_missing": false
   },
   {
     "country": "Turkey",
@@ -4893,7 +4981,11 @@
     "curate_score": 2,
     "curate_why": "인사 풍습, 전쟁·군사 소재 없음",
     "rap_score": 1,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "나이지리아 인사법 콜라넛을 거절하면?",
+    "yt_missing": false
   },
   {
     "country": "Laos",
@@ -5004,7 +5096,11 @@
     "curate_score": 2,
     "curate_why": "금기 문화, 전쟁·권력 요소 부족",
     "rap_score": 1,
-    "yt_sec": 43
+    "yt_sec": 43,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "라오스 머리 금지 왜 큰 실수일까",
+    "yt_missing": false
   },
   {
     "country": "Belgium",
@@ -5038,7 +5134,11 @@
     "curate_score": 2,
     "curate_why": "동상 의상, 전쟁·분쟁과 무관",
     "rap_score": 1,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "옷장이 900개? 매일 옷 바뀌는 벨기에 소년의 정체",
+    "yt_missing": false
   },
   {
     "country": "Indonesia (Bali)",
@@ -5069,7 +5169,11 @@
     "curate_score": 2,
     "curate_why": "묘한 금식일, 전쟁·군사와 연관성 낮음",
     "rap_score": 1,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "고요함부터 화려한 축제까지, 발리의 두 얼굴",
+    "yt_missing": false
   },
   {
     "country": "Scotland",
@@ -5103,7 +5207,11 @@
     "curate_score": 2,
     "curate_why": "새해 풍습, 전쟁·사기 요소 없음",
     "rap_score": 1,
-    "yt_sec": 63
+    "yt_sec": 63,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "스코틀랜드- 새해 첫 발(First‑footing) 풍습",
+    "yt_missing": false
   },
   {
     "country": "Paraguay",
@@ -5137,7 +5245,11 @@
     "curate_score": 2,
     "curate_why": "음료 지정법, 전쟁·군사와 무관",
     "rap_score": 1,
-    "yt_sec": 49
+    "yt_sec": 49,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "파라과이 - 테레레 음료문화",
+    "yt_missing": false
   },
   {
     "country": "United Arab Emirates",
@@ -5347,7 +5459,11 @@
     "curate_score": 2,
     "curate_why": "플라스틱 금지, 전쟁·충돌 소재 부족",
     "rap_score": 1,
-    "yt_sec": 45
+    "yt_sec": 45,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "인도에서 플라스틱 빨대가 사라졌다고?!",
+    "yt_missing": false
   },
   {
     "country": "Romania",
@@ -5454,7 +5570,11 @@
     "curate_score": 3,
     "curate_why": "규제지만 전쟁·군사 아님",
     "rap_score": 1,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "루마니아 공원음주는 티켓을 받고 토카이는 예외?",
+    "yt_missing": false
   },
   {
     "country": "United States",
@@ -5559,7 +5679,11 @@
     "curate_score": 3,
     "curate_why": "코끼리 법, 충돌성 낮음",
     "rap_score": 1,
-    "yt_sec": 61
+    "yt_sec": 61,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "플로리다 - 코끼리 금지 걸으면 체포?",
+    "yt_missing": false
   },
   {
     "country": "Croatia",
@@ -5664,7 +5788,11 @@
     "curate_score": 2,
     "curate_why": "라벨 규정, 흥미 부족",
     "rap_score": 1,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "크로아티아 - 라벨 규정 진짜 현지 제품일까?",
+    "yt_missing": false
   },
   {
     "country": "Malaysia",
@@ -5859,7 +5987,7 @@
     "fact_applied": true,
     "youtube_id": "jPcGcY4bpnY",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-10",
+    "uploaded_at": "2026-10-11",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 1,
@@ -5867,7 +5995,11 @@
     "curate_score": 2,
     "curate_why": "문화 축제, 감점 대상",
     "rap_score": 1,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "체코 - 이름날 축하 생일보다 크게?",
+    "yt_missing": false
   },
   {
     "country": "Madagascar",
@@ -6802,7 +6934,11 @@
     "curate_score": 2,
     "curate_why": "전통 놀이, 감점",
     "rap_score": 1,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "몰타 마을 축제 전통 깃발 잡으면 행운?",
+    "yt_missing": false
   },
   {
     "country": "Papua New Guinea",
@@ -6905,7 +7041,11 @@
     "curate_score": 4,
     "curate_why": "돼지 결혼비, 숫자·극단",
     "rap_score": 2,
-    "yt_sec": 61
+    "yt_sec": 61,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "파푸아 뉴기니 결혼 돼지 몇 마리 줄까?",
+    "yt_missing": false
   },
   {
     "country": "Rwanda",
@@ -7117,7 +7257,11 @@
     "curate_score": 2,
     "curate_why": "반려동물 규정, 무관",
     "rap_score": 1,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "카타르 - 반려동물 규정 허가 없이 입국 불가?",
+    "yt_missing": false
   },
   {
     "country": "Saudi Arabia",
@@ -7319,7 +7463,11 @@
     "curate_score": 5,
     "curate_why": "e‑Residency, 돈·권력 연결",
     "rap_score": 3,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "에스토니아 디지털 클릭 한 번으로 설립?",
+    "yt_missing": false
   },
   {
     "country": "Philippines",
@@ -7426,7 +7574,11 @@
     "curate_score": 2,
     "curate_why": "식사 풍습, 감점",
     "rap_score": 1,
-    "yt_sec": 55
+    "yt_sec": 55,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "필리핀 - 군인 식탁 뒤집기 바나나잎위부들파이트",
+    "yt_missing": false
   },
   {
     "country": "Netherlands",
@@ -7635,7 +7787,11 @@
     "curate_score": 2,
     "curate_why": "조용한 차, 무관",
     "rap_score": 1,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "신칸센 조용한 차 위반하면 30분 정차",
+    "yt_missing": false
   },
   {
     "country": "Wales",
@@ -7740,7 +7896,11 @@
     "curate_score": 2,
     "curate_why": "이중 표지, 무관",
     "rap_score": 1,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "웨일스 - 표지판 이중언어 벌금? 표지판이 문화",
+    "yt_missing": false
   },
   {
     "country": "Japan",
@@ -8043,7 +8203,11 @@
     "curate_score": 2,
     "curate_why": "마테 전통, 감점",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "아르헨티나 - 마테 시계방향을 어기면?",
+    "yt_missing": false
   },
   {
     "country": "Iceland",
@@ -8820,7 +8984,11 @@
     "curate_score": 3,
     "curate_why": "전통 공예, 충돌 없음",
     "rap_score": 1,
-    "yt_sec": 49
+    "yt_sec": 49,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "일본 금빛 도자기 수리하면 두 배 가격?",
+    "yt_missing": false
   },
   {
     "country": "Japan",
@@ -9175,7 +9343,11 @@
     "curate_score": 6,
     "curate_why": "금독수리 사냥, 숫자·극단성",
     "rap_score": 5,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "키르기스탄 - 금독수리 5살아이 직접 길러요!",
+    "yt_missing": false
   },
   {
     "country": "Argentina",
@@ -9377,7 +9549,11 @@
     "curate_score": 5,
     "curate_why": "악마·아기 점프, 충격적이지만 문화",
     "rap_score": 4,
-    "yt_sec": 51
+    "yt_sec": 51,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "스페인 악마, 아기 위 다음엔 또 뛰어볼까?",
+    "yt_missing": false
   },
   {
     "country": "Japan",
@@ -9832,7 +10008,11 @@
     "curate_score": 5,
     "curate_why": "어린이 15km 레이스, 규모·극단",
     "rap_score": 5,
-    "yt_sec": 58
+    "yt_sec": 58,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "Mongolia Children's horse racing at Naadam",
+    "yt_missing": false
   },
   {
     "country": "Germany",
@@ -9946,7 +10126,11 @@
     "curate_score": 2,
     "curate_why": "학교 콘, 일반 의례",
     "rap_score": 1,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "독일 첫 등교날 콘 콘 안엔 뭐가?",
+    "yt_missing": false
   },
   {
     "country": "Ethiopia",
@@ -10211,7 +10395,11 @@
     "curate_score": 7,
     "curate_why": "염소 시체 격돌, 충격·숫자",
     "rap_score": 6,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "카자흐스탄말위경기 염소시체를 잡아넣을까?",
+    "yt_missing": false
   },
   {
     "country": "터키",
@@ -10342,7 +10530,11 @@
     "curate_score": 6,
     "curate_why": "낙타 레슬링, 대형 동물 격투",
     "rap_score": 5,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "터키 낙타 레슬링 겨울에 열리는 거대한 몸싸움",
+    "yt_missing": false
   },
   {
     "country": "뉴질랜드",
@@ -10627,7 +10819,11 @@
     "uploaded_manually": true,
     "yt_views": 5,
     "yt_pct": 0,
-    "yt_sec": 61
+    "yt_sec": 61,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "사르디니아 치즈, 제조법을 알고도 먹을 강심장은 누구??",
+    "yt_missing": false
   },
   {
     "country": "Japan",
@@ -10738,7 +10934,11 @@
     "curate_score": 3,
     "curate_why": "지붕 보존, 갈등 요소 약함",
     "rap_score": 2,
-    "yt_sec": 77
+    "yt_sec": 77,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "시라카와고 초가 지붕 마을이 함께 바꾼다",
+    "yt_missing": false
   },
   {
     "country": "Cambodia",
@@ -10850,7 +11050,11 @@
     "curate_score": 2,
     "curate_why": "대나무 열차, 문화 소개",
     "rap_score": 1,
-    "yt_sec": 60
+    "yt_sec": 60,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "캄보디아 대나무 열차 낡은 선로 위의 노리",
+    "yt_missing": false
   },
   {
     "country": "Germany",
@@ -10960,7 +11164,11 @@
     "curate_score": 2,
     "curate_why": "학교 콘, 반복",
     "rap_score": 1,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "독일 첫 등교 선물 사탕 가득한 큰 원뿔",
+    "yt_missing": false
   },
   {
     "country": "Madagascar",
@@ -11079,7 +11287,11 @@
     "curate_score": 2,
     "curate_why": "조상 재포장, 의례",
     "rap_score": 1,
-    "yt_sec": 59
+    "yt_sec": 59,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "마다가스카르 파마디하나 선조를 다시 감싸는 의례",
+    "yt_missing": false
   },
   {
     "country": "Bhutan",
@@ -11191,7 +11403,11 @@
     "curate_score": 2,
     "curate_why": "전통 복장, 무관",
     "rap_score": 1,
-    "yt_sec": 58
+    "yt_sec": 58,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "부탄 전통 의상 고와 키라의 규칙",
+    "yt_missing": false
   },
   {
     "country": "Mongolia",
@@ -11302,7 +11518,11 @@
     "curate_score": 3,
     "curate_why": "게르 이동, 협동 강조",
     "rap_score": 2,
-    "yt_sec": 61
+    "yt_sec": 61,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "몽골 게르 이사 이웃과 함께 옮기는 집",
+    "yt_missing": false
   },
   {
     "country": "Thailand",
@@ -11475,7 +11695,11 @@
     "curate_score": 2,
     "curate_why": "원숭이 뷔페, 축제",
     "rap_score": 1,
-    "yt_sec": 59
+    "yt_sec": 59,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "태국 원숭이 뷔페 로프부리의 과일 향연",
+    "yt_missing": false
   },
   {
     "country": "Mexico",
@@ -11823,7 +12047,11 @@
     "curate_score": 3,
     "curate_why": "귀신 방문, 전통이지만 충격 적음",
     "rap_score": 2,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "일본 아키타 남아게 새해 전날 귀신 방문",
+    "yt_missing": false
   },
   {
     "country": "Canada",
@@ -12565,7 +12793,11 @@
     "curate_score": 2,
     "curate_why": "일상 규정, 무감정",
     "rap_score": 2,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "스웨덴 숲속 캠핑 경찰 와도 괜찮을까?",
+    "yt_missing": false
   },
   {
     "country": "Ireland",
@@ -12869,7 +13101,11 @@
     "curate_score": 2,
     "curate_why": "안전 규정, 무시",
     "rap_score": 2,
-    "yt_sec": 69
+    "yt_sec": 69,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "노르웨이 차 정차 시 반사조끼 꼭 입어야?",
+    "yt_missing": false
   },
   {
     "country": "South Korea",
@@ -13085,7 +13321,11 @@
     "curate_score": 2,
     "curate_why": "고기, 식문화",
     "rap_score": 2,
-    "yt_sec": 67
+    "yt_sec": 67,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "페루 안데스 전통 요리 쿠이, 정말 먹는 건가?",
+    "yt_missing": false
   },
   {
     "country": "Bhutan",
@@ -13284,7 +13524,11 @@
     "curate_score": 7,
     "curate_why": "오렌지 전투, 폭발적",
     "rap_score": 7,
-    "yt_sec": 62
+    "yt_sec": 62,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "이탈리아 이브레아 오렌지 전투?",
+    "yt_missing": false
   },
   {
     "country": "Norway",
@@ -13968,7 +14212,7 @@
     "status_v6": "video_done",
     "youtube_id": "2njBXGF3gMM",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-14",
+    "uploaded_at": "2026-10-15",
     "cross_checked": true,
     "cross_sources": 0,
     "cross_model": "openai/gpt-oss-120b",
@@ -13987,7 +14231,11 @@
     "curate_score": 3,
     "curate_why": "아기 사우나, 독특",
     "rap_score": 3,
-    "yt_sec": 55
+    "yt_sec": 55,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "핀란드 아기 첫 사우나 뜨거운 , 차가운 물",
+    "yt_missing": false
   },
   {
     "country": "Belgium",
@@ -14300,7 +14548,7 @@
     "status_v6": "video_done",
     "youtube_id": "Z8zQm9d48ns",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-14",
+    "uploaded_at": "2026-10-15",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 2,
@@ -14308,7 +14556,11 @@
     "curate_score": 5,
     "curate_why": "로봇 낙타, 미래",
     "rap_score": 5,
-    "yt_sec": 59
+    "yt_sec": 59,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "아랍에미리트 - 아부다비 낙타 레이스 조키 로봇, 빨라?",
+    "yt_missing": false
   },
   {
     "country": "Ghana",
@@ -15366,7 +15618,11 @@
     "curate_score": 3,
     "curate_why": "섬 규모, 역사적",
     "rap_score": 3,
-    "yt_sec": 62
+    "yt_sec": 62,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "마다가스카르, 세계에서 네 번째로 큰 섬",
+    "yt_missing": false
   },
   {
     "topic": "이슬람 국가의 성별 분리, 상황에 따라 달라져",
@@ -16700,7 +16956,11 @@
     "curate_score": 1,
     "curate_why": "식재료, 무관",
     "rap_score": 1,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "사모아 타로가 점이 아니라고?",
+    "yt_missing": false
   },
   {
     "topic": "Coldplay(콜드플레이)의 8번째 정규 앨범 'Everyday Life'",
@@ -16811,7 +17071,11 @@
     "curate_score": 1,
     "curate_why": "음악 앨범, 무관",
     "rap_score": 1,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "폴란드- 콜드플레이 앨범을 들으면 하루가 지나간다?",
+    "yt_missing": false
   },
   {
     "topic": "친구에게 행운을 주는 입맞춤 문화",
@@ -17117,7 +17381,7 @@
     "status_v6": "video_done",
     "youtube_id": "X7VyZJ9LQr4",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-22",
+    "uploaded_at": "2026-10-23",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 2,
@@ -17125,7 +17389,11 @@
     "curate_score": 1,
     "curate_why": "현관등, 무관",
     "rap_score": 1,
-    "yt_sec": 54
+    "yt_sec": 54,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "아일랜드 할로윈 등 불빛에 사탕? 현금도?",
+    "yt_missing": false
   },
   {
     "topic": "크리스마스 카프(Christmas carp) 목욕탕 보관 비밀",
@@ -19194,7 +19462,7 @@
     "status_v6": "video_done",
     "youtube_id": "m8Y9rTH5AMg",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-18",
+    "uploaded_at": "2026-10-19",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 9,
@@ -19202,7 +19470,11 @@
     "curate_score": 3,
     "curate_why": "화석 무역, 숫자 없음",
     "rap_score": 2,
-    "yt_sec": 38
+    "yt_sec": 38,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "모로코 화석 산업 하루 차값보다 더?",
+    "yt_missing": false
   },
   {
     "topic": "스코틀랜드 고원, 영국 사회 시즌의 숨은 무대",
@@ -20485,7 +20757,11 @@
     "curate_score": 1,
     "curate_why": "음식, 무관",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "네팔 전통 식탁 라임 한 조각 변주",
+    "yt_missing": false
   },
   {
     "topic": "기계식 기능이 달린 특수 모자",
@@ -20989,7 +21265,11 @@
     "curate_score": 1,
     "curate_why": "오로라, 무관",
     "rap_score": 1,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "아이슬란드 밤하늘 초록빛 물결",
+    "yt_missing": false
   },
   {
     "country": "덴마크",
@@ -22185,7 +22465,11 @@
     "curate_score": 2,
     "curate_why": "왕자 감금, 사건 부족",
     "rap_score": 2,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "요르단 왕세자 감금 왜 왕위 박탈?",
+    "yt_missing": false
   },
   {
     "topic": "이스라엘 동쪽에 지구 최저점이 있다?",
@@ -22318,7 +22602,11 @@
     "curate_score": 2,
     "curate_why": "투표 연령, 숫자 없음",
     "rap_score": 2,
-    "yt_sec": 48
+    "yt_sec": 48,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "포르투갈, 16세 투표 정치에 직접 참여?",
+    "yt_missing": false
   },
   {
     "topic": "가나(Ghana) 가 사람들의 Homowo(홈오워) 축제",
@@ -23004,7 +23292,11 @@
     "curate_score": 2,
     "curate_why": "군복, 숫자 없음",
     "rap_score": 2,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "말레이시아 육군 복장 베레모가 비밀 열쇠?",
+    "yt_missing": false
   },
   {
     "topic": "해병대는 1834년부터 해군 소속",
@@ -23129,7 +23421,11 @@
     "curate_score": 3,
     "curate_why": "해병대 역사, 숫자 있음",
     "rap_score": 3,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "미국 미 해병대는 1834년부터 해군 소속이었다는 게 사실일까?",
+    "yt_missing": false
   },
   {
     "topic": "요루바 부족 문신은 신분·미용·생명 보호",
@@ -24348,7 +24644,7 @@
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0286_아일랜드.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0286_아일랜드.mp4",
     "youtube_id": "UvG_afb8fqI",
-    "uploaded_at": "2026-10-30T17:53:55.098368+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "surprise",
@@ -24357,7 +24653,11 @@
     "curate_score": 1,
     "curate_why": "귀족 파티, 부적합",
     "rap_score": 1,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "아일랜드 귀족 시즌 봄에 파티만?",
+    "yt_missing": false
   },
   {
     "topic": "문화마다 다른 악수 동작",
@@ -24634,7 +24934,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0288_대만.mp4",
     "youtube_id": "JBhiSDdRDjM",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-27",
+    "uploaded_at": "2026-10-25",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 4,
@@ -24642,7 +24942,11 @@
     "curate_score": 1,
     "curate_why": "축제, 부적합",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "대만 청명절 두 얼굴 왜 동시에",
+    "yt_missing": false
   },
   {
     "topic": "베이비 샤워 (Baby shower) 파티",
@@ -24881,7 +25185,11 @@
     "curate_score": 1,
     "curate_why": "음식·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 49
+    "yt_sec": 49,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "중국에서 온 티파티 유럽식은 사실 중국?",
+    "yt_missing": false
   },
   {
     "topic": "베트남 (Vietnam) 개고기 소비 현황",
@@ -25358,7 +25666,7 @@
     "status_v6": "video_done",
     "youtube_id": "69UfZp0y-Fo",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-27",
+    "uploaded_at": "2026-10-24",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 1,
@@ -25366,7 +25674,11 @@
     "curate_score": 1,
     "curate_why": "장미축제, 부적합",
     "rap_score": 1,
-    "yt_sec": 35
+    "yt_sec": 35,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "불가리아 장미축제 하루만에 도시가 쉬다",
+    "yt_missing": false
   },
   {
     "topic": "페루 요리, 세계 각국의 이민자 레시피가 섞인 퓨전",
@@ -25521,7 +25833,7 @@
     "status_v6": "video_done",
     "youtube_id": "Anfoo8vb1Ao",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-24",
+    "uploaded_at": "2026-10-23",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 6,
@@ -25529,7 +25841,11 @@
     "curate_score": 1,
     "curate_why": "음식·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 57
+    "yt_sec": 57,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "페루 음식에 세계의 역사가? 한 접시에 담긴 여러 문화",
+    "yt_missing": false
   },
   {
     "topic": "절(굽히기)의 다양한 문화적 형태",
@@ -25803,7 +26119,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0300_미국.mp4",
     "status_v6": "video_done",
     "youtube_id": "TXyVQx46fzM",
-    "uploaded_at": "2026-10-30T20:06:49.873213+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "surprise",
@@ -25812,7 +26128,11 @@
     "curate_score": 1,
     "curate_why": "음식·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 51
+    "yt_sec": 51,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "미국 중식, 이렇게 진짜 중국 요리일까?",
+    "yt_missing": false
   },
   {
     "topic": "과일박쥐, 괜찮은 별미?",
@@ -26374,7 +26694,7 @@
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0304_인도.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0304_인도.mp4",
     "youtube_id": "eqvYOwja0Nc",
-    "uploaded_at": "2026-10-30T20:08:46.181704+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "surprise",
     "emotion": "surprise",
@@ -26383,7 +26703,11 @@
     "curate_score": 1,
     "curate_why": "음식·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 59
+    "yt_sec": 59,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "인도, 유럽식 티파티 차 한 잔에 여행?",
+    "yt_missing": false
   },
   {
     "topic": "전쟁 중에도 보호된 영국 대표 음식 피시앤칩스",
@@ -26642,7 +26966,7 @@
     "status_v6": "video_done",
     "youtube_id": "yIpudp8DRho",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-27",
+    "uploaded_at": "2026-10-25",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 7,
@@ -26650,7 +26974,11 @@
     "curate_score": 1,
     "curate_why": "문화·역사, 부적합",
     "rap_score": 1,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "고대 그리스는 종교’란 말이 없었다??",
+    "yt_missing": false
   },
   {
     "topic": "핀란드 헌법(Constitution of Finland)의 역사와 현황",
@@ -26775,7 +27103,7 @@
     "status_v6": "video_done",
     "youtube_id": "sPnl4kbhQZI",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-27",
+    "uploaded_at": "2026-10-26",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 1,
@@ -26783,7 +27111,11 @@
     "curate_score": 1,
     "curate_why": "헌법·정치, 부적합",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "핀란드 헌법 이야기 80년 뒤 바뀐 모습?",
+    "yt_missing": false
   },
   {
     "topic": "교황 자동차(Popemobile)의 디자인 변천",
@@ -27056,7 +27388,11 @@
     "curate_score": 1,
     "curate_why": "교황·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 54
+    "yt_sec": 54,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "차안에 숨겨놓은 왕좌",
+    "yt_missing": false
   },
   {
     "topic": "에스토니아(Estonia)의 LGBTQ 권리 변화",
@@ -27427,7 +27763,7 @@
     "status_v6": "video_done",
     "youtube_id": "LjBOevXZMxg",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-27",
+    "uploaded_at": "2026-10-26",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 3,
@@ -27435,7 +27771,11 @@
     "curate_score": 1,
     "curate_why": "축제·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "폴란드 부활절 물뿌리기 행운은 물에?",
+    "yt_missing": false
   },
   {
     "topic": "법적 허구, 거짓을 진실처럼 쓰는 장치",
@@ -27699,7 +28039,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0311_중국.mp4",
     "status_v6": "video_done",
     "youtube_id": "pJuiZVd2wzc",
-    "uploaded_at": "2026-10-30T20:09:03.317046+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -27708,7 +28048,11 @@
     "curate_score": 1,
     "curate_why": "법적 허구, 부적합",
     "rap_score": 1,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "중국 법정 허구, 거짓 진실 진실로 인정될까?",
+    "yt_missing": false
   },
   {
     "topic": "비영리형 대마동호회, 일반 카페와는 달라",
@@ -29078,7 +29422,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0319_파푸아뉴기니.mp4",
     "status_v6": "video_done",
     "youtube_id": "gC5R0074-bg",
-    "uploaded_at": "2026-10-30T20:09:26.366405+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "surprise",
@@ -29087,7 +29431,11 @@
     "curate_score": 1,
     "curate_why": "해상·경계, 부적합",
     "rap_score": 1,
-    "yt_sec": 61
+    "yt_sec": 61,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "태국·파푸아뉴기니 해상 경계 하나가 경제를?",
+    "yt_missing": false
   },
   {
     "topic": "배심원제( Jury trial)의 정의와 범위",
@@ -29722,7 +30070,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0322_일본.mp4",
     "status_v6": "video_done",
     "youtube_id": "EzVUkioK-TE",
-    "uploaded_at": "2026-10-30T20:09:35.506023+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -29731,7 +30079,11 @@
     "curate_score": 1,
     "curate_why": "식사·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "일본 식탁의 시작 밥보다 먼저 뭐?",
+    "yt_missing": false
   },
   {
     "topic": "노루즈는 봄의 시작을 알리는 새해 축제",
@@ -30414,7 +30766,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0325_필리핀.mp4",
     "status_v6": "video_done",
     "youtube_id": "_AmxFO6sRAg",
-    "uploaded_at": "2026-10-30T20:10:04.053007+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "surprise",
@@ -30423,7 +30775,11 @@
     "curate_score": 1,
     "curate_why": "장례·문화, 부적합",
     "rap_score": 1,
-    "yt_sec": 69
+    "yt_sec": 69,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "필리핀 절벽 장례 왜 하늘에 두나요?",
+    "yt_missing": false
   },
   {
     "topic": "선례가 법정 판결을 좌우한다? 하지만…",
@@ -30716,7 +31072,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0326_케냐.mp4",
     "status_v6": "video_done",
     "youtube_id": "Zvc7nml5qhQ",
-    "uploaded_at": "2026-10-30T20:10:15.192975+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -30725,7 +31081,11 @@
     "curate_score": 2,
     "curate_why": "법정 판결 비전쟁 소재, 낮은 흥미",
     "rap_score": 3,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "케냐 법원, 선례는? 그럼에도 바뀔까",
+    "yt_missing": false
   },
   {
     "topic": "다사라(Vijayadashami)의 10번째 날",
@@ -30969,7 +31329,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0327_인도.mp4",
     "status_v6": "video_done",
     "youtube_id": "msBhJRNK7w4",
-    "uploaded_at": "2026-10-30T20:10:27.414768+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -30978,7 +31338,11 @@
     "curate_score": 3,
     "curate_why": "무기 내려놓음 흥미, 숫자 부족",
     "rap_score": 4,
-    "yt_sec": 51
+    "yt_sec": 51,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "인도 다사라 10일 무기 내려놓는 이유",
+    "yt_missing": false
   },
   {
     "topic": "퀸세아네라(Quinceañera)의 15번째 생일",
@@ -31090,7 +31454,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0328_콜롬비아.mp4",
     "status_v6": "video_done",
     "youtube_id": "5UBt3dzkyd0",
-    "uploaded_at": "2026-10-30T20:10:37.956306+09:00",
+    "uploaded_at": "2026-10-30",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "wonder",
@@ -31099,7 +31463,11 @@
     "curate_score": 2,
     "curate_why": "생일 축하, 무전쟁",
     "rap_score": 2,
-    "yt_sec": 75
+    "yt_sec": 75,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "콜롬비아 퀸세아네라 왕관을 써야 한다면?",
+    "yt_missing": false
   },
   {
     "topic": "나치 경례(Nazi salute)의 손동작",
@@ -36632,7 +37000,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0348_마다가스카르.mp4",
     "status_v6": "video_done",
     "youtube_id": "uJVHptxcJbs",
-    "uploaded_at": "2026-11-01T00:38:49.308514+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 3,
@@ -36640,7 +37008,9 @@
     "curate_score": 2,
     "curate_why": "새해 음식, 비전쟁",
     "rap_score": 2,
-    "yt_sec": 78
+    "yt_sec": 78,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "트로츠키, 멕시코에서 여성 해방을 글로 외치다",
@@ -36998,7 +37368,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0351_프랑스.mp4",
     "status_v6": "video_done",
     "youtube_id": "YYaPX-sTQSI",
-    "uploaded_at": "2026-11-01T00:38:51.148203+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "curiosity",
     "emotion": "curiosity",
     "yt_views": 3,
@@ -37006,7 +37376,9 @@
     "curate_score": 2,
     "curate_why": "거리 문화, 비전쟁",
     "rap_score": 2,
-    "yt_sec": 81
+    "yt_sec": 81,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "태국 숲속 승려 전통",
@@ -37386,7 +37758,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0355_캄보디아.mp4",
     "status_v6": "video_done",
     "youtube_id": "E2Tfeq0tZvI",
-    "uploaded_at": "2026-11-01T00:38:52.982901+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "awe",
     "emotion": "wonder",
     "yt_views": 7,
@@ -37394,7 +37766,9 @@
     "curate_score": 4,
     "curate_why": "크메르 물관리, 역사·전쟁 연계",
     "rap_score": 4,
-    "yt_sec": 76
+    "yt_sec": 76,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "다양한 언어와 방언이 섞인 크로아티아 문학(Hrvatska književnost)",
@@ -38015,7 +38389,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0357_스페인.mp4",
     "status_v6": "video_done",
     "youtube_id": "5JP6vAtm0EQ",
-    "uploaded_at": "2026-11-01T13:18:45.454513+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "curiosity",
     "emotion": "curiosity",
     "yt_views": 1,
@@ -38023,7 +38397,12 @@
     "curate_score": 3,
     "curate_why": "샬롬, 언어·문화, 낮은 전쟁 연계",
     "rap_score": 3,
-    "yt_sec": 42
+    "yt_sec": 42,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스페인 거리, 샬롬 평화가 의미?",
+    "yt_missing": false
   },
   {
     "topic": "미얀마의 지위·지역별 예절 차이",
@@ -38549,7 +38928,7 @@
     "status_v6": "video_done",
     "youtube_id": "4ysuccV7ne0",
     "youtube_privacy": "public",
-    "uploaded_at": "2026-10-27",
+    "uploaded_at": "2026-10-25",
     "country_before_fix": "네덜란드",
     "need": "curiosity",
     "emotion": "surprise",
@@ -38558,7 +38937,11 @@
     "curate_score": 3,
     "curate_why": "전쟁 중 음식, 가산 요소 있음",
     "rap_score": 3,
-    "yt_sec": 56
+    "yt_sec": 56,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "전쟁 때도 배달되는 피시앤칩스, 믿으시겠어요?",
+    "yt_missing": false
   },
   {
     "topic": "일본 전통 식사의 핵심은 밥과 된장국",
@@ -39772,7 +40155,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0379_스페인.mp4",
     "status_v6": "video_done",
     "youtube_id": "gyRQd4n1z0c",
-    "uploaded_at": "2026-10-31T15:06:16.911681+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "surprise",
@@ -39781,7 +40164,9 @@
     "curate_score": 3,
     "curate_why": "파에야 재료, 전쟁·권력 연계 적음",
     "rap_score": 3,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "부활절(Easter) 빨간 달걀, 예수(Jesus)님의 피를 상징",
@@ -40104,7 +40489,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0380_그리스.mp4",
     "status_v6": "video_done",
     "youtube_id": "p3HJ0_2EE5s",
-    "uploaded_at": "2026-10-31T15:06:27.510591+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "wonder",
@@ -40113,7 +40498,9 @@
     "curate_score": 2,
     "curate_why": "부활절 달걀, 비전쟁",
     "rap_score": 2,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "일본의 중원절 (Zhongyuan Festival), 조상 귀신이 거리로 나오는 날",
@@ -42934,7 +43321,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0390_부탄.mp4",
     "status_v6": "video_done",
     "youtube_id": "VLzpDX__oeA",
-    "uploaded_at": "2026-10-31T15:07:57.662406+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -42943,7 +43330,11 @@
     "curate_score": 2,
     "curate_why": "문화 비교, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 71
+    "yt_sec": 71,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "부탄 로사르 새해 지역마다 8주 차이",
+    "yt_missing": false
   },
   {
     "topic": "노로드옴 시하누크(Norodom Sihanouk)의 별명 ‘핑크 프린스(Pink Prince)’",
@@ -43288,7 +43679,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0391_캄보디아.mp4",
     "status_v6": "video_done",
     "youtube_id": "4wwKzMEhmt4",
-    "uploaded_at": "2026-10-31T15:08:12.642257+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -43297,7 +43688,11 @@
     "curate_score": 2,
     "curate_why": "인물 별명, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 65
+    "yt_sec": 65,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "캄보디아 시하누크, 왕에서 총리까지 핑크 프린스, 옷은?",
+    "yt_missing": false
   },
   {
     "topic": "마야(Maya)라는 이름의 기원",
@@ -43617,7 +44012,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0392_과테말라.mp4",
     "status_v6": "video_done",
     "youtube_id": "bKCrusuf33s",
-    "uploaded_at": "2026-10-31T15:08:29.062842+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -43626,7 +44021,11 @@
     "curate_score": 2,
     "curate_why": "역사적 이름, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 68
+    "yt_sec": 68,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "과테말라 마야 이름 스스로 만든 이름일까",
+    "yt_missing": false
   },
   {
     "topic": "필리핀(Philippines)의 세계 최장 크리스마스 시즌",
@@ -43975,7 +44374,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0393_필리핀.mp4",
     "status_v6": "video_done",
     "youtube_id": "1oidASU4tSE",
-    "uploaded_at": "2026-10-31T15:08:44.576258+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "surprise",
@@ -43984,7 +44383,11 @@
     "curate_score": 2,
     "curate_why": "축제 기간, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 69
+    "yt_sec": 69,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "필리핀 크리스마스 시즌 8월 부터시작한다?",
+    "yt_missing": false
   },
   {
     "topic": "인도 금융 규제의 세 가지 법적 구분",
@@ -44322,7 +44725,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0394_인도.mp4",
     "status_v6": "video_done",
     "youtube_id": "t7C6o9V9Q2U",
-    "uploaded_at": "2026-10-31T15:08:59.359657+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "practical",
     "emotion": "caution",
@@ -44331,7 +44734,11 @@
     "curate_score": 2,
     "curate_why": "금융 규제, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 69
+    "yt_sec": 69,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "인도 금융 규제 세 가지 하루에 세 법을?",
+    "yt_missing": false
   },
   {
     "topic": "예술 음악(클래식)과 일상 음악의 구분",
@@ -44672,7 +45079,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0395_캄보디아.mp4",
     "status_v6": "video_done",
     "youtube_id": "mKVRVuSQoDk",
-    "uploaded_at": "2026-10-31T15:09:11.747202+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "curiosity",
@@ -44681,7 +45088,11 @@
     "curate_score": 2,
     "curate_why": "음악 구분, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 73
+    "yt_sec": 73,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "캄보디아 클래식 궁정과 집, 소리 차이",
+    "yt_missing": false
   },
   {
     "topic": "밤에 눈이 큰 마다가스카르 고유 원숭이",
@@ -45052,7 +45463,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0396_마다가스카르.mp4",
     "status_v6": "video_done",
     "youtube_id": "zoNHLlJDV8g",
-    "uploaded_at": "2026-10-31T15:09:22.405560+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "wonder",
@@ -45061,7 +45472,11 @@
     "curate_score": 2,
     "curate_why": "동물 관찰, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 67
+    "yt_sec": 67,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "마다가스카르 밤에 눈빛 나는 원숭이 왜 이렇게 빛날까?",
+    "yt_missing": false
   },
   {
     "topic": "손에 쥐고 바로 먹는 핑거 뷔페",
@@ -45421,7 +45836,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0397_포르투갈.mp4",
     "status_v6": "video_done",
     "youtube_id": "8GxO-HQHxvQ",
-    "uploaded_at": "2026-10-31T15:09:33.363325+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "amusement",
@@ -45430,7 +45845,11 @@
     "curate_score": 2,
     "curate_why": "음식, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 70
+    "yt_sec": 70,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "포르투갈 핑거 뷔페 컵케이크 무제한?",
+    "yt_missing": false
   },
   {
     "topic": "끓는 물에 떠다니는 피에로기(Pierogi)",
@@ -45748,7 +46167,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0398_크로아티아.mp4",
     "status_v6": "video_done",
     "youtube_id": "PcY6g0nQwi8",
-    "uploaded_at": "2026-10-31T15:09:45.394260+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "surprise",
     "emotion": "surprise",
@@ -45757,7 +46176,11 @@
     "curate_score": 2,
     "curate_why": "음식, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 67
+    "yt_sec": 67,
+    "upload_kind": "normal",
+    "youtube_publish_at": "",
+    "yt_title": "크로아티아 피에로기 물에 뜬다 반달 속 비밀",
+    "yt_missing": false
   },
   {
     "topic": "부탄의 공식 복장·예절 규정",
@@ -46084,7 +46507,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0399_부탄.mp4",
     "status_v6": "video_done",
     "youtube_id": "WymwodyYZlE",
-    "uploaded_at": "2026-11-05T06:16:46.760695+09:00",
+    "uploaded_at": "2026-11-05",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 13,
@@ -46092,7 +46515,12 @@
     "curate_score": 2,
     "curate_why": "복장 규정, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 70
+    "yt_sec": 70,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "부탄 공식 복장 규정 옷 차림이 법인가?",
+    "yt_missing": false
   },
   {
     "topic": "싱가포르 전자 팝 스타의 독특한 악기",
@@ -46430,7 +46858,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0400_싱가포르.mp4",
     "status_v6": "video_done",
     "youtube_id": "P8Ge234rqJY",
-    "uploaded_at": "2026-10-31T15:09:55.083398+09:00",
+    "uploaded_at": "2026-10-31",
     "youtube_privacy": "public",
     "need": "curiosity",
     "emotion": "wonder",
@@ -46439,7 +46867,9 @@
     "curate_score": 2,
     "curate_why": "음악 기기, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 70
+    "yt_sec": 70,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "보로로(Bororo) 부족의 8개 마을 생활",
@@ -46608,7 +47038,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0401_브라질.mp4",
     "status_v6": "video_done",
     "youtube_id": "UKLseVBl050",
-    "uploaded_at": "2026-11-01T13:18:47.009740+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 72,
@@ -46616,7 +47046,9 @@
     "curate_score": 2,
     "curate_why": "인구 이동, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 57
+    "yt_sec": 57,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "스웨덴의 이동식 에스프레소 바 문화",
@@ -46783,7 +47215,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0402_스웨덴.mp4",
     "status_v6": "video_done",
     "youtube_id": "ciP1v3FDsY8",
-    "uploaded_at": "2026-11-01T13:18:48.475467+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 71,
@@ -46791,7 +47223,9 @@
     "curate_score": 2,
     "curate_why": "음료 문화, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "고대 그리스 남성 동반자 제도",
@@ -47539,7 +47973,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0407_우즈베키스탄.mp4",
     "status_v6": "video_done",
     "youtube_id": "KRGCGrjctgY",
-    "uploaded_at": "2026-11-01T16:48:14.668453+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "curiosity",
     "emotion": "curiosity",
     "yt_views": 2,
@@ -47547,7 +47981,12 @@
     "curate_score": 2,
     "curate_why": "전설, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 64
+    "yt_sec": 64,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "우즈베키스탄 감옥 속 성 발렌타인 눈을 뜨게 했다고?",
+    "yt_missing": false
   },
   {
     "topic": "춘절(Chinese New Year)의 등불 15일 연속",
@@ -47912,7 +48351,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0409_콜롬비아.mp4",
     "status_v6": "video_done",
     "youtube_id": "VlLLiiIRA4o",
-    "uploaded_at": "2026-11-01T16:48:26.550864+09:00",
+    "uploaded_at": "2026-11-01",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 2,
@@ -47920,7 +48359,12 @@
     "curate_score": 2,
     "curate_why": "음악, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 66
+    "yt_sec": 66,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "콜롬비아 불레렝게 할머니 목소리, 기억?",
+    "yt_missing": false
   },
   {
     "topic": "조나스 브라더스 새 앨범, 마시멜로가 프로듀서?",
@@ -48027,7 +48471,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0410_스페인.mp4",
     "status_v6": "video_done",
     "youtube_id": "eh_NeT-Uk84",
-    "uploaded_at": "2026-11-02T07:28:56.246471+09:00",
+    "uploaded_at": "2026-11-02",
     "need": "curiosity",
     "emotion": "curiosity",
     "yt_views": 2,
@@ -48035,7 +48479,9 @@
     "curate_score": 2,
     "curate_why": "음악, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "스웨덴의 한밤중 불꽃 축제, 여름 최장일에 열린다",
@@ -48160,7 +48606,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0411_스웨덴.mp4",
     "status_v6": "video_done",
     "youtube_id": "lAvqyKgV0Zg",
-    "uploaded_at": "2026-11-02T07:28:58.581775+09:00",
+    "uploaded_at": "2026-11-02",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 34,
@@ -48168,7 +48614,9 @@
     "curate_score": 2,
     "curate_why": "불꽃 축제, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 64
+    "yt_sec": 64,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "패스오버에 먹는 무교병(마짜)",
@@ -48309,7 +48757,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0412_이스라엘.mp4",
     "status_v6": "video_done",
     "youtube_id": "-tqc9TDgchU",
-    "uploaded_at": "2026-11-02T07:29:00.945819+09:00",
+    "uploaded_at": "2026-11-02",
     "need": "practical",
     "emotion": "caution",
     "yt_views": 34,
@@ -48317,7 +48765,12 @@
     "curate_score": 2,
     "curate_why": "음식, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이스라엘 유월절 빵 하루면 사라지는 이유",
+    "yt_missing": false
   },
   {
     "topic": "아부다비를 지배하는 단 한 가문의 비밀",
@@ -48443,7 +48896,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0413_아랍에미리트.mp4",
     "status_v6": "video_done",
     "youtube_id": "0u_CqfuTuIA",
-    "uploaded_at": "2026-11-02T09:48:37.478736+09:00",
+    "uploaded_at": "2026-11-02",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 94,
@@ -48451,7 +48904,9 @@
     "curate_score": 3,
     "curate_why": "가문 통치, 전쟁·군사 접목",
     "rap_score": 2,
-    "yt_sec": 58
+    "yt_sec": 58,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "등불에 숨은 퀴즈, 아이들은 밤에 뭐하고?",
@@ -48581,7 +49036,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0414_중국.mp4",
     "status_v6": "video_done",
     "youtube_id": "qsXkxSkYf3Q",
-    "uploaded_at": "2026-11-02T09:48:39.147379+09:00",
+    "uploaded_at": "2026-11-02",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 57,
@@ -48589,7 +49044,9 @@
     "curate_score": 2,
     "curate_why": "등불 퀴즈, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "독일 법, 나치·공산 상징은 ‘예술’이면 OK?",
@@ -48751,7 +49208,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0417_캐나다.mp4",
     "status_v6": "video_done",
     "youtube_id": "rwj8NGhcsRs",
-    "uploaded_at": "2026-11-02T09:48:40.877330+09:00",
+    "uploaded_at": "2026-11-02",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 30,
@@ -48759,7 +49216,9 @@
     "curate_score": 2,
     "curate_why": "축제, 전쟁·군사 무관",
     "rap_score": 1,
-    "yt_sec": 64
+    "yt_sec": 64,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "핀란드(Finland), 언어 기준 인구 통계",
@@ -49112,7 +49571,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0419_에스토니아.mp4",
     "status_v6": "video_done",
     "youtube_id": "rdjzqhtNJuo",
-    "uploaded_at": "2026-11-02T18:17:49.254544+09:00",
+    "uploaded_at": "2026-11-02",
     "fact_verifiability": "user",
     "fact_risk": "user-reviewed",
     "fact_applied": true,
@@ -49120,7 +49579,9 @@
     "emotion": "curiosity",
     "curate_score": 2,
     "curate_why": "지리, 전쟁·군사 무관",
-    "rap_score": 1
+    "rap_score": 1,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "남부 비전불교(Southern Esoteric Buddhism)의 비밀 의식",
@@ -50686,7 +51147,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0428_일본.mp4",
     "status_v6": "video_done",
     "youtube_id": "xo5CPR7ZyJ8",
-    "uploaded_at": "2026-10-31T22:35:24.251182+09:00",
+    "uploaded_at": "2026-10-31",
     "need": "practical",
     "emotion": "surprise",
     "yt_views": 12,
@@ -50694,7 +51155,9 @@
     "curate_score": 1,
     "curate_why": "음식, 전쟁 무관",
     "rap_score": 1,
-    "yt_sec": 59
+    "yt_sec": 59,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "치앙마이 이펭 축제, 하늘 등불과 지상 등불 이야기",
@@ -51063,7 +51526,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0431_영국.mp4",
     "status_v6": "video_done",
     "youtube_id": "ltBZLqBqjqo",
-    "uploaded_at": "2026-11-03T18:55:21.034082+09:00",
+    "uploaded_at": "2026-11-03",
     "need": "practical",
     "emotion": "curiosity",
     "yt_views": 15,
@@ -51071,7 +51534,12 @@
     "curate_score": 1,
     "curate_why": "귀족, 전쟁 무관",
     "rap_score": 1,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "영국 귀족 호칭 공작 딸은 부인 아니다",
+    "yt_missing": false
   },
   {
     "topic": "불가리아(Bulgaria)의 공공음주(public intoxication) 법규",
@@ -51722,7 +52190,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0439_이스라엘.mp4",
     "status_v6": "video_done",
     "youtube_id": "_BUD2Ai0Yl8",
-    "uploaded_at": "2026-11-02T18:17:53.613468+09:00",
+    "uploaded_at": "2026-11-02",
     "need": "curiosity",
     "emotion": "wonder",
     "yt_views": 3,
@@ -51730,7 +52198,12 @@
     "curate_score": 1,
     "curate_why": "명절, 전쟁 무관",
     "rap_score": 1,
-    "yt_sec": 59
+    "yt_sec": 59,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이스라엘 수코트 7일 판잣집 손에 사마나 들고 기도?",
+    "yt_missing": false
   },
   {
     "topic": "헝가리식 노케들리 조리법",
@@ -53240,7 +53713,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0448_아르헨티나.mp4",
     "status_v6": "video_done",
     "youtube_id": "t9Bgs_nQwU0",
-    "uploaded_at": "2026-11-05T17:27:26.973115+09:00",
+    "uploaded_at": "2026-11-05",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 3,
@@ -53248,7 +53721,12 @@
     "curate_score": 1,
     "curate_why": "피자, 전쟁 무관",
     "rap_score": 1,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "아르헨티나 997년 문서부터 피자가 등장한다고??",
+    "yt_missing": false
   },
   {
     "topic": "에티오피아 시장의 잎 다발이 차 재료가 아닐 수 있습니다.",
@@ -57690,13 +58168,18 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0474_프랑스.mp4",
     "status_v6": "video_done",
     "youtube_id": "6Dd20__9r8Y",
-    "uploaded_at": "2026-11-18T08:23:46.148793+09:00",
+    "uploaded_at": "2026-11-18",
     "yt_views": 79,
     "yt_pct": 68,
     "curate_score": 2,
     "curate_why": "전통·전쟁·권력 없음",
     "rap_score": 2,
-    "yt_sec": 41
+    "yt_sec": 41,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "프랑스 왕의 아침 국민을 바로 맞이?",
+    "yt_missing": false
   },
   {
     "topic": "이드 알-아드하, 모로코에서 4일간 이어지는 양희생 축제",
@@ -57857,11 +58340,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0475_모로코.mp4",
     "status_v6": "video_done",
     "youtube_id": "dMWJ9JFNyj8",
-    "uploaded_at": "2026-11-18T11:14:40.529285+09:00",
+    "uploaded_at": "2026-11-18",
     "yt_views": 24,
     "yt_pct": 74,
     "rap_score": 3,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "모로코 이드 알아드하 양 4일 연속 잡아?",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -58317,11 +58805,16 @@
       "sizes2": {}
     },
     "youtube_id": "goFLhksPgto",
-    "uploaded_at": "2026-11-23T16:44:26.566944+09:00",
+    "uploaded_at": "2026-11-23",
     "yt_views": 194,
     "yt_pct": 27,
     "rap_score": 2,
-    "yt_sec": 39
+    "yt_sec": 39,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "태국 치앙마이 등불 축제 소원은 이뤄질까",
+    "yt_missing": false
   },
   {
     "topic": "영국 귀족 자녀에게도 쓰이는 ‘공작 부인’ 호칭",
@@ -59599,11 +60092,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0492_스위스.mp4",
     "status_v6": "video_done",
     "youtube_id": "rBKyyR6sIGI",
-    "uploaded_at": "2026-11-26T17:33:59.221734+09:00",
+    "uploaded_at": "2026-11-26",
     "yt_views": 165,
     "yt_pct": 33,
     "rap_score": 1,
-    "yt_sec": 63
+    "yt_sec": 63,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스위스지역치즈향 알프스고립비밀",
+    "yt_missing": false
   },
   {
     "topic": "전 세계 22개 사무소를 둔 변호사 사무실",
@@ -59810,11 +60308,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0493_브라질.mp4",
     "status_v6": "video_done",
     "youtube_id": "rh4-vton8WE",
-    "uploaded_at": "2026-11-30T06:26:53.602973+09:00",
+    "uploaded_at": "2026-11-30",
     "yt_views": 5,
     "yt_pct": 122,
     "rap_score": 4,
-    "yt_sec": 58
+    "yt_sec": 58,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "브라질 로펌 사무실 산업 모형이 살아있다",
+    "yt_missing": false
   },
   {
     "topic": "코로나·틱톡이 만든 집밥 열풍",
@@ -60100,11 +60603,16 @@
       }
     },
     "youtube_id": "Wi7Zqmv8aBQ",
-    "uploaded_at": "2026-11-18T19:09:00.170389+09:00",
+    "uploaded_at": "2026-11-18",
     "yt_views": 124,
     "yt_pct": 54,
     "rap_score": 2,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "인도 카스트 운명 당신은 어떻게 살까",
+    "yt_missing": false
   },
   {
     "topic": "태국 요리 4가지 분류와 세계 최고 음식 7개",
@@ -60652,11 +61160,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0497_헝가리.mp4",
     "status_v6": "video_done",
     "youtube_id": "nLismqbayDU",
-    "uploaded_at": "2026-11-24T08:32:06.432682+09:00",
+    "uploaded_at": "2026-11-24",
     "yt_views": 101,
     "yt_pct": 66,
     "rap_score": 1,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "헝가리 거리 표지판 인도유럽어 아니야?",
+    "yt_missing": false
   },
   {
     "topic": "Thali, 한 판에 온갖 음식이 담긴 남아시아식 대접",
@@ -60838,11 +61351,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0498_캄보디아.mp4",
     "status_v6": "video_done",
     "youtube_id": "nlMw1Smm4pQ",
-    "uploaded_at": "2026-11-26T17:36:09.997073+09:00",
+    "uploaded_at": "2026-11-26",
     "yt_views": 24,
     "yt_pct": 55,
     "rap_score": 2,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "캄보디아 대형 대접 한 판에 온갖 요리?",
+    "yt_missing": false
   },
   {
     "topic": "이탈리아(Italy) 부활절(Easter)의 특이한 양 요리 ‘앱바키오(abbacchio)’",
@@ -61031,11 +61549,16 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0499_이탈리아.mp4",
     "status_v6": "video_done",
     "youtube_id": "6OgUotgC4_Y",
-    "uploaded_at": "2026-11-28T13:18:28.847320+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 978,
     "yt_pct": 33,
     "rap_score": 2,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이탈리아 부활절 양요리 고기 대신 뭘 먹을까",
+    "yt_missing": false
   },
   {
     "topic": "중국 북부 농촌의 새해 축제 ‘Shehuo(社火)’",
@@ -61230,12 +61753,17 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0500_중국.mp4",
     "status_v6": "video_done",
     "youtube_id": "tA11MX86Ri8",
-    "uploaded_at": "2026-11-24T08:34:14.970406+09:00",
+    "uploaded_at": "2026-11-24",
     "review_needed": true,
     "yt_views": 37,
     "yt_pct": 34,
     "rap_score": 2,
-    "yt_sec": 71
+    "yt_sec": 71,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "북중국 새해 축제 입으로 불을 뿜는다?",
+    "yt_missing": false
   },
   {
     "topic": "라오스에서도 페이스(face)는 생존 규칙",
@@ -61425,11 +61953,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0501_라오스.mp4",
     "status_v6": "video_done",
     "youtube_id": "8rdQ5X34qVY",
-    "uploaded_at": "2026-11-20T14:10:46.771735+09:00",
+    "uploaded_at": "2026-11-20",
     "yt_views": 72,
     "yt_pct": 41,
     "rap_score": 2,
-    "yt_sec": 45
+    "yt_sec": 45,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "라오스 페이스 생존법 얼굴 잃으면 사라진다?",
+    "yt_missing": false
   },
   {
     "topic": "라오스의 다문화 문학 전통",
@@ -61639,12 +62172,17 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0502_라오스.mp4",
     "status_v6": "video_done",
     "youtube_id": "dPUASfM3Ovo",
-    "uploaded_at": "2026-12-01T21:09:58.999481+09:00",
+    "uploaded_at": "2026-12-01",
     "thumb_ok": true,
     "rap_score": 2,
     "yt_views": 298,
     "yt_pct": 40,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "라오스, 한 나라에 네 가지 언어 계통이 있다고?",
+    "yt_missing": false
   },
   {
     "topic": "멕시코 거리에서 살아 숨쉬는 옛날 옥수수 처리법",
@@ -61849,12 +62387,17 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0503_멕시코.mp4",
     "status_v6": "video_done",
     "youtube_id": "RMyuonZt8LY",
-    "uploaded_at": "2026-12-01T21:12:11.954794+09:00",
+    "uploaded_at": "2026-12-01",
     "thumb_ok": true,
     "rap_score": 1,
     "yt_views": 17,
     "yt_pct": 60,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "멕시코 거리 옥수수 고대 방식 그대로 끓인다?",
+    "yt_missing": false
   },
   {
     "topic": "러시아 음식 이름은 소련 이전부터 그대로",
@@ -62090,11 +62633,16 @@
       "sizes2": {}
     },
     "youtube_id": "2TNKKkgbVuY",
-    "uploaded_at": "2026-11-18T20:29:31.846500+09:00",
+    "uploaded_at": "2026-11-18",
     "yt_views": 1020,
     "yt_pct": 141,
     "rap_score": 6,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "모로코 안에 스페인 영토 정말 독립된 땅?",
+    "yt_missing": false
   },
   {
     "topic": "몰디브는 적도를 가로지른다",
@@ -62286,11 +62834,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0506_몰디브.mp4",
     "status_v6": "video_done",
     "youtube_id": "BoKSEbOewfg",
-    "uploaded_at": "2026-11-26T17:38:21.269659+09:00",
+    "uploaded_at": "2026-11-26",
     "yt_views": 66,
     "yt_pct": 43,
     "rap_score": 1,
-    "yt_sec": 59
+    "yt_sec": 59,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "몰디브는 적도 위 전체가 적도에?",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -62921,11 +63474,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0510_탄자니아.mp4",
     "status_v6": "video_done",
     "youtube_id": "YDm407PlBPM",
-    "uploaded_at": "2026-11-21T20:44:53.468481+09:00",
+    "uploaded_at": "2026-11-21",
     "yt_views": 68,
     "yt_pct": 38,
     "rap_score": 1,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "탄자니아 유월절 비밀 피 문에 죽음이 스쳐?",
+    "yt_missing": false
   },
   {
     "topic": "아랍에미리트 라마단 시작 의식",
@@ -63530,7 +64088,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0513_미국.mp4",
     "status_v6": "video_done",
     "youtube_id": "PwnlzPrQGYc",
-    "uploaded_at": "2026-11-06T11:57:39.061375+09:00",
+    "uploaded_at": "2026-11-06",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 113,
@@ -63538,7 +64096,12 @@
     "curate_score": 7,
     "curate_why": "영토·제국, 숫자",
     "rap_score": 5,
-    "yt_sec": 81
+    "yt_sec": 81,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 영토는 두 조각 얼음과 섬, 비밀은?",
+    "yt_missing": false
   },
   {
     "topic": "덴마크의 사탕받기 전통",
@@ -64068,11 +64631,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0521_이집트.mp4",
     "status_v6": "video_done",
     "youtube_id": "vRY64OrYY6g",
-    "uploaded_at": "2026-11-19T09:00:42.685221+09:00",
+    "uploaded_at": "2026-11-19",
     "yt_views": 5,
     "yt_pct": 44,
     "rap_score": 5,
-    "yt_sec": 58
+    "yt_sec": 58,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이집트 무슬림형제단 6번 탄압, 수백만 모임?",
+    "yt_missing": false
   },
   {
     "topic": "일본식 인사의 기원과 의미 변화",
@@ -64520,7 +65088,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0527_미국.mp4",
     "status_v6": "video_done",
     "youtube_id": "2NuB1bBS32A",
-    "uploaded_at": "2026-11-21T20:47:06.909197+09:00",
+    "uploaded_at": "2026-11-21",
     "yt_views": 1128,
     "yt_pct": 72,
     "rap_score": 3,
@@ -64529,7 +65097,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 국기 별·줄 비밀 9줄에 50별, 셀 수?",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -65869,11 +66442,16 @@
       "sizes2": {}
     },
     "youtube_id": "GSBKcNnIyEs",
-    "uploaded_at": "2026-11-25T21:06:27.061433+09:00",
+    "uploaded_at": "2026-11-25",
     "yt_views": 12,
     "yt_pct": 52,
     "rap_score": 1,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "대만한단축제 빨간반바지는왜",
+    "yt_missing": false
   },
   {
     "topic": "유대교 새해 라삐가 부는 양뿔 나팔",
@@ -66144,9 +66722,14 @@
     "status_v6": "video_done",
     "youtube_id": "R3K3VIJjItY",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T05:38:26.502661+09:00",
+    "uploaded_at": "2026-12-03",
     "review_needed": true,
-    "rap_score": 2
+    "rap_score": 2,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "베트남 전쟁속청년학교 승려가만든평화씨앗?",
+    "yt_missing": false
   },
   {
     "topic": "이탈리아 요리에 토마토가 없었다?",
@@ -66724,7 +67307,7 @@
       }
     },
     "youtube_id": "F9yFNm7LNgc",
-    "uploaded_at": "2026-11-08T13:45:37.571068+09:00",
+    "uploaded_at": "2026-11-08",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 1037,
@@ -66737,7 +67320,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스리랑카 800위켓의 전설 투구동작으로 의심받던 선수",
+    "yt_missing": false
   },
   {
     "topic": "서키야 전통 규칙, 아침 인사 의무화",
@@ -67047,11 +67635,16 @@
       "sizes2": {}
     },
     "youtube_id": "nvM79-KrvXU",
-    "uploaded_at": "2026-11-19T11:11:10.888547+09:00",
+    "uploaded_at": "2026-11-19",
     "yt_views": 583,
     "yt_pct": 96,
     "rap_score": 3,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "내륙 국가 카자흐스탄 바다까지 손을 뻗다",
+    "yt_missing": false
   },
   {
     "topic": "하니시 제도(Hanish Islands) 분쟁의 짧은 전투와 국제 판결",
@@ -67424,7 +68017,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0556_예멘.mp4",
     "status_v6": "video_done",
     "youtube_id": "gCJfH6dGFNQ",
-    "uploaded_at": "2026-11-07T15:54:18.601085+09:00",
+    "uploaded_at": "2026-11-07",
     "need": "curiosity",
     "emotion": "surprise",
     "yt_views": 1046,
@@ -67437,7 +68030,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "예멘 하니시 제도 3일 전쟁 전투 승리와 영토 판정은 달랐다",
+    "yt_missing": false
   },
   {
     "topic": "스프라틀리 제도, 한 섬에 최소 6개의 이름",
@@ -67725,11 +68323,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0558_이탈리아.mp4",
     "status_v6": "video_done",
     "youtube_id": "fJyURbeNKsA",
-    "uploaded_at": "2026-11-19T09:24:36.281940+09:00",
+    "uploaded_at": "2026-11-19",
     "yt_views": 75,
     "yt_pct": 61,
     "rap_score": 5,
-    "yt_sec": 56
+    "yt_sec": 56,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이탈리아 오스트리아 전쟁 중단 사르디니아 즉시 전쟁",
+    "yt_missing": false
   },
   {
     "topic": "유네스코 무형문화유산 리스트, 실제 보호는 어떻게?",
@@ -68528,7 +69131,7 @@
     "status_v6": "video_done",
     "redo_ts": 1794043820.2892182,
     "youtube_id": "lnC8jMFDK7c",
-    "uploaded_at": "2026-11-07T18:43:16.751023+09:00",
+    "uploaded_at": "2026-11-07",
     "thumb_scene": 4,
     "thumb_opts": {
       "scale1": 1.0,
@@ -68551,7 +69154,12 @@
     "curate_score": 4,
     "curate_why": "해군 전통, 숫자 가산",
     "rap_score": 3,
-    "yt_sec": 60
+    "yt_sec": 60,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "영국 해군의 특별한 별명 왜 시니어 서비스?",
+    "yt_missing": false
   },
   {
     "topic": "대영제국, 세계 인구와 면적의 1/4을 장악",
@@ -68895,7 +69503,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0563_영국.mp4",
     "status_v6": "video_done",
     "youtube_id": "diqQaHqHRVE",
-    "uploaded_at": "2026-11-07T11:02:48.519450+09:00",
+    "uploaded_at": "2026-11-07",
     "thumb_scene": 6,
     "thumb_opts": {
       "scale1": 1.0,
@@ -68918,7 +69526,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "대영제국, 세계의 ¼ 4억 명을 지배한 영국",
+    "yt_missing": false
   },
   {
     "topic": "세부(Cebu)에서 열리는 신루궁(Sinulog) 축제",
@@ -69288,7 +69901,7 @@
       "sizes2": {}
     },
     "youtube_id": "QodLgTRDHM4",
-    "uploaded_at": "2026-11-22T22:11:47.657366+09:00",
+    "uploaded_at": "2026-11-22",
     "yt_views": 1137,
     "yt_pct": 52,
     "rap_score": 5,
@@ -69297,7 +69910,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "베트남 대규모 사기 누가 270억 달러 사기를 벌였나?!",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -70957,9 +71575,14 @@
     "status_v6": "video_done",
     "youtube_id": "qzPvomj-irs",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-02T17:47:01.544134+09:00",
+    "uploaded_at": "2026-12-02",
     "review_needed": true,
-    "rap_score": 4
+    "rap_score": 4,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "그리스·터키, 전쟁 직전 작은 암초가 부른 전쟁 위기",
+    "yt_missing": false
   },
   {
     "topic": "인도 승려 프레마난드 마하라지(Premanand Maharaj)의 영적 일상",
@@ -71403,7 +72026,7 @@
       "sizes2": {}
     },
     "youtube_id": "OLUiASTjabc",
-    "uploaded_at": "2026-11-10T19:21:55.328872+09:00",
+    "uploaded_at": "2026-11-10",
     "thumb_scene": 6,
     "need": "curiosity",
     "emotion": "wonder",
@@ -71412,7 +72035,12 @@
     "curate_score": 6,
     "curate_why": "제국 규모, 역사 연결",
     "rap_score": 4,
-    "yt_sec": 48
+    "yt_sec": 48,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스페인 무적함대의 진짜 이름 세계를 지배한 왕의 함대",
+    "yt_missing": false
   },
   {
     "topic": "싱가포르(Singapore)의 숨은 60여 섬",
@@ -71860,7 +72488,7 @@
       }
     ],
     "youtube_id": "AUrnGZ7IYPQ",
-    "uploaded_at": "2026-11-08T18:35:59.698060+09:00",
+    "uploaded_at": "2026-11-08",
     "need": "practical",
     "emotion": "curiosity",
     "yt_views": 1013,
@@ -71868,7 +72496,12 @@
     "curate_score": 5,
     "curate_why": "무역 규모, 숫자 가산",
     "rap_score": 4,
-    "yt_sec": 52
+    "yt_sec": 52,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "남중국해 세계 무역의 생명선",
+    "yt_missing": false
   },
   {
     "topic": "고려왕조(Koryo Dynasty) 때 시작된 한국 술 문화",
@@ -72066,12 +72699,17 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0584_이란.mp4",
     "status_v6": "video_done",
     "youtube_id": "iSvqqZHel7U",
-    "uploaded_at": "2026-12-01T21:14:22.164757+09:00",
+    "uploaded_at": "2026-12-01",
     "thumb_ok": true,
     "rap_score": 1,
     "yt_views": 50,
     "yt_pct": 27,
-    "yt_sec": 55
+    "yt_sec": 55,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "고려 시대, 이란 물 한 방울이 술을?",
+    "yt_missing": false
   },
   {
     "topic": "노바스코샤가 한때 두 나라까지 포함한 광대한 영토",
@@ -72313,11 +72951,16 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0586_볼리비아.mp4",
     "status_v6": "video_done",
     "youtube_id": "yBsz3EdeBi4",
-    "uploaded_at": "2026-11-28T13:20:45.816767+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 282,
     "yt_pct": 79,
     "rap_score": 3,
-    "yt_sec": 58
+    "yt_sec": 58,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "볼리비아 샤를 드골 라틴순방 비행 뒤 무슨 일?",
+    "yt_missing": false
   },
   {
     "topic": "남파푸아, 펜실베니아와 비슷한 면적에 50만 명 인구",
@@ -72532,8 +73175,13 @@
     "status_v6": "video_done",
     "youtube_id": "wj6wAbNhCgs",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T06:46:20.496040+09:00",
-    "rap_score": 2
+    "uploaded_at": "2026-12-03",
+    "rap_score": 2,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "파푸아뉴기니 남파푸아 면적은 펜실 인구는 겨우 50만",
+    "yt_missing": false
   },
   {
     "topic": "부에노스아이레스, 세계 최고 피자 소비 도시",
@@ -73211,14 +73859,19 @@
     "status_v6": "video_done",
     "redo_ts": 1794215674.2021718,
     "youtube_id": "mOjDD7dhjTA",
-    "uploaded_at": "2026-11-09T18:31:25.303376+09:00",
+    "uploaded_at": "2026-11-09",
     "need": "curiosity",
     "yt_views": 999,
     "yt_pct": 42,
     "curate_score": 9,
     "curate_why": "10년 대규모 정복",
     "rap_score": 6,
-    "yt_sec": 66
+    "yt_sec": 66,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이슬람제국 중동의 지도를 바꾼 10년 현대 중동의 출발점",
+    "yt_missing": false
   },
   {
     "topic": "호주는 세계에서 가장 평평하고 건조한 대륙",
@@ -73794,7 +74447,7 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0596_이란.mp4",
     "status_v6": "video_done",
     "youtube_id": "STjiBl5u_tw",
-    "uploaded_at": "2026-11-28T13:23:07.473293+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 1084,
     "yt_pct": 99,
     "rap_score": 5,
@@ -73803,7 +74456,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이란 두 대륙을 품은 제국 현지 관리 없으면 사라질까",
+    "yt_missing": false
   },
   {
     "topic": "쿠르드인들의 새해 불축제 뉴로즈",
@@ -74019,11 +74677,16 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0597_터키.mp4",
     "status_v6": "video_done",
     "youtube_id": "O8KDeDCp_Uw",
-    "uploaded_at": "2026-11-28T13:25:23.461105+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 184,
     "yt_pct": 49,
     "rap_score": 2,
-    "yt_sec": 42
+    "yt_sec": 42,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "터키 거리 불꽃 터지다 새해 불이 의미를 보여",
+    "yt_missing": false
   },
   {
     "topic": "수백 년 전 조상과 연결된 전통, 오늘도 살아있다",
@@ -75029,10 +75692,12 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0604_스위스.mp4",
     "status_v6": "video_done",
     "youtube_id": "gGEnXm2-MNU",
-    "uploaded_at": "2026-12-01T21:16:33.690346+09:00",
+    "uploaded_at": "2026-12-01",
     "thumb_ok": false,
     "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=gGEnXm2-MNU&alt=json&uploadType=media returned \"The video",
-    "rap_score": 1
+    "rap_score": 1,
+    "upload_kind": "normal",
+    "yt_missing": true
   },
   {
     "topic": "법률에서 ‘유사 사건’으로 판결을 구하는 방법",
@@ -75335,7 +76000,7 @@
     "status_v6": "video_done",
     "youtube_id": "HCTOksyuQ3M",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T06:47:59.750281+09:00",
+    "uploaded_at": "2026-12-03",
     "review_needed": true,
     "infographic": {
       "on": true,
@@ -75363,7 +76028,12 @@
       ],
       "none": false
     },
-    "rap_score": 4
+    "rap_score": 4,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "라오스 앙코르 몰락 전쟁·기후가 만든 파멸",
+    "yt_missing": false
   },
   {
     "topic": "플럼 푸딩의 이름 속 진실",
@@ -76019,11 +76689,16 @@
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0614_터키.mp4",
     "status_v6": "video_done",
     "youtube_id": "8Ufq07yNdgI",
-    "uploaded_at": "2026-11-28T13:27:40.107556+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 45,
     "yt_pct": 79,
     "rap_score": 3,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "터키 해적이 섬을 다스리다 총독까지 맡았다?",
+    "yt_missing": false
   },
   {
     "topic": "매튜 섬·헌터 섬, 물도 없는데 왜?",
@@ -76234,11 +76909,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0615_피지.mp4",
     "status_v6": "video_done",
     "youtube_id": "N1BowGmE188",
-    "uploaded_at": "2026-11-20T12:47:21.725091+09:00",
+    "uploaded_at": "2026-11-20",
     "yt_views": 384,
     "yt_pct": 50,
     "rap_score": 2,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "피지 매튜·헌터 섬 물도 없어 왜 영토 싸움일까?",
+    "yt_missing": false
   },
   {
     "topic": "우즈베키스탄 위구르인, 손으로 밥을 먹는다",
@@ -76423,9 +77103,14 @@
     "status_v6": "video_done",
     "youtube_id": "pGh0ECv1KRg",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-02T18:23:17.650916+09:00",
+    "uploaded_at": "2026-12-02",
     "review_needed": true,
-    "rap_score": 4
+    "rap_score": 4,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "벨기에 거절 전쟁은 달라졌을까",
+    "yt_missing": false
   },
   {
     "topic": "에스토니아 반란군이 폴란드‑스웨덴 전쟁에 끼친 역할",
@@ -77332,7 +78017,7 @@
     },
     "thumb_scene": 2,
     "youtube_id": "eGhndHDgb1s",
-    "uploaded_at": "2026-11-22T23:24:46.112831+09:00",
+    "uploaded_at": "2026-11-22",
     "yt_views": 1102,
     "yt_pct": 114,
     "rap_score": 6,
@@ -77341,7 +78026,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "일본 이오지마 지하방어망 미군 상륙에 난항!",
+    "yt_missing": false
   },
   {
     "country": "한국",
@@ -77714,11 +78404,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0623_한국.mp4",
     "status_v6": "video_done",
     "youtube_id": "u-Dhg-WuYzA",
-    "uploaded_at": "2026-11-24T08:36:24.120455+09:00",
+    "uploaded_at": "2026-11-24",
     "yt_views": 336,
     "yt_pct": 90,
     "rap_score": 2,
-    "yt_sec": 63
+    "yt_sec": 63,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "한국 전쟁 대비 생존배낭 꼭 필요한 5가지!",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -78548,8 +79243,13 @@
     "status_v6": "video_done",
     "youtube_id": "Xq39OYi-cyI",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T06:49:41.404595+09:00",
-    "rap_score": 2
+    "uploaded_at": "2026-12-03",
+    "rap_score": 2,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "포르투갈왕·브라질황제 독립했는데도명목황제?",
+    "yt_missing": false
   },
   {
     "topic": "인간주의 불교, 살아있는 사람에게 초점",
@@ -78807,7 +79507,7 @@
     "image_source": "pixabay",
     "srt_path": "/home/runner/work/shorts/shorts/videos/0631_칠레.srt",
     "youtube_id": "KOtdZ7_dbNU",
-    "uploaded_at": "2026-11-18T13:00:13.636889+09:00",
+    "uploaded_at": "2026-11-18",
     "narration": "33명의 광부가 69일째 지하에서 구조될 때, 그들은 어떤 소리를 냈을까요?  \n\n2010년 8월 5일, 칠레 아타카마 사막에 위치한 산 호세 구리·금 광산이 붕괴했습니다. 붕괴된 채굴 현장은 깊이 700미터, 입구에서 5 km 떨어진 곳까지 이어졌고, 그 안에 33명이 갇혔습니다. 구조팀은 드릴과 펌프를 이용해 작은 구멍을 뚫고, 광부들의 위치를 파악해 서서히 통신선을 연결했습니다.  \n\n그런데 구조가 성공하기 전, 같은 광산을 운영하던 산 에스테반 회사는 안전 당국의 경고를 무시했으며, 이는 사고의 직접적인 원인으로 지적됩니다.  \n\n구조가 마무리된 뒤에도, 2008년 한 해에만 43명의 사망자를 낸 채굴 사고가 이어지고 있었다는 사실은, 안전 관리가 여전히 미흡했음을 보여줍니다.  \n\n결국 69일 동안 지하에서 외친 그들의 목소리는 “우린 살아 있다”는 간단한 외침이었고, 그 소리는 전 세계에 광산 안전의 중요성을 다시 일깨워 주었습니다.",
     "title_line1": "칠레 산 호세 69일",
     "title_line2": "그들이 외친 마지막 소리?",
@@ -78846,7 +79546,12 @@
     "yt_views": 191,
     "yt_pct": 234,
     "rap_score": 4,
-    "yt_sec": 57
+    "yt_sec": 57,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "칠레 산 호세 광산 붕괴 69일 뒤 외친 우리는 괜찮아",
+    "yt_missing": false
   },
   {
     "topic": "키스가 인사·의례가 되는 순간",
@@ -79697,11 +80402,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0647_일본.mp4",
     "status_v6": "video_done",
     "youtube_id": "xZlTYU09ZK0",
-    "uploaded_at": "2026-11-30T06:29:01.922511+09:00",
+    "uploaded_at": "2026-11-30",
     "yt_views": 67,
     "yt_pct": 85,
     "rap_score": 3,
-    "yt_sec": 48
+    "yt_sec": 48,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "일본은 75%가 산악 밭은 어디에?",
+    "yt_missing": false
   },
   {
     "topic": "멕시코시티 16세기 건물 안에 있는 복합 매장",
@@ -79942,7 +80652,7 @@
     },
     "thumb_scene": 1,
     "youtube_id": "iXFuBoQEfQU",
-    "uploaded_at": "2026-11-16T15:04:11.521011+09:00",
+    "uploaded_at": "2026-11-16",
     "redo_ts": 1795734770.450383,
     "hashtags": [
       "라이먼커틀러",
@@ -79979,7 +80689,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "돼지 한 마리가 전쟁을 일으켰다",
+    "yt_missing": false
   },
   {
     "topic": "왕실 나이저 회사가 다스리던 식민지 나이지리아",
@@ -80375,11 +81090,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0653_인도네시아.mp4",
     "status_v6": "video_done",
     "youtube_id": "vjVLN1fkzCw",
-    "uploaded_at": "2026-11-21T20:49:21.826270+09:00",
+    "uploaded_at": "2026-11-21",
     "yt_views": 429,
     "yt_pct": 49,
     "rap_score": 3,
-    "yt_sec": 47
+    "yt_sec": 47,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "인도네시아 보르네오 1881선 멈추면 바로 경계 위!",
+    "yt_missing": false
   },
   {
     "topic": "19세기 세계 3위 규모의 제국 러시아 해군",
@@ -80594,11 +81314,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0654_러시아.mp4",
     "status_v6": "video_done",
     "youtube_id": "MnYkcVqSd6Q",
-    "uploaded_at": "2026-11-30T06:31:08.950315+09:00",
+    "uploaded_at": "2026-11-30",
     "yt_views": 58,
     "yt_pct": 75,
     "rap_score": 6,
-    "yt_sec": 48
+    "yt_sec": 48,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "19세기 러시아 해군 육군이 먼저였어요",
+    "yt_missing": false
   },
   {
     "topic": "인도와 스리랑카 사이의 영토 분쟁",
@@ -80789,11 +81514,16 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0655_스리랑카.mp4",
     "status_v6": "video_done",
     "youtube_id": "WA9NuNAV3Aw",
-    "uploaded_at": "2026-11-24T08:38:34.604066+09:00",
+    "uploaded_at": "2026-11-24",
     "yt_views": 47,
     "yt_pct": 98,
     "rap_score": 4,
-    "yt_sec": 44
+    "yt_sec": 44,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "인도·스리랑카 해분쟁 물 위에서도 영토 전쟁",
+    "yt_missing": false
   },
   {
     "topic": "우즈베키스탄(Uzbekistan)의 히잡 착용 규정",
@@ -81084,7 +81814,7 @@
     },
     "thumb_image": "my_thumb/thumb_658.jpg",
     "youtube_id": "c35Xb3Opqdc",
-    "uploaded_at": "2026-11-16T20:47:05.993800+09:00",
+    "uploaded_at": "2026-11-16",
     "yt_views": 1241,
     "yt_pct": 87,
     "curate_score": 4,
@@ -81095,7 +81825,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "덴마크 술병으로 벌인 50년 전쟁 브랜디에 위스키로 응수?",
+    "yt_missing": false
   },
   {
     "topic": "러시아·일본, 네 개 섬을 두고 영유권 다툼",
@@ -81624,7 +82359,7 @@
       "sizes2": {}
     },
     "youtube_id": "PjsdmBP8kYg",
-    "uploaded_at": "2026-11-17T22:46:20.729892+09:00",
+    "uploaded_at": "2026-11-17",
     "yt_views": 1159,
     "yt_pct": 98,
     "curate_score": 8,
@@ -81635,7 +82370,12 @@
       "de",
       "nl",
       "no"
-    ]
+    ],
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 초대형 여객선 질주 기록 깨지 못한 이유?",
+    "yt_missing": false
   },
   {
     "topic": "파라오가 꼬리를 달고 행진?",
@@ -82055,12 +82795,17 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0666_아르헨티나.mp4",
     "status_v6": "video_done",
     "youtube_id": "n7DgYc4xJ3E",
-    "uploaded_at": "2026-12-01T21:18:44.374775+09:00",
+    "uploaded_at": "2026-12-01",
     "thumb_ok": true,
     "rap_score": 4,
     "yt_views": 34,
     "yt_pct": 48,
-    "yt_sec": 45
+    "yt_sec": 45,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "아르헨티나 1881년 국경 조약 한 손이 만든 평화",
+    "yt_missing": false
   },
   {
     "topic": "전 세계 의회의 절반이 두 회의실을 사용",
@@ -82791,13 +83536,18 @@
     },
     "thumb_scene": 1,
     "youtube_id": "Y_D2FEjtEfo",
-    "uploaded_at": "2026-11-14T11:31:16.046865+09:00",
+    "uploaded_at": "2026-11-14",
     "yt_views": 300,
     "yt_pct": 57,
     "curate_score": 2,
     "curate_why": "여행 평범",
     "rap_score": 2,
-    "yt_sec": 82
+    "yt_sec": 82,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "여행의 자유 왜 제한을 즐길까",
+    "yt_missing": false
   },
   {
     "country": "단풍놀이, 등산, 가을여행, 인간심리, 노력정당화, 자연, 여행의역설, 세계문화",
@@ -83081,10 +83831,15 @@
     },
     "thumb_scene": 6,
     "youtube_id": "TKMbPKEyzag",
-    "uploaded_at": "2026-11-14T12:54:37.179098+09:00",
+    "uploaded_at": "2026-11-14",
     "yt_views": 590,
     "yt_pct": 37,
-    "yt_sec": 53
+    "yt_sec": 53,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "단풍놀이, 왜 산을 오를까?",
+    "yt_missing": false
   },
   {
     "topic": "몽골 사원은 전통 텐트 형태를 모방해 6·12각의 피라미드형 지붕을 가졌다",
@@ -85114,13 +85869,18 @@
       "sizes2": {}
     },
     "youtube_id": "Iryx201FuU0",
-    "uploaded_at": "2026-11-21T09:01:06.279904+09:00",
+    "uploaded_at": "2026-11-21",
     "yt_views": 174,
     "yt_pct": 38,
     "curate_score": 3,
     "curate_why": "역사·음악·중립",
     "rap_score": 3,
-    "yt_sec": 50
+    "yt_sec": 50,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "브라질 거리 싸움, 춤이 된다 금지 격투, 예술?",
+    "yt_missing": false
   },
   {
     "topic": "전통 농촌 옷, 부나드가 현대 패션으로 재탄생",
@@ -88068,12 +88828,14 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0733_미국,영국.mp4",
     "youtube_id": "OUYOwzoSMgg",
-    "uploaded_at": "2026-11-27T06:28:05.277939+09:00",
+    "uploaded_at": "2026-11-27",
     "yt_views": 8,
     "yt_pct": 81,
     "yt_sec": 40,
     "thumb_ok": false,
-    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=OUYOwzoSMgg&alt=json&uploadType=media returned \"The video"
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=OUYOwzoSMgg&alt=json&uploadType=media returned \"The video",
+    "upload_kind": "rap",
+    "yt_missing": true
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88300,12 +89062,14 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0734_미국,영국.mp4",
     "youtube_id": "hlvXGaJ_4fs",
-    "uploaded_at": "2026-11-27T06:46:06.455294+09:00",
+    "uploaded_at": "2026-11-27",
     "yt_views": 10,
     "yt_pct": 57,
     "yt_sec": 46,
     "thumb_ok": false,
-    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=hlvXGaJ_4fs&alt=json&uploadType=media returned \"The video"
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=hlvXGaJ_4fs&alt=json&uploadType=media returned \"The video",
+    "upload_kind": "rap",
+    "yt_missing": true
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88532,12 +89296,14 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0735_미국,영국.mp4",
     "youtube_id": "tpubyxXuDgk",
-    "uploaded_at": "2026-11-27T07:07:36.951614+09:00",
+    "uploaded_at": "2026-11-27",
     "yt_views": 13,
     "yt_pct": 105,
     "yt_sec": 45,
     "thumb_ok": false,
-    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=tpubyxXuDgk&alt=json&uploadType=media returned \"The video"
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=tpubyxXuDgk&alt=json&uploadType=media returned \"The video",
+    "upload_kind": "rap",
+    "yt_missing": true
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88762,12 +89528,14 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0736_미국,영국.mp4",
     "youtube_id": "Q-22G-C0nXQ",
-    "uploaded_at": "2026-11-27T07:21:43.316880+09:00",
+    "uploaded_at": "2026-11-27",
     "yt_views": 8,
     "yt_pct": 101,
     "yt_sec": 41,
     "thumb_ok": false,
-    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=Q-22G-C0nXQ&alt=json&uploadType=media returned \"The video"
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=Q-22G-C0nXQ&alt=json&uploadType=media returned \"The video",
+    "upload_kind": "rap",
+    "yt_missing": true
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88992,11 +89760,16 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0737_미국,영국.mp4",
     "youtube_id": "d1l8D4BrDN8",
-    "uploaded_at": "2026-11-27T07:32:39.457589+09:00",
+    "uploaded_at": "2026-11-27",
     "yt_views": 592,
     "yt_pct": 64,
     "yt_sec": 41,
-    "thumb_ok": true
+    "thumb_ok": true,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국,영국 돼지 한 마리가 전쟁을 일으켰다 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "한스 섬(Hans Ø)에서 양국 깃발 격돌",
@@ -89260,12 +90033,17 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0740_덴마크.mp4",
     "youtube_id": "MWLUbhg8LWE",
-    "uploaded_at": "2026-11-27T11:27:58.176718+09:00",
+    "uploaded_at": "2026-11-27",
     "thumb_scene": 3,
     "yt_views": 735,
     "yt_pct": 37,
     "yt_sec": 37,
-    "thumb_ok": true
+    "thumb_ok": true,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "덴마크 술병으로 벌인 50년 전쟁 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "미국 국기의 별과 줄 배치 비밀",
@@ -89495,7 +90273,7 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0741_미국.mp4",
     "youtube_id": "RMme10VyVIw",
-    "uploaded_at": "2026-11-27T12:15:56.504249+09:00",
+    "uploaded_at": "2026-11-27",
     "thumb_opts": {
       "scale1": 1.0,
       "scale2": 1.0,
@@ -89532,7 +90310,12 @@
     "yt_views": 167,
     "yt_pct": 38,
     "yt_sec": 45,
-    "thumb_ok": true
+    "thumb_ok": true,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 국기 별·줄 비밀 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "역대 가장 빠른 미국 건조 초대형 여객선 SS United States",
@@ -89740,10 +90523,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0742_미국.mp4",
     "youtube_id": "ib8n8n0HdS0",
-    "uploaded_at": "2026-11-27T13:17:53.169594+09:00",
+    "uploaded_at": "2026-11-27",
     "yt_views": 1009,
     "yt_pct": 29,
-    "yt_sec": 57
+    "yt_sec": 57,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 시속 66km 여객선의 숨겨진 비밀 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "한스 섬(Hans Ø)에서 양국 깃발 격돌",
@@ -89974,7 +90762,9 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0743_덴마크.mp4",
     "youtube_id": "vS8jaJOdnhE",
-    "uploaded_at": "2026-11-27T13:32:47.079492+09:00"
+    "uploaded_at": "2026-11-27",
+    "upload_kind": "rap",
+    "yt_missing": true
   },
   {
     "topic": "한스 섬(Hans Ø)에서 양국 깃발 격돌",
@@ -90773,10 +91563,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0747_일본.mp4",
     "youtube_id": "CA82flBnCx0",
-    "uploaded_at": "2026-11-27T22:37:09.834142+09:00",
+    "uploaded_at": "2026-11-27",
     "yt_views": 478,
     "yt_pct": 34,
-    "yt_sec": 45
+    "yt_sec": 45,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "일본 러일 네 섬 영유권 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "country": "잉글랜드",
@@ -91004,8 +91799,13 @@
     "status_v6": "video_done",
     "youtube_id": "Cs6W6B0vnqY",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T07:48:42.399159+09:00",
-    "rap_score": 3
+    "uploaded_at": "2026-12-03",
+    "rap_score": 3,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "잉글랜드 왕 없는 1327 의회 새 왕을 바로 선포?",
+    "yt_missing": false
   },
   {
     "topic": "선사시대 석조 예술의 발견",
@@ -91714,10 +92514,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0761_일본.mp4",
     "youtube_id": "xbd_Rm9uGKM",
-    "uploaded_at": "2026-11-28T14:23:24.898380+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 853,
     "yt_pct": 90,
-    "yt_sec": 37
+    "yt_sec": 37,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "일본 이오지마지하방어망 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "태국(Thailand)의 놀라운 해상 경계",
@@ -92063,10 +92868,14 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0762_파푸아뉴기니.mp4",
     "youtube_id": "OwGfP8tvYoc",
-    "uploaded_at": "2026-11-28T14:43:09.979998+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 405,
     "yt_pct": 27,
-    "yt_sec": 55
+    "yt_sec": 55,
+    "upload_kind": "rap",
+    "youtube_publish_at": "",
+    "yt_title": "태국·파푸아뉴기니 해상 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "대영제국, 세계 인구와 면적의 1/4을 장악",
@@ -92437,10 +93246,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0763_영국.mp4",
     "youtube_id": "jDTJO4K9WAY",
-    "uploaded_at": "2026-11-28T15:19:07.268480+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 1031,
     "yt_pct": 55,
-    "yt_sec": 42
+    "yt_sec": 42,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "영국 대영제국, 세계의 ¼ 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "베트남(Vietnam) 반부패 캠페인으로 드러난 반천발(Vạn Thịnh Phát) 사기 사건",
@@ -92671,10 +93485,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0764_베트남.mp4",
     "youtube_id": "H-UCYhHpdm0",
-    "uploaded_at": "2026-11-28T15:45:42.185858+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 228,
     "yt_pct": 43,
-    "yt_sec": 27
+    "yt_sec": 27,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "베트남 대규모 사기 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "스페인(Habsburg Spain)의 제국, 한 왕이 두 대륙을 동시에 통치",
@@ -93066,10 +93885,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0764_스페인.mp4",
     "youtube_id": "4gFZDCz69V4",
-    "uploaded_at": "2026-11-28T18:45:28.426648+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 65,
     "yt_pct": 81,
-    "yt_sec": 40
+    "yt_sec": 40,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스페인 무적함대의 진짜 이름 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "하니시 제도(Hanish Islands) 분쟁의 짧은 전투와 국제 판결",
@@ -93457,10 +94281,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0766_예멘.mp4",
     "youtube_id": "-NGBdFbUiG0",
-    "uploaded_at": "2026-11-28T20:50:31.801442+09:00",
+    "uploaded_at": "2026-11-28",
     "yt_views": 11,
     "yt_pct": 109,
-    "yt_sec": 42
+    "yt_sec": 42,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "예멘 하니시 제도 3일 전쟁 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "800 위켓을 잡은 유일한 투수",
@@ -93767,10 +94596,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0767_스리랑카.mp4",
     "youtube_id": "1QP10BR8xks",
-    "uploaded_at": "2026-11-29T14:39:03.688939+09:00",
+    "uploaded_at": "2026-11-29",
     "yt_views": 209,
     "yt_pct": 61,
-    "yt_sec": 40
+    "yt_sec": 40,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스리랑카 800위켓의 전설 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "모로코에 스페인 영토가 있다",
@@ -95322,10 +96156,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0775_모로코.mp4",
     "youtube_id": "sNXFddpHuU4",
-    "uploaded_at": "2026-11-29T18:54:02.954145+09:00",
+    "uploaded_at": "2026-11-29",
     "yt_views": 1045,
     "yt_pct": 39,
-    "yt_sec": 34
+    "yt_sec": 34,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "모로코 안에 스페인 영토 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "남중국해 해상 무역 규모",
@@ -95730,10 +96569,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0776_싱가포르.mp4",
     "youtube_id": "_4wo6mNYzNA",
-    "uploaded_at": "2026-11-29T21:18:40.175105+09:00",
+    "uploaded_at": "2026-11-29",
     "yt_views": 341,
     "yt_pct": 35,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "싱가포르 남중국해 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "카자흐스탄(Kazakhstan)의 내륙 국가이면서도 바다를 가진 사실",
@@ -95921,10 +96765,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0777_카자흐스탄.mp4",
     "youtube_id": "B78Pc3YNiEk",
-    "uploaded_at": "2026-11-29T21:34:09.096973+09:00",
+    "uploaded_at": "2026-11-29",
     "yt_views": 1018,
     "yt_pct": 36,
-    "yt_sec": 37
+    "yt_sec": 37,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "내륙 국가 카자흐스탄 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "영국 귀족 호칭",
@@ -96121,10 +96970,15 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0778_영국.mp4",
     "youtube_id": "ld3V2X5Swt0",
-    "uploaded_at": "2026-11-29T21:51:03.019059+09:00",
+    "uploaded_at": "2026-11-29",
     "yt_views": 954,
     "yt_pct": 41,
-    "yt_sec": 32
+    "yt_sec": 32,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "영국 귀족 호칭 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -96599,9 +97453,11 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0781_칠레.mp4",
     "youtube_id": "9qpAznoa0g8",
-    "uploaded_at": "2026-11-30T20:54:43.877160+09:00",
+    "uploaded_at": "2026-11-30",
     "thumb_ok": false,
-    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=9qpAznoa0g8&alt=json&uploadType=media returned \"The video"
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=9qpAznoa0g8&alt=json&uploadType=media returned \"The video",
+    "upload_kind": "rap",
+    "yt_missing": true
   },
   {
     "topic": "산 호세 광산 붕괴와 69일 뒤 구조",
@@ -96836,8 +97692,13 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0782_칠레.mp4",
     "youtube_id": "IOugR4PUi9I",
-    "uploaded_at": "2026-11-30T21:11:55.245109+09:00",
-    "thumb_ok": true
+    "uploaded_at": "2026-11-30",
+    "thumb_ok": true,
+    "upload_kind": "rap",
+    "youtube_privacy": "private",
+    "youtube_publish_at": "",
+    "yt_title": "칠레 산 호세 69일 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "산 호세 광산 붕괴와 69일 뒤 구조",
@@ -97072,9 +97933,11 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0783_칠레.mp4",
     "youtube_id": "l6MyfJH8Mik",
-    "uploaded_at": "2026-11-30T21:26:33.122293+09:00",
+    "uploaded_at": "2026-11-30",
     "thumb_ok": false,
-    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=l6MyfJH8Mik&alt=json&uploadType=media returned \"The video"
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=l6MyfJH8Mik&alt=json&uploadType=media returned \"The video",
+    "upload_kind": "rap",
+    "yt_missing": true
   },
   {
     "topic": "산 호세 광산 붕괴와 69일 뒤 구조",
@@ -97291,11 +98154,16 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0784_칠레.mp4",
     "youtube_id": "sYQngWV6OOU",
-    "uploaded_at": "2026-11-30T21:42:50.334239+09:00",
+    "uploaded_at": "2026-11-30",
     "thumb_ok": true,
     "yt_views": 27,
     "yt_pct": 57,
-    "yt_sec": 37
+    "yt_sec": 37,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "칠레 산 호세 69일 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "태어날 때부터 정해지는 인도 카스트",
@@ -97473,11 +98341,16 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0785_인도.mp4",
     "youtube_id": "zUS9w1_bT3E",
-    "uploaded_at": "2026-11-30T22:16:39.341594+09:00",
+    "uploaded_at": "2026-11-30",
     "thumb_ok": true,
     "yt_views": 184,
     "yt_pct": 53,
-    "yt_sec": 32
+    "yt_sec": 32,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "인도 카스트 운명 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -97935,11 +98808,16 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0785_이탈리아.mp4",
     "youtube_id": "Xl60lsBmCAs",
-    "uploaded_at": "2026-12-01T17:35:08.560258+09:00",
+    "uploaded_at": "2026-12-01",
     "thumb_ok": true,
     "yt_views": 11,
     "yt_pct": 91,
-    "yt_sec": 46
+    "yt_sec": 46,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "이탈리아 오스트리아 전쟁 중단 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "벨기에(Belgium), 독일(Germany)의 통과 요구를 거절한 순간",
@@ -98161,11 +99039,16 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0786_벨기에.mp4",
     "youtube_id": "OTqMY9GI7eA",
-    "uploaded_at": "2026-12-01T17:46:51.296253+09:00",
+    "uploaded_at": "2026-12-01",
     "thumb_ok": true,
     "yt_views": 135,
     "yt_pct": 36,
-    "yt_sec": 32
+    "yt_sec": 32,
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "벨기에 거절 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "인디애나 대학교와 퍼듀 대학교의 ‘오큰 버킷’ 전통",
@@ -98792,7 +99675,12 @@
     "status_v6": "video_done",
     "youtube_id": "euDr7OoiVGw",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-04T07:46:57.913531+09:00"
+    "uploaded_at": "2026-12-04",
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "시칠리아 반란 6주에 13,000 사라짐",
+    "yt_missing": false
   },
   {
     "topic": "1325년 오크 버킷 전쟁, 2,000명 사망",
@@ -99654,7 +100542,12 @@
     "status_v6": "video_done",
     "youtube_id": "a3fqPAlvdDo",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-04T07:26:56.935541+09:00"
+    "uploaded_at": "2026-12-04",
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "프랑스 소므 전투, 100만 사 기계화 전쟁의 파괴",
+    "yt_missing": false
   },
   {
     "topic": "독일·오스트리아-헝가리·이탈리아 삼국동맹, 프랑스 공격을 대비한 방어 조약",
@@ -100501,10 +101394,15 @@
     },
     "youtube_id": "gHnhPRR3GC4",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T22:35:09.929449+09:00",
+    "uploaded_at": "2026-12-03",
     "curate_score": 8,
     "curate_why": "110일 전쟁, 숫자·기간 가산",
-    "rap_score": 6
+    "rap_score": 6,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "프랑스(France) 나폴레옹복귀후110일 두번전쟁왕정복위?",
+    "yt_missing": false
   },
   {
     "topic": "제2차 세계대전 태평양 전역을 두 명의 장군이 지휘",
@@ -100923,10 +101821,15 @@
     "status_v6": "video_done",
     "youtube_id": "l7ALELgezHw",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T21:50:00.382209+09:00",
+    "uploaded_at": "2026-12-03",
     "curate_score": 6,
     "curate_why": "개와 거리, 숫자·전쟁 가산",
-    "rap_score": 5
+    "rap_score": 5,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "알래스카 150마리 개 5일 반에 구출!",
+    "yt_missing": false
   },
   {
     "topic": "USS 코드( USS Cod)는 1943년 잠수함으로 취역했으며, 현재 클리블랜드( Cleveland, Ohio) 호수 위 박물관으로 운영된다",
@@ -101143,10 +102046,15 @@
     "status_v6": "video_done",
     "youtube_id": "3DwQknjY99o",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-02T21:06:12.237260+09:00",
+    "uploaded_at": "2026-12-02",
     "curate_score": 5,
     "curate_why": "잠수함·박물관, 숫자·전쟁 부족",
-    "rap_score": 3
+    "rap_score": 3,
+    "upload_kind": "normal",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 잠수함, 호수 박물관 전쟁 무기, 평화로?",
+    "yt_missing": false
   },
   {
     "topic": "히람 T. 스미스(Hiram T. Smith)가 메인 주 아루스토크 전쟁에서 유일한 사망자로 기억되는 이유",
@@ -102117,7 +103025,12 @@
     "status_v6": "video_done",
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0871_미국.mp4",
     "youtube_id": "_erfM8lgyQc",
-    "uploaded_at": "2026-12-02T22:00:08.156327+09:00"
+    "uploaded_at": "2026-12-02",
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 잠수함, 호수 박물관 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -102780,7 +103693,12 @@
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0873_그리스·불가리아.mp4",
     "youtube_id": "PLmoysxOwlU",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-03T17:52:22.081741+09:00"
+    "uploaded_at": "2026-12-03",
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "그리스·불가리아 개 한 마리 때문에 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "후크와 코드 전쟁, 귀족 vs 진보 도시의 140년 간 대립",
@@ -103891,7 +104809,12 @@
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0912_프랑스.mp4",
     "youtube_id": "E-7jjvfh90A",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-04T15:56:49.049859+09:00"
+    "uploaded_at": "2026-12-04",
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "프랑스, 7번 연합 랩으로 듣는 이야기",
+    "yt_missing": false
   },
   {
     "topic": "1282년 시칠리아 반란, 6주 만에 13,000명 프랑스인 사망·추방",
@@ -104119,6 +105042,11 @@
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0913_시칠리아.mp4",
     "youtube_id": "X6HzsXpkHCM",
-    "uploaded_at": "2026-12-04T16:27:27.858191+09:00"
+    "uploaded_at": "2026-12-04",
+    "upload_kind": "rap",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "시칠리아 반란 랩으로 듣는 이야기",
+    "yt_missing": false
   }
 ]
