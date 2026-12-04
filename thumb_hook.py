@@ -187,6 +187,7 @@ def make(idx, item, channel, handle, avatar, fallback_background):
 
     t1 = str(o.get("text1") or item.get("title_line1") or item.get("topic") or "").strip()    # 썸네일 전용 문구 (영상 제목과 따로)
     t2 = str(o.get("text2") if o.get("text2") is not None and str(o.get("text2")).strip() else (item.get("title_line2") or "")).strip()
+    if item.get("rap"): t2 = "랩으로 듣는 이야기"      # 랩 버전 아랫줄은 항상 이 문구로 통일 (영상별 지정 무시)
     z1, z2 = o.get("sizes1") or {}, o.get("sizes2") or {}
     import fonts as _F
     # 글씨체 우선순위: 영상별 지정 > 기본 설정(랩은 FONT_THUMB_RAP, 일반은 FONT_THUMB) > 기본값(랩=구기 각진체, 일반=동해독도)
