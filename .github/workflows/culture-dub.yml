@@ -35,7 +35,6 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt edge-tts gTTS
-      - run: sudo apt-get install -y ffmpeg >/dev/null
       - name: 더빙 만들기
         run: python dub.py --top "${{ github.event.inputs.top || '10' }}" --langs "${{ github.event.inputs.langs || 'de,no,nl' }}" ${{ github.event.inputs.indexes != '' && format('--indexes "{0}"', github.event.inputs.indexes) || '' }}
       - name: 요약
