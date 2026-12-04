@@ -4020,7 +4020,17 @@ if st.session_state.get("gh_dirty"):
 with TR:
     st.markdown("기존 소재의 대본을 **랩 가사**로 바꾼 복제 소재를 만들고, 단어별 랩 음성(16분음표 박자) + 한 단어씩 박히는 자막 + 비트까지 한 번에 만듭니다. 원본 소재는 그대로이고 DB 끝에 새 소재가 추가됩니다. (GROQ_API_KEY 필요)")
     r1, r2, r3 = st.columns(3)
-    rap_src = r1.number_input("원본 소재 번호", 0, 9999, 649, key="rap_src")
+    rap_auto = r1.checkbox("번호 자동 선택 (랩 점수 최고)", True, key="rap_auto", help="끄면 아래 번호를 직접 지정")
+    rap_src = r1.number_input("원본 소재 번호", 0, 9999, 649, key="rap_src", disabled=rap_auto)
+    if rap_auto:
+        try:
+            import rap_pick as _rp
+            from common import load_db as _ld0
+            _b = _rp.pick(_ld0())
+            if _b: rap_src = _b[1]; r1.caption(f"선택: {_b[1]} · 랩 {_b[0][0]} / 일반 {_b[0][1]}")
+            else: r1.caption("후보 없음 (점수 먼저 채우기)")
+        except Exception as _e:
+            r1.caption(f"자동 선택 실패: {_e}")
     rap_bpm = r2.number_input("비트 BPM", 70, 120, 92, key="rap_bpm", help="80~100 권장. 가사가 잘리면 낮추고, 늘어지면 올려 보세요")
     rap_voice = r3.selectbox("목소리 (Supertonic)", ["M3", "M2", "M4", "M1", "M5", "F1", "F2", "F3", "F4", "F5"], key="rap_voice", help="랩은 남성 목소리(M2~M4) 추천")
     import rap_short as _RS

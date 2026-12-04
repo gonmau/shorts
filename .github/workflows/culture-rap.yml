@@ -12,8 +12,9 @@ on:
   workflow_dispatch:
     inputs:
       source:
-        description: "랩으로 만들 원본 소재 번호 (예: 649)"
-        required: true
+        description: "랩으로 만들 원본 소재 번호 (예: 649). 비우면 랩 점수가 가장 높은 소재를 자동으로 고릅니다"
+        required: false
+        default: ""
       engine:
         description: "음성 엔진 (supertonic=기본 / edge=Edge TTS, 줄 끝·숫자 억양 조절)"
         type: choice
@@ -94,6 +95,12 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 공유 설정 적용 (PC UI의 목소리·자막 설정)
         run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"
+
+      - name: 원본 소재 자동 선택 (번호를 비웠을 때)
+        if: ${{ github.event.inputs.source == '' && github.event.inputs.existing == '' }}
+        run: |
+          N=$(python rap_pick.py) || exit 1
+          echo "SRC=$N" >> "$GITHUB_ENV"
 
       - name: 랩 가사 + 복제 소재 만들기
         run: |
