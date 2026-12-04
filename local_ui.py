@@ -292,7 +292,7 @@ with st.sidebar:
         st.write(f"{_lab}: **{_c.get(_k, 0)}**")
     _up = [f_ for i_, f_ in enumerate(_d) if i_ >= int(start) and f_.get("youtube_id")]
     _vdone = [f_ for i_, f_ in enumerate(_d) if i_ >= int(start) and not f_.get("youtube_id") and (f_.get("video_path_v6") or f_.get("status_v6") == "video_done")]
-    st.write(f"업로드됨: **{len(_up)}** · 영상완료/미업로드: **{len(_vdone)}**")
+    st.write(f"업로드됨: **{len(_up)}** (일반 {sum(1 for f_ in _up if not f_.get('rap'))} · 랩 {sum(1 for f_ in _up if f_.get('rap'))}) · 영상완료/미업로드: **{len(_vdone)}**")
     st.caption("렌더링 대기(대본 있고 영상 없음)는 5단계 목록 기준")
     _nx = []
     if _vdone:

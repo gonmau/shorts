@@ -96,6 +96,26 @@ def _score_table(st, db, start=0):
             st.caption("다음 랩 후보 상위: " + " · ".join(f"{r['번호']}({r['점수']}점)" for r in nxt))
 
 
+def _rap_table(st, db):
+    """랩 버전 업로드 집계: 랩 영상별 조회수·시청률과 원본(일반) 영상 대비 비율"""
+    rows = []
+    for i, f in enumerate(db):
+        if not (f.get("rap") and f.get("youtube_id")):
+            continue
+        o = db[f["rap_of"]] if isinstance(f.get("rap_of"), int) and f["rap_of"] < len(db) else {}
+        rv, nv = f.get("yt_views"), o.get("yt_views")
+        rows.append({"랩 번호": i, "원본": f.get("rap_of"), "제목": str(f.get("title_line1", ""))[:24], "랩 조회": rv, "랩 시청%": f.get("yt_pct"),
+                     "원본 조회": nv, "랩/원본": (round(rv / nv, 2) if rv is not None and nv else None), "공개": f.get("youtube_privacy"), "업로드": str(f.get("uploaded_at", ""))[:10]})
+    with st.expander(f"🎤 랩 버전 업로드 현황 ({len(rows)}개)", expanded=False):
+        if not rows:
+            st.caption("업로드된 랩 영상이 없습니다."); return
+        rv = [r["랩 조회"] for r in rows if r["랩 조회"] is not None]; nv = [r["원본 조회"] for r in rows if r["원본 조회"] is not None]
+        if rv:
+            st.write(f"랩 평균 조회 **{sum(rv) / len(rv):.0f}** (통계가 있는 {len(rv)}개)" + (f" · 같은 소재 일반 영상 평균 {sum(nv) / len(nv):.0f}" if nv else ""))
+        st.dataframe(pd.DataFrame(sorted(rows, key=lambda r: -(r["랩 조회"] or -1))), hide_index=True, height=min(480, 38 + 35 * len(rows)))
+        st.caption("조회수는 yt_stats.json 의 최신 값 (통계가 아직 없는 새 영상은 빈 칸). '랩/원본'은 같은 소재의 일반 영상 조회 대비 비율.")
+
+
 def _class_table(st, db):
     """업로드 영상 소재 유형(사건+숫자/사건/숫자만/풍습·음식/기타)별 성과 비교"""
     try:
@@ -137,6 +157,7 @@ def render(st, db, start=0, daily_max=None, repo=""):
 
     _score_table(st, db, start)
     _class_table(st, db)
+    _rap_table(st, db)
 
     left, right = st.columns(2)
     with left:
