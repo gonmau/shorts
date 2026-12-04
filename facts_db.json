@@ -102052,7 +102052,7 @@
     "verify_note": "Aleutian Islands campaign",
     "confidence": "source",
     "created_at": "2026-12-01T21:54:30.959834+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -102068,7 +102068,189 @@
     "curate_score": 8,
     "curate_why": "유일 전투, 숫자·위치 가산",
     "rap_score": 6,
-    "curate_top": true
+    "curate_top": true,
+    "need": "curiosity",
+    "source_text": "The Aleutian Islands campaign (Japanese: アリューシャン方面の戦い, romanized: Aryūshan hōmen no tatakai) was a military campaign fought between 3 June 1942 and 15 August 1943 on and around the Aleutian Islands, part of the US Territory of Alaska, in the American Theater of World War II during the Pacific War. It was the only military campaign of World War II fought on North American soil.\nThe islands' strategic value was their ability to control Pacific transportation routes. U.S. General Billy Mitchell told the U.S. Congress in 1935, \"I believe that in the future, whoever holds Alaska will hold the world. I think it is the most important strategic place in the world.\" The Japanese reasoned that their control of the Aleutians would prevent a possible joining of forces by the Americans and the Soviets and future attack on the Japanese mainland via the Kuril Islands. Similarly, the U.S. feared that the islands could be used as bases from which to launch air raids on West Coast cities such as Anchorage, Seattle, San Francisco, or Los Angeles.\nFollowing two aircraft carrier-based attacks on the American naval base at Dutch Harbor, the Imperial Japanese Navy occupied the islands of Attu and Kiska in June 1942. The remoteness of the islands and the challenges of weather and terrain delayed a larger American-Canadian force sent to eject them for nearly a year. \nA battle to reclaim Attu was launched on 11 May 1943 and completed after a final Japanese banzai charge on 29 May. On 15 August 1943 an invasion force landed on Kiska in the wake of a sustained three-week barrage, only to discover that the Japanese had withdrawn from the island on 29 July. The campaign is known as the \"Forgotten Battle\" because it has been overshadowed by other events in the war.\nMany military historians believe that the Japanese invasion of the Aleutians was a diversionary or feint attack during the Battle of Midway that was meant to draw out the U.S. Pacific Fleet from Midway Atoll, as it was launched simultaneously under the same commander, Isoroku Yamamoto. Some historians have argued against that interpretation and believe that the Japanese invaded the Aleutians to protect their northern flank and did not intend it as a diversion.\n== Japanese attack ==\nBefore the Empire of Japan entered World War II, the Imperial Japanese Navy had gathered extensive information about the Aleutians but had no up-to-date information regarding military developments on the islands. Admiral Isoroku Yamamoto provided the Japanese Northern Area Fleet with a force of two non-fleet aircraft carriers, five cruisers, twelve destroyers, six submarines, and four troop transports, along with supporting auxiliary ships. With that force, Hosogaya was to launch an air attack against Dutch Harbor then follow with an amphibious attack upon Adak Island, 480 miles (770 km) to the west. Hosogaya was instructed to destroy whatever American forces and facilities were found on Adak, but the Japanese did not know the island was undefended. Hosogaya's troops were to return to their ships and become a reserve for two additional landings: the first on Kiska, 240 miles (390 km) west of Adak, the other on the Aleutians' westernmost island, Attu, 180 miles (290 km) west from Kiska.\nBecause the Office of Naval Intelligence had broken the Japanese naval codes, Admiral Chester Nimitz learned by May 1942 of Yamamoto's plans, including the Aleutian invasion, the strength of both Yamamoto's and Hosogaya's fleets, and Hosogaya's plan to attack the Aleutians on 1 June or shortly thereafter.\nAs of 1 June, the U.S. military strength in Alaska stood at 45,000 men, with about 13,000 at Cold Bay (Fort Randall) on the tip of the Alaska Peninsula and at two Aleutian bases: Dutch Harbor on Unalaska Island, 200 miles (320 km) west of C",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "북미 땅에서 벌어진 유일한 WWII 전투, 알류산 전투!",
+      "sentences": 9
+    },
+    "narration": "북미 땅에서 벌어진 유일한 WWII 전투, 알류산 전투!  \n1942년 6월 3일, 알래스카의 알류산 제도에서 시작된 이 전투는 태평양 교통로를 장악하려는 전략적 목적이었습니다.  \n전쟁이 북미 대륙에서도 전개된 유일한 사례라서, 전쟁의 지형적 범위가 얼마나 넓은지를 보여줍니다.  \n그때 미국 장군 빌리 미첼은 “알래스카를 잡는 자가 세계를 잡는다”라고 선언하며, 이 섬들의 전략적 가치를 강조했습니다.  \n그런데 전투는 1943년 8월 15일에 끝났고, 결국 일본군이 철수했습니다.  \n알류산 전투는 북미에서 벌어진 전쟁이었음에도 불구하고, 태평양 전선과는 다른 독특한 전투였습니다.  \n그렇다면 이 작은 섬들이 왜 전쟁의 무대가 되었을까요? 그 이유는 바로 태평양 교통로를 통제하려는 전략적 필요 때문이었습니다.  \n이 작은 전투가 보여준 것은, 전쟁은 예상치 못한 곳에서도 일어날 수 있다는 사실이었습니다.",
+    "title_line1": "알류산 전투, 북미 전역",
+    "title_line2": "전쟁의 범위, 놀라운 사실",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "알류산 전투, *한계*"
+      },
+      {
+        "s": 2,
+        "text": "태평양 교통로 차단"
+      },
+      {
+        "s": 4,
+        "text": "*미첼*: 알래스카"
+      },
+      {
+        "s": 6,
+        "text": "독특한 북미 전투"
+      },
+      {
+        "s": 9,
+        "text": "전쟁, 예상치 못한 곳"
+      }
+    ],
+    "image_queries": [
+      "Aleutian battle",
+      "Pacific shipping lane",
+      "North America war map",
+      "Alaska strategic view",
+      "Aleutian battle aftermath",
+      "Unique North America battle",
+      "Small island battlefield",
+      "Pacific route control",
+      "Remote island war",
+      "Aleutian Islands campaign"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "Alaska",
+      "Aleutian",
+      "WWII",
+      "Battle",
+      "Pacific"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "알류산 전투 타임라인",
+      "s": 2,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1942년 6월 3일",
+          "value": null,
+          "text": "전투 시작"
+        },
+        {
+          "label": "1943년 8월 15일",
+          "value": null,
+          "text": "전투 종료"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "Aleutian battle, documentary scene",
+      "Pacific shipping lane, documentary scene",
+      "North America war map, documentary scene",
+      "Alaska strategic view, documentary scene",
+      "Aleutian battle aftermath, documentary scene",
+      "Unique North America battle, documentary scene",
+      "Small island battlefield, documentary scene",
+      "Pacific route control, documentary scene",
+      "Remote island war, documentary scene",
+      "Aleutian Islands campaign, documentary scene"
+    ],
+    "ai_prompts_done": [
+      "Aleutian battle, documentary scene",
+      "Pacific shipping lane, documentary scene",
+      "North America war map, documentary scene",
+      "Alaska strategic view, documentary scene",
+      "Aleutian battle aftermath, documentary scene",
+      "Unique North America battle, documentary scene",
+      "Small island battlefield, documentary scene",
+      "Pacific route control, documentary scene",
+      "Remote island war, documentary scene",
+      "Aleutian Islands campaign, documentary scene"
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aleutian battle, documentary scene"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Pacific shipping lane, documentary scene"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "North America war map, documentary scene"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Alaska strategic view, documentary scene"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aleutian battle aftermath, documentary scene"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Unique North America battle, documentary scene"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Small island battlefield, documentary scene"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Pacific route control, documentary scene"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Remote island war, documentary scene"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aleutian Islands campaign, documentary scene"
+      }
+    ],
+    "image_queries_done": [
+      "Aleutian battle",
+      "Pacific shipping lane",
+      "North America war map",
+      "Alaska strategic view",
+      "Aleutian battle aftermath",
+      "Unique North America battle",
+      "Small island battlefield",
+      "Pacific route control",
+      "Remote island war",
+      "Aleutian Islands campaign"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0849_미국_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0849_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0849_미국.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0849_미국.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "1240년 겨울, 오셀-비에크 주교령·리보니아 기사단·에스토니아 연합이 보티아를 정복하고 교회를 세웠다",
