@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-04 20:36:42 (KST) · 기록 2619건 · 소재 916개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-04 20:38:41 (KST) · 기록 2620건 · 소재 916개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -41,7 +41,7 @@
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
 | 쇼츠 | 140 | 6 | 12시간 17분 |
-| 코드업데이트 | 158 | 0 | 0초 |
+| 코드업데이트 | 159 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 20:37 | PC | 코드업데이트 | gonmau/shorts: 4개 (dashboard.py, local_ui.py, sync_uploads.py, upload_to_youtube.py) | ✅ |  |  |
 | 20:21 | PC | 코드업데이트 | gonmau/shorts: 1개 (sync_db.py) | ✅ |  |  |
 | 20:15 | PC | 코드업데이트 | gonmau/shorts: 3개 (local_ui.py, rap_pick.py, sync_uploads.py) | ✅ |  |  |
 | 20:08 | PC | 코드업데이트 | gonmau/shorts: 4개 (curate.py, dashboard.py, dub.py, thumb_hook.py) | ✅ |  |  |
