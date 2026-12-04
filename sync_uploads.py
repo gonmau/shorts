@@ -39,11 +39,13 @@ def score(item, v):
 def match(db, vids, thr=0.75, margin=0.1):
     have = {f.get("youtube_id") for f in db if f.get("youtube_id")}
     free = [v for v in vids if v["id"] not in have]
-    todo = [(i, f) for i, f in enumerate(db)
-            if not f.get("youtube_id") and (f.get("status_v6") == "video_done" or f.get("status") == "video_done")]
+    todo = [(i, f) for i, f in enumerate(db)       # 아직 연결 안 된 완성 소재 + 연결된 영상이 채널에서 사라진 소재(삭제 후 재업로드 등)
+            if (not f.get("youtube_id") or f.get("yt_missing")) and (f.get("status_v6") == "video_done" or f.get("status") == "video_done")]
     pairs = []
     for i, f in todo:
-        sc = sorted(((score(f, v)[0], v) for v in free), key=lambda x: -x[0])
+        _israp = bool(f.get("rap"))
+        pool_ = [v for v in free if ("랩" in v["title"]) == _israp]      # 랩 소재는 제목에 '랩'이 있는 영상만, 일반 소재는 없는 영상만
+        sc = sorted(((score(f, v)[0], v) for v in pool_), key=lambda x: -x[0])
         if sc:
             pairs.append((sc[0][0], i, sc[0][1], sc[1][0] if len(sc) > 1 else 0.0))
     pairs.sort(key=lambda p: -p[0])
@@ -179,7 +181,9 @@ def main():
     ok, unsure = match(db, vids)
     for i, v, s in ok:
         f = db[i]
-        f["youtube_id"] = v["id"]
+        if f.get("youtube_id") and f["youtube_id"] != v["id"]:
+            f["prev_youtube_id"] = f["youtube_id"]          # 삭제 후 재업로드된 경우 이전 id 를 남김
+        f["youtube_id"] = v["id"]; f["yt_missing"] = False
         f["youtube_privacy"] = v["privacy"]
         try:
             f["uploaded_at"] = datetime.fromisoformat(v["published"].replace("Z", "+00:00")).astimezone(KST).strftime("%Y-%m-%d")
