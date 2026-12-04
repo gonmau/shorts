@@ -5,6 +5,8 @@
 name: culture-sync-uploads
 
 on:
+  schedule:
+    - cron: "40 12 * * *"     # 한국시간 21:40 (매일 업로드 기록 동기화)
   workflow_dispatch:
     inputs:
       dry:
@@ -30,6 +32,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       DRY: ${{ github.event.inputs.dry }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,18 +41,18 @@ jobs:
           python-version: "3.11"
           cache: pip
 
-      - run: pip install google-api-python-client google-auth
+      - run: pip install google-api-python-client google-auth requests
 
       - name: 업로드 상태 연결
         run: |
-          if [ "$DRY" = "true" ]; then python sync_uploads.py --dry; else python sync_uploads.py; fi
+          if [ "$DRY" = "true" ]; then python sync_uploads.py --dry; else python sync_uploads.py --discord; fi
 
       - name: facts_db.json 커밋
         if: ${{ env.DRY != 'true' }}
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
-          git add facts_db.json
+          git add facts_db.json upload_ledger.json upload_ledger.md
           git diff --cached --quiet || git commit -m "chore: sync upload status [skip ci]"
           B="${GITHUB_REF_NAME:-main}"
           cp facts_db.json /tmp/mine_db.json

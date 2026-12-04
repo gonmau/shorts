@@ -1093,6 +1093,19 @@ with T6a:
                 st.session_state["gh_dirty"] = True
             else:
                 st.error("YT_REFRESH_TOKEN 이 없습니다.")
+        _LJ = Path("upload_ledger.json")
+        if _LJ.exists():
+            try:
+                _L = json.loads(_LJ.read_text(encoding="utf-8"))
+                st.markdown(f"**📒 업로드 기록 (일반·랩)** — {_L['updated']} 기준 · 채널 {_L['channel_videos']}개 · 일반 {_L['normal']} · 랩 {_L['rap']} · 둘 다 {_L['both']}")
+                _an = _L["anomalies"]
+                st.caption(" · ".join(f"{k} {len(v) if not isinstance(v, int) else v}" for k, v in _an.items()))
+                import pandas as _pd
+                _rows = [{"번호": r["idx"], "제목": r["title"][:30], "일반": (r.get("normal") or {}).get("privacy", "") + " " + (r.get("normal") or {}).get("date", ""), "일반 조회": (r.get("normal") or {}).get("views"),
+                          "랩": (r.get("rap") or {}).get("privacy", "") + " " + (r.get("rap") or {}).get("date", ""), "랩 조회": (r.get("rap") or {}).get("views")} for r in sorted(_L["rows"], key=lambda r: -r["idx"])]
+                st.dataframe(_pd.DataFrame(_rows), use_container_width=True, height=320)
+            except Exception as _e:
+                st.caption(f"업로드 기록 표시 실패: {_e}")
         st.markdown("---")
         st.markdown("**🔗 공유 연결 정리** (한 유튜브 영상이 여러 소재에 연결된 경우)")
         st.caption("영상은 하나인데 소재가 여러 개 연결돼 있으면 중복 소재이거나 잘못 연결된 것입니다. 남길 소재를 고르면 나머지의 업로드 기록을 지웁니다. 영상 파일과 유튜브 영상은 건드리지 않습니다. 토큰이 있으면 채널 영상과 비교해 남길 소재를 제안합니다.")
