@@ -88,7 +88,7 @@ def refresh_linked(db, by_id):
     return ch
 
 
-def build_ledger(db, vids):
+def build_ledger(db, vids, pls=None, pl_names=None):
     """원본 소재 1건당 한 줄: 일반 버전과 랩 버전의 업로드 기록 + 이상 징후 목록"""
     by_id = {v["id"]: v for v in vids}
     rows = {}
@@ -112,6 +112,12 @@ def build_ledger(db, vids):
         "완성됐지만 업로드 기록 없음(일반)": sum(1 for f in db if not f.get("rap") and not f.get("youtube_id") and f.get("status") == "video_done"),
         "완성됐지만 업로드 기록 없음(랩)": [i for i, f in enumerate(db) if f.get("rap") and not f.get("youtube_id") and f.get("status") == "video_done"],
     }
+    if pls is not None:
+        names = pl_names or {}
+        for kind, label in (("rap", "랩"), ("shorts", "일반")):
+            nm = names.get(kind); mem = (pls.get(nm) or (None, set()))[1] if nm else set()
+            miss = [i for i, f in enumerate(db) if f.get("youtube_id") and f.get("youtube_privacy") in ("public", "unlisted") and bool(f.get("rap")) == (kind == "rap") and f["youtube_id"] not in mem]
+            an[f"공개 {label} 영상이 재생목록 '{nm}'에 없음"] = miss if nm in pls else ["재생목록 없음"]
     nrm = sum(1 for r in rows.values() if r.get("normal")); rap = sum(1 for r in rows.values() if r.get("rap")); both = sum(1 for r in rows.values() if r.get("normal") and r.get("rap"))
     priv = {}
     for f in db:
@@ -135,6 +141,24 @@ def ledger_md(L):
     for r in rows[:150]:
         o.append(f"| {r['idx']} | {r['title'][:28]} | {c(r.get('normal'))} | {c(r.get('rap'))} |")
     return "\n".join(o)
+
+
+def playlist_members(yt):
+    """{재생목록 제목: (id, {영상 id})} — 내 재생목록 전체"""
+    out, tok = {}, None
+    while True:
+        r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=tok).execute()
+        for p in r.get("items", []):
+            ids, t2 = set(), None
+            while True:
+                q = yt.playlistItems().list(part="contentDetails", playlistId=p["id"], maxResults=50, pageToken=t2).execute()
+                ids |= {x["contentDetails"]["videoId"] for x in q.get("items", [])}
+                t2 = q.get("nextPageToken")
+                if not t2: break
+            out[p["snippet"]["title"].strip()] = (p["id"], ids)
+        tok = r.get("nextPageToken")
+        if not tok: break
+    return out
 
 
 def list_videos(yt):
@@ -162,6 +186,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--discord", action="store_true")
+    ap.add_argument("--fix-playlists", action="store_true", help="랩 공개 영상 중 랩 재생목록에 없는 것을 추가")
     a = ap.parse_args()
     for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
         if not os.environ.get(k):
@@ -170,7 +195,7 @@ def main():
     from googleapiclient.discovery import build
     c = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"], token_uri="https://oauth2.googleapis.com/token",
                     client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
-                    scopes=["https://www.googleapis.com/auth/youtube.readonly"])
+                    scopes=["https://www.googleapis.com/auth/youtube"])
     yt = build("youtube", "v3", credentials=c, cache_discovery=False)
     vids = list_videos(yt)
     print(f"채널 영상 {len(vids)}개")
@@ -198,7 +223,16 @@ def main():
     left = sum(1 for f in db if not f.get("youtube_id") and (f.get("status_v6") == "video_done" or f.get("status") == "video_done"))
     print(f"\n연결 {len(ok)}개 · 공개상태 갱신 {changed}개 · 아직 연결 안 된 완성 소재 {left}개")
     refresh_linked(db, by_id)
-    L = build_ledger(db, vids); md = ledger_md(L)
+    names = json.loads(Path("playlists.json").read_text(encoding="utf-8")) if Path("playlists.json").exists() else {}
+    pls = playlist_members(yt)
+    if a.fix_playlists:                       # 랩 공개 영상이 랩 재생목록에 빠져 있으면 추가 (일반은 개수만 보고)
+        nm = names.get("rap"); mem = pls.get(nm)
+        if mem:
+            add = [f["youtube_id"] for f in db if f.get("rap") and f.get("youtube_id") and f.get("youtube_privacy") == "public" and f["youtube_id"] not in mem[1]]
+            if add:
+                import playlist as _p
+                _p.add(yt, mem[0], add); mem[1].update(add); print(f"랩 재생목록 '{nm}'에 {len(add)}개 추가: {add}")
+    L = build_ledger(db, vids, pls, names); md = ledger_md(L)
     print("\n" + md[:3500])
     if not a.dry:
         DB.write_text(json.dumps(db, ensure_ascii=False, indent=2), encoding="utf-8")

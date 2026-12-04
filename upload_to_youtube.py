@@ -115,7 +115,7 @@ def main():
         item["youtube_id"] = res["id"]
         _pl = os.environ.get("YT_PLAYLIST")
         if _pl is None:
-            try: _pl = json.loads(Path("playlists.json").read_text(encoding="utf-8")).get("shorts", "")
+            try: _pl = json.loads(Path("playlists.json").read_text(encoding="utf-8")).get("rap" if item.get("rap") else "shorts", "")      # 랩 버전은 랩 재생목록
             except Exception: _pl = ""
         if _pl:
             import playlist as _pls

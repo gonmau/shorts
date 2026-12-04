@@ -45,7 +45,7 @@ jobs:
 
       - name: 업로드 상태 연결
         run: |
-          if [ "$DRY" = "true" ]; then python sync_uploads.py --dry; else python sync_uploads.py --discord; fi
+          if [ "$DRY" = "true" ]; then python sync_uploads.py --dry; else python sync_uploads.py --discord --fix-playlists; fi
 
       - name: facts_db.json 커밋
         if: ${{ env.DRY != 'true' }}
