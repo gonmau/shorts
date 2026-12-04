@@ -88072,7 +88072,8 @@
     "yt_views": 8,
     "yt_pct": 81,
     "yt_sec": 40,
-    "thumb_ok": false
+    "thumb_ok": false,
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=OUYOwzoSMgg&alt=json&uploadType=media returned \"The video"
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88303,7 +88304,8 @@
     "yt_views": 10,
     "yt_pct": 57,
     "yt_sec": 46,
-    "thumb_ok": false
+    "thumb_ok": false,
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=hlvXGaJ_4fs&alt=json&uploadType=media returned \"The video"
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88534,7 +88536,8 @@
     "yt_views": 13,
     "yt_pct": 105,
     "yt_sec": 45,
-    "thumb_ok": false
+    "thumb_ok": false,
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=tpubyxXuDgk&alt=json&uploadType=media returned \"The video"
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88763,7 +88766,8 @@
     "yt_views": 8,
     "yt_pct": 101,
     "yt_sec": 41,
-    "thumb_ok": false
+    "thumb_ok": false,
+    "thumb_err": "썸네일 설정 실패: <HttpError 404 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=Q-22G-C0nXQ&alt=json&uploadType=media returned \"The video"
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -88992,7 +88996,7 @@
     "yt_views": 592,
     "yt_pct": 64,
     "yt_sec": 41,
-    "thumb_ok": false
+    "thumb_ok": true
   },
   {
     "topic": "한스 섬(Hans Ø)에서 양국 깃발 격돌",
@@ -89261,7 +89265,7 @@
     "yt_views": 735,
     "yt_pct": 37,
     "yt_sec": 37,
-    "thumb_ok": false
+    "thumb_ok": true
   },
   {
     "topic": "미국 국기의 별과 줄 배치 비밀",
@@ -89528,7 +89532,7 @@
     "yt_views": 167,
     "yt_pct": 38,
     "yt_sec": 45,
-    "thumb_ok": false
+    "thumb_ok": true
   },
   {
     "topic": "역대 가장 빠른 미국 건조 초대형 여객선 SS United States",
