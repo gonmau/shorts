@@ -1,0 +1,55 @@
+name: culture-dub
+
+# 잘된 쇼츠를 독일어·노르웨이어·네덜란드어로 더빙한 mp3 + 번역 제목·설명을 만든다 (결과: Actions 아티팩트 'dub_out')
+on:
+  workflow_dispatch:
+    inputs:
+      top:
+        description: "조회수 상위 몇 개 (이미 더빙한 것은 제외)"
+        default: "10"
+      indexes:
+        description: "특정 소재 번호만 (쉼표, 비우면 상위 N개)"
+        default: ""
+      langs:
+        description: "언어 (de,no,nl)"
+        default: "de,no,nl"
+
+concurrency:
+  group: culture-dub
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  dub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONUNBUFFERED: "1"
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt edge-tts gTTS
+      - run: sudo apt-get install -y ffmpeg >/dev/null
+      - name: 더빙 만들기
+        run: python dub.py --top "${{ github.event.inputs.top || '10' }}" --langs "${{ github.event.inputs.langs || 'de,no,nl' }}" ${{ github.event.inputs.indexes != '' && format('--indexes "{0}"', github.event.inputs.indexes) || '' }}
+      - name: 요약
+        if: always()
+        run: '[ -f dub_out/README.md ] && cat dub_out/README.md >> "$GITHUB_STEP_SUMMARY" || true'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dub_out
+          path: dub_out/*
+      - name: DB 커밋
+        run: |
+          git config user.name "culture-shorts-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add facts_db.json
+          git diff --cached --quiet || git commit -m "chore: dub 표시 [skip ci]"
+          git pull --rebase -X theirs && git push || true

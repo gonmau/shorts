@@ -142,7 +142,7 @@ def sync_stats(db):
     for f in db:
         s = S.get(f.get("youtube_id"))
         if s:
-            f["yt_views"] = int(float(s.get("views", 0))); f["yt_pct"] = round(float(s.get("averageViewPercentage", 0))); n += 1
+            f["yt_views"] = int(float(s.get("views", 0))); f["yt_pct"] = round(float(s.get("averageViewPercentage", 0))); f["yt_sec"] = s.get("sec"); n += 1
     print(f"[동기화] 업로드 영상 {n}개 조회수·시청률 반영")
     return n
 
