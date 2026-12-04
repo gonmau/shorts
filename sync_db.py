@@ -29,6 +29,9 @@ import requests
 ENV_KEYS = {"video_path_v6", "audio_path_v2", "timing_path_v2"}
 RANK = {"unverified": 0, "verified": 1, "scripted": 2, "tts_done": 3, "video_done": 4}
 KEEP_NONEMPTY = {"youtube_id", "youtube_privacy", "uploaded_at"}
+# GitHub 쪽 자동 작업(채점·통계·업로드 기록 동기화)이 갱신하는 칸: 충돌로 세지 않고 GitHub 값을 따른다
+GH_AUTH = {"curate_score", "curate_why", "rap_score", "yt_views", "yt_pct", "yt_sec", "yt_title", "yt_missing", "youtube_privacy",
+           "youtube_publish_at", "upload_kind", "prev_youtube_id", "uploaded_at", "thumb_ok", "thumb_err", "dubbed"}
 REJECT_WINS = True    # 폐기와 영상완료가 갈리면 폐기를 따른다 (PC에서 폐기한 소재가 되살아나지 않게). --video-wins 로 예전 방식
 
 
@@ -132,6 +135,8 @@ def merge_item(g, l, side, prefer):
             out[k] = lv
         elif k not in l or lv in (None, "", []):
             out[k] = gv
+        elif k in GH_AUTH:
+            out[k] = gv
         elif k in KEEP_NONEMPTY:
             out[k] = lv
         elif k == "status" and {gv, lv} == {"rejected", "video_done"}:
@@ -141,6 +146,9 @@ def merge_item(g, l, side, prefer):
             else:   # 이미 영상을 만든 소재는 폐기 표시보다 영상완료를 우선 (UI에서 언제든 다시 폐기 가능)
                 out[k] = "video_done"
                 conf.append((k, gv, lv, "video_done 우선"))
+        elif k == "status" and "rejected" in (gv, lv) and ({gv, lv} - {"rejected"}) and next(iter({gv, lv} - {"rejected"})) in ("unverified", "verified", "scripted"):
+            out[k] = "rejected"      # 아직 영상 전 단계인 소재를 한쪽(보통 GitHub 자동 정리·폐기)이 폐기했으면 폐기를 따른다
+            conf.append((k, gv, lv, "폐기 우선(영상 전 단계)"))
         elif k in ("status", "status_v6") and gv in RANK and lv in RANK:
             out[k] = gv if RANK[gv] > RANK[lv] else lv
         else:
@@ -273,7 +281,9 @@ def main():
     print(f"\n차이 {len(report)}개 소재 · 충돌 {n_conf}칸 (--prefer {a.prefer})")
     if a.auto:
         gh_only = sum(1 for *_, kind, _c in report if kind == "GitHub에만 있는 소재")
-        if gh_only > 10:
+        pc_only = sum(1 for *_, kind, _c in report if kind == "PC에만 있는 소재")
+        # 제목이 어긋났으면 '한쪽에만 있는 소재'가 양쪽에서 같이 늘어난다. PC에만 있는 게 거의 없으면 GitHub의 새 소재(자동 생성)로 보고 가져온다.
+        if gh_only > 10 and pc_only >= max(3, gh_only * 0.3):
             print(f"자동 동기화 보류: GitHub에만 있는 소재가 {gh_only}개입니다 (소재 제목이 어긋났을 수 있음). 동기화 탭의 '차이 보기'로 확인한 뒤 수동으로 가져오세요.")
             sys.exit(2)
     if not a.apply:
