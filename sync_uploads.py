@@ -224,13 +224,14 @@ def main():
     refresh_linked(db, by_id)
     names = json.loads(Path("playlists.json").read_text(encoding="utf-8")) if Path("playlists.json").exists() else {}
     pls = playlist_members(yt)
-    if a.fix_playlists:                       # 랩 공개 영상이 랩 재생목록에 빠져 있으면 추가 (일반은 개수만 보고)
-        nm = names.get("rap"); mem = pls.get(nm)
-        if mem:
-            add = [f["youtube_id"] for f in db if f.get("rap") and f.get("youtube_id") and f.get("youtube_privacy") == "public" and f["youtube_id"] not in mem[1]]
+    if a.fix_playlists:                       # 공개 영상이 해당 재생목록(랩=rap, 일반=shorts)에 빠져 있으면 추가
+        import playlist as _p
+        for kind in ("rap", "shorts"):
+            nm = names.get(kind); mem = pls.get(nm) if nm else None
+            if not mem: continue
+            add = [f["youtube_id"] for f in db if f.get("youtube_id") and f.get("youtube_privacy") == "public" and bool(f.get("rap")) == (kind == "rap") and f["youtube_id"] not in mem[1]]
             if add:
-                import playlist as _p
-                _p.add(yt, mem[0], add); mem[1].update(add); print(f"랩 재생목록 '{nm}'에 {len(add)}개 추가: {add}")
+                _p.add(yt, mem[0], add); mem[1].update(add); print(f"재생목록 '{nm}'에 {len(add)}개 추가: {add}")
     L = build_ledger(db, vids, pls, names); md = ledger_md(L)
     print("\n" + md[:3500])
     if not a.dry:
