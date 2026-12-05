@@ -188,7 +188,30 @@ def build_prompt(fact):
         _pb = _cur.playbook_text()
     except Exception:
         _pb = ""
-    return _sp.apply(_build_prompt_base(fact), "script") + _aud.script_block(fact) + _pb
+    return _sp.apply(_build_prompt_base(fact), "script") + _aud.script_block(fact) + _pb + _hook_variant_block(fact)
+
+
+HOOK_B = """
+
+[첫 문장 방식 B — 결론 먼저]
+첫 문장은 제목을 되풀이하지 말고, 이 소재의 결론·반전·결과의 핵심을 한 문장으로 바로 말합니다(질문으로 열지 않음).
+예) 제목이 "라오스 1인당 171킬로"라면, 첫 문장은 "라오스 사람은 하루에 찹쌀밥 470g, 한 끼에 한 공기 반을 먹습니다."처럼 결과를 먼저 말합니다.
+이어지는 문장은 정보 줄기를 하나로 모으고, 문장은 짧게 끊습니다(한 문장 한 가지 사실). 자료에 없는 숫자·결론은 만들지 않습니다."""
+
+
+def hook_variant(fact):
+    """첫 문장 방식 A/B 시험. HOOK_AB=a|b|auto(기본: 소재 문자열 해시로 절반씩). 소재에 hook_variant 로 기록해 성과를 비교한다."""
+    m = (os.environ.get("HOOK_AB") or "auto").strip().lower()
+    if m in ("a", "b"): return m.upper()
+    import hashlib
+    h = hashlib.md5(str(fact.get("topic") or fact.get("title") or fact.get("fact") or "").encode("utf-8")).digest()[0]
+    return "B" if h % 2 else "A"
+
+
+def _hook_variant_block(fact):
+    v = fact.get("hook_variant") or hook_variant(fact)
+    fact["hook_variant"] = v
+    return HOOK_B if v == "B" else ""
 
 
 def _len_guide():
