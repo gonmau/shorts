@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-05 13:29:35 (KST) · 기록 2673건 · 소재 920개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-05 13:38:11 (KST) · 기록 2683건 · 소재 920개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -10,10 +10,10 @@
 | DB커밋 | 129 | 0 | 0초 |
 | ai_images | 9 | 5 | 3분 0초 |
 | ai_prompts | 7 | 0 | 6초 |
-| apply_review | 234 | 0 | 1분 3초 |
-| approve | 82 | 0 | 20초 |
+| apply_review | 235 | 0 | 1분 3초 |
+| approve | 83 | 0 | 21초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 138 | 0 | 20시간 43분 |
+| build_video | 139 | 0 | 20시간 43분 |
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -21,16 +21,16 @@
 | cuts | 2 | 0 | 10초 |
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
-| export_review | 91 | 0 | 21초 |
-| fetch_images | 264 | 9 | 3시간 10분 |
+| export_review | 92 | 0 | 21초 |
+| fetch_images | 265 | 9 | 3시간 10분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
-| generate_script | 296 | 0 | 3시간 1분 |
-| generate_tts | 146 | 0 | 42분 20초 |
+| generate_script | 298 | 0 | 3시간 3분 |
+| generate_tts | 147 | 0 | 42분 26초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 141 | 0 | 3분 31초 |
-| promote_ready | 234 | 0 | 55초 |
+| make_thumbnail | 142 | 0 | 3분 51초 |
+| promote_ready | 235 | 0 | 56초 |
 | rap_short | 133 | 4 | 44분 16초 |
 | redo_videos | 43 | 0 | 15초 |
 | resync_meta | 6 | 0 | 38분 28초 |
@@ -49,6 +49,16 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 13:38 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 704 | ✅ | 19초 |  |
+| 13:37 | PC | build_video | build_video.py --limit 1 --start 704 --channel gonmauY --handle @gonmauY | ✅ | 2초 |  |
+| 13:37 | PC | generate_tts | generate_tts.py --limit 1 --start 704 | ✅ | 6초 |  |
+| 13:37 | PC | fetch_images | fetch_images.py --limit 1 --start 704 --any | ✅ | 40초 |  |
+| 13:36 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 704 | ✅ | 2초 |  |
+| 13:36 | PC | generate_script | generate_script.py --limit 1 --start 704 | ✅ | 1분 49초 |  |
+| 13:36 | PC | export_review | export_review.py --limit 1 --start 704 | ✅ | 0초 |  |
+| 13:34 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
+| 13:34 | PC | approve | approve.py --limit 1 --start 704 | ✅ | 0초 |  |
+| 13:34 | PC | promote_ready | promote_ready.py --start 704 | ✅ | 0초 |  |
 | 13:23 | PC | rap_short | rap_short.py beat --index 919 --bpm 92 --style auto | ✅ | 10초 |  |
 | 13:23 | PC | build_video | build_video.py --index 919 --channel gonmauY --handle @gonmauY | ✅ | 8분 8초 |  |
 | 13:23 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 919 | ✅ | 0초 |  |
