@@ -80,10 +80,12 @@ def rhyme_report(rap):
 
 def check(orig, rap):
     """(hard, soft, 라임점수, 안 맞는 쌍). hard=줄 수·큰 숫자·지시어 문제(못 씀), soft=한 자리 숫자 누락."""
-    if len(orig) != len(rap): return f"줄 수 불일치(원문 {len(orig)}줄, 가사 {len(rap)}줄)", "", 0.0, []
+    k = 2 if len(rap) == 2 * len(orig) else (1 if len(rap) == len(orig) else 0)       # 문장당 가사 2줄(기본) 또는 1줄
+    if not k: return f"줄 수 불일치(원문 {len(orig)}문장, 가사 {len(rap)}줄: 문장당 2줄이라 {2 * len(orig)}줄이어야 함)", "", 0.0, []
     soft = ""
-    for o, r in zip(orig, rap):
-        if not r.strip() or len(r) > max(50, len(o) * 1.5): return f"너무 긺: {r[:30]}", "", 0.0, []
+    for gi, o in enumerate(orig):
+        ls = rap[gi * k:(gi + 1) * k]; r = " ".join(ls)
+        if any(not l.strip() for l in ls) or any(len(l) > (34 if k == 2 else 50) for l in ls) or len(r) > max(50, len(o) * 1.5): return f"너무 긺: {r[:30]}", "", 0.0, []
         bad = [w for w in ("라임", "운율", "박자", "4박", "가사", "비트", "리듬", "랩으로", "rhyme") if w in r and w not in o]
         if bad: return f"작성 지시어({bad[0]})가 가사에 섞임: {r[:30]} -> 이야기 내용만 쓰세요", "", 0.0, []
         for n in numbers(o):
@@ -97,15 +99,16 @@ def check(orig, rap):
 
 def fix_numbers(orig, rap):
     """모델이 계속 빠뜨리는 큰 숫자(연도·금액 등)는 원문 표기 그대로(예: 2024년) 줄 앞에 붙여 넣는다. 재시도로 해결 안 되는 경우를 막는 마지막 보정."""
-    if len(orig) != len(rap): return rap
-    out = []
-    for o, r in zip(orig, rap):
+    k = 2 if len(rap) == 2 * len(orig) else (1 if len(rap) == len(orig) else 0)
+    if not k: return rap
+    out = list(rap)
+    for gi, o in enumerate(orig):
+        r = " ".join(rap[gi * k:(gi + 1) * k])
         for n in numbers(o):
             nn = n.replace(",", "").rstrip(".")
             if len(nn) > 1 and nn not in r.replace(",", "") and not any(x in r for x in ko_forms(nn)):
                 m = re.search(re.escape(n) + r"[가-힣%]{0,2}", o); tok = (m.group(0) if m else nn).rstrip(".")
-                r = re.sub(r"^(Yo,\s*)?", lambda mm: (mm.group(1) or "") + tok + " ", r, count=1)
-        out.append(r)
+                out[gi * k] = re.sub(r"^(Yo,\s*)?", lambda mm: (mm.group(1) or "") + tok + " ", out[gi * k], count=1); r += " " + tok
     return out
 
 def valid(orig, rap):
@@ -118,16 +121,16 @@ def valid(orig, rap):
     if ratio < 0.7: return "라임 부족: 줄 " + ", ".join(f"{a}-{b}" for a, b in bad[:5]) + " 쌍의 끝 두 글자 모음이 서로 달라요. 각 쌍이 같은 소리로 끝나게(예: ~했네/~됐네, ~섬에/~점에) 끝말을 고쳐 다시 쓰세요"
     return soft
 
-PROMPT = """아래는 한국어 쇼츠 대본입니다(문장 {n}개). 이 **내용(사실)만 가져와서** 처음부터 **랩 가사로 새로 쓰세요**. 대본 문장을 말만 바꿔 옮기는 번역이 아닙니다.
+PROMPT = """아래는 한국어 쇼츠 대본입니다(문장 {n}개). 이 **내용(사실)만 가져와서** 처음부터 **랩 가사로 새로 쓰세요**. **문장 하나를 가사 2줄(2마디)로 풀어 쓰세요.** 대본 문장을 말만 바꿔 옮기는 번역이 아닙니다.
 작사 방식:
 - 먼저 대본의 핵심 사실(연도·숫자·이름·사건 순서)을 뽑고, 그 사실을 랩 화자가 직접 들려주는 입말로 풀어 쓰세요. "~입니다/~했습니다" 같은 설명체·문어체 금지. "~했지", "~라네", "그래서 어땠게?" 같은 구어 랩 말투.
 - 한 줄에 한 호흡(짧게 끊어서), 군더더기 수식 빼기.
 - 비유, 반복, 말장난, 가벼운 추임새("자 들어봐", "그게 다가 아냐")를 써서 리듬을 살리세요. 단 사실은 지어내지 말 것.
-- 이야기 순서는 대본과 같게: 줄 i의 내용은 원문 i번째 문장의 내용이 담긴 줄이어야 하되, 표현과 어순은 라임과 리듬을 위해 자유롭게 바꿔도 됩니다(어순 도치, 끝말 먼저 정하고 앞말 맞추기 포함).
+- 이야기 순서는 대본과 같게: 원문 i번째 문장의 내용은 그 문장에 배정된 두 줄에 담되, 표현과 어순은 라임과 리듬을 위해 자유롭게 바꿔도 됩니다(어순 도치, 끝말 먼저 정하고 앞말 맞추기 포함).
 규칙:
-- 반드시 정확히 {n}줄 (원문 i번째 문장의 내용 -> 가사 i번째 줄).
+- 반드시 정확히 {m}줄 = 원문 {n}문장 x 2줄. 원문 i번째 문장의 내용 -> 가사 {i2}번째 줄과 그다음 줄(짝). 짝의 첫 줄은 상황·숫자, 둘째 줄은 이어받는 한 방/반응으로 나누면 좋습니다. 한 줄에 사실을 몰아넣지 말고 두 줄에 나눠 담아 내용을 충분히 살리세요.
 - 원문의 연도, 숫자, 고유명사, 사실 관계는 빠뜨리거나 바꾸지 말 것. 새 사실·과장 금지.
-- 줄마다 4박자로 읽히게(대략 12~26자).
+- 줄마다 4박자로 읽히게(대략 8~18자, 두 줄의 길이를 비슷하게).
 - **진짜 압운**: 2줄씩 짝(1-2줄, 3-4줄, 5-6줄 ...)으로 묶고, 짝을 이루는 두 줄은 **끝 두 글자의 모음이 같아야** 합니다. 먼저 짝마다 끝말을 정하세요.
 - **어미로 때우지 말 것**: 모든 줄을 "~했네/~었네/~됐네/~했지" 같은 같은 서술 어미로 끝내면 압운이 아니라 민요 같습니다. 줄 끝은 **명사·핵심 단어(예: 섬, 돼지, 전쟁, 1872년, 한 방)** 로 끝내고, 짝마다 끝소리가 달라야 합니다. 같은 끝 글자는 전체에서 2줄까지만.
 - 줄 안에서도 소리를 반복(내부 라임, 같은 자음·모음 반복)해 리듬을 만드세요. 줄 길이는 들쭉날쭉하지 않게 비슷하게.
@@ -166,7 +169,7 @@ def make(a):
         return max(ok, key=lambda c: (c[2], not c[1])) if ok else None
     fb = ""
     for tries in range(4):
-        prompt = PROMPT.format(n=len(sents), src=src) + (f"\n\n[이전 시도의 문제] {fb}\n위 문제를 고쳐 다시 작성하세요. 줄 수는 정확히 {len(sents)}줄이고 연도·숫자는 원문 그대로입니다." if fb else "")
+        prompt = PROMPT.format(n=len(sents), m=2 * len(sents), i2="(2i-1)", src=src) + (f"\n\n[이전 시도의 문제] {fb}\n위 문제를 고쳐 다시 작성하세요. 줄 수는 정확히 {2 * len(sents)}줄이고 연도·숫자는 원문 그대로입니다." if fb else "")
         G.ask_models(client, models, "당신은 사실에 충실한 한국어 랩 작사가입니다.", prompt, 1800, 2, parse)
         c = cands[-1] if cands else None
         if c and not c[0] and c[2] >= 0.8 and not c[1]: break
@@ -188,10 +191,16 @@ def make(a):
     new = {k: v for k, v in it.items() if k not in DROP}
     new.update(narration="\n".join(l if re.search(r"[.!?]$", l) else l + "." for l in rap), narration_original=it.get("narration", ""), status="scripted",
                rap=True, rap_of=a.index, title_line2="랩으로 듣는 이야기", review_ok=True)
+    if len(rap) == 2 * len(sents):        # 문장당 2줄: 문장 번호로 적은 핵심 문구·이미지 배치를 줄 번호로 바꾼다
+        if isinstance(new.get("highlights"), list):
+            new["highlights"] = [{**h, "s": 2 * (int(h.get("s") or 1) - 1) + 1} for h in new["highlights"]]
+        if isinstance(new.get("scene_img"), list):
+            new["scene_img"] = [v for v in new["scene_img"] for _ in (0, 1)]
     db.append(new); G.save_db(db); n = len(db) - 1
     reuse_images(db, a.index, n)
     print(f"랩 소재 생성: {n} (원본 {a.index})\n")
-    for o, r in zip(sents, rap): print(f"  {o[:40]}\n  🎤 {r}\n")
+    _k = len(rap) // len(sents) if sents else 1
+    for gi, o in enumerate(sents): print(f"  {o[:40]}\n  🎤 " + "\n  🎤 ".join(rap[gi * _k:(gi + 1) * _k]) + "\n")
     print(f"다음: fetch_images.py --index {n} / generate_tts.py --index {n} (TTS_RATE=+8%) / build_video.py --index {n} / make_thumbnail --start {n} ... 영상 후 rap_short.py beat --index {n}")
 
 CACHE_DIR = Path(__file__).resolve().parent / "img_cache"
