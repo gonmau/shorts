@@ -823,6 +823,23 @@ def build_one(idx, item):
 
     print(f"\n[{idx}] {country}")
 
+    # 제목 점검 (대본 검증 -> 제목 -> 영상 순서): 제목 끝이 잘렸거나 제목의 큰 숫자가 최종 대본에 없으면 영상 전에 바로잡는다
+    try:
+        import generate_script as _G
+        if not _G.title_consistent(item):
+            for _k in ("title_line1", "title_line2"):
+                _l = item.get(_k) or ""
+                if _G.title_truncated(_l):
+                    item[_k] = _l.rsplit(" ", 1)[0].rstrip(",·") ; print(f"  [제목 보정] {_k} 끝이 잘려 있어 마지막 조각을 뺐습니다 -> {item[_k]}")
+            if not _G.title_consistent(item):
+                print("  [제목 경고] 제목의 숫자가 대본과 맞지 않습니다. 제목을 다시 만들어야 합니다(generate_script --extras-only 가 다음 실행에서 새로 씁니다).")
+                item["title_line1"] = ""   # title_ok 가 거짓이 되어 다음 보충 단계에서 다시 생성
+                raise RuntimeError("제목이 대본과 불일치: 제목 재생성 후 다시 만듭니다")
+    except RuntimeError:
+        raise
+    except Exception as _e:
+        print(f"  (제목 점검 건너뜀: {type(_e).__name__}: {_e})")
+
     audio_path = get_audio_path(item, idx)
     if not audio_path:
         raise FileNotFoundError(f"오디오 파일을 찾지 못했습니다: {idx:04d}")

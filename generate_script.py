@@ -422,6 +422,39 @@ def is_korean_title(line):
     return bool(re.search(r"[가-힣]", line)) and not re.search(r"[A-Za-z]", line)
 
 
+def title_truncated(x):
+    """글자 수 제한에 걸려 끝이 잘린 제목('100만 사')인지: 12자 안팎이고 마지막 단어가 한 글자 조각이면 의심"""
+    t = x.split()[-1] if x.split() else ""
+    return bool(len(x.split()) >= 2 and len(x) >= 11 and len(t) == 1 and re.match(r"[가-힣]", t) and t not in "왜큰새한전몇꼴뜻땅곳값힘수별길말돈밥술집문불물산섬강꿈법벽빛책칼총탑팔해달밤눈입손발귀코뼈피비꽃쌀소개닭차바")
+
+
+def _num_values(text):
+    """글 속 숫자를 값으로: 100만 -> 1000000, 3백만 -> 3000000, 1,000,000 -> 1000000, 백만 -> 1000000, 2억 -> 200000000"""
+    vals = set()
+    t = text.replace(",", "")
+    for m in re.finditer(r"(\d+(?:\.\d+)?)\s*(천만|백만|만|억|천|백)?", t):
+        n = float(m.group(1)); u = {"천만": 1e7, "백만": 1e6, "만": 1e4, "억": 1e8, "천": 1e3, "백": 1e2}.get(m.group(2) or "", 1)
+        vals.add(round(n * u))
+    for w, v in (("백만", 1e6), ("천만", 1e7), ("억", 1e8)):
+        if re.search(r"(?<![\d가-힣])" + w, t): vals.add(round(v))
+    return vals
+
+
+def title_consistent(fact):
+    """제목이 최종 대본과 맞는가: (1) 끝이 잘리지 않았나 (2) 제목의 큰 숫자(100 이상)가 대본에 나오는 숫자인가. 랩 소재는 원본 제목을 물려받으므로 통과."""
+    if fact.get("rap"):
+        return True
+    narr = _num_values(fact.get("narration", ""))
+    for k in ("title_line1", "title_line2"):
+        l = fact.get(k) or ""
+        if title_truncated(l):
+            return False
+        for v in _num_values(l):
+            if v >= 100 and v not in narr and not (1900 <= v <= 2100 and str(v) in fact.get("narration", "")):
+                return False
+    return True
+
+
 def parse_title(text):
     """모델 응답에서 2줄 제목을 뽑는다. 형식이 맞지 않으면 None."""
     if not text:
@@ -438,10 +471,8 @@ def parse_title(text):
         return None
     if any(len(x) > TITLE_MAX_CHARS for x in lines):
         return None
-    for x in lines:        # 글자 수 제한에 걸려 끝이 잘린 제목('100만 사')을 걸러 다시 쓰게 한다: 12자 이상이고 마지막 단어가 받침 없는 한 글자 조각이면 의심
-        t = x.split()[-1] if x.split() else ""
-        if len(x.split()) >= 2 and len(x) >= 11 and len(t) == 1 and re.match(r"[가-힣]", t) and t not in "왜큰새한전몇꼴뜻땅곳값힘수별길말돈밥술집문불물산섬강꿈법벽빛책칼총탑팔해달밤눈입손발귀코뼈피비꽃쌀소개닭차바":
-            return None
+    if any(title_truncated(x) for x in lines):
+        return None
     if not all(is_korean_title(x) for x in lines):
         return None  # 영어가 섞이면 재시도
     return lines[0], lines[1]
@@ -763,7 +794,7 @@ def factcheck_fact(client, models, fact, retries=3):
 
 def title_ok(fact):
     l1, l2 = fact.get("title_line1"), fact.get("title_line2")
-    return bool(l1 and l2 and is_korean_title(l1) and is_korean_title(l2))
+    return bool(l1 and l2 and is_korean_title(l1) and is_korean_title(l2)) and title_consistent(fact)
 
 
 _TAG_BAD_END = ("날", "지", "터", "때", "게", "서", "면", "데", "는", "은", "을", "를", "의", "에", "로", "도", "다", "요", "까", "고")
