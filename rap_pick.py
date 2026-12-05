@@ -6,7 +6,7 @@ import generate_script as gs
 
 
 def pick(db):
-    has_rap = {f.get("rap_of") for f in db if f.get("rap") and f.get("rap_of") is not None}
+    has_rap = {f.get("rap_of") for f in db if f.get("rap") and f.get("rap_of") is not None and f.get("status") != "rejected"}
     best = None
     for i, f in enumerate(db):
         if f.get("rap") or f.get("status") == "rejected" or i in has_rap or not str(f.get("narration") or "").strip():

@@ -10,8 +10,23 @@ import argparse, json, os, re, subprocess, sys, tempfile
 from pathlib import Path
 from common import split_sentences
 
-DROP = ["thumb_opts", "audio_path_v2", "timing_path_v2", "tts_voice_v2", "status_tts_v2", "srt_path", "video_path_v6", "status_v6", "youtube_id", "uploaded_at", "image_credits",
+DROP = ["thumb_ok", "thumb_err", "upload_kind", "youtube_privacy", "youtube_publish_at", "yt_title", "yt_missing", "yt_views", "yt_pct", "yt_sec", "prev_youtube_id", "upload_cleared_ts", "dubbed", "thumb_opts", "audio_path_v2", "timing_path_v2", "tts_voice_v2", "status_tts_v2", "srt_path", "video_path_v6", "status_v6", "youtube_id", "uploaded_at", "image_credits",
         "image_queries_done", "image_source", "thumb_scene", "review_needed", "review_ok", "curate_score", "curate_note", "history", "jp_title", "en_title"]
+
+def ko_forms(nn):
+    """숫자 문자열(쉼표 제거)의 한글 표기 동등형: 3000000 -> 300만, 3백만 / 100000000 -> 1억 (가사에 이렇게 쓰면 숫자를 살린 것으로 본다)"""
+    try: v = int(nn)
+    except ValueError: return []
+    f = []
+    if v >= 10000 and v % 10000 == 0:
+        m = v // 10000; f.append(f"{m}만")
+        if m % 100 == 0: f += [f"{m // 100}백만"] + (["백만"] if m == 100 else [])
+        if m % 1000 == 0: f.append(f"{m // 1000}천만")
+        if m % 10000 == 0: f.append(f"{m // 10000}억")
+    if v >= 1000 and v % 1000 == 0 and v < 10000: f.append(f"{v // 1000}천")
+    if v >= 10000 and v % 1000 == 0 and v % 10000: f.append(f"{v // 10000}만 {v % 10000 // 1000}천")
+    return f
+
 
 def numbers(s):
     return re.findall(r"\d[\d,\.]*", str(s))
@@ -73,7 +88,7 @@ def check(orig, rap):
         if bad: return f"작성 지시어({bad[0]})가 가사에 섞임: {r[:30]} -> 이야기 내용만 쓰세요", "", 0.0, []
         for n in numbers(o):
             nn = n.replace(",", "").rstrip(".")
-            if nn in r.replace(",", ""): continue
+            if nn in r.replace(",", "") or any(x in r for x in ko_forms(nn)): continue
             if len(nn) == 1 and any(w in r for w in KO1.get(nn, "")): continue
             if len(nn) == 1: soft = soft or f"숫자 {n} 누락: {r[:30]}"; continue
             return f"숫자 누락 {n}: {r[:30]}", "", 0.0, []
@@ -87,7 +102,7 @@ def fix_numbers(orig, rap):
     for o, r in zip(orig, rap):
         for n in numbers(o):
             nn = n.replace(",", "").rstrip(".")
-            if len(nn) > 1 and nn not in r.replace(",", ""):
+            if len(nn) > 1 and nn not in r.replace(",", "") and not any(x in r for x in ko_forms(nn)):
                 m = re.search(re.escape(n) + r"[가-힣%]{0,2}", o); tok = (m.group(0) if m else nn).rstrip(".")
                 r = re.sub(r"^(Yo,\s*)?", lambda mm: (mm.group(1) or "") + tok + " ", r, count=1)
         out.append(r)
@@ -120,6 +135,11 @@ PROMPT = """아래는 한국어 쇼츠 대본입니다(문장 {n}개). 이 **내
 - 첫 줄은 "Yo,"로 시작해도 좋고 마지막 줄은 짧은 마무리 한 마디.
 - 가사에 '라임', '박자', '가사', '비트' 같은 작성 지시어를 쓰지 말 것(이야기 내용만).
 - 욕설, 비속어 금지. 영어는 전체에서 **2~4곳만** 양념으로: 줄 안에 짧은 영어 구절(1~3단어, 예: "Hit it", "No way", "For real", "That's the story")을 끼우거나 훅 한 줄에 쓰세요. 영어는 쉬운 단어만, 줄 전체를 영어로 쓰지 말 것(한 줄의 절반 이상은 한국어). 영어로 끝나는 줄은 전체에서 1줄까지만. 연도·숫자·고유명사는 영어로 바꾸지 말 것.
+- **요즘 힙합 느낌(트랩·드릴 계열)**: 설명문처럼 이어 붙이지 말고, 한 줄은 짧은 문장 하나(대략 8~16자)로 끊어 박자를 살리세요. 줄 끝 소리를 짝끼리 반복하고, 줄 안 강세 단어를 또박또박 발음되는 쉬운 말로 쓰세요.
+- **숫자는 펀치라인처럼**: 한 줄에 숫자는 하나만, 그 숫자를 말하는 줄은 짧고 세게 끝내세요. 같은 숫자를 다른 표기로 두 번 늘어놓지 말 것(예: "1,000,000명 3,000,000명 3백만" 같은 나열 금지). 큰 수는 "300만", "백만"처럼 입에 붙는 말로.
+- **영어는 자연스러운 추임새로만**("Yo", "Yeah", "For real" 같은 독립 한마디). 명사 앞에 억지로 붙이는 영어("No way 무기") 금지.
+- **훅**: 첫 줄의 핵심 한마디(숫자나 이름)를 마지막 줄에서 다시 짧게 되받아 치면 기억에 남습니다. 단 줄 수는 그대로.
+- **마지막 줄은 다큐 결론 금지**("~가 아니라 ~였다" 식 해설 X). 반전이나 뼈 있는 한 방으로.
 - 출력은 JSON 문자열 배열 하나만. 설명 금지.
 
 원문:
