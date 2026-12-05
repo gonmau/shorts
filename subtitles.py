@@ -15,6 +15,7 @@ import textfix  # noqa: F401  (글꼴에 없는 하이픈 등을 네모칸 대�
 BOX_W = 1000            # 이미지 박스 폭
 FONT_SIZE = 58
 MAX_LINES = 2
+CHUNK_LINES = max(1, min(2, int(os.environ.get("SUB_LINES") or 1)))   # 한 번에 보이는 자막은 기본 1줄(읽는 부담↓). SUB_LINES=2 로 예전 방식
 PAD_X, PAD_Y = 38, 22   # 패널 안쪽 여백
 MAX_TEXT_W = BOX_W - 2 * 64
 LINE_GAP = 8
@@ -81,13 +82,16 @@ def _nospace(t):
     return len(re.sub(r"\s+", "", str(t)))
 
 
-def split_chunks(sentence, max_lines=MAX_LINES):
+def split_chunks(sentence, max_lines=None):
     """문장을 (최대 max_lines줄에 들어가는) 자막 조각으로 나눈다. 쉼표 등 끊어 읽는 곳을 우선한다."""
+    max_lines = max_lines or CHUNK_LINES
     words = str(sentence).split()
     chunks, cur = [], []
     for w in words:
         trial = cur + [w]
-        if cur and len(wrap(" ".join(trial))) > max_lines:
+        if cur and len(wrap(" ".join(trial))) > max_lines and re.search(r"\d", cur[-1]) and re.match(r"^(명|년|개|원|일|월|위|배|번|곳|km|㎞|%|만|천|억|시간|달러|세)", w) and len(cur) > 1:
+            chunks.append(cur[:-1]); cur = [cur[-1], w]         # '19만 / 명이' 처럼 숫자와 단위가 갈라지지 않게 숫자 단어째 다음 조각으로
+        elif cur and len(wrap(" ".join(trial))) > max_lines:
             chunks.append(cur)
             cur = [w]
         elif cur and re.search(r"[,，、;:]$", cur[-1]) and _nospace(" ".join(cur)) >= 12:
@@ -100,7 +104,14 @@ def split_chunks(sentence, max_lines=MAX_LINES):
     # 마지막 조각이 너무 짧으면(외톨이) 앞 조각의 끝 단어를 가져와 균형을 맞춘다
     while len(chunks) >= 2 and _nospace(" ".join(chunks[-1])) < 9 and len(chunks[-2]) > 1:
         moved = chunks[-2][-1]
-        if _nospace(" ".join(chunks[-2][:-1])) < 9:
+        if len(chunks[-2]) > 1 and re.search(r"\d", chunks[-2][-2]) and re.match(r"^(명|년|개|원|일|월|위|배|번|곳|km|㎞|%|만|천|억|시간|달러|세)", moved):
+            moved = None
+        if moved is None:
+            if _nospace(" ".join(chunks[-2][:-2])) < 9 or len(chunks[-2]) < 3: break
+            moved2 = chunks[-2][-2:]
+            if len(wrap(" ".join(moved2 + chunks[-1]))) > max_lines: break
+            chunks[-2] = chunks[-2][:-2]; chunks[-1] = moved2 + chunks[-1]; continue
+        if _nospace(" ".join(chunks[-2][:-1])) < 9 or len(wrap(" ".join([moved] + chunks[-1]))) > max_lines:
             break
         chunks[-2] = chunks[-2][:-1]
         chunks[-1] = [moved] + chunks[-1]
@@ -156,7 +167,7 @@ def make_cues(timings, audio_duration, reveal=False, chars=False):
         ws = t.get("words") or []
         toks = str(t["text"]).split()
         if reveal and ws and len(toks) == len(ws):
-            if len(wrap(t["text"])) <= MAX_LINES:
+            if len(wrap(t["text"])) <= CHUNK_LINES:
                 parts = [toks]
             else:
                 parts = split_chunks(t["text"])
@@ -237,10 +248,11 @@ def region_stats(img, box_h=CAP_H + 40):
 def panel_alpha(luma, std):
     """사진이 밝거나 복잡할수록 패널을 진하게 (0.5 ~ 0.86)."""
     a = 0.50 + 0.28 * (luma / 255.0) + 0.14 * min(1.0, std / 70.0)
-    return max(0.5, min(0.86, a))
+    k = float(os.environ.get("SUB_PANEL") or 0.65)      # 패널 진하기 배율(1=예전). 글자 테두리가 있어 옅어도 읽힘
+    return max(0.5, min(0.86, a)) * k
 
 
-def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0, style="word"):
+def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0, style="word", dim=1.0):
     """BOX_W x CAP_H RGBA 배열. 패널은 아래쪽 기준으로 놓여 1줄/2줄 모두 바닥선이 같다.
     full 이 있으면(랩 자막) 전체 줄의 자리를 기준으로 패널/줄바꿈을 잡고 text(앞부분)의 단어만 보여준다. 가장 나중에 나온 단어는 노란색."""
     font = _font()
@@ -256,7 +268,7 @@ def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0, style="word"):
     panel = panel.resize((pw, ph), Image.Resampling.LANCZOS)
     img = Image.new("RGBA", (BOX_W, CAP_H), (0, 0, 0, 0))
     x0, y0 = (BOX_W - pw) // 2, CAP_H - ph - 6
-    alpha = int(255 * panel_alpha(luma, std))
+    alpha = int(255 * panel_alpha(luma, std) * dim)
     shade = Image.new("RGBA", (pw, ph), (10, 10, 14, 255))
     shade.putalpha(panel.point(lambda v: v * alpha // 255))
     img.alpha_composite(shade, (x0, y0))

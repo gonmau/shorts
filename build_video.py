@@ -989,6 +989,7 @@ def build_one(idx, item):
             im_ = make_highlight_image(o["text"], _st, crop=True)
             return im_, min(max(W * o["x"] / 100.0, im_.width / 2), W - im_.width / 2), min(max(H * o["y"] / 100.0, im_.height / 2), H - im_.height / 2), 1
         caption_clips.extend(overlays.make_clips(_rows, audio_duration, renderer=_hl_render))
+    _hl_spans = [(c[0], c[1]) for c in cues] if caption_mode == "script_hl" else []      # 핵심 문구가 뜨는 구간: 그동안 자막 패널을 더 옅게(시선 분산↓)
     if caption_mode != "highlight":
         # 대본 자막: 음성 속도에 맞춰 2줄 이내 조각으로 나눠 보여주고, 사진 밝기에 따라 패널 진하기를 조절
         stats = [subtitles.region_stats(im) for im in srcs]
@@ -1000,15 +1001,16 @@ def build_one(idx, item):
             std = max(stats[k][1] for k in idxs)
             print(f"  자막 {start:5.1f}s~{end:5.1f}s (밝기 {luma:3.0f}): {text}")
             _full = subtitles.FULL.get((round(start, 3), text))
+            _dim = 0.55 if any(h0 < end and start < h1 for h0, h1 in _hl_spans) else 1.0
             _t = start
             if _full and item.get("rap") and os.environ.get("RAP_POP", "1") != "0" and end - start > 0.25:
                 for _sc in (1.5, 1.25, 1.1):         # 단어가 나올 때 3프레임 동안 크게→작게 (팡!)
                     _d = min(1 / 24.0, end - _t)
-                    caption_clips.append(ImageClip(subtitles.render_caption(text, luma, std, full=_full, pop=_sc, style=_rv))
+                    caption_clips.append(ImageClip(subtitles.render_caption(text, luma, std, full=_full, pop=_sc, style=_rv, dim=_dim))
                                          .set_start(_t).set_duration(_d).set_position((IMG_BOX[0], cap_y)))
                     _t += _d
             cc = (
-                ImageClip(subtitles.render_caption(text, luma, std, full=_full, style=_rv))
+                ImageClip(subtitles.render_caption(text, luma, std, full=_full, style=_rv, dim=_dim))
                 .set_start(_t)
                 .set_duration(max(0.02, end - _t))
                 .set_position((IMG_BOX[0], cap_y))
