@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05 17:31",
- "channel_videos": 232,
- "normal": 178,
- "rap": 25,
+ "updated": "2026-12-06 05:52",
+ "channel_videos": 235,
+ "normal": 180,
+ "rap": 26,
  "both": 22,
  "privacy": {
-  "public": 201,
+  "public": 204,
   "private": 2,
   "?": 1
  },
@@ -775,7 +775,7 @@
     "privacy": "public",
     "date": "2026-10-18",
     "views": 3,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1887,7 +1887,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 184,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1911,7 +1911,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 45,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2223,11 +2223,35 @@
    }
   },
   {
+   "idx": 799,
+   "title": "이탈리아 오크 전쟁 2000명 사망",
+   "normal": {
+    "idx": 799,
+    "id": "GtMOR3G0OBw",
+    "privacy": "public",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 811,
    "title": "모로코 포르투갈 대패 왜 다시는 못갔을까",
    "normal": {
     "idx": 811,
     "id": "ny8h-IEHfb4",
+    "privacy": "public",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 825,
+   "title": "덩케르크모래전 투렌느 전술 승리",
+   "normal": {
+    "idx": 825,
+    "id": "-K7Hy_ubpBU",
     "privacy": "public",
     "date": "2026-12-05",
     "views": null,
@@ -2347,6 +2371,18 @@
    }
   },
   {
+   "idx": 860,
+   "title": "러중국경검문소160 24시간 언제든 열려!",
+   "rap": {
+    "idx": 920,
+    "id": "bGyzjDvoshI",
+    "privacy": "public",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 868,
    "title": "헤이그 조약 연합 재편 프랑스 봉쇄 비밀?",
    "normal": {
@@ -2361,8 +2397,7 @@
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   597,
-   614,
+   186,
    919
   ],
   "한 영상이 여러 소재에 연결": {},
@@ -2513,7 +2548,7 @@
     "privacy": "private"
    }
   ],
-  "완성됐지만 업로드 기록 없음(일반)": 202,
+  "완성됐지만 업로드 기록 없음(일반)": 203,
   "완성됐지만 업로드 기록 없음(랩)": [
    735,
    736,
