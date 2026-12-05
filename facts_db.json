@@ -99593,7 +99593,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0797_그리스·불가리아_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "render_fail": 1,
+    "render_fail": 2,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEH"
   },
   {
@@ -100114,7 +100114,7 @@
     "verify_note": "Battle of Alcácer Quibir",
     "confidence": "source",
     "created_at": "2026-12-01T21:36:41.251220+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -100306,7 +100306,14 @@
       "Morocco landmark",
       "Morocco culture"
     ],
-    "image_source": "commons"
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0811_모로코_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0811_모로코_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0811_모로코.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0811_모로코.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "1893년 베링해 조정, 미국 해경이 캐나다 어선을 체포",
@@ -103428,7 +103435,7 @@
     "verify_note": "Treaty of The Hague (1701)",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:59.279808+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -103444,7 +103451,80 @@
     "curate_score": 8,
     "curate_why": "전쟁·정치·숫자 강조",
     "rap_score": 6,
-    "curate_top": true
+    "curate_top": true,
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "source_text": "The Treaty of Den Haag, or Treaty of The Hague, was signed on 7 September 1701 between England, the Holy Roman Emperor Leopold I, and the United Provinces. It reconstituted the 1689 anti-French Grand Alliance in response to the issues that resulted in the War of the Spanish Succession.\n== Background ==\nThe wars of Louis XIV that began in 1667 led to a number of anti-French coalitions, the most significant being the so-called Grand Alliance formed on 20 December 1689 by England, the Dutch Republic and Emperor Leopold. They took part in the 1688-97 Nine Years' War with Spain joining in 1690 and Savoy in 1691. The 1697 Treaty of Ryswick ended the war but failed to resolve the issue of who would succeed Charles II of Spain.\nIn September 1665, Charles became the last Habsburg King of Spain at the age of three; suffering ill-health throughout his life, by 1697 he was childless and seemed unlikely to survive much longer. Weakened by a century of nearly continuous combat, Spain was no longer the dominant European power but the Spanish Empire remained largely intact, with territories in Italy, the Spanish Netherlands, the Philippines and large parts of the Americas.\nSince Charles' closest heirs were either Austrian Habsburgs or French Bourbons, the succession was of great significance to the European balance of power. Despite being long-time opponents, Louis XIV and William III tried to resolve the issue first in the Treaty of The Hague (1698), then the Treaty of London (1700). Negotiated by William and Louis, these partitioned the Spanish Empire without consulting either Emperor Leopold or Spain. Unsurprisingly, the Spanish refused to allow this and when Charles died on 1 November 1700, his will named his heir as Louis' grandson, Philip of Anjou, who became Philip V of Spain on 16 November.\n== Negotiations ==\nDespite the Partition Treaties, William had remained sceptical of Louis' intentions, given his history of negotiating while simultaneously planning military action and his decision to keep the French army in being after the end of the Nine Years War, rather than the usual practice of disbanding it. His suspicion appeared justified by the proclamation of Philip V but the Tory majority in Parliament would not go to war for the Spanish throne. They also objected to the territorial splits envisaged by the Treaties, specifically the award of Sicily and Naples to France, and tried to impeach the Whig leaders who approved them. As a result, William was forced to recognise Philip as king of Spain, but a foreign observer noted Tory opposition to war included the important qualifier 'so long as English commerce does not suffer.'\nLouis either failed to appreciate this or decided to ignore it, and embarked on a series of provocative moves. In early 1701, he registered Philip's claim to the French throne with the Parlement of Paris, raising the possibility of union with Spain, contrary to Charles' will. In February, French troops occupied the Spanish-controlled Duchy of Milan and Duchy of Mantua in Northern Italy, as well as and fortresses in the Spanish Netherlands previously held by the Dutch. This threatened the Dutch monopoly over the Scheldt granted by the 1648 Peace of Münster and English mercantile interests, since control of Antwerp and Ostend would allow France to blockade the Channel at will. Combined with the imposition of French tariffs on English imports and Spain's award of the lucrative Asiento contract on 27 August to the French Guinea Company, Tory opposition to war was gradually eroded.\nIn March, talks were held with Louis' representative the Comte d'Avaux, who made it clear he would neither comply with the 1700 Treaty or agree to concessions. Parliament now authorised the creation of an anti-French alliance and a force of 10,00",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 1,
+      "first": "1701년 9월 7일, 영국·레오폴드 1세가 이끄는 신성 로마 제국·네덜란드 연합공화국이 ‘헤이그 조약’에 서명했습니다.",
+      "sentences": 5
+    },
+    "narration": "1701년 9월 7일, 영국·레오폴드 1세가 이끄는 신성 로마 제국·네덜란드 연합공화국이 ‘헤이그 조약’에 서명했습니다. 이 조약은 1689년 결성된 반프랑스 대동맹을 다시 조직한 것으로, 세 나라가 공동 방어와 외교 전략을 재정비했음을 의미합니다.  \n\n당시 프랑스는 스페인 왕위 계승 문제를 이용해 이탈리아와 네덜란드 지역에 군대를 파병했고, 영국과 네덜란드의 무역 이익을 위협했습니다. 이러한 프랑스의 행동에 대응하기 위해 영국·신성 로마 제국·연합공화국은 공식적으로 연합을 선언했고, 이는 곧 스페인 왕위 계승 전쟁(1701‑1714)의 불씨가 되었습니다.  \n\n결국 헤이그 조약은 프랑스를 억제하려는 목적을 담았지만, 오히려 유럽 전역을 휘감은 대규모 전쟁을 촉발시킨 중요한 전환점이었습니다.",
+    "title_line1": "헤이그 조약 연합 재편",
+    "title_line2": "프랑스 봉쇄 비밀?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "헤이그 *조약* 서명"
+      },
+      {
+        "s": 2,
+        "text": "반프랑스 *연합*"
+      },
+      {
+        "s": 4,
+        "text": "*전쟁* 불씨 선언"
+      },
+      {
+        "s": 5,
+        "text": "*전쟁* 촉발"
+      }
+    ],
+    "image_queries": [
+      "Treaty of The Hague signing",
+      "anti-French alliance",
+      "Treaty of The Hague document",
+      "Treaty of The Hague declaration",
+      "Treaty of The Hague outbreak"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "헤이그조약",
+      "신성로마제국",
+      "레오폴드1세",
+      "스페인왕위계승",
+      "반프랑스대동맹"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "헤이그 조약 전후 사건",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1701‑9‑7",
+          "value": null,
+          "text": "조약 서명"
+        },
+        {
+          "label": "1701‑1714",
+          "value": null,
+          "text": "스페인 왕위 전쟁"
+        },
+        {
+          "label": "1689",
+          "value": null,
+          "text": "반프랑스 대동맹 결성"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "HMS Antelope는 1703년 건조 후 1741년에 완전히 재건되었다",
