@@ -99588,7 +99588,13 @@
     },
     "review_ok": true,
     "script_by": "claude-직접작성 2026-12-03",
-    "rap_score": 8
+    "rap_score": 8,
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0797_그리스·불가리아_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0797_그리스·불가리아_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "render_fail": 1,
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEH"
   },
   {
     "topic": "1282년 시칠리아 반란, 6주 만에 13,000명 프랑스인 사망·추방",
@@ -100164,7 +100170,10 @@
       "Moroccan victory celebration",
       "abandoned North Africa",
       "historic battle records",
-      "stopped European advance"
+      "stopped European advance",
+      "Battle of Alcácer Quibir",
+      "Morocco landmark",
+      "Morocco culture"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -100198,7 +100207,106 @@
         }
       ],
       "none": false
-    }
+    },
+    "ai_prompts": [
+      "A dramatic aerial view of a 16th‑century Portuguese fleet anchored off a rugged Moroccan coastline, sails torn and cannons silent, under a stormy sky.",
+      "Close‑up low angle of battered Portuguese infantry in faded armor stumbling through a desert oasis, dust swirling around broken muskets.",
+      "Wide shot of the battlefield near Ksar‑el‑Kebir at dawn, Moroccan cavalry charging across dunes while Portuguese pikemen form a shattered line.",
+      "Overhead perspective of the chaotic clash near Larache, smoke rising from artillery, scattered flags of Portugal and Morocco littering the sand.",
+      "Side view of Prince Daniel of Portugal on a warhorse leading his troops, his face obscured, as Moroccan spearmen break through the Portuguese ranks.",
+      "Mid‑level shot of a lone Moroccan standard bearer raising a banner over the fallen Portuguese camp, symbolizing a victory beyond the battle.",
+      "Panoramic view of the quiet Moroccan hills months after the battle, abandoned Portuguese forts crumbling into the landscape, indicating abandoned ambitions.",
+      "Tilted angle of a desolate coastal fortification with Portuguese insignia eroded, waves crashing, conveying the end of North African conquest dreams.",
+      "Intimate close‑up of aged parchment maps and inked battle reports from Portuguese and Moroccan archives, illuminated by candlelight, revealing the historic record.",
+      "Sunset silhouette of Moroccan defenders standing on a hilltop overlooking the battlefield, their spears pointing toward the sea, halting European advance."
+    ],
+    "ai_prompts_done": [
+      "A dramatic aerial view of a 16th‑century Portuguese fleet anchored off a rugged Moroccan coastline, sails torn and cannons silent, under a stormy sky.",
+      "Close‑up low angle of battered Portuguese infantry in faded armor stumbling through a desert oasis, dust swirling around broken muskets.",
+      "Wide shot of the battlefield near Ksar‑el‑Kebir at dawn, Moroccan cavalry charging across dunes while Portuguese pikemen form a shattered line.",
+      "Overhead perspective of the chaotic clash near Larache, smoke rising from artillery, scattered flags of Portugal and Morocco littering the sand.",
+      "Side view of Prince Daniel of Portugal on a warhorse leading his troops, his face obscured, as Moroccan spearmen break through the Portuguese ranks.",
+      "Mid‑level shot of a lone Moroccan standard bearer raising a banner over the fallen Portuguese camp, symbolizing a victory beyond the battle.",
+      "Panoramic view of the quiet Moroccan hills months after the battle, abandoned Portuguese forts crumbling into the landscape, indicating abandoned ambitions.",
+      "Tilted angle of a desolate coastal fortification with Portuguese insignia eroded, waves crashing, conveying the end of North African conquest dreams.",
+      "Intimate close‑up of aged parchment maps and inked battle reports from Portuguese and Moroccan archives, illuminated by candlelight, revealing the historic record.",
+      "Sunset silhouette of Moroccan defenders standing on a hilltop overlooking the battlefield, their spears pointing toward the sea, halting European advance."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic aerial view of a 16th‑century Portuguese fleet anchored off a rugged "
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close‑up low angle of battered Portuguese infantry in faded armor stumbling thro"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide shot of the battlefield near Ksar‑el‑Kebir at dawn, Moroccan cavalry chargi"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Overhead perspective of the chaotic clash near Larache, smoke rising from artill"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Side view of Prince Daniel of Portugal on a warhorse leading his troops, his fac"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Mid‑level shot of a lone Moroccan standard bearer raising a banner over the fall"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Panoramic view of the quiet Moroccan hills months after the battle, abandoned Po"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Tilted angle of a desolate coastal fortification with Portuguese insignia eroded"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Intimate close‑up of aged parchment maps and inked battle reports from Portugues"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sunset silhouette of Moroccan defenders standing on a hilltop overlooking the ba"
+      }
+    ],
+    "image_queries_done": [
+      "Portuguese defeat",
+      "Ksar el Kebir battlefield",
+      "royal heir leading troops",
+      "Moroccan victory celebration",
+      "abandoned North Africa",
+      "historic battle records",
+      "stopped European advance",
+      "Battle of Alcácer Quibir",
+      "Morocco landmark",
+      "Morocco culture"
+    ],
+    "image_source": "commons"
   },
   {
     "topic": "1893년 베링해 조정, 미국 해경이 캐나다 어선을 체포",
@@ -101370,7 +101478,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0842_프랑스_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "render_fail": 2,
+    "render_fail": 3,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_"
   },
   {
@@ -103004,7 +103112,7 @@
     "verify_note": "China–Russia border",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:29.401437+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -103018,7 +103126,72 @@
     "curate_score": 8,
     "curate_why": "160개 국경, 숫자·전쟁 가산",
     "rap_score": 6,
-    "curate_top": true
+    "curate_top": true,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "After the final demarcation carried out in the early 2000s, the Chinese–Russian border or the Sino-Russian border measures 4,209.3 kilometres (2,615.5 mi), and is the world's fifth-longest international border. According to the Russian border agency, as of October 1, 2013, there are more than 160 land border crossings between Russia and China, all of which are open 24 hours. There are crossing points established by the treaty including railway crossings, highway crossings, river crossing, and mostly ferry crossings.\n== Description ==\nThe eastern border section is over 4,000 kilometres (2,500 mi) in length. According to a joint estimate published in 1999, it measured at 4,195 kilometres (2,607 mi). It starts at the eastern China–Mongolia–Russia tripoint (49°50′42.3″N 116°42′46.8″E), marked by the border monument called  Tarbagan-Dakh (Ta'erbagan Dahu, Tarvagan Dakh). From the tripoint, the border line runs north-east, until it reaches the Argun River. The border follows that river to the Amur River, and to the confluence of the latter with the Ussuri River. It divides the Bolshoy Ussuriysky Island at the confluence of the two rivers, and then runs south along the Ussuri. The border crosses Lake Khanka, and finally runs to the south-west. The China–Russia border ends when it reaches the Tumen River, which is the northern border of  North Korea. The end point of the China–Russia border, and the China–North Korea–Russia tripoint, at (42°25′N 130°36′E), is located only a few kilometers before the river flows into the Pacific Ocean, the other end of the North Korea–Russia border.\nThe much shorter (about 55 kilometres (34 mi)) western border section is between Russia's Altai Republic and China's Xinjiang. It runs in the mostly snow-covered high elevation area of the Altai Mountains. Its western end point is the China–Kazakhstan–Russia tripoint, whose location is defined by the trilateral agreement as 49°06′54″N 87°17′12″E, elevation, 3327 m. Its eastern end is the western China–Mongolia–Russia tripoint, at the top of the peak Tavan Bogd Uul (Mt Kuitun), at the coordinates 49°10′13.5″N 87°48′56.3″E, elevation 4374 m.\n== History ==\n=== Tsarist era (pre-1917) ===\nToday's Sino-Russian border line is mostly inherited by Russia (with minor adjustments) from the Soviet Union, while the Sino-Soviet border line was essentially the same as the border between the Russian and Qing Empires, settled by a number of treaties from the 17th through to the 19th centuries. Border issues first became an issue following Russia's rapid expansion into Siberia in the 17th century, with intermittent skirmishes occurring between them and Qing China. Below is a list of important border treaties, along with the indication as to which section of today's Sino-Russian border were largely set by them:\nTreaty of Nerchinsk (1689) – this covered the far eastern section of the border, creating a line along the Argun River and Shilka River, then proceeding overland via the Stanovoy Mountains, and then along the Uda river, terminating at the Tugur peninsula by the Sea of Okhotsk.\nTreaty of Kyakhta (1727), plus supplementary protocols of the same year – these were concerned mostly with the border line that is currently the Mongolia–Russia border (Mongolia then being part of China), this fixing a line from the river Irtysh in the west to the Argun in the east.\nTreaty of Aigun (1858) – this shifted the eastern border to run along the Amur River out to the Okhotsk.\nConvention of Peking (1860) – this finalised the eastern stretch of the border, with China ceding to Russia the territory of modern Primorsky Krai and southern Khabarovsk Krai, created the short border between Russia and the Korean Peninsula, leaving Noktundo at the Russian side and blocking China's access to the Sea o",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)"
+      ],
+      "advice": [
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "4,209 km에 달하는 한·러 국경, 24시간 열려 있는 검문소는 160곳이 넘습니다.",
+      "sentences": 7
+    },
+    "review_needed": true,
+    "narration": "4,209 km에 달하는 한·러 국경, 24시간 열려 있는 검문소는 160곳이 넘습니다.  \n\n2000년대 초 최종 경계선이 확정된 뒤 러시아 국경청(2013년 10월 기준)은 양국 사이에 160여 개의 육교·철도·페리 검문소가 존재한다는 자료를 발표했습니다.  \n\n이 중 절반 이상은 강이나 해협을 건너는 페리 검문소로, 차가 아닌 배를 타고 아뮤르·우수리·카한카 강을 오갑니다. 배가 오가는 구간은 물류와 인적 이동이 끊임없이 이어지는 살아있는 ‘수로 교차점’이라 할 수 있습니다.  \n\n반면 육교와 철도 검문소는 동부와 서부의 주요 교통 축을 연결하는 제한된 구간에만 배치돼, 육로 이동을 담당합니다.  \n\n모든 검문소가 24시간 운영되기 때문에, 양국 간 교역과 여행은 언제든지 흐를 준비가 되어 있습니다. 이는 한·러 관계의 핵심 인프라가 얼마나 견고한지를 보여줍니다.",
+    "title_line1": "러중국경검문소160",
+    "title_line2": "24시간 언제든 열려!",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "160개 검문소 *24시*"
+      },
+      {
+        "s": 3,
+        "text": "절반은 *페리*"
+      },
+      {
+        "s": 6,
+        "text": "모두 *24시* 운영"
+      }
+    ],
+    "image_queries": [
+      "Russia China 24 hour checkpoint",
+      "Russia China border crossing",
+      "Ferry crossing Amur River",
+      "River junction shipping",
+      "Russia China railroad crossing",
+      "24 hour border operation",
+      "China Russia border infrastructure"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "검문소",
+      "페리",
+      "육교",
+      "인프라"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "bignum",
+      "title": "한·러 국경 규모",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "km",
+      "rows": [
+        {
+          "label": "길이",
+          "value": null,
+          "text": "4,209 km"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "1801년 바다호스 조약, 포르투갈이 올리벤자(Olivenza)를 스페인(Spain)에 넘기고 영국 선박을 차단한 뒤 20 million francs를 받는다",
@@ -104666,7 +104839,7 @@
     "verify_note": "Hook and Cod wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:17.719280+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104694,7 +104867,7 @@
     "verify_note": "Lewis gun",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:17.719280+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104720,7 +104893,7 @@
     "verify_note": "Theodoros Pangalos",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:23.327254+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104746,7 +104919,7 @@
     "verify_note": "Alexander Nevsky",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:23.327254+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104772,7 +104945,7 @@
     "verify_note": "Horned helmet of Henry VIII",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:28.746236+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104800,7 +104973,7 @@
     "verify_note": "Bayezid II",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:28.746236+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104828,7 +105001,7 @@
     "verify_note": "Maximilian III Joseph",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:57.373618+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104856,7 +105029,7 @@
     "verify_note": "Austro-Prussian rivalry",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:57.373618+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104884,7 +105057,7 @@
     "verify_note": "Augustus III of Poland",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:57.373618+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104910,7 +105083,7 @@
     "verify_note": "Spanish–Ottoman Wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:23.683985+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104936,7 +105109,7 @@
     "verify_note": "Francisco Solano López",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:23.683985+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104962,7 +105135,7 @@
     "verify_note": "Italian campaigns of the French Revolutionary Wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:23.683985+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -104990,7 +105163,7 @@
     "verify_note": "First French Empire",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:44.201452+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105016,7 +105189,7 @@
     "verify_note": "Napoleonic Wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:44.201452+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105044,7 +105217,7 @@
     "verify_note": "Battle of Leipzig",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:44.201452+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105072,7 +105245,7 @@
     "verify_note": "Eight-Nation Alliance",
     "confidence": "source",
     "created_at": "2026-12-03T20:48:02.836065+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105098,7 +105271,7 @@
     "verify_note": "United States Army",
     "confidence": "source",
     "created_at": "2026-12-03T20:48:02.836065+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105124,7 +105297,7 @@
     "verify_note": "Casper ten Boom",
     "confidence": "source",
     "created_at": "2026-12-03T20:48:02.836065+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105152,7 +105325,7 @@
     "verify_note": "Illyrian Provinces",
     "confidence": "source",
     "created_at": "2026-12-03T20:48:33.832311+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105178,7 +105351,7 @@
     "verify_note": "Tribe of Reuben",
     "confidence": "source",
     "created_at": "2026-12-03T20:48:33.832311+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105206,7 +105379,7 @@
     "verify_note": "Lost Peninsula",
     "confidence": "source",
     "created_at": "2026-12-03T20:49:48.175640+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105234,7 +105407,7 @@
     "verify_note": "German revolution of 1918–1919",
     "confidence": "source",
     "created_at": "2026-12-03T20:49:48.175640+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105262,7 +105435,7 @@
     "verify_note": "Fashoda Incident",
     "confidence": "source",
     "created_at": "2026-12-03T20:49:53.424686+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105288,7 +105461,7 @@
     "verify_note": "Poaching",
     "confidence": "source",
     "created_at": "2026-12-03T20:49:53.424686+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105316,7 +105489,7 @@
     "verify_note": "Korea under Japanese rule",
     "confidence": "source",
     "created_at": "2026-12-03T20:49:53.424686+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "텍사스 사령관이 남부 연합에 130만 달러 규모의 군수물자를 넘긴 사건",
@@ -105332,7 +105505,7 @@
     "verify_note": "David E. Twiggs",
     "confidence": "source",
     "created_at": "2026-12-03T20:50:17.154635+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "1969년 다만스크 섬에서 7개월간 이어진 소련·중국 무력 충돌",
@@ -105348,7 +105521,7 @@
     "verify_note": "Sino-Soviet border conflict",
     "confidence": "source",
     "created_at": "2026-12-03T20:50:17.154635+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "알폰소 1세는 이탈리아 반도에서 가장 진보된 총기 공장을 직접 소유했다",
@@ -105364,7 +105537,7 @@
     "verify_note": "Alfonso I d'Este",
     "confidence": "source",
     "created_at": "2026-12-03T20:50:43.371900+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "앙리 1세는 프랑스 종교 전쟁 중 왕의 경호원에게 암살당했다",
@@ -105380,7 +105553,7 @@
     "verify_note": "Henri I, Duke of Guise",
     "confidence": "source",
     "created_at": "2026-12-03T20:50:43.371900+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "프리드리히 2세가 로열 프러시아를 합병하고 스스로 ‘프러시아의 왕’이라 선언한 사건",
@@ -105396,7 +105569,7 @@
     "verify_note": "Frederick the Great",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:21.418842+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "볼리비아가 독립 이후 190번 넘는 쿠데타와 혁명을 겪은 사실",
@@ -105412,7 +105585,7 @@
     "verify_note": "Coups d'état in Bolivia",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:21.418842+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105438,7 +105611,7 @@
     "verify_note": "Paraguayan Army",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:25.324223+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105464,7 +105637,7 @@
     "verify_note": "Succession crisis",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:25.324223+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105492,7 +105665,7 @@
     "verify_note": "James Wolfe",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:25.324223+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105520,7 +105693,7 @@
     "verify_note": "Carnatic wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:28.703293+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -105548,7 +105721,7 @@
     "verify_note": "Franco-Polish alliance",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:28.703293+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
