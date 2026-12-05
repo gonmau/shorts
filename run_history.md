@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-05 13:12:21 (KST) · 기록 2667건 · 소재 920개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-05 13:23:59 (KST) · 기록 2673건 · 소재 920개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -13,7 +13,7 @@
 | apply_review | 234 | 0 | 1분 3초 |
 | approve | 82 | 0 | 20초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 137 | 0 | 20시간 34분 |
+| build_video | 138 | 0 | 20시간 43분 |
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -22,16 +22,16 @@
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
 | export_review | 91 | 0 | 21초 |
-| fetch_images | 263 | 9 | 3시간 10분 |
+| fetch_images | 264 | 9 | 3시간 10분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
 | generate_script | 296 | 0 | 3시간 1분 |
 | generate_tts | 146 | 0 | 42분 20초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 140 | 0 | 3분 31초 |
+| make_thumbnail | 141 | 0 | 3분 31초 |
 | promote_ready | 234 | 0 | 55초 |
-| rap_short | 130 | 4 | 43분 2초 |
+| rap_short | 133 | 4 | 44분 16초 |
 | redo_videos | 43 | 0 | 15초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
@@ -49,6 +49,12 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 13:23 | PC | rap_short | rap_short.py beat --index 919 --bpm 92 --style auto | ✅ | 10초 |  |
+| 13:23 | PC | build_video | build_video.py --index 919 --channel gonmauY --handle @gonmauY | ✅ | 8분 8초 |  |
+| 13:23 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 919 | ✅ | 0초 |  |
+| 13:14 | PC | rap_short | rap_short.py flow --index 919 --bpm 92 | ✅ | 1분 2초 |  |
+| 13:13 | PC | rap_short | rap_short.py fill-gaps --index 919 | ✅ | 1초 |  |
+| 13:13 | PC | fetch_images | fetch_images.py --index 919 | ✅ | 1초 |  |
 | 13:05 | PC | upload_to_youtube | upload_to_youtube.py --indexes 919 | ✅ | 1분 57초 |  |
 | 13:03 | PC | rap_short | rap_short.py beat --index 919 --bpm 92 --style auto | ✅ | 8초 |  |
 | 13:03 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 919 | ✅ | 1초 |  |
