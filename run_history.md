@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-05 23:25:38 (KST) · 기록 2720건 · 소재 921개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-06 07:19:47 (KST) · 기록 2721건 · 소재 921개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 66 | 0 | 1시간 11분 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
-| 쇼츠 | 141 | 8 | 12시간 17분 |
+| 쇼츠 | 142 | 8 | 12시간 17분 |
 | 코드업데이트 | 163 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-06
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 07:19 | Actions | 쇼츠 | culture-shorts-pipeline #150 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/47574218409 |
 
 ### 2026-12-05
 
@@ -1804,60 +1810,3 @@
 | 09:22 | PC | 코드업데이트 | gonmau/shorts: 1개 (common.py) | ✅ |  |  |
 | 09:20 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 50초 |  |
 | 09:15 | PC | 코드업데이트 | gonmau/shorts: 6개 (build_video.py, generate_culture_facts.py, generate_script.py, local_ui.py, pipeline_settings.py, wiki_source.py) | ✅ |  |  |
-
-### 2026-11-06
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 11:57 | PC | upload_to_youtube | upload_to_youtube.py --indexes 513 --daily-max 20 | ✅ | 23초 |  |
-| 11:57 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 513 | ✅ | 1초 |  |
-| 11:53 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 513 | ✅ | 1초 |  |
-| 11:53 | PC | build_video | build_video.py --index 513 --channel gonmauY --handle @gonmauY | ✅ | 17분 36초 |  |
-| 11:36 | PC | generate_script | generate_script.py --extras-only --index 513 | ✅ | 1초 |  |
-| 11:36 | PC | redo_videos | redo_videos.py --indexes 513 | ✅ | 0초 |  |
-| 11:36 | PC | promote_ready | promote_ready.py --start 513 | ✅ | 0초 |  |
-| 11:36 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 11:26 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 513 | ✅ | 0초 |  |
-| 11:26 | PC | build_video | build_video.py --index 513 --channel gonmauY --handle @gonmauY | ✅ | 12분 21초 |  |
-| 11:14 | PC | generate_script | generate_script.py --extras-only --index 513 | ✅ | 2초 |  |
-| 11:14 | PC | promote_ready | promote_ready.py --start 513 | ✅ | 0초 |  |
-| 11:14 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:14 | PC | generate_tts | generate_tts.py --index 513 | ✅ | 27초 |  |
-| 10:14 | PC | promote_ready | promote_ready.py --start 513 | ✅ | 0초 |  |
-| 10:14 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 09:30 | PC | generate_tts | generate_tts.py --index 513 | ✅ | 30초 |  |
-| 09:30 | PC | promote_ready | promote_ready.py --start 513 | ✅ | 0초 |  |
-| 09:30 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 09:09 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 11초 |  |
-| 09:08 | PC | fetch_images | fetch_images.py --index 513 --scene 1 --source commons --type photo | ✅ | 11초 |  |
-| 09:07 | PC | fetch_images | fetch_images.py --index 513 --scene 1 --source pixabay --type photo | ✅ | 1초 |  |
-| 09:06 | PC | fetch_images | fetch_images.py --index 513 --scene 1 --source pixabay --type illustration | ✅ | 1초 |  |
-| 09:02 | PC | fetch_images | fetch_images.py --index 513 --scene 1 --source commons --type photo | ✅ | 3초 |  |
-| 09:01 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 19초 |  |
-| 08:52 | PC | fetch_images | fetch_images.py --limit 1 --start 513 --any | ✅ | 1분 23초 |  |
-| 08:51 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 513 | ✅ | 1초 |  |
-| 08:51 | PC | promote_ready | promote_ready.py --start 513 | ✅ | 0초 |  |
-| 08:51 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 08:47 | PC | export_review | export_review.py --limit 1 --start 513 | ✅ | 0초 |  |
-| 08:47 | PC | generate_script | generate_script.py --limit 1 --start 513 | ✅ | 7초 |  |
-| 08:47 | PC | promote_ready | promote_ready.py --start 513 | ✅ | 0초 |  |
-| 08:47 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 08:47 | PC | approve | approve.py --limit 1 --start 513 | ✅ | 0초 |  |
-| 08:40 | PC | resync_meta | resync_meta.py --indexes 513 | ✅ | 7초 |  |
-| 08:23 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 00:45 | PC | check_uploads | check_uploads.py | ✅ | 7초 |  |
-| 00:44 | PC | upload_to_youtube | upload_to_youtube.py --indexes 496 --daily-max 20 | ✅ | 21초 |  |
-| 00:43 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 496 | ✅ | 1초 |  |
-| 00:36 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 496 | ✅ | 1초 |  |
-| 00:36 | PC | build_video | build_video.py --index 496 --channel gonmauY --handle @gonmauY | ✅ | 14분 16초 |  |
-| 00:22 | PC | generate_tts | generate_tts.py --index 496 | ✅ | 34초 |  |
-| 00:21 | PC | generate_script | generate_script.py --extras-only --index 496 | ✅ | 1초 |  |
-| 00:21 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 00:21 | PC | redo_videos | redo_videos.py --indexes 496 | ✅ | 0초 |  |
-| 00:21 | PC | promote_ready | promote_ready.py --start 496 | ✅ | 0초 |  |
-| 00:18 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 496 | ✅ | 1초 |  |
-| 00:18 | PC | build_video | build_video.py --index 496 --channel gonmauY --handle @gonmauY | ✅ | 14분 26초 |  |
-| 00:04 | PC | generate_script | generate_script.py --extras-only --index 496 | ✅ | 2초 |  |
-| 00:04 | PC | redo_videos | redo_videos.py --indexes 496 | ✅ | 0초 |  |
-| 00:04 | PC | promote_ready | promote_ready.py --start 496 | ✅ | 0초 |  |
-| 00:04 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
