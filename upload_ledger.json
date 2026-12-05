@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-05 06:11",
- "channel_videos": 227,
- "normal": 174,
- "rap": 24,
- "both": 21,
+ "updated": "2026-12-05 17:31",
+ "channel_videos": 232,
+ "normal": 178,
+ "rap": 25,
+ "both": 22,
  "privacy": {
-  "public": 197,
-  "private": 2
+  "public": 201,
+  "private": 2,
+  "?": 1
  },
  "rows": [
   {
@@ -1566,6 +1567,18 @@
    }
   },
   {
+   "idx": 519,
+   "title": "라오스 1인당 171킬로 하루에 얼마나?",
+   "normal": {
+    "idx": 519,
+    "id": "zS9pvlg29dI",
+    "privacy": "public",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 521,
    "title": "이집트 무슬림형제단 6번 탄압, 수백만 모임?",
    "normal": {
@@ -1874,7 +1887,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 184,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1898,7 +1911,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 45,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2210,6 +2223,30 @@
    }
   },
   {
+   "idx": 811,
+   "title": "모로코 포르투갈 대패 왜 다시는 못갔을까",
+   "normal": {
+    "idx": 811,
+    "id": "ny8h-IEHfb4",
+    "privacy": "public",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 826,
+   "title": "테우토부르크 숲전 아르미니우스 배신?",
+   "normal": {
+    "idx": 826,
+    "id": "y8w67ptTiYk",
+    "privacy": "public",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 828,
    "title": "소므 전투, 100만 사 기계화 전쟁의 파괴",
    "normal": {
@@ -2219,6 +2256,14 @@
     "date": "2026-12-04",
     "views": null,
     "missing": false
+   },
+   "rap": {
+    "idx": 919,
+    "id": "tSVvATX6umc",
+    "privacy": "",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": true
    }
   },
   {
@@ -2300,12 +2345,33 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 868,
+   "title": "헤이그 조약 연합 재편 프랑스 봉쇄 비밀?",
+   "normal": {
+    "idx": 868,
+    "id": "fARu8h_uIqQ",
+    "privacy": "public",
+    "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
-  "채널에 없는 연결(삭제됨)": [],
+  "채널에 없는 연결(삭제됨)": [
+   597,
+   614,
+   919
+  ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "l4UaXwvmgWw",
+    "title": "소므 전투, 141일간의 지옥 | 역사 랩",
+    "privacy": "public"
+   },
    {
     "id": "e_SAS5pRYi0",
     "title": "미국 잠수함, 호수 박물관 랩으로 듣는 이야기",
