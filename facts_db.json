@@ -106678,6 +106678,41 @@
     "video_path_beatless": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0919_프랑스.mp4",
     "youtube_id": "tSVvATX6umc",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-05T13:05:47.622654+09:00"
+    "uploaded_at": "2026-12-05T13:05:47.622654+09:00",
+    "thumb_opts": {
+      "scale1": 1.0,
+      "scale2": 1.0,
+      "angle": 0.0,
+      "dy": 0,
+      "tag": true,
+      "tag_text": "",
+      "tag_color": "#EB1414",
+      "tag_fg": "#FFFFFF",
+      "font": "gugi",
+      "band": "none",
+      "band_color": "#FFE200",
+      "band_opacity": 100,
+      "band_w": 90,
+      "band_h": 1.0,
+      "band_angle": -2.0,
+      "band_dy": 0,
+      "color1": "#ffffff",
+      "color2": "#000000",
+      "text1": "",
+      "text2": "",
+      "colors1": {
+        "0": "#4df7df",
+        "1": "#dbc767",
+        "2": "#d657eb",
+        "3": "#ed1010"
+      },
+      "sizes1": {},
+      "colors2": {
+        "0": "#fffcfc",
+        "1": "#fffcfc",
+        "2": "#fffcfc"
+      },
+      "sizes2": {}
+    }
   }
 ]
