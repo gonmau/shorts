@@ -106000,7 +106000,7 @@
     "verify_note": "Battle of the Somme",
     "confidence": "source",
     "created_at": "2026-12-01T21:39:20.134320+00:00",
-    "status": "video_done",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -106171,6 +106171,7 @@
     "srt_path": "/home/runner/work/shorts/shorts/videos/0918_프랑스.srt",
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/0918_프랑스_rap.mp4",
     "status_v6": "video_done",
-    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0918_프랑스.mp4"
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0918_프랑스.mp4",
+    "reject_reason": "라임이 같은 단어 반복·원문에 없는 기간 표현"
   }
 ]
