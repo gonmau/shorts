@@ -1,0 +1,43 @@
+name: culture-fix-title
+# 제목 줄을 고치고 (이미 올라간 영상이면 유튜브 제목도 바꾸고) 썸네일을 다시 붙인다
+on:
+  workflow_dispatch:
+    inputs:
+      index:
+        description: "소재 번호"
+        required: true
+      line1:
+        description: "새 제목 첫 줄"
+        required: true
+      line2:
+        description: "새 제목 둘째 줄 (비우면 그대로)"
+        default: ""
+concurrency:
+  group: culture-fix-title
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: "1"
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python fix_title.py --index "${{ github.event.inputs.index }}" --line1 "${{ github.event.inputs.line1 }}" ${{ github.event.inputs.line2 != '' && format('--line2 "{0}"', github.event.inputs.line2) || '' }}
+      - name: DB 커밋
+        run: |
+          git config user.name "culture-shorts-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add facts_db.json
+          git diff --cached --quiet || git commit -m "chore: 제목 수정 [skip ci]"
+          git pull --rebase -X theirs && git push || true

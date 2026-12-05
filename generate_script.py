@@ -438,6 +438,10 @@ def parse_title(text):
         return None
     if any(len(x) > TITLE_MAX_CHARS for x in lines):
         return None
+    for x in lines:        # 글자 수 제한에 걸려 끝이 잘린 제목('100만 사')을 걸러 다시 쓰게 한다: 12자 이상이고 마지막 단어가 받침 없는 한 글자 조각이면 의심
+        t = x.split()[-1] if x.split() else ""
+        if len(x.split()) >= 2 and len(x) >= 11 and len(t) == 1 and re.match(r"[가-힣]", t) and t not in "왜큰새한전몇꼴뜻땅곳값힘수별길말돈밥술집문불물산섬강꿈법벽빛책칼총탑팔해달밤눈입손발귀코뼈피비꽃쌀소개닭차바":
+            return None
     if not all(is_korean_title(x) for x in lines):
         return None  # 영어가 섞이면 재시도
     return lines[0], lines[1]
