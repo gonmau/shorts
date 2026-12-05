@@ -82040,7 +82040,7 @@
     "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0659_일본_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "render_fail": 1,
+    "render_fail": 2,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEHOLD"
   },
   {
@@ -101705,7 +101705,7 @@
     "verify_note": "German–Spanish Treaty (1899)",
     "confidence": "source",
     "created_at": "2026-12-01T21:52:42.850612+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -101767,7 +101767,12 @@
       "German Spanish Treaty 1899",
       "German New Guinea island",
       "German colonial administration",
-      "Pacific island map"
+      "Pacific island map",
+      "German–Spanish Treaty (1899)",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people"
     ],
     "highlights": [
       {
@@ -101782,7 +101787,119 @@
         "s": 5,
         "text": "*돈* 큰 변혁"
       }
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0839_스페인·독일_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0839_스페인·독일_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A dramatic aerial view of a German naval fleet anchored near a lush Pacific island, 1890s style, with steamships and colonial flags waving, sunrise lighting.",
+      "Close-up low-angle shot of a German officer handing a sealed treaty parchment to a Spanish diplomat on a wooden desk inside a grand colonial office, 1899 interior.",
+      "Wide panoramic scene of a bustling colonial port on a Pacific island, German flags raised, merchants loading crates of gold coins, late 19th‑century architecture.",
+      "Overhead map illustration style showing the transfer of island territories from Spain to Germany, with inked borders and miniature ship icons, 1899 cartographic aesthetic.",
+      "Medium shot of a German colonial governor standing on a hill overlooking a tropical coastline, surveying newly acquired islands, with period uniforms and tropical foliage.",
+      "Tilted perspective of a German survey team planting a flag on a small Pacific island, tropical jungle background, 1890s expedition gear and equipment.",
+      "Side view of a German steamship sailing away from a Spanish colonial harbor, smoke plumes, distant volcanic island silhouettes, late 19th‑century maritime scene.",
+      "High-angle view of German administrative buildings being constructed on a Pacific island, workers in period clothing, tropical landscape under a bright sky.",
+      "Dynamic low-angle shot of German soldiers marching along a beach, flag‑staffs raised, with distant islands on the horizon, evoking colonial expansion.",
+      "Soft focus wide shot of a tranquil Pacific shoreline at dusk, German and Spanish flags half‑submerged in sand, symbolizing the treaty’s impact on the region."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "Michelle-Maria",
+        "page": "https://pixabay.com/photos/bora-bora-french-polynesia-sunset-685303/",
+        "id": 685303
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "olilynch",
+        "page": "https://pixabay.com/photos/language-learning-books-education-2345801/",
+        "id": 2345801
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Julius_Silver",
+        "page": "https://pixabay.com/photos/new-zealand-volcano-crater-3018634/",
+        "id": 3018634
+      },
+      {
+        "scene": 4,
+        "source": "commons",
+        "user": "Dr. Wolfgang PFÄFFL",
+        "license": "CC BY-SA 4.0",
+        "title": "2014 Old Moshi former german administration building.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2014_Old_Moshi_former_german_administration_building.jpg",
+        "id": "c:67856466"
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/australia-continent-geography-map-62823/",
+        "id": 62823
+      },
+      {
+        "scene": 6,
+        "source": "commons",
+        "user": "Unknown (But before German-Spanish Treaty of 1899)",
+        "license": "Public domain",
+        "title": "German Language Postcard of Natives of Truk, Micronesia.png",
+        "page": "https://commons.wikimedia.org/wiki/File:German_Language_Postcard_of_Natives_of_Truk,_Micronesia.png",
+        "id": "c:37776794"
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "LoboStudioHamburg",
+        "page": "https://pixabay.com/photos/tempodrom-berlin-architecture-1266337/",
+        "id": 1266337
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "lapping",
+        "page": "https://pixabay.com/photos/post-mill-nativity-village-jena-2480224/",
+        "id": 2480224
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "PeterDargatz",
+        "page": "https://pixabay.com/photos/berlin-wall-car-graffiti-wall-art-50727/",
+        "id": 50727
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "_Lliein",
+        "page": "https://pixabay.com/photos/tiger-turtle-people-stairs-7011048/",
+        "id": 7011048
+      }
+    ],
+    "image_queries_done": [
+      "German Pacific island purchase",
+      "German Spanish Treaty 1899",
+      "German New Guinea island",
+      "German colonial administration",
+      "Pacific island map",
+      "German–Spanish Treaty (1899)",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people"
+    ],
+    "image_source": "pixabay",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0839_스페인·독일.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0839_스페인·독일.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "Lb2czTsrj50",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-06T07:17:58.679314+09:00"
   },
   {
     "topic": "우르반 6세(Urban VI), 추카드가 아닌 인물이 교황이 된 마지막 사례",
@@ -102479,7 +102596,7 @@
     "verify_note": "Asiatic-Pacific theater",
     "confidence": "source",
     "created_at": "2026-12-01T21:53:52.291405+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -102493,7 +102610,191 @@
     "curate_score": 7,
     "curate_why": "두 장군, 숫자·전쟁 가산",
     "rap_score": 5,
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "hook_variant": "A",
+    "source_text": "The Asiatic-Pacific theater was the theater of operations of U.S. forces during World War II in and around the Pacific Ocean. From mid-1942 until the end of the war in 1945, there were two U.S. operational commands in the Pacific. The Pacific Ocean Areas (POA), divided into the Central Pacific Area, the North Pacific Area and the South Pacific Area, were commanded by Fleet Admiral Chester W. Nimitz, Commander-in-Chief Pacific Ocean Areas. The South West Pacific Area (SWPA) was commanded by General of the Army Douglas MacArthur, Supreme Allied Commander South West Pacific Area. During 1945, the United States added the United States Strategic Air Forces in the Pacific, commanded by General Carl A. Spaatz.\nBecause of the complementary roles of the United States Army and the United States Navy in conducting war, the Pacific Theater had no single Allied or U.S. commander (comparable to General of the Army Dwight D. Eisenhower in the European Theater of Operations). No actual command existed; rather, the Asiatic-Pacific Theater was divided into SWPA, POA, and other forces and theaters, such as the China Burma India Theater.\n== Major campaigns and battles ==\n=== Pacific Ocean Area ===\n==== North Pacific Area ====\nAleutian Islands Campaign, 1942–43\nBattle of the Komandorski Islands, March 1943\n==== Central Pacific Area ====\nAttack on Pearl Harbor, 7 December 1941\nBattle of Guam, 8–10 December 1941\nBattle of Wake Island, 8–23 December 1941\nJapanese occupation of the Gilbert Islands, 9 December 1941 - August 1945\nMarshalls–Gilberts raids, 1 February 1942\nDoolittle Raid, 18 April 1942\nJapanese occupation of Nauru, 26 August 1942 - September 1945\nBattle of Midway, 4–7 June 1942\nMakin Island raid, 17–18 August 1942\nGilbert and Marshall Islands campaign, November 1943 – February 1944\nBattle of Tarawa, 20–23 November 1943\nBattle of Makin, 20–23 November 1943\nBattle of Kwajalein, 31 January – 3 February 1944\nRaid on Truk, 17–18 February 1944\nBattle of Eniwetok, 17–23 February 1944\nMariana and Palau Islands campaign, 1944\nBattle of Saipan, June 1944\nBattle of the Philippine Sea, June 1944\nBattle of Guam, July – August 1944\nBattle of Tinian, July – August 1944\nBattle of Peleliu, September – November 1944\nBattle of Angaur, September – October 1944\nBattle of Leyte Gulf, October 1944\nBattle of the Sibuyan Sea, October 1944\nBattle off Cape Engaño, October 1944\nVolcano and Ryukyu Islands campaign, 1945\nBattle of Iwo Jima, February 1945\nBattle of Okinawa, April 1945\n==== South Pacific Area ====\nGuadalcanal campaign, August 1942 – February 1943\nBattle of Savo Island, 9 August 1942\nBattle of the Eastern Solomons, 24–25 August 1942\nBattle of Cape Esperance, 11–12 October 1942\nBattle for Henderson Field, 23-26 October 1942\nBattle of the Santa Cruz Islands, 26 October 1942\nNaval Battle of Guadalcanal, 12–15 November 1942\nBattle of Tassafaronga, 30 November 1942\nSolomon Islands Campaign, January 1942 – November 1943\nNew Georgia Campaign, June–August 1943\nBattle of Kula Gulf, 6 July 1943\nBattle of Kolombangara, 12–13 July 1943\nBattle of Vella Gulf, 6–7 August 1943\nBattle of Vella Lavella, August–October 1943\nNaval Battle of Vella Lavella: 6/7 October 1943\nLand Battle of Vella Lavella: 15 August – 9 October 1943\nBougainville campaign, November 1943 – August 1945\nLandings at Cape Torokina (Operation Cherryblossom), 1–3 November 1943\nBattle of Empress Augusta Bay, 1–2 November 1943\nBombing of Rabaul (1943), 2–11 November 1943\nBattle of Koromokina Lagoon, 7–8 November 1943\nBattle for Piva Trail, 8–9 November 1943\nBattle of the Coconut Grove, 13–14 November 1943\nBattle of Piva Forks, 18–25 November 1943\nBattle of Cape St. George, 25 November 1943\nRaid on Koiari, 28–29 November 1943\nBattle of Hellzapoppin Ridge and Hill 600A, 12–24 December 1943\nPacification of Rabau",
+    "hook_check": {
+      "ok": true,
+      "issues": [
+        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)"
+      ],
+      "advice": [
+        "첫 문장이 김",
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "태평양 전쟁 동안 미국은 1942년 중반부터 1945년 전쟁 종료까지 두 개의 작전 사령부와 하나의 전략 공군 부대로 전장을 나눠 관리했습니다.",
+      "sentences": 7,
+      "auto_ok": "구조 지적만 있어 승인",
+      "ground_done": true
+    },
+    "narration": "태평양 전쟁 동안 미국은 1942년 중반부터 1945년 전쟁 종료까지 두 개의 작전 사령부와 하나의 전략 공군 부대로 전장을 나눠 관리했습니다. 중앙·북·남 태평양을 담당한 태평양 해양 지역(POA)은 해군 제독 체스터 W. 니미츠가, 남서 태평양(SWPA)은 육군 장군 더글라스 맥아더가 각각 지휘했습니다. 1945년엔 전략 공군 부대가 새로 편성돼 칼 A. 스파츠 장군이 사령관으로 배정되었습니다. 이렇게 해·육·공 3군이 각기 다른 구역을 동시에 지휘하면서, 미군은 광활한 태평양 전역을 효율적으로 통제할 수 있었습니다. 결국 “두 명의 장군이 동시에 관리”라는 표현은, 실제로는 세 개의 독립된 지휘 체계가 겹쳐 운영된 결과였던 것입니다.",
+    "title_line1": "태평양 전쟁 지휘",
+    "title_line2": "두 장군과 공군 1945",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*전략공군*"
+      },
+      {
+        "s": 3,
+        "text": "*맥아더* 지휘"
+      },
+      {
+        "s": 6,
+        "text": "*해·육·공* 3군"
+      }
+    ],
+    "image_queries": [
+      "World War II US bomber",
+      "Pacific Ocean naval fleet",
+      "Pacific war command bunker",
+      "World War II air force base",
+      "air force command office",
+      "US Navy Army Air Force insignia",
+      "World War II military command map",
+      "Asiatic-Pacific theater",
+      "United States landmark",
+      "United States culture"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "니미츠",
+      "맥아더",
+      "스파츠",
+      "태평양전쟁",
+      "전략공군"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "태평양 전쟁 지휘 구조",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1942년 중반",
+          "value": null,
+          "text": "두 개 작전 사령부·전략 공군 부대"
+        },
+        {
+          "label": "1945년 전쟁 종료",
+          "value": null,
+          "text": "전쟁 종료·전략 공군 부대 편성"
+        },
+        {
+          "label": "1945년",
+          "value": null,
+          "text": "칼 A 스파츠 장군 배정"
+        }
+      ],
+      "none": false
+    },
+    "review_ok": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0845_미국(United States)_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0845_미국(United States)_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A 1940s style map table view from above showing two colored operational command zones and a separate strategic air force area across the Pacific, with vintage military pins and flags.",
+      "A low-angle perspective of a World War II era command tent interior, with officers gathered around a large map of the Pacific, highlighting two naval sectors and an air force sector.",
+      "A bird's-eye aerial illustration of the Pacific Ocean dotted with naval task force icons and bomber routes, delineating three distinct command regions in 1943 style graphics.",
+      "A side view of a 1940s naval fleet anchored under a sunrise, with a silhouette of an admiral's hat floating above the water to represent the Pacific Ocean Area commander.",
+      "A dramatic low-angle shot of a jungle clearing in the Southwest Pacific, showing a generic army general's silhouette beside a map, indicating command of the SWPA.",
+      "A mid‑air view of a formation of B‑29 bombers taking off from a Pacific island airstrip in 1945, symbolizing the newly formed strategic air force unit.",
+      "A close‑up from behind a generic general's shoulder looking at a tactical board with aircraft silhouettes, conveying a commander overseeing operations.",
+      "A wide panoramic view from a hilltop overlooking coordinated naval ships, army troops, and air squadrons operating in separate zones, illustrating joint command efficiency.",
+      "A dynamic tilt‑shift perspective of three distinct military bases—naval, army, and air—aligned across a map of the Pacific, showing simultaneous regional control.",
+      "An overhead schematic of overlapping command circles labeled only by symbols, representing three independent command structures working together across the vast Pacific theater."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "14212880",
+        "page": "https://pixabay.com/photos/b25-vintage-bomber-doolittle-b-25-4640307/",
+        "id": 4640307
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "Military_Material",
+        "page": "https://pixabay.com/photos/nimitz-aircraft-carrier-2486752/",
+        "id": 2486752
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "652234",
+        "page": "https://pixabay.com/photos/bunker-air-raid-shelter-world-war-1569723/",
+        "id": 1569723
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/aircraft-fighter-jet-flying-flight-63028/",
+        "id": 63028
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/aircraft-fighter-jet-flying-flight-63032/",
+        "id": 63032
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "mldestefano",
+        "page": "https://pixabay.com/photos/us-air-force-fighter-jet-moon-1461658/",
+        "id": 1461658
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "14398",
+        "page": "https://pixabay.com/photos/world-map-satellite-image-140304/",
+        "id": 140304
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "Michael_Kastelic",
+        "page": "https://pixabay.com/photos/entrace-rotating-door-building-4614731/",
+        "id": 4614731
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "hurk",
+        "page": "https://pixabay.com/photos/museum-architecture-london-landmark-458321/",
+        "id": 458321
+      }
+    ],
+    "image_queries_done": [
+      "World War II US bomber",
+      "Pacific Ocean naval fleet",
+      "Pacific war command bunker",
+      "World War II air force base",
+      "air force command office",
+      "US Navy Army Air Force insignia",
+      "World War II military command map",
+      "Asiatic-Pacific theater",
+      "United States landmark",
+      "United States culture"
+    ],
+    "image_source": "pixabay",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0845_미국(United States).srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0845_미국(United States).mp4",
+    "status_v6": "video_done",
+    "youtube_id": "doYiTuOq6b4",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-06T07:19:38.357482+09:00"
   },
   {
     "topic": "카이사르가 갈리아 전쟁을 승리로 이끈 이유",
@@ -102592,7 +102893,13 @@
     "curate_score": 7,
     "curate_why": "대규모 화산, 숫자·영향 가산",
     "rap_score": 5,
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "hook_variant": "A",
+    "source_text": "The Late Antique Little Ice Age (LALIA) was a long-lasting Northern Hemispheric cooling period in the 6th and 7th centuries AD, during the period known as late antiquity. The period coincides with three large volcanic eruptions in 535/536, 539/540 and 547. The volcanic winter of 536 was the early phenomenon of the century-long global temperature decline. One study suggested a global cooling of 2 °C (3.6 °F). The period contributed to the decline of the Roman Empire and influenced the second wave migration period, primarily of the early Slavs.\n== Term ==\nThe term and concept were first coined and described in February 2016, in the Nature Geoscience article titled \"Cooling and societal change during the Late Antique Little Ice Age from 536 to around 660 AD\" by Ulf Büntgen, et al.\n== Eruptions ==\nThe existence of a cooling period was proposed as a theory in 2015, and subsequently confirmed as the period from AD 536 to about 660. Volcanic eruptions, meteorites striking the Earth's surface, and comet fragments exploding in the upper atmosphere have been proposed for the climatic cooling in 536 and afterwards.  A problem is that no impact crater for a meteorite has been found, even though the land area and sea beds have been well surveyed for evidence. A comet fragment half a kilometer in size exploding in the atmosphere could cause a plume of debris on the Earth and create conditions for atmospheric cooling. Most evidence, however, points to volcanic eruptions occurring in 536, 540, and possibly 547, although the location of the volcano or volcanoes has not been determined. Locations such as Tavurvur in Papua New Guinea, Ilopango in El Salvador, and Krakatau in Indonesia have been proposed.\nInvestigations in 2018 analyzed ice cores from glaciers in Switzerland and matched glass particles in the cores with volcanic rocks from Iceland, making the island nation a likely candidate for the source of the 536 eruption, although North America is also a possible location. Evidence suggests that Ilopango in El Salvador was the source of the 539/540 eruption. Bipolar ice core investigations suggested that this eruption occurred in the tropics, and tree ring investigations near Ilopango found evidence of an eruption possibly in 540. However, a more recent study, examining other evidence, dated the eruption of Ilopango to 431, so the issue remains unresolved. The eruption, whatever its location, put more aerosols into the atmosphere than the 1815 eruption of Mount Tambora, which caused the Year Without a Summer. Another eruption, location unknown, occurred in 547. Additional evidence comes from a temperature reconstruction from the Euro-Med2k working group of the international PAGES (Past Global Changes) project that used new tree-ring measurements from the Altai Mountains, which closely matches the temperatures in the Alps in the last two centuries. The 2022 study on \"106 wood anatomical thin sections from 23 forest sites and 20 tree species in both hemispheres\" found \"evidence for the strongest temperature depression between mid-July and early-August 536 CE across North America and Eurasia, whereas more localised cold spells occurred in the summers of 532, 540–43, and 548 CE\".\nThe impact of the volcanic eruptions was the phenomenon known as volcanic winter. In the volcanic winter of 536, summer temperatures fell by as much as 2.5 degrees Celsius (4.5 degrees Fahrenheit) below normal in Europe. (\"Normal\" is considered by scientists to be the average temperatures of the 1961–1990 period.) The lingering impact of the volcanic winter of 536 was augmented in 539–540, when the second volcanic eruption caused summer temperatures to decline as much as 2.7 degrees Celsius (4.9 degrees Fahrenheit) below normal in Europe.\nWhile the volcanic eruptions began ",
+    "scene_count": 10,
+    "prev_narration": "530 년대, 전 세계 평균 기온이 2 °C 급락했다는 연구 결과가 발표되었습니다. 이 냉각은 535·536년, 539·540년, 547년에 일어난 세 차례 대규모 화산 폭발이 대기 중에 방출한 황산가스와 화산재 때문에 발생했으며, 특히 536년 여름에는 유럽 평균 기온이 2.5 °C 정도 낮아졌습니다. 연구자들은 이 현상이 6세기와 7세기 북반구 전역을 뒤덮은 ‘후기 고대 소빙하기(LALIA)’의 시작이라고 보고 있습니다. 화산재가 햇빛을 차단하면서 농업 생산량이 크게 감소했고, 이는 로마 제국의 식량 위기를 심화시켰습니다. 동시에 기후 악화는 초기 슬라브인들이 더 온난한 지역으로 이동하게 만든 주요 동기가 되었습니다. 결국, 한 번이 아닌 세 번의 화산 폭발이 기후를 급변시켜 제국의 쇠퇴와 인구 이동까지 촉발한 것입니다. 이러한 과거의 급격한 기후 변동이 오늘날 기후 위기의 역사적 전례임을 보여줍니다.",
+    "resolve_n": 1
   },
   {
     "topic": "알류산 제도 전투, 북미 땅에서 벌어진 유일한 WWII 전투",
@@ -103387,7 +103694,7 @@
     "verify_note": "Thirty-Three Orientals",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:24.674928+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -103401,7 +103708,75 @@
     "curate_score": 7,
     "curate_why": "혁명가·강, 숫자·전쟁 가산",
     "rap_score": 5,
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "wonder",
+    "hook_variant": "B",
+    "source_text": "The Treinta y Tres Orientales (English: Thirty-Three Orientals or Thirty-Three Easterners) were a revolutionary group led by Juan Antonio Lavalleja and Manuel Oribe that started an insurrection against the Empire of Brazil during the Brazilian occupation of the Provincia Oriental. Their actions started in with the crossing of the Uruguay River on the night of April 19, 1825, an event that marked the beginning of the Cisplatine War, and culminated in the foundation of modern Uruguay.\n== Background ==\nBetween 1816 and 1820, the United Kingdom of Portugal, Brazil and the Algarves invaded and occupied the post-Spanish Provincia Oriental. These Luso-Brazilian forces easily defeated the resistance of the forces of José Gervasio Artigas who, when routed, had to abandon the province in 1820, and went into self-exile in Paraguay.\nIn February 1824 Oriental Province was annexed under the name Cisplatina Province by newly independent Brazil. It had held the same name under the former Portuguese colonial administration. Previously, a separatist movement (1822–1823) directed by various partisans of the United Provinces of the Río de la Plata (present day Argentina) had been subdued by the Brazilians. The goal of the doomed movement had been the unification of Cisplatina with the United Provinces.\n== Organization ==\nOne of the military leaders of the partisans, Lavalleja, who had fought together with Artigas against the Portuguese and Brazilians, organized a new military expedition, from Buenos Aires Province to Cisplatina Province. The goal was again to expel the Brazilians and unite Cisplatina Province with the United Provinces of the Río de la Plata.\nThe expedition relied on the help of some ranchers and beef-curers from Buenos Aires Province who saw the Brazilian occupation of Cisplatina Province as a danger to their interests. The beef-curers had seen their regional markets impaired through competition with their neighbors at Rio Grande do Sul, who were supplied with cattle from Cisplatina. Juan Manuel de Rosas, a characteristic member of this group, became an important financier of the anti-Brazilian movement.\n== Landing ==\nOn April 1, 1825, an advance party led by Manuel Oribe set sail from the port of San Isidro and landed at the Brazo Largo island on the Paraná River. The bulk of the men left soon afterwards, but due to bad weather could only join them on April 15.\nAfter nightfall, on April 18, Lavalleja and his men advanced carefully among the isles of the Paraná Delta, evading the vigil of the Brazilian flotilla. They crossed the Río Uruguay in two boats and disembarked at Agraciada Beach, also known as \"Arenal Grande\", at dawn on April 19. There they planted what would become known as the Bandera de los Treinta y Tres Orientales (Flag of the Thirty-Three Easterners), a flag of blue, white, and red horizontal bars. These colors had been traditional since the times of Artigas, not only in Oriental Province but also in others of the Río de la Plata region.\nLong afterwards, in 1877, the event would be portrayed by the painter Juan Manuel Blanes, in El Juramento de los Treinta y Tres Orientales (Oath of the Thirty-Three Orientals), one of the images most deeply inscribed in the historical memory of Uruguayans. Blanes often addressed historical themes in his works, and in this case achieved detailed renderings of the protagonists' faces, interviewing some survivors and taking extensive notes.\n== Campaign ==\nThe military expedition of the Treinta y Tres proceeded to attract countryside inhabitants to the cause of freedom from the Brazilians, and made its way to Montevideo, where it arrived on May 20, 1825. On June 14, in the town of La Florida it installed a provisional government which in turn held an election of representatives. This was ",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 0,
+      "first": "33명만으로 우루과이 강을 건넜는데, 오늘 우리는 그들이 어떻게 나라를 만들었는지 살펴봅니다.",
+      "sentences": 6
+    },
+    "narration": "33명만으로 우루과이 강을 건넜는데, 오늘 우리는 그들이 어떻게 나라를 만들었는지 살펴봅니다. 1825년 4월 19일 밤, 후안 안토니오 라발레하와 마누엘 오리베가 이끄는 33명의 혁명가가 조용히 강가에 모였습니다. 그들은 작은 보트와 간단한 장비만으로 강을 가로질러 브라질 제국의 통치를 뒤흔들 반란을 시작했죠. 이 작은 침공은 곧 시스플라틴 전쟁을 촉발했고, 수년간 이어지며 남미 남동부에 큰 파장을 일으켰습니다. 결국 33명의 용기와 결단이 현대 우루과이 건국의 씨앗이 되었으며, 오늘도 그 이야기는 “Thirty‑Three Orientals”라는 이름으로 전해지고 있습니다. 작은 숫자가 만든 큰 역사의 흔적, 바로 여기서 시작되었습니다.",
+    "title_line1": "우루과이 강을 건넌 33명",
+    "title_line2": "우루과이 건국 탄생",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "33명 *강* 건너"
+      },
+      {
+        "s": 2,
+        "text": "밤에 *보트* 출동"
+      },
+      {
+        "s": 4,
+        "text": "*시스플라틴* 전쟁"
+      }
+    ],
+    "image_queries": [
+      "Thirty-Three boat crossing",
+      "night boat launch",
+      "Uruguay river crossing boat",
+      "Cisplatine War battlefield",
+      "Thirty-Three Orientals monument",
+      "historic riverbank Uruguay"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "라발레하",
+      "오리베가",
+      "시스플라틴전쟁",
+      "삼십삼오리엔탈",
+      "우루과이강"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "bars",
+      "title": "핵심 수치",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "인원",
+          "value": 33.0,
+          "text": "33명"
+        },
+        {
+          "label": "연도",
+          "value": 1825.0,
+          "text": "1825년"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "작은 공작이 해외 식민지를 가졌다",
