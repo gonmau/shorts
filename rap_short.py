@@ -50,6 +50,9 @@ def rhyme_report(rap):
     bad, tot, sc = [], 0, 0.0
     for i in range(0, len(rap) - 1, 2):
         tot += 1; x, y = tail_vowels(rap[i]), tail_vowels(rap[i + 1])
+        _w = lambda l: (re.sub(r"[^가-힣0-9A-Za-z]", " ", l).split() or [""])[-1]
+        if _w(rap[i]) == _w(rap[i + 1]):              # 같은 말로 끝내는 건 압운이 아니라 반복
+            bad.append((i + 1, i + 2)); continue
         if x is not None and x == y: sc += 1
         else:
             if x is not None and y is not None and x[-1] == y[-1]: sc += 0.5
@@ -86,6 +89,11 @@ def check(orig, rap):
     for gi, o in enumerate(orig):
         ls = rap[gi * k:(gi + 1) * k]; r = " ".join(ls)
         if any(not l.strip() for l in ls) or any(len(l) > (34 if k == 2 else 50) for l in ls) or len(r) > max(50, len(o) * 1.5): return f"너무 긺: {r[:30]}", "", 0.0, []
+        _new = [w for w in ("하루", "이틀", "사흘", "나흘", "닷새", "엿새", "이레", "여드레", "아흐레", "열흘", "한 달", "두 달", "석 달", "넉 달", "반년", "한 해") if w in r and w not in o]
+        if _new: return f"원문에 없는 기간 표현({_new[0]}): {r[:30]} -> 원문의 날짜·기간만 쓰세요", "", 0.0, []
+        _ns = {x.replace(",", "") for x in numbers(" ".join(orig))}
+        _bad_n = [x for x in numbers(r) if len(x.replace(",", "")) > 1 and x.replace(",", "") not in _ns and not any(x.replace(",", "") in _n or _n in x.replace(",", "") for _n in _ns)]
+        if _bad_n: return f"원문에 없는 숫자({_bad_n[0]}): {r[:30]}", "", 0.0, []
         bad = [w for w in ("라임", "운율", "박자", "4박", "가사", "비트", "리듬", "랩으로", "rhyme") if w in r and w not in o]
         if bad: return f"작성 지시어({bad[0]})가 가사에 섞임: {r[:30]} -> 이야기 내용만 쓰세요", "", 0.0, []
         for n in numbers(o):
@@ -144,6 +152,14 @@ PROMPT = """아래는 한국어 쇼츠 대본입니다(문장 {n}개). 이 **내
 - **훅**: 첫 줄의 핵심 한마디(숫자나 이름)를 마지막 줄에서 다시 짧게 되받아 치면 기억에 남습니다. 단 줄 수는 그대로.
 - **마지막 줄은 다큐 결론 금지**("~가 아니라 ~였다" 식 해설 X). 반전이나 뼈 있는 한 방으로.
 - 출력은 JSON 문자열 배열 하나만. 설명 금지.
+
+스타일 예시(말투·리듬만 참고. 이 예시의 사건·숫자·단어는 절대 쓰지 말 것):
+원문 1문장 -> 가사 2줄
+"1883년 8월 크라카타우 화산이 폭발해 소리가 4,800km 밖까지 들렸고 3만 6천 명이 숨졌습니다."
+-> "1883년 8월, 섬이 터졌어"
+-> "소리는 4,800킬로 밖까지 번졌어"
+-> "3만 6천 명, 파도가 삼켰어"
+(압운은 서로 다른 단어로 맞추고, 숫자는 한 줄에 하나, 줄은 짧게.)
 
 원문:
 {src}
