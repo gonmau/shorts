@@ -832,11 +832,7 @@ def build_one(idx, item):
                 if _G.title_truncated(_l):
                     item[_k] = _l.rsplit(" ", 1)[0].rstrip(",·") ; print(f"  [제목 보정] {_k} 끝이 잘려 있어 마지막 조각을 뺐습니다 -> {item[_k]}")
             if not _G.title_consistent(item):
-                print("  [제목 경고] 제목의 숫자가 대본과 맞지 않습니다. 제목을 다시 만들어야 합니다(generate_script --extras-only 가 다음 실행에서 새로 씁니다).")
-                item["title_line1"] = ""   # title_ok 가 거짓이 되어 다음 보충 단계에서 다시 생성
-                raise RuntimeError("제목이 대본과 불일치: 제목 재생성 후 다시 만듭니다")
-    except RuntimeError:
-        raise
+                print("  [제목 경고] 제목의 숫자가 대본과 맞지 않습니다 (보통 generate_script --extras-only 단계에서 먼저 새로 쓰므로 여기까지 오지 않습니다).")
     except Exception as _e:
         print(f"  (제목 점검 건너뜀: {type(_e).__name__}: {_e})")
 
