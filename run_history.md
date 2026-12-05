@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-05 17:13:04 (KST) · 기록 2707건 · 소재 920개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-05 18:13:31 (KST) · 기록 2717건 · 소재 921개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -13,7 +13,7 @@
 | apply_review | 237 | 0 | 1분 4초 |
 | approve | 85 | 0 | 21초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 141 | 0 | 21시간 16분 |
+| build_video | 142 | 0 | 21시간 26분 |
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -22,26 +22,26 @@
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
 | export_review | 94 | 0 | 22초 |
-| fetch_images | 267 | 9 | 3시간 12분 |
+| fetch_images | 268 | 9 | 3시간 13분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
 | generate_script | 302 | 0 | 3시간 10분 |
 | generate_tts | 149 | 0 | 43분 16초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 146 | 0 | 4분 4초 |
+| make_thumbnail | 147 | 0 | 4분 5초 |
 | promote_ready | 237 | 0 | 56초 |
-| rap_short | 133 | 4 | 44분 16초 |
+| rap_short | 137 | 4 | 46분 38초 |
 | redo_videos | 43 | 0 | 15초 |
 | resync_meta | 6 | 0 | 38분 28초 |
 | sync_uploads | 4 | 0 | 18초 |
 | trend_research | 4 | 3 | 2분 58초 |
 | update_description | 7 | 1 | 22초 |
-| upload_to_youtube | 65 | 0 | 1시간 9분 |
+| upload_to_youtube | 66 | 0 | 1시간 11분 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 83 | 13 | 10시간 15분 |
 | 쇼츠 | 140 | 6 | 12시간 17분 |
-| 코드업데이트 | 161 | 0 | 0초 |
+| 코드업데이트 | 163 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -49,6 +49,16 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 18:11 | PC | upload_to_youtube | upload_to_youtube.py --indexes 920 | ✅ | 2분 3초 |  |
+| 18:09 | PC | rap_short | rap_short.py beat --index 920 --bpm 92 --style auto | ✅ | 10초 |  |
+| 18:09 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 920 | ✅ | 1초 |  |
+| 18:09 | PC | build_video | build_video.py --index 920 --channel gonmauY --handle @gonmauY | ✅ | 9분 53초 |  |
+| 17:59 | PC | rap_short | rap_short.py flow --index 920 --bpm 92 --mix | ✅ | 1분 7초 |  |
+| 17:58 | PC | rap_short | rap_short.py fill-gaps --index 920 | ✅ | 0초 |  |
+| 17:58 | PC | fetch_images | fetch_images.py --index 920 | ✅ | 47초 |  |
+| 17:57 | PC | rap_short | rap_short.py make --index 860 | ✅ | 1분 2초 |  |
+| 17:26 | PC | 코드업데이트 | gonmau/shorts: 1개 (generate_script.py) | ✅ |  |  |
+| 17:20 | PC | 코드업데이트 | gonmau/shorts: 4개 (build_video.py, generate_script.py, rap_short.py, subtitles.py) | ✅ |  |  |
 | 15:59 | PC | upload_to_youtube | upload_to_youtube.py --indexes 826,868,519 --daily-max 20 | ✅ | 5분 34초 |  |
 | 15:54 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 826,868,519 | ✅ | 2초 |  |
 | 14:42 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 0 | ✅ | 7초 |  |
