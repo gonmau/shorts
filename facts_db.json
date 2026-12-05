@@ -64324,7 +64324,7 @@
     "verify_note": "Lao cuisine",
     "confidence": "source",
     "created_at": "2026-11-03T17:55:44.305181+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-11-11",
@@ -64379,7 +64379,11 @@
       "Sticky rice bowl high contrast",
       "Laos sticky rice nostalgia",
       "Traditional Lao rice ceremony",
-      "Sticky rice sack Laos"
+      "Sticky rice sack Laos",
+      "Lao cuisine",
+      "Laos landmark",
+      "Laos culture",
+      "Laos street"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -64408,7 +64412,113 @@
     "prev_status": "scripted",
     "review_ok": true,
     "review_needed": true,
-    "rap_score": 2
+    "rap_score": 2,
+    "ai_prompts": [
+      "A bustling Laotian market stall at sunrise, a wooden basket overflowing with glistening sticky rice grains, seen from a low angle looking up toward the sky.",
+      "A traditional Lao kitchen interior, a steaming clay pot of sticky rice on a low wooden table, captured from a top-down bird's-eye view.",
+      "Close-up of a hand scooping 470 g of sticky rice onto a bamboo bowl, the grains sparkling, shot from a side angle with shallow depth of field.",
+      "A rural Laotian household courtyard at midday, a family of silhouettes gathering around a central fire where sticky rice cooks, viewed from a wide-angle low perspective.",
+      "An overhead view of a rice field in Laos during golden hour, rows of glistening paddy reflecting sunlight, illustrating the source of the staple food.",
+      "A solitary bamboo bowl of sticky rice placed on a stone altar, soft morning light streaming in, captured from a diagonal angle emphasizing its central role.",
+      "A lone traveler in a foreign city holding an empty bowl, longing expression implied, with a faint ghostly overlay of Laotian rice fields, shot from a side profile without showing the face.",
+      "A close-up of a traditional Lao rice mortar and pestle, sticky rice being gently pressed, captured from a low angle emphasizing the ritualistic motion.",
+      "A stylized illustration of a Laotian daily routine: a modest wooden table with one and a half bowls of sticky rice, seen from a three-quarter view, surrounded by simple household items.",
+      "A serene twilight scene of a Laotian village, lanterns glowing beside a lone rice bowl on a doorstep, photographed from a wide, slightly elevated angle."
+    ],
+    "ai_prompts_done": [
+      "A bustling Laotian market stall at sunrise, a wooden basket overflowing with glistening sticky rice grains, seen from a low angle looking up toward the sky.",
+      "A traditional Lao kitchen interior, a steaming clay pot of sticky rice on a low wooden table, captured from a top-down bird's-eye view.",
+      "Close-up of a hand scooping 470 g of sticky rice onto a bamboo bowl, the grains sparkling, shot from a side angle with shallow depth of field.",
+      "A rural Laotian household courtyard at midday, a family of silhouettes gathering around a central fire where sticky rice cooks, viewed from a wide-angle low perspective.",
+      "An overhead view of a rice field in Laos during golden hour, rows of glistening paddy reflecting sunlight, illustrating the source of the staple food.",
+      "A solitary bamboo bowl of sticky rice placed on a stone altar, soft morning light streaming in, captured from a diagonal angle emphasizing its central role.",
+      "A lone traveler in a foreign city holding an empty bowl, longing expression implied, with a faint ghostly overlay of Laotian rice fields, shot from a side profile without showing the face.",
+      "A close-up of a traditional Lao rice mortar and pestle, sticky rice being gently pressed, captured from a low angle emphasizing the ritualistic motion.",
+      "A stylized illustration of a Laotian daily routine: a modest wooden table with one and a half bowls of sticky rice, seen from a three-quarter view, surrounded by simple household items.",
+      "A serene twilight scene of a Laotian village, lanterns glowing beside a lone rice bowl on a doorstep, photographed from a wide, slightly elevated angle."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling Laotian market stall at sunrise, a wooden basket overflowing with gli"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A traditional Lao kitchen interior, a steaming clay pot of sticky rice on a low "
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close-up of a hand scooping 470 g of sticky rice onto a bamboo bowl, the grains "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rural Laotian household courtyard at midday, a family of silhouettes gathering"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead view of a rice field in Laos during golden hour, rows of glistening "
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solitary bamboo bowl of sticky rice placed on a stone altar, soft morning ligh"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lone traveler in a foreign city holding an empty bowl, longing expression impl"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of a traditional Lao rice mortar and pestle, sticky rice being gently"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized illustration of a Laotian daily routine: a modest wooden table with o"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A serene twilight scene of a Laotian village, lanterns glowing beside a lone ric"
+      }
+    ],
+    "image_queries_done": [
+      "Lao rice field sunrise",
+      "Laos sticky rice",
+      "Sticky rice bowl high contrast",
+      "Laos sticky rice nostalgia",
+      "Traditional Lao rice ceremony",
+      "Sticky rice sack Laos",
+      "Lao cuisine",
+      "Laos landmark",
+      "Laos culture",
+      "Laos street"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0519_라오스_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0519_라오스_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0519_라오스.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0519_라오스.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "아시아에서 78.8%가 천주교인 필리핀(Philippines) 성주간",
@@ -99593,7 +99703,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0797_그리스·불가리아_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "render_fail": 2,
+    "render_fail": 3,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEH"
   },
   {
@@ -99839,7 +99949,7 @@
     "verify_note": "Battle of Zappolino",
     "confidence": "source",
     "created_at": "2026-12-01T21:33:36.225991+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -99855,7 +99965,61 @@
     "curate_score": 7,
     "curate_why": "숫자·목숨 강조",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "surprise",
+    "source_text": "The Battle of Zappolino, the only battle of the War of the Oaken Bucket, was fought in November 1325 between forces representing the Italian towns of Bologna and Modena, an incident in the series of raids and reprisals between the two cities that were part of the larger conflicts of Guelphs and Ghibellines. The Modenese were victorious. Though many clashes between Guelphs and Ghibellines loomed larger to contemporaries than to historians, the unusually-large encounter involved 4,000 estimated cavalry and some 35,000 foot soldiers, and 2,000 men lost their lives. The location of the battle, at the foot of a hill just outside the castle walls, is now a frazione of the municipality of Castello di Serravalle, Emilia-Romagna.\n== Setting ==\nTheir boundaries had been set by Frederick II, Holy Roman Emperor a century earlier, but competitive friction along their mutual marches between Ghibelline Modena, with the Emperor as a patron, and Guelph Bologna, with the Pope as a patron, had flared over decades. In 1296, the Bolognese invaded the Modenese lands of Bazzano and Savigno, with the support of Pope Boniface VIII, who recognized in 1298 Guelf possession of the border castles. Within the two cities, the situation was complicated by numbers of exiles and divided loyalties. In Modena, the struggle for power after the death of Obizzo II d'Este, which divided his sons' friends into hostile camps, was resolved in favor of Azzo VIII, who confronted Bologna partly to bolster his lukewarm reception by his own city's nobles. His elected successor, the Mantuan Passerino Bonacolsi, the agent of Louis of Bavaria, King of the Romans, pursued the embittered war politics, with Parma, Reggio and Modena also under his power. John XXII declared him a rebel against the Church and granted indulgences as befitted a Crusader to any who could harm his person or his possessions.\nIn the months before the battle, border clashes intensified. In July, the Bolognese entered the Modenese territory and laid waste the fields in the section \"between the canals\" by fire and sword. In August, a Bolognese rabble led by their podestà, spent two weeks ravaging the lands of Modena. In September, Mantua took its turn, and at the end of that month, the strategic Bolognese rocca of Monteveglio was betrayed to Modena by malcontents. Two renegade castellans were beheaded.\n== Battle ==\nAs the Bolognese chronicler Matteo Griffoni tells it, the militia and the rabble of Bologna headed by their podestà, aided by allies from Florence and Romagna, besieged the fortress of Monteveglio. Quickly, an opposing force arrived, headed by Cangrande della Scala, the leader of the Ghibelline faction, Azzone Visconti of Milan, with many of his professional German troops, and Rinaldo, marchese of Ferrara, leading forces of Modena, Mantua and Ferrara. Cangrande soon departed for Verona, but the Bolognese took for their captain the condottiero Malatesta, lord of Rimini.\nThe battle took place 15 November 1325 around sunset. The Bolognese had 30,000 foot soldiers, who would have been haphazardly armed, and 2500 horsemen facing 2800 horsemen on the Modenese side, who were supported by 5000 foot soldiers. Bonacolsi devised a plan to feign a river crossing in an effort to distract part of the Bolognese forces. They put this tactic in action a day prior to the main battle at Zappolino. During the cover of night the Modenese headed south to the modern town of Marano sul Panaro. They crossed the river, and after a short skirmish with a Bolognese vanguard began to march towards Zappolino. The Bolognese realizing they had fallen for a trap began to recall the men that had been sent to the north. The Modenese were positioned close to where the town of Ziribega stands today, while the Bolognese were positioned on ",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 4번 문장 '그런데 전투의 직접적인 원인은 단순히 영토 다툼이 아니…' — 본문에 오크 양동이 원인 언급 없음",
+        "근거 없음/틀림: 5번 문장 '빚을 갚기 위해 보낸 군대가 결국 대규모 충돌로 번진 …' — 본문에 빚 갚기 군대 내용 없음"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "오크 양동이 하나 때문에 2,000명이 목숨을 잃었다면, 그 이유가 궁금하지 않으세요?",
+      "sentences": 7
+    },
+    "review_needed": true,
+    "narration": "오크 양동이 하나 때문에 2,000명이 목숨을 잃었다면, 그 이유가 궁금하지 않으세요?  \n\n1325년 11월, 이탈리아의 볼로냐와 모데나 사이에 자리한 자포리노 평야에서 유일한 전투, 자포리노 전투가 벌어졌습니다. 약 4,000명의 기병과 35,000명의 보병이 맞붙었고, 전투는 치열하게 이어져 약 2,000명의 전사가 발생했습니다.  \n\n그런데 전투의 직접적인 원인은 단순히 영토 다툼이 아니라, 모데나가 빚진 오크 양동이를 되찾으려는 것이었습니다. 빚을 갚기 위해 보낸 군대가 결국 대규모 충돌로 번진 것이죠.  \n\n당시 기록에 따라 전투 규모와 사망자는 추정치이지만, 작은 나무 양동이가 이렇게 큰 비극을 일으킨다는 점은 여전히 놀라운 사실입니다.  \n\n그렇다면, 오늘도 우리 주변에 숨은 ‘오크 버킷’은 무엇일까요?",
+    "title_line1": "이탈리아 오크 전쟁",
+    "title_line2": "2000명 사망 이유는?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "오크 양동이 *비극*"
+      },
+      {
+        "s": 4,
+        "text": "모데나 *빚* 양동이"
+      },
+      {
+        "s": 7,
+        "text": "숨은 *오크버킷*"
+      }
+    ],
+    "image_queries": [
+      "oak bucket tragedy",
+      "Zappolino battlefield Italy",
+      "medieval cavalry infantry clash",
+      "Modena oak bucket debt",
+      "army marching 14th century",
+      "ancient wooden bucket relic",
+      "hidden oak bucket object"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "볼로냐",
+      "모데나",
+      "자포리노평야",
+      "자포리노전투",
+      "오크양동이"
+    ],
+    "infographic": {
+      "on": false,
+      "none": true,
+      "why": "대본과 대조해 쓸 수 있는 행이 부족"
+    }
   },
   {
     "topic": "중세 전쟁의 화염 급습, Chevauchée(쉐보셰)",
@@ -100622,7 +100786,7 @@
     "verify_note": "Battle of the Dunes (1658)",
     "confidence": "source",
     "created_at": "2026-12-01T21:38:56.991093+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -100636,7 +100800,69 @@
     "curate_score": 7,
     "curate_why": "전투·날짜·숫자",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "source_text": "The Battle of the Dunes (French: Bataille des Dunes, Spanish: Batalla de las Dunas), also known as the Battle of Dunkirk, took place on 14 June 1658, near the strategic port of Dunkirk in what was then the Spanish Netherlands. Part of the Franco-Spanish War and concurrent Anglo-Spanish War, a French army under Turenne, supported by troops from the Commonwealth of England, had besieged Dunkirk. Led by John Joseph of Austria and Louis, Grand Condé, a Spanish force supported by the Royalist Army in Exile and French Fronde rebels attempted to raise the siege but suffered a severe defeat.\nDespite this victory, both the French and Spanish were financially exhausted by the long running war and negotiated the Treaty of the Pyrenees in November 1659. England retained possession of Dunkirk until 1662 when the port was sold to France by Charles II.\n== Background ==\nA complex political situation resulted in both French and English forces fighting for both sides. When the government of Louis XIV formed an alliance with Lord Protector Oliver Cromwell, the exiled Charles II of England allied himself with Philip IV of Spain. Charles set up his headquarters in Bruges and established the Royalist Army in Exile. The Spanish supplied only enough money to form five regiments. This was a disappointment for the Royalists, who had hoped to be able to form an army large enough to contemplate an invasion of the English Commonwealth. A renewal of a 1657 treaty between Cromwell and Louis XIV provided 6,000 Commonwealth infantry and a fleet to aid Turenne. Along with English forces, French forces fought on both sides with Condé, a French Prince of the blood, leading a contingent of French rebels of the Fronde.\nThe 15,000 French supported by 6,000 troops from the English Commonwealth besieged Dunkirk. Dunkirk was Spain's greatest base for privateers, and these privateers had wreaked havoc on English merchant shipping. It was defended by a garrison of about 3,000 in May 1658, while an English fleet of 18 ships, under Edward Mountagu, blockaded the port and prevented any reinforcement or supply by sea. The Spanish and their allies were caught by surprise as they were convinced that Turenne would attack Cambrai, while they thought Dunkirk was merely a diversion, and they responded belatedly and hastily. The approach to Dunkirk was made difficult as the inhabitants had opened the sluices and flooded the area, but Turenne persisted and opened the trenches on the night of 4/5 June.\nA Spanish army under the command of John Joseph of Austria, consisting of about 15,000 men, moved to raise the siege. It was divided in two corps, the Spanish Army of Flanders on the right and centre and the small corps of French rebels, of the Fronde, on the left under the command of Condé. The Spanish army included Spanish, German and Walloon troops, and a force of 2,000 English and Irish Royalists – formed as the nucleus of potential army for the invasion of England by Charles II, with Charles' brother James, Duke of York, amongst its commanders – was sent to relieve the town.\nLeaving some 6,000 men to continue the siege, Turenne advanced to meet the Spanish army. The battle on 14 June 1658 which resulted from this manoeuvre became known as the Battle of the Dunes because the Spanish army formed their line upon a line of dunes, or sand-hills, also called the Downs, perpendicular to the sea. Napoleon described the battle as Turenne's \"... most brilliant action\". The red-coats of the New Model Army under the leadership of Sir William Lockhart, Cromwell's ambassador at Paris in Turenne's army, astonished both armies by the stubborn fierceness of their assault up a sand-hill 150 feet (46 m) high and strongly defended by Spanish veterans.\n== Battle ==\nThe Spanish army approached and camped ",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "1658년 6월 14일, 모래 위에서 전쟁이 뒤바뀐다면 어떻게 될까요?",
+      "sentences": 6
+    },
+    "narration": "1658년 6월 14일, 모래 위에서 전쟁이 뒤바뀐다면 어떻게 될까요?  \n\n프랑스 장군 투렌느는 영국 연합군과 손을 맞잡고 북프랑스 덩케르크 해안의 모래사장을 포위했습니다. 스페인군은 요한 조제프·오브·오스트리아와 루이·그랑·콩데가 이끌었지만, 프랑스·영국 연합의 집중된 포격과 기동에 밀려 대패했습니다.  \n\n그런데 승리 뒤에도 양측은 전쟁 비용에 지쳐 재정이 바닥났습니다. 전투는 1658년 프랑스와 스페인 사이 전쟁의 일환이며, 기록은 주로 프랑스와 영국 자료에 남아 있습니다.  \n\n모래 위의 승리가 결국 비용이라는 무게를 남긴다는 점, 생각해 보시면 전쟁의 이면을 다시 바라보게 됩니다.",
+    "title_line1": "덩케르크 모래 위 전투",
+    "title_line2": "승리 뒤 숨은 비용은?",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "모래 위 *전쟁* 전환?"
+      },
+      {
+        "s": 2,
+        "text": "프랑스·영국 *연합* 포위"
+      },
+      {
+        "s": 3,
+        "text": "스페인 *대패* 결정적"
+      }
+    ],
+    "image_queries": [
+      "sand battlefield France",
+      "French British siege dunes",
+      "Spanish army defeat",
+      "battlefield camp ruins",
+      "historic war documents",
+      "sand weighing scales"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "덩케르크",
+      "투렌느",
+      "요한조제프"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "1658년 전쟁 흐름",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1658‑6‑14",
+          "value": null,
+          "text": "모래 위 전투 시작"
+        },
+        {
+          "label": "1658년",
+          "value": null,
+          "text": "전쟁 비용 바닥"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "아르미니우스가 이끄는 게르만 연합이 로마 3군단을 습격해 대패시킨 테우토부르크 숲 전투",
@@ -100652,7 +100878,7 @@
     "verify_note": "Battle of the Teutoburg Forest",
     "confidence": "source",
     "created_at": "2026-12-01T21:38:56.991093+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -100715,7 +100941,9 @@
       "forest ambush",
       "Roman legion remains",
       "Roman frontier Rhine",
-      "tactic reversal"
+      "tactic reversal",
+      "Battle of the Teutoburg",
+      "게르만족(Germanic peoples) landmark"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -100748,7 +100976,113 @@
         }
       ],
       "none": false
-    }
+    },
+    "ai_prompts": [
+      "A low-angle view of a dense, misty Germanic forest in September 9 AD, with Roman legionaries in tight formation suddenly ambushed as shadows of hidden warriors emerge from the trees.",
+      "A bird's-eye view of the same forest clearing showing scattered Roman shields and broken spears after the ambush, with blood‑stained ground and fleeing soldiers.",
+      "A side profile of Arminius, a Germanic chieftain in Roman military armor, standing beside a wooden fence, his face obscured, holding a Roman gladius and a tribal axe.",
+      "A close-up over‑the‑shoulder shot of Arminius studying a Roman tactical diagram on parchment, his hand tracing the infantry formation he plans to reverse.",
+      "A wide shot of the Roman Third Legion marching across a foggy riverbank, the Rhine behind them, while Arminius hides in a narrow forest gorge above.",
+      "A dramatic low-angle perspective of the same gorge, with Arminius and his Germanic allies crouched behind trees, ready to spring their trap as the legion approaches.",
+      "An action shot from the forest floor showing Roman soldiers caught in a chaotic melee as Germanic warriors charge, breaking the legion's line.",
+      "A panoramic view of the battlefield littered with fallen Roman armor, a cloud of dust rising, indicating the annihilation of over twenty thousand troops.",
+      "A distant horizon view of the Rhine River after the battle, with a faint Roman banner half‑torn on one bank and Germanic campfires on the opposite side, marking the new frontier.",
+      "A dynamic angled scene of Arminius turning a Roman shield against a Roman legionary, symbolizing the reversal of Roman tactics that led to the defeat in the Teutoburg Forest."
+    ],
+    "ai_prompts_done": [
+      "A low-angle view of a dense, misty Germanic forest in September 9 AD, with Roman legionaries in tight formation suddenly ambushed as shadows of hidden warriors emerge from the trees.",
+      "A bird's-eye view of the same forest clearing showing scattered Roman shields and broken spears after the ambush, with blood‑stained ground and fleeing soldiers.",
+      "A side profile of Arminius, a Germanic chieftain in Roman military armor, standing beside a wooden fence, his face obscured, holding a Roman gladius and a tribal axe.",
+      "A close-up over‑the‑shoulder shot of Arminius studying a Roman tactical diagram on parchment, his hand tracing the infantry formation he plans to reverse.",
+      "A wide shot of the Roman Third Legion marching across a foggy riverbank, the Rhine behind them, while Arminius hides in a narrow forest gorge above.",
+      "A dramatic low-angle perspective of the same gorge, with Arminius and his Germanic allies crouched behind trees, ready to spring their trap as the legion approaches.",
+      "An action shot from the forest floor showing Roman soldiers caught in a chaotic melee as Germanic warriors charge, breaking the legion's line.",
+      "A panoramic view of the battlefield littered with fallen Roman armor, a cloud of dust rising, indicating the annihilation of over twenty thousand troops.",
+      "A distant horizon view of the Rhine River after the battle, with a faint Roman banner half‑torn on one bank and Germanic campfires on the opposite side, marking the new frontier.",
+      "A dynamic angled scene of Arminius turning a Roman shield against a Roman legionary, symbolizing the reversal of Roman tactics that led to the defeat in the Teutoburg Forest."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle view of a dense, misty Germanic forest in September 9 AD, with Roman"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bird's-eye view of the same forest clearing showing scattered Roman shields an"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side profile of Arminius, a Germanic chieftain in Roman military armor, standi"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up over‑the‑shoulder shot of Arminius studying a Roman tactical diagram "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of the Roman Third Legion marching across a foggy riverbank, the Rhi"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic low-angle perspective of the same gorge, with Arminius and his German"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An action shot from the forest floor showing Roman soldiers caught in a chaotic "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of the battlefield littered with fallen Roman armor, a cloud of"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant horizon view of the Rhine River after the battle, with a faint Roman b"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dynamic angled scene of Arminius turning a Roman shield against a Roman legion"
+      }
+    ],
+    "image_queries_done": [
+      "Arminius betrayal",
+      "Roman citizen soldier training",
+      "Roman tactics",
+      "Teutoburg Forest ambush site",
+      "forest ambush",
+      "Roman legion remains",
+      "Roman frontier Rhine",
+      "tactic reversal",
+      "Battle of the Teutoburg",
+      "게르만족(Germanic peoples) landmark"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0826_게르만족(Germanic peoples)_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0826_게르만족(Germanic peoples)_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0826_게르만족(Germanic peoples).srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0826_게르만족(Germanic peoples).mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "형제 중 동생이 바이에른 왕이 된 뒤, 장남은 제브리푼크 공작으로 남았다",
@@ -101283,7 +101617,7 @@
     "verify_note": "German–Spanish Treaty (1899)",
     "confidence": "source",
     "created_at": "2026-12-01T21:52:42.850612+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -101297,7 +101631,68 @@
     "curate_score": 7,
     "curate_why": "영토·돈·숫자",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "source_text": "The German–Spanish Treaty of 1899, (Spanish: Tratado germano-español de 1899; German: Deutsch-Spanischer Vertrag 1899) signed by the German Empire and the Kingdom of Spain, involved Spain selling the majority of its Pacific possessions not lost in the Spanish–American War to Germany for 25 million pesetas (equivalent to 17 million marks).\n== History ==\nDuring the 19th century, the Spanish Empire lost most of its colonies to independence movements. Then came the Spanish–American War in 1898, in which Spain lost most of its remaining colonies. Cuba became independent while the United States took possession of Puerto Rico along with the Philippines and Guam from Spain's Pacific Ocean colonies, the Spanish East Indies. This left Spain with only its African possessions of Spanish Sahara, Ifni, and Spanish Guinea, and with about 6,000 tiny, sparsely populated, and not very productive Pacific islands. The latter were both ungovernable, after the loss of the administrative center of Manila, and indefensible, after the destruction of two Spanish fleets in the Spanish–American War. The Spanish government, therefore, decided to sell the remaining islands. Germany lobbied the Spanish government to facilitate the sale of the islands to them.\nThe Spanish Prime Minister Francisco Silvela signed the treaty on 12 February 1899. It transferred the Caroline Islands and the Northern Mariana Islands to Germany, which then placed them under the jurisdiction of German New Guinea. Palau, at the time considered part of the Carolines, was also occupied and during the following years the Germans started up mining there.  The United States might have retained both the Carolines and Northern Marianas, but a lack of diplomatic consistency and interest allowed Spain to retain control until the sale.\nIn October 1914, during World War I, the Empire of Japan invaded and conquered many of these German possessions. After the war, they became in 1919 the South Seas Mandate of the League of Nations, under control of the Japanese. During and after World War II the United States took control of the former Spanish and German archipelagos in the Pacific.\n== Residual Spanish claims ==\nIt has been asserted that some islands (Kapingamarangi, Nukuoro, Mapia, Rongrik, Ulithi, and \"Matador\", probably a reef already sunken today, but it appeared on maps of the time) are still in Spanish possession since they were not transferred to the United States nor to Germany.\nThe hypothesis appeared on 5 March 1948, when the state lawyer and CSIC researcher Emilio Pastor y Santos wrote a letter claiming that Spain should establish three naval stations in the Carolinas, Marianas and Palaos, following article 3. He suggested Saipan, Yap and Koror. In October, Pastor announced that there were still four islands under Spanish sovereignty, as they were forgotten in the 1899 treaty. In 1950, Pastor published the book Territorios de soberanía española en Oceanía, 'Territories of Spanish sovereignty in Oceania'. On 12 January 1949, the question was dealt with in the Council of Ministers, but \n...while the subject is not clear, it becomes to wait before dealing with the United States or the friendly powers taking part of the United Nations, since Spain has no contacts with the UN and it would be this organization which would solve the final lot of those Micronesian islands owned by Japan.\nHowever, a report of 4 January 1949 from the legal advice of the Spanish Ministry of Foreign Affairs \"estimated that any hypothetical right of Spain over those islands would have been destroyed by the later trust regimes, that were those established after World War I with the transfer of those territories to Japan and, after World War II, with their attribution to the United States\".\nIn 2014, the Spanish governmen",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 1,
+      "first": "25 million 페세타, 독일이 남태평양 섬을 손에 넣은 금액은 바로 17 million 마르크였습니다.",
+      "sentences": 5
+    },
+    "narration": "25 million 페세타, 독일이 남태평양 섬을 손에 넣은 금액은 바로 17 million 마르크였습니다. 1899년 독일‑스페인 조약이 체결되면서 스페인은 스페인‑미국 전쟁에서 남긴 6,000여 개의 작은 섬 중 대부분을 독일에 판매했죠. 이때 거래된 섬은 카롤라인 제도와 북마리아나 제도로, 독일은 이를 신기니 식민지에 편입해 남태평양에서 새로운 영향권을 구축했습니다. 그러나 1914년 일본이 제1차 세계대전 중 이 섬들을 점령하면서 독일의 통치는 곧 끝났고, 전후에는 국제연맹의 남해령 위임통치가 되었습니다. 결국 25 million 페세타라는 한 번의 거래가 섬들의 주권을 수차례 바꾸며, 오늘까지도 역사 속에 흔적을 남겼습니다.",
+    "title_line1": "스페인·독일 영토 거래",
+    "title_line2": "25백만 페세타에 섬을?",
+    "highlights": [
+      {
+        "s": 2,
+        "text": "1899년*조약*"
+      },
+      {
+        "s": 3,
+        "text": "카롤라인·마리아나*섬*"
+      },
+      {
+        "s": 4,
+        "text": "1914년*점령*"
+      }
+    ],
+    "image_queries": [
+      "German Spanish treaty document",
+      "1899 German-Spanish treaty",
+      "Caroline Islands map",
+      "1914 German occupation",
+      "German colonial Pacific islands"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "스페인제국",
+      "독일제국"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "남태평양 섬 연대기",
+      "s": 2,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1899년",
+          "value": null,
+          "text": "섬 판매"
+        },
+        {
+          "label": "1914년",
+          "value": null,
+          "text": "일본 점령"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "우르반 6세(Urban VI), 추카드가 아닌 인물이 교황이 된 마지막 사례",
@@ -101488,7 +101883,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0842_프랑스_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "render_fail": 3,
+    "render_fail": 4,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_"
   },
   {
@@ -103438,7 +103833,7 @@
     "verify_note": "Treaty of The Hague (1701)",
     "confidence": "source",
     "created_at": "2026-12-01T21:57:59.279808+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -103492,7 +103887,12 @@
       "anti-French alliance",
       "Treaty of The Hague document",
       "Treaty of The Hague declaration",
-      "Treaty of The Hague outbreak"
+      "Treaty of The Hague outbreak",
+      "Treaty of The Hague",
+      "헤이그 landmark",
+      "헤이그 culture",
+      "헤이그 street",
+      "헤이그 people"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -103527,7 +103927,113 @@
         }
       ],
       "none": false
-    }
+    },
+    "ai_prompts": [
+      "A grand 1701 wooden treaty hall in The Hague, long oak table with quill pens, diplomats in period attire signing documents, low angle view from the floor.",
+      "Close-up of a 1701 parchment treaty being signed, ink glistening, candlelight flickering, overhead shot focusing on the quill and seal.",
+      "Three allied military commanders in 1701 uniforms gathered around a large map table, pointing at strategic positions, side view showing their backs.",
+      "A panoramic view of a 1701 diplomatic chamber with flags of England, the Holy Roman Empire, and the Dutch Republic hanging, birds-eye perspective.",
+      "French troops marching through Alpine passes toward Italy, 1701 uniforms, dusty road, low horizon line, dynamic angled shot.",
+      "Dutch merchant ships anchored near a busy 1701 harbor, French warships looming in the background, wide angle from the water level.",
+      "A 1701 war council in a candlelit tent, allied leaders raising swords in unison, dramatic low-angle perspective.",
+      "A battlefield map spread on a wooden table, miniature soldiers representing England, the Holy Roman Empire, and the Dutch Republic, top-down view.",
+      "Smoke rising over a 1701 European battlefield, silhouettes of allied cavalry charging, dramatic side view with clouds of gunpowder.",
+      "A somber 1701 European landscape with distant armies marching, the Treaty of The Hague parchment fluttering in the wind, wide panoramic view."
+    ],
+    "ai_prompts_done": [
+      "A grand 1701 wooden treaty hall in The Hague, long oak table with quill pens, diplomats in period attire signing documents, low angle view from the floor.",
+      "Close-up of a 1701 parchment treaty being signed, ink glistening, candlelight flickering, overhead shot focusing on the quill and seal.",
+      "Three allied military commanders in 1701 uniforms gathered around a large map table, pointing at strategic positions, side view showing their backs.",
+      "A panoramic view of a 1701 diplomatic chamber with flags of England, the Holy Roman Empire, and the Dutch Republic hanging, birds-eye perspective.",
+      "French troops marching through Alpine passes toward Italy, 1701 uniforms, dusty road, low horizon line, dynamic angled shot.",
+      "Dutch merchant ships anchored near a busy 1701 harbor, French warships looming in the background, wide angle from the water level.",
+      "A 1701 war council in a candlelit tent, allied leaders raising swords in unison, dramatic low-angle perspective.",
+      "A battlefield map spread on a wooden table, miniature soldiers representing England, the Holy Roman Empire, and the Dutch Republic, top-down view.",
+      "Smoke rising over a 1701 European battlefield, silhouettes of allied cavalry charging, dramatic side view with clouds of gunpowder.",
+      "A somber 1701 European landscape with distant armies marching, the Treaty of The Hague parchment fluttering in the wind, wide panoramic view."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A grand 1701 wooden treaty hall in The Hague, long oak table with quill pens, di"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close-up of a 1701 parchment treaty being signed, ink glistening, candlelight fl"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Three allied military commanders in 1701 uniforms gathered around a large map ta"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a 1701 diplomatic chamber with flags of England, the Holy Ro"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "French troops marching through Alpine passes toward Italy, 1701 uniforms, dusty "
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dutch merchant ships anchored near a busy 1701 harbor, French warships looming i"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1701 war council in a candlelit tent, allied leaders raising swords in unison,"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A battlefield map spread on a wooden table, miniature soldiers representing Engl"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Smoke rising over a 1701 European battlefield, silhouettes of allied cavalry cha"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber 1701 European landscape with distant armies marching, the Treaty of The"
+      }
+    ],
+    "image_queries_done": [
+      "Treaty of The Hague signing",
+      "anti-French alliance",
+      "Treaty of The Hague document",
+      "Treaty of The Hague declaration",
+      "Treaty of The Hague outbreak",
+      "Treaty of The Hague",
+      "헤이그 landmark",
+      "헤이그 culture",
+      "헤이그 street",
+      "헤이그 people"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0868_헤이그_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0868_헤이그_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0868_헤이그.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0868_헤이그.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "HMS Antelope는 1703년 건조 후 1741년에 완전히 재건되었다",
