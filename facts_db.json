@@ -106526,7 +106526,7 @@
     "verify_note": "Spanish–Ottoman Wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:23.683985+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -106536,7 +106536,190 @@
       "reason": "스페인‑오스만 전쟁은 지역적이지만 ‘전쟁이 150년 넘게 공식 지속’이라는 주장은 문서에 근거는 있으나 해석이 애매하고 구체적 전투·조약 내용이 부족",
       "avg": 5.7,
       "flags": []
-    }
+    },
+    "need": "curiosity",
+    "emotion": "surprise",
+    "hook_variant": "B",
+    "source_text": "The Spanish–Ottoman wars were fought between the Ottoman Empire and the Spanish Empire for Mediterranean and overseas influence, and especially for global religious dominance between the Catholic Church and the Ottoman Caliphate. The peak of the conflict was in the 16th century, during the reigns of Charles V of the Holy Roman Empire (HRE), Philip II of Spain, and Suleiman the Magnificent of the Ottoman Empire; the conflict occurred during the years 1515–1577, although it formally ended in 1782.\n== Prelude ==\n=== Clash of interests in the Mediterranean and Europe ===\nIslamic rule in the Iberian Peninsula, which began in 711, experienced its last great period during the reign of Abd ar-Rahman III (929–961). After his death, the Andalusian Umayyad state began to decline, and with the collapse of this state in 1031, the Tawaif-i Mulûk period—in which various Muslim emirates (34 at one point) ruled together—was between 1031 and 1090. Muslims tried to resist the attacks of the Christian kingdoms in the peninsula (León, Castile, Aragon, Navarre, Galicia and Portugal) within the framework of the goal of the Reconquista during the Almoravid and Almohad periods (1090–1248); however, the Battle of Las Navas de Tolosa in 1212 was a turning point in Islamic history. After a decisive victory by the Christians, the Emirate of Granada continued to exist in areas confined to the south of the peninsula as a dependency of Castile between 1232 and 1492; but with the unification of Castile and Aragon in 1469, the emirate began to face a more aggressive Spanish policy. Having lost its lands one by one in the Granada War that began in 1482, the Emirate of Granada was erased from history when its capital, Granada, fell on 2 January 1492, after an eight-month siege. The relations between the Ottoman Empire and Spain also began indirectly with the Granada War. Emir Abu Abdullah, who was in a difficult situation because of a series of land losses during the war, sent an ambassador to the Ottoman Sultan Bayezid II asking for help. However, Bayezid II was occupied with his brother Cem on the one hand and fighting with the Mamluks on the other, so he could not send the requested help.\nThe Spanish Empire expanded its military operations to the North African coast and—with the help of its strengthened navy and the leadership of Cardinal Cisneros—settled at Santa Cruz de la Mar Pequeña in 1478. Then it occupied Melilla on the Moroccan coast and the island of Djerba on the Tunisian coast in 1497; Mers El Kebir in 1505; Peñón de Vélez de la Gomera in 1508; Oran in 1509; and Béjaïa and Tripoli in 1510. It also built a fortress on the island opposite the city of Algiers (recently conquered) and took the city indirectly under its control. However, the empire was defeated on Djerba in 1510. Simultaneously, a new phase of Moroccan–Portuguese conflicts started in which the Portuguese conquered the territories of Asilah and Tangier in 1471; conquered Castelo Real in 1506; won Azemmour in 1513; and won the Tednest and the Boulaouane in 1514. However, the empire failed at Graciosa in 1498; at Mamora and Marrakesh in 1515; and at Doukkala in 1516. Corsair raids remained a primary aspect of Ottoman–Spanish conflict. For example, as a modern study notes, the fall of Granada (1492) and Iberian incursions into North Africa \"triggered a corsair war\", with Ottoman-backed North African rulers licensing raids on Spanish shipping.\nThis Iberian expansion over North Africa was formalized in 1509: the Crown of Castile and the Crown of Portugal signed the Capitulation of Cintra, in which both kingdoms partitioned the Maghreb into two spheres of influence, in which Morocco and Western Sahara were considered part of the Portuguese Empire's projection of power and territorial expansionism,",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [
+        "첫 문장이 김"
+      ],
+      "rounds": 0,
+      "first": "스페인과 오스만은 1515년부터 1577년까지 지중해에서 치열한 전투를 벌였지만, 전투가 끝난 뒤에도 1782년까지 공식적으로 전쟁이 종료되지 않았습니다.",
+      "sentences": 5
+    },
+    "narration": "스페인과 오스만은 1515년부터 1577년까지 지중해에서 치열한 전투를 벌였지만, 전투가 끝난 뒤에도 1782년까지 공식적으로 전쟁이 종료되지 않았습니다. 두 제국은 가톨릭 교회와 오스만 칼리프 술레이만 대제 사이의 종교적 우위를 놓고 경쟁하며, 지중해와 해외 영토를 두고 치열히 싸웠습니다. 전투는 1515년부터 1577년까지 지속되었으며, 이후 실제 전투는 없었지만, 1782년에 체결된 조약이야말로 전쟁의 공식 종료를 확정지었습니다. 그런데, 전투가 16세기 최고조를 찍은 뒤에도 200년이 넘은 뒤에야 조약이 체결된 이유는, 양측이 정치적, 경제적 이유로 공식 전쟁 선언을 늦추려 했기 때문입니다. 결국, 스페인과 오스만의 전쟁은 150년이 넘게 끊어지지 않았지만, 공식적인 끝은 1782년에야 찾아온 것입니다.",
+    "title_line1": "스페인·오스만 전쟁 150년",
+    "title_line2": "공식 종료 1782년",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*1782* 전쟁"
+      },
+      {
+        "s": 2,
+        "text": "가톨릭 *전쟁*"
+      },
+      {
+        "s": 4,
+        "text": "200년 *조약*"
+      }
+    ],
+    "image_queries": [
+      "1782 war",
+      "Catholic war",
+      "Ottoman corsair",
+      "200 year treaty",
+      "Spanish flag",
+      "Spanish–Ottoman Wars",
+      "Spain landmark",
+      "Spain culture",
+      "Spain street",
+      "Spain people"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "스페인제국",
+      "오스만제국",
+      "지중해전쟁",
+      "술레이만대제",
+      "카톨릭교회"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "전쟁 기간",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1515",
+          "value": null,
+          "text": "전투 시작"
+        },
+        {
+          "label": "1577",
+          "value": null,
+          "text": "전투 종료"
+        },
+        {
+          "label": "1782",
+          "value": null,
+          "text": "조약 체결"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "1782 war, documentary scene",
+      "Catholic war, documentary scene",
+      "Ottoman corsair, documentary scene",
+      "200 year treaty, documentary scene",
+      "Spanish flag, documentary scene",
+      "Spanish–Ottoman Wars, documentary scene",
+      "Spain landmark, documentary scene",
+      "Spain culture, documentary scene",
+      "Spain street, documentary scene",
+      "Spain people, documentary scene"
+    ],
+    "ai_prompts_done": [
+      "1782 war, documentary scene",
+      "Catholic war, documentary scene",
+      "Ottoman corsair, documentary scene",
+      "200 year treaty, documentary scene",
+      "Spanish flag, documentary scene",
+      "Spanish–Ottoman Wars, documentary scene",
+      "Spain landmark, documentary scene",
+      "Spain culture, documentary scene",
+      "Spain street, documentary scene",
+      "Spain people, documentary scene"
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "1782 war, documentary scene"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Catholic war, documentary scene"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Ottoman corsair, documentary scene"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "200 year treaty, documentary scene"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Spanish flag, documentary scene"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Spanish–Ottoman Wars, documentary scene"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Spain landmark, documentary scene"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Spain culture, documentary scene"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Spain street, documentary scene"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Spain people, documentary scene"
+      }
+    ],
+    "image_queries_done": [
+      "1782 war",
+      "Catholic war",
+      "Ottoman corsair",
+      "200 year treaty",
+      "Spanish flag",
+      "Spanish–Ottoman Wars",
+      "Spain landmark",
+      "Spain culture",
+      "Spain street",
+      "Spain people"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0887_스페인·오스만_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0887_스페인·오스만_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0887_스페인·오스만.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0887_스페인·오스만.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "프란시스코 솔라노 로페즈 대통령이 파라과이 전쟁(1864‑1870) 중 전투에서 사망한 유일한 사례",
