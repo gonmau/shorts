@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-06 14:19:27 (KST) · 기록 2733건 · 소재 923개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-06 14:37:26 (KST) · 기록 2735건 · 소재 923개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -29,7 +29,7 @@
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 148 | 0 | 4분 6초 |
+| make_thumbnail | 149 | 0 | 4분 7초 |
 | promote_ready | 238 | 0 | 57초 |
 | rap_short | 137 | 4 | 46분 38초 |
 | redo_videos | 43 | 0 | 15초 |
@@ -37,7 +37,7 @@
 | sync_uploads | 4 | 0 | 18초 |
 | trend_research | 4 | 3 | 2분 58초 |
 | update_description | 7 | 1 | 22초 |
-| upload_to_youtube | 66 | 0 | 1시간 11분 |
+| upload_to_youtube | 67 | 0 | 1시간 13분 |
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 84 | 13 | 10시간 15분 |
 | 쇼츠 | 142 | 8 | 12시간 17분 |
@@ -49,6 +49,8 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 14:37 | PC | upload_to_youtube | upload_to_youtube.py --indexes 866 --daily-max 20 | ✅ | 1분 56초 |  |
+| 14:35 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 866 | ✅ | 1초 |  |
 | 14:19 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 866 | ✅ | 1초 |  |
 | 14:19 | PC | build_video | build_video.py --limit 1 --start 866 --channel gonmauY --handle @gonmauY | ✅ | 9분 0초 |  |
 | 14:10 | PC | generate_tts | generate_tts.py --limit 1 --start 866 | ✅ | 18초 |  |
