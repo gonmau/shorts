@@ -37,14 +37,20 @@ def _spec(item, idx=None):
 
 
 def wanted(item, idx=None):
-    if item.get("map_first") is False:
+    if item.get("map_first") is False or _spec(item, idx).get("skip"):
         return False
     if item.get("map_first"):
         return True
     if os.environ.get("MAP_FIRST", "1") != "1":
         return False
     blob = " ".join(str(item.get(k) or "") for k in ("topic", "title", "verify_note", "category"))
-    return bool(KEYWORDS.search(blob)) and bool(codes(item, idx))
+    cs = codes(item, idx)
+    if not (KEYWORDS.search(blob) and cs):
+        return False
+    if _spec(item, idx).get("countries"):
+        return True
+    named = " ".join(str(item.get(k) or "") for k in ("topic", "title"))    # 잘못된 지도가 더 나쁘다: 주제에 나라 이름이 직접 나올 때만 자동 적용
+    return any(CC.NAMES.get(c, ("",))[0] and CC.NAMES[c][0] in named for c in cs)
 
 
 def codes(item, idx=None):
@@ -56,7 +62,7 @@ def codes(item, idx=None):
             out.append(c)
     blob = " ".join(str(item.get(k) or "") for k in ("topic", "title"))
     for c, (ko, _en) in CC.NAMES.items():
-        if c not in out and len(ko) >= 2 and ko in blob and c in _world():
+        if c not in out and len(ko) >= 2 and c in _world() and re.search(r"(?<![가-힣])" + re.escape(ko), blob):
             out.append(c)
     spec = _spec(item, idx)
     if spec.get("countries"):
