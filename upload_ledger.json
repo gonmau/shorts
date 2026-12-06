@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06 05:52",
- "channel_videos": 235,
- "normal": 180,
+ "updated": "2026-12-07 05:55",
+ "channel_videos": 242,
+ "normal": 186,
  "rap": 26,
  "both": 22,
  "privacy": {
-  "public": 204,
+  "public": 210,
   "private": 2,
   "?": 1
  },
@@ -775,7 +775,7 @@
     "privacy": "public",
     "date": "2026-10-18",
     "views": 3,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -883,7 +883,7 @@
     "privacy": "public",
     "date": "2026-10-22",
     "views": 1,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2291,6 +2291,18 @@
    }
   },
   {
+   "idx": 839,
+   "title": "스페인 독일 태평양 독일이 섬 사들여",
+   "normal": {
+    "idx": 839,
+    "id": "Lb2czTsrj50",
+    "privacy": "public",
+    "date": "2026-12-06",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 842,
    "title": "프랑스, 7번 연합 어떻게 이겼을까?",
    "rap": {
@@ -2322,6 +2334,30 @@
     "id": "gHnhPRR3GC4",
     "privacy": "public",
     "date": "2026-12-03",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 845,
+   "title": "태평양 전쟁 지휘 두 장군과 공군 1945",
+   "normal": {
+    "idx": 845,
+    "id": "doYiTuOq6b4",
+    "privacy": "public",
+    "date": "2026-12-06",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 848,
+   "title": "6~7세기 화산 폭발 전 세계 기온 2도",
+   "normal": {
+    "idx": 848,
+    "id": "hk6NCISCniw",
+    "privacy": "public",
+    "date": "2026-12-06",
     "views": null,
     "missing": false
    }
@@ -2383,6 +2419,18 @@
    }
   },
   {
+   "idx": 866,
+   "title": "칠레 쿠데타 미국 지원 1988년 민주 찬양",
+   "normal": {
+    "idx": 866,
+    "id": "v4lhvl8nNL4",
+    "privacy": "public",
+    "date": "2026-12-06",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 868,
    "title": "헤이그 조약 연합 재편 프랑스 봉쇄 비밀?",
    "normal": {
@@ -2393,15 +2441,44 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 887,
+   "title": "스페인·오스만 전쟁 150년 공식 종료 1782년",
+   "normal": {
+    "idx": 887,
+    "id": "d9D_eYzh0c4",
+    "privacy": "public",
+    "date": "2026-12-06",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 905,
+   "title": "알폰소 1세 총기 공장 유럽 무기 공급의 중심",
+   "normal": {
+    "idx": 905,
+    "id": "fESrUN5vNMA",
+    "privacy": "public",
+    "date": "2026-12-06",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   186,
+   274,
    919
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "CvP5NIG1HAc",
+    "title": "돼지 한 마리가 전쟁 직전까지? 작은 땅 하나로 세계가 맞선 6가지 순간",
+    "privacy": "public"
+   },
    {
     "id": "l4UaXwvmgWw",
     "title": "소므 전투, 141일간의 지옥 | 역사 랩",
@@ -2548,7 +2625,7 @@
     "privacy": "private"
    }
   ],
-  "완성됐지만 업로드 기록 없음(일반)": 203,
+  "완성됐지만 업로드 기록 없음(일반)": 205,
   "완성됐지만 업로드 기록 없음(랩)": [
    735,
    736,
