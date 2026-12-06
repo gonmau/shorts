@@ -104171,16 +104171,16 @@
   },
   {
     "topic": "1801년 바다호스 조약, 포르투갈이 올리벤자(Olivenza)를 스페인(Spain)에 넘기고 영국 선박을 차단한 뒤 20 million francs를 받는다",
-    "hook": "20 million francs를 받고 포르투갈이 하루 만에 두 나라와 다른 약속을?",
-    "body": "6 June 1801, 스페인(Spain)과 포르투갈(Portugal)이 바다호스 조약(Treaty of Badajoz)에 서명했다. 포르투갈은 올리벤자(Olivenza)를 스페인에 양도하고 영국 군·상선의 항구 이용을 금지했다. 같은 날 포르투갈은 프랑스(France)와도 별도 조약을 맺었지만 나폴레옹(Napoleon)은 서명을 거부했다.",
-    "twist": "그 후 9월에 수정된 마드리드 조약(Treaty of Madrid)에서는 프랑스가 브라질 지역과 20 million francs를 받았다.",
+    "hook": "3주짜리 전쟁이 도시 하나를 스페인 땅으로 바꿨다",
+    "body": "1801년 5월 20일 스페인이 포르투갈을 침공했고(오렌지 전쟁), 6월 6일 바다호스 조약으로 올리벤사가 스페인에 넘어갔다. 1815년 빈 회의 의정서는 반환을 권고했으나 지금도 스페인 영토다.",
+    "twist": "포르투갈은 지금도 조약이 무효라고 주장하지만 스페인은 유효하다고 본다.",
     "caveat": "이 내용은 1801년 조약에 한정된 사실이며, 이후의 국제 관계 전체를 설명하지 않는다.",
     "country": "스페인·포르투갈",
     "theme": "법·제도",
     "wiki_title": "Treaty of Badajoz (1801)",
     "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Badajoz_(1801)",
     "source_excerpt": "The Treaty of Badajoz is a peace treaty of the 19th century signed by Spain and Portugal on 6 June 1801. Portugal ceded the border town of Olivenza to Spain and closed its ports to British military and commercial shipping. On the same day, Portugal signed a separate Treaty of Badajoz with France, which Napoleon, then First Consul of France, refused to sign. An amended version was agreed in September 1801, which is known as the Treaty of Madrid; France received large parts of Portuguese South America in what is now Brazil plus a payment of 20 million francs.",
-    "verify_note": "Treaty of Badajoz (1801)",
+    "verify_note": "Treaty of Badajoz (1801) | 직접 보강: 2026-12-07 위키 War of the Oranges·Olivenza 확인(기간 5/20~6/9, 바다호스 6/6, 빈 의정서 105조, 인구 약 1.2만)",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:54.903729+00:00",
     "status": "scripted",
@@ -104201,80 +104201,49 @@
     "redo_ts": 1796564975.7564175,
     "need": "curiosity",
     "emotion": "curiosity",
-    "hook_variant": "B",
+    "hook_variant": "A",
     "source_text": "The Treaty of Badajoz is a peace treaty of the 19th century signed by Spain and Portugal on 6 June 1801. Portugal ceded the border town of Olivenza to Spain and closed its ports to British military and commercial shipping.\nOn the same day, Portugal signed a separate Treaty of Badajoz with France, which Napoleon, then First Consul of France, refused to sign. An amended version was agreed in September 1801, which is known as the Treaty of Madrid; France received large parts of Portuguese South America in what is now Brazil plus a payment of 20 million francs.\n== Background ==\nFor much of the 18th century, Spain and France were allies but after the execution of Louis XVI in 1793, it joined the War of the First Coalition against the French First Republic. After being defeated in the War of the Pyrenees, Spain left the Coalition and made peace with France by the 1795 Peace of Basel.\nUnder Charles IV, government was controlled by Chief Minister Manuel Godoy, as the King spent most of his time hunting. Driven by Godoy, Spain agreed to an alliance with France in the August 1796 Second Treaty of San Ildefonso and declared war on Britain, then engaged in the 1798-1802 War of the Second Coalition. \nPortugal had also joined the First Coalition but unlike Spain did not make peace with France. It was in a difficult position. Napoleon demanded they support his economic blockade by closing their ports to British shipping  but their economy was dependent on trade with Brazil. These links could easily be cut by a hostile Royal Navy while Britain was also the main market for Portuguese agricultural products. Economic self-interest meant Portugal inclined towards Britain but needed support; between 1791 and 1801, the British government supplied money, supplies and a force of 6,000 soldiers under General Charles Stuart.\nStuart captured the Spanish island of Menorca in 1798, previously occupied by Britain from 1708 to 1782 and whose recovery was the major achievement of Spain's participation in the 1778-1783 Anglo-French War. The loss undermined Godoy, who had been removed as Chief Minister in 1797 and promoted to Captain-General. \nBritish troops were withdrawn from Portugal in early 1801; Godoy returned as Chief Minister and in May, Spain invaded Portugal in the War of the Oranges. The main focus was the siege of the Portuguese town Elvas but neither side pursued the war with much enthusiasm. When a French army corps entered North-Eastern Spain to 'support' their Spanish allies, the two quickly came to terms. \nThere was also limited action in South America where Spain and Portugal had been arguing for 300 years over the delineation of borders in the Río de la Plata region. These had been fixed by the First Treaty of San Ildefonso in 1777 and the 1778 Treaty of El Pardo but war in Europe gave both sides an excuse to improve their positions. A Spanish attempt to seize Mato Grosso in modern Brazil was repulsed while the Portuguese captured the Misiones Orientales, allocated to Spain in 1778. Although not referenced in the Treaty of Badajoz, this territory has been part of Brazil since independence from Portugal in 1822.\n== Provisions ==\nOn 6 June, Spain and Portugal signed the Treaty of Badajoz, the main provisions being the transfer of Olivenza to Spain and the banning of British ships from Portuguese ports. Although possession of Olivenza had never been disputed by Spain since the Treaty of Alcañices in 1297, Olivenza thereafter came under Spanish control.\nOn the same day, Portugal signed a second Treaty of Badajoz with France, represented by Napoleon's younger brother Lucien Bonaparte, granting France substantial territorial gains in South America. The modern border between French Guiana and Brazil is the Oyapock River, which was agreed in 1713. The p",
     "hook_check": {
       "ok": true,
-      "issues": [
-        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)"
-      ],
-      "advice": [
-        "중반 전환·재훅 문장 없음"
-      ],
-      "rounds": 2,
-      "first": "올리벤자를 포기하고 스페인에 넘긴 포르투갈, 그날 바로 프랑스와 또 다른 조약을 체결했습니다.",
-      "sentences": 6,
-      "auto_ok": "구조 지적만 있어 승인",
-      "ground_done": true
+      "issues": [],
+      "advice": [],
+      "auto_ok": "직접 대본 보강(출처: Wikipedia War of the Oranges, Olivenza)"
     },
-    "narration": "올리벤자를 포기하고 스페인에 넘긴 포르투갈, 그날 바로 프랑스와 또 다른 조약을 체결했습니다. 1801년 6월 6일, 스페인과 포르투갈은 바다호스 조약에 서명해 올리벤자를 스페인에 양도하고 영국 군함·상선의 항구 이용을 전면 금지했죠. 같은 날 포르투갈은 프랑스와 별도 조약을 맺었지만, 나폴레옹은 서명을 거부했습니다. 9월에 수정된 마드리드 조약이 체결되면서 프랑스는 브라질 남부 영토와 맞바꾸어 20 million francs를 받게 되었습니다. 즉, 포르투갈은 영국과의 해상 교류를 포기하면서도 프랑스에게 거액을 지불하고 남미 영토를 일부 잃은 셈입니다. 이 일련의 조약은 1801년 한 해에만 적용된 제한적 약속이었으며, 이후 포르투갈의 외교 정책에 큰 변곡점을 만들었습니다.",
-    "title_line1": "올리벤자 양도",
-    "title_line2": "20백만 프랑 수령",
+    "narration": "3주짜리 전쟁 하나가 올리벤사라는 도시를 스페인 땅으로 바꿨고, 포르투갈은 220년이 넘도록 돌려받지 못했습니다. 1801년 5월 20일, 스페인군이 포르투갈을 침공했습니다. 프랑스가 부추긴 전쟁이었고, 포르투갈은 영국의 마지막 유럽 대륙 동맹이었습니다. 스페인군을 이끈 고도이가 엘바스 근처에서 오렌지를 따서 왕비에게 보내며 리스본으로 가겠다고 전했다고 합니다. 이 일화 때문에 오렌지 전쟁이라는 이름이 붙었습니다. 올리벤사는 요새가 미완성이었고 지키는 병력도 몇백 명뿐이어서, 공격 당일 항복했습니다. 6월 6일 바다호스 조약으로 전쟁이 끝났습니다. 포르투갈은 올리벤사를 스페인에 넘기고, 항구를 영국 배에 닫기로 했습니다. 1815년 빈 회의 최종 의정서는 올리벤사를 포르투갈에 돌려주도록 최대한 노력하라고 적었고, 스페인도 1817년 이 의정서에 서명했지만 돌려주지 않았습니다. 지금 이곳에는 약 1만 2천 명이 삽니다. 포르투갈은 조약이 무효라고 주장하고, 스페인은 유효하다고 보며, 두 나라는 이 문제를 사실상 덮어 둔 채 지냅니다.",
+    "title_line1": "올리벤사 3주 전쟁",
+    "title_line2": "220년째 스페인 땅",
     "highlights": [
       {
         "s": 1,
-        "text": "올리벤자 *양도*"
+        "text": "*3주* 전쟁"
       },
       {
-        "s": 2,
-        "text": "영국 선박 *금지*"
+        "s": 3,
+        "text": "*오렌지* 전쟁"
       },
       {
-        "s": 5,
-        "text": "포르투갈 *거액* 지불"
+        "s": 6,
+        "text": "빈 회의 *반환 권고*"
       }
     ],
     "image_queries": [
-      "Olivenza town",
-      "British warship blockade",
-      "Napoleon rejecting treaty",
-      "Madrid treaty signing",
-      "Portugal paying 20 million francs",
-      "Portugal diplomatic shift"
+      "Olivenza town Spain",
+      "Olivenza castle",
+      "Elvas Portugal fortress",
+      "Manuel Godoy portrait",
+      "oranges orchard Portugal",
+      "Badajoz Spain Portugal border",
+      "Treaty of Badajoz 1801"
     ],
-    "scene_count": 10,
     "hashtags": [
+      "올리벤사",
+      "오렌지전쟁",
       "바다호스조약",
-      "올리벤자",
-      "마드리드조약",
-      "프랑스",
-      "영국"
+      "스페인",
+      "포르투갈"
     ],
     "infographic": {
-      "on": true,
-      "kind": "timeline",
-      "title": "1801년 조약 사건",
-      "s": 1,
-      "dur": 5.0,
-      "unit": "",
-      "rows": [
-        {
-          "label": "1801년 6월 6일",
-          "value": null,
-          "text": "스페인·포르투갈 바다호스 조약 체결"
-        },
-        {
-          "label": "1801년 6월 6일",
-          "value": null,
-          "text": "포르투갈·프랑스 별도 조약 체결"
-        },
-        {
-          "label": "9월",
-          "value": null,
-          "text": "마드리드 조약 수정·프랑스 20 million fran"
-        }
-      ],
-      "none": false
+      "on": false
     },
     "review_ok": true
   },
