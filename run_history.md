@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-06 16:36:00 (KST) · 기록 2736건 · 소재 923개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-06 16:37:03 (KST) · 기록 2737건 · 소재 923개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -38,7 +38,7 @@
 | trend_research | 4 | 3 | 2분 58초 |
 | update_description | 7 | 1 | 22초 |
 | upload_to_youtube | 67 | 0 | 1시간 13분 |
-| yt_report | 1 | 0 | 11초 |
+| yt_report | 2 | 0 | 23초 |
 | 롱폼 | 84 | 13 | 10시간 15분 |
 | 쇼츠 | 142 | 8 | 12시간 17분 |
 | 코드업데이트 | 164 | 0 | 0초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 16:36 | PC | yt_report | yt_report.py --days 28 --no-discord | ✅ | 12초 |  |
 | 16:35 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 13초 |  |
 | 14:37 | PC | upload_to_youtube | upload_to_youtube.py --indexes 866 --daily-max 20 | ✅ | 1분 56초 |  |
 | 14:35 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 866 | ✅ | 1초 |  |
