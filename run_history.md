@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-06 13:13:09 (KST) · 기록 2722건 · 소재 921개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-06 14:19:27 (KST) · 기록 2733건 · 소재 923개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -10,10 +10,10 @@
 | DB커밋 | 129 | 0 | 0초 |
 | ai_images | 9 | 5 | 3분 0초 |
 | ai_prompts | 7 | 0 | 6초 |
-| apply_review | 237 | 0 | 1분 4초 |
-| approve | 85 | 0 | 21초 |
+| apply_review | 238 | 0 | 1분 4초 |
+| approve | 86 | 0 | 22초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 142 | 0 | 21시간 26분 |
+| build_video | 143 | 0 | 21시간 35분 |
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -21,16 +21,16 @@
 | cuts | 2 | 0 | 10초 |
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
-| export_review | 94 | 0 | 22초 |
-| fetch_images | 268 | 9 | 3시간 13분 |
+| export_review | 95 | 0 | 23초 |
+| fetch_images | 269 | 9 | 3시간 13분 |
 | generate_culture_facts | 20 | 0 | 42분 56초 |
-| generate_script | 302 | 0 | 3시간 10분 |
-| generate_tts | 149 | 0 | 43분 16초 |
+| generate_script | 304 | 0 | 3시간 12분 |
+| generate_tts | 150 | 0 | 43분 35초 |
 | grounding | 3 | 0 | 3분 33초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 147 | 0 | 4분 5초 |
-| promote_ready | 237 | 0 | 56초 |
+| make_thumbnail | 148 | 0 | 4분 6초 |
+| promote_ready | 238 | 0 | 57초 |
 | rap_short | 137 | 4 | 46분 38초 |
 | redo_videos | 43 | 0 | 15초 |
 | resync_meta | 6 | 0 | 38분 28초 |
@@ -41,7 +41,7 @@
 | yt_report | 1 | 0 | 11초 |
 | 롱폼 | 84 | 13 | 10시간 15분 |
 | 쇼츠 | 142 | 8 | 12시간 17분 |
-| 코드업데이트 | 163 | 0 | 0초 |
+| 코드업데이트 | 164 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -49,7 +49,18 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 14:19 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 866 | ✅ | 1초 |  |
+| 14:19 | PC | build_video | build_video.py --limit 1 --start 866 --channel gonmauY --handle @gonmauY | ✅ | 9분 0초 |  |
+| 14:10 | PC | generate_tts | generate_tts.py --limit 1 --start 866 | ✅ | 18초 |  |
+| 14:09 | PC | fetch_images | fetch_images.py --limit 1 --start 866 --any | ✅ | 37초 |  |
+| 14:09 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 866 | ✅ | 1초 |  |
+| 14:09 | PC | export_review | export_review.py --limit 1 --start 866 | ✅ | 0초 |  |
+| 14:09 | PC | generate_script | generate_script.py --limit 1 --start 866 | ✅ | 1분 59초 |  |
+| 14:07 | PC | promote_ready | promote_ready.py --start 866 | ✅ | 0초 |  |
+| 14:07 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
+| 14:07 | PC | approve | approve.py --limit 1 --start 866 | ✅ | 0초 |  |
 | 13:13 | Actions | 롱폼 | culture-longform #19 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/47604605139 |
+| 12:49 | PC | 코드업데이트 | gonmau/shorts: 3개 (generate_script.py, lf_theme_territory.py, longform_render.py) | ✅ |  |  |
 | 07:19 | Actions | 쇼츠 | culture-shorts-pipeline #150 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/47574218409 |
 
 ### 2026-12-05
