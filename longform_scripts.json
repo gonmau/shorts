@@ -3663,31 +3663,48 @@
   ]
  },
  "556": {
-  "narration": "세 번째 섬은 홍해입니다. 예멘 해안 앞바다에 하니시 제도가 있습니다. 이번 분쟁에서는 실제로 사람이 죽었습니다. 1995년 11월, 에리트레아가 예멘에 철수하라는 최후통첩을 보냅니다. 기한이 지나자 12월 15일, 에리트레아군 약 500명이 어선과 징발한 페리까지 동원해 섬에 상륙했습니다. 섬을 지키던 예멘군은 약 200명이었습니다. 전투는 17일까지 사흘간 이어졌고, 에리트레아가 섬을 모두 장악했습니다. 알려진 사망자는 에리트레아 12명, 예멘 15명이었고 예멘군 196명이 포로가 됐습니다. 군사적으로는 에리트레아의 압승이었습니다. 그런데 두 나라는 총을 내려놓고 헤이그의 상설중재재판소로 갔습니다. 그리고 1998년 판정은 전혀 다른 방향으로 났습니다. 재판소는 제도의 대부분에 대한 주권을 예멘에 인정했습니다. 일부 작은 섬만 에리트레아 몫이었고, 두 나라 어부의 전통 어업권은 모두 보장됐습니다. 1998년 11월 예멘 국방장관이 그레이터 하니시 섬에 예멘 국기를 올렸고, 에리트레아군은 철수했습니다. 총으로 차지한 땅과 법이 인정한 땅은 달랐던 겁니다. 그렇다면 물 한 방울 없는 섬 두 개를 두고 지금 벌어지는 분쟁은 왜 시작됐을까요.",
+  "narration": "1995년 12월, 홍해에 떠 있는 작은 섬들, 하니시 제도가 전쟁 무대가 되었습니다. 예멘 해군과 에리트레아 해군이 3일간 격돌해 그레이터 하니시섬을 에리트레아가, 주카르섬을 예멘이 차지했죠. 전투는 짧았지만 섬 하나를 두고 벌어진 군사 충돌은 양국의 전략적 입지를 보여줍니다. 그레이터 하니시섬은 어업과 해양 교통의 요충지라 어업인들이 매일 배를 띄우던 곳이었습니다. 주카르섬은 석유 탐사 가능성이 제기돼 경제적 가치가 높았습니다. 전투가 끝난 뒤 양국은 국제법에 맡기기로 합의했고, 1998년 국제중재재판소는 섬들의 소유권을 재검토했습니다. 판결은 그레이터 하니시를 포함한 주요 섬들을 예멘 영토로 인정했으며, 모하바카와 헤이콕 등 몇몇 작은 섬과 암초는 에리트레아에 남겼습니다. 흥미로운 점은 전투에서 점령한 섬과 국제법이 인정한 섬이 달랐다는 사실입니다. 군사적 점령은 일시적인 통제였지만, 국제법은 역사적 기록과 해양법을 근거로 영유권을 판단했습니다. 결국 무기로 차지한 땅은 법정에서 다시 그려졌고, 이는 국제 분쟁에서 무력과 외교가 어떻게 교차하는지를 보여줍니다. 다음에는 일본의 섬 영유권 논쟁을 살펴보겠습니다.",
   "keywords": [
    {
-    "sentence": 4,
-    "text": "1995.12 사흘 전쟁"
+    "sentence": 1,
+    "text": "하니시 제도 전쟁"
    },
    {
-    "sentence": 5,
-    "text": "에리트레아 500 vs 예멘 200"
+    "sentence": 3,
+    "text": "그레이터 하니시"
    },
    {
-    "sentence": 8,
-    "text": "예멘군 196명 포로"
-   },
-   {
-    "sentence": 11,
-    "text": "1998 중재 판정 · 예멘"
+    "sentence": 7,
+    "text": "국제중재 판결"
    }
   ],
-  "compare": null,
-  "recap": "사흘 전투의 승자와 재판의 승자는 달랐다.",
+  "compare": {
+   "title": "예멘 vs 일본",
+   "left": "예멘",
+   "right": "일본",
+   "rows": [
+    {
+     "label": "분쟁 지속 기간",
+     "left": "3일",
+     "right": "수십 년"
+    },
+    {
+     "label": "주요 쟁점",
+     "left": "섬 영유권",
+     "right": "섬 영유권·군사전략"
+    },
+    {
+     "label": "해결 방식",
+     "left": "국제중재",
+     "right": "국제법·외교"
+    }
+   ]
+  },
+  "recap": "전쟁으로 점령한 섬과 국제법이 인정한 섬이 달라 국제 분쟁의 복잡성을 보여줍니다.",
   "broll": [
-   "red sea coast",
-   "arabian sea warship",
-   "court of arbitration hall"
+   "Red Sea islands aerial view",
+   "military naval clash",
+   "international arbitration courtroom"
   ],
   "verify": {
    "status": "skipped",
@@ -3696,84 +3713,32 @@
    ]
   },
   "sig": "74f364c36fa4",
-  "model": "hand-written",
-  "created": "2026-12-06 12:42",
-  "bridge_to": "",
-  "audio": "/home/runner/work/shorts/shorts/audio/lf_0556_예멘.mp3",
-  "timing": "/home/runner/work/shorts/shorts/audio/lf_0556_예멘_timing.json",
-  "tts_hash": "48eba66bced7",
+  "model": "openai/gpt-oss-120b",
+  "created": "2026-11-11 21:35",
+  "bridge_to": "일본",
+  "audio": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\lf_0556_예멘.mp3",
+  "timing": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\lf_0556_예멘_timing.json",
+  "tts_hash": "5437e84af51d",
   "clips": [
    {
-    "query": "red sea coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_01.mp4",
+    "query": "Red Sea islands aerial view",
+    "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\clips\\0556_예멘\\clip_01.mp4",
     "source": "pixabay",
-    "user": "MotionMedia",
-    "page": "https://pixabay.com/videos/id-37898/",
-    "id": "pixabay37898",
-    "check": "unknown"
+    "user": "bellergy",
+    "page": "https://pixabay.com/videos/id-1890/",
+    "id": "pixabay1890",
+    "check": "ok"
    },
    {
-    "query": "arabian sea warship",
-    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_02.mp4",
+    "query": "military naval clash",
+    "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\clips\\0556_예멘\\clip_02.mp4",
     "source": "pixabay",
-    "user": "MustaKor",
-    "page": "https://pixabay.com/videos/id-204565/",
-    "id": "pixabay204565",
-    "check": "unknown"
-   },
-   {
-    "query": "court of arbitration hall",
-    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_03.mp4",
-    "source": "pixabay",
-    "user": "xat-ch",
-    "page": "https://pixabay.com/videos/id-50109/",
-    "id": "pixabay50109",
-    "check": "unknown"
+    "user": "Matthias_Groeneveld",
+    "page": "https://pixabay.com/videos/id-170300/",
+    "id": "pixabay170300",
+    "check": "ok"
    }
-  ],
-  "clip_queries": [
-   "red sea coast",
-   "arabian sea warship",
-   "court of arbitration hall"
-  ],
-  "images": [],
-  "compare_at": 0,
-  "title1": "사흘간의 전쟁",
-  "title2": "하니시 제도, 1995",
-  "locked": true,
-  "edited": "2026-12-06 12:42",
-  "infographic": {
-   "on": true,
-   "kind": "timeline",
-   "title": "하니시 제도 분쟁 연표",
-   "s": 1,
-   "dur": 5.0,
-   "unit": "",
-   "rows": [
-    {
-     "label": "1995년 11월",
-     "value": null,
-     "text": "에리트레아 최후통첩"
-    },
-    {
-     "label": "12월 15일",
-     "value": null,
-     "text": "에리트레아 상륙"
-    },
-    {
-     "label": "1998년",
-     "value": null,
-     "text": "판정 전혀다름"
-    },
-    {
-     "label": "1998년 11월",
-     "value": null,
-     "text": "예멘 국기 게양"
-    }
-   ],
-   "none": false,
-   "nh": "597828290ac6"
-  }
+  ]
  },
  "602": {
   "narration": "1945년 2월 19일, 미 해병대가 이오지마 해변에 발을 디뎠을 때 일본군은 이미 18km가 넘는 복잡한 지하 방어망을 완성하고 있었습니다. 이 터널은 섬 전역에 걸쳐 굴착된 벙커와 은폐 포대로 연결돼, 해변에 내려온 병사들을 기다리는 매복지 역할을 했죠. 일본은 전쟁 말기에 물자와 인력이 부족했지만, 지형을 활용해 최소 인원으로도 강력한 방어를 구현하려는 전략을 선택했습니다. 해변에 상륙한 미군은 처음에는 저항이 적어 보였지만, 곧 지하에서 쏟아지는 총탄과 대포 사격에 휘청거렸어요. 미군은 화염방사기와 폭약을 이용해 하나씩 동굴을 폭파하고, 포병 지원으로 벙커를 무너뜨렸습니다. 남부 비행장은 상륙 다음 날 확보했지만, 섬 전체를 장악하려면 거의 한 달이 걸렸죠. 초기 작전이 몇 일 안에 끝날 것이라는 예상은, 지하 네트워크가 만든 소모전으로 완전히 뒤바뀌었습니다. 이오지마 전투는 전통적인 해변 상륙 작전과 달리, 지하 전투라는 새로운 양상을 보여주며 태평양 전쟁의 가장 치열한 전장 중 하나로 기록됩니다. 다음 이야기는 이슬람제국의 방어 전략을 살펴보며 이어집니다.",
@@ -4223,530 +4188,5 @@
    "why": "대본과 대조해 쓸 수 있는 행이 부족",
    "nh": "3db64e9972c3"
   }
- },
- "649": {
-  "narration": "첫 번째 땅은 미국과 캐나다 사이 바다에 흩어진 샌후안 제도입니다. 1859년, 이 섬들이 미국 땅인지 영국 땅인지는 아직 애매하게 남아 있었습니다. 그 섬의 감자밭에 영국 허드슨 베이 회사의 돼지가 들어왔습니다. 미국인 정착민 라이먼 커틀러는 이 돼지를 총으로 쏴 죽였습니다. 회사는 배상을 요구했지만 커틀러는 거부했고, 영국 쪽에서 그를 체포하겠다는 말까지 나왔습니다. 그해 7월 27일, 조지 피켓 대위가 이끄는 미군 64명이 섬에 상륙합니다. 영국도 군함을 보냈고, 8월 말에는 섬의 미군이 461명, 대포는 14문까지 늘어납니다. 섬 하나를 두고 두 나라 군대가 마주 보고 선 겁니다. 하지만 양쪽 현지 지휘관들은 끝까지 먼저 쏘지 않았습니다. 결국 두 나라는 섬을 함께 점령하기로 했고, 이 어색한 동거는 약 12년 이어졌습니다. 1872년 10월 21일, 독일 황제 빌헬름 1세의 중재 판정으로 섬은 미국 땅이 됩니다. 이 전쟁에서 죽은 것은 돼지 한 마리뿐이었습니다. 총 한 발 쏘지 않고 중재로 끝난 사례로 지금도 자주 언급됩니다. 그런데 이런 분쟁이 돼지에서 끝난 것은 아닙니다. 이번에는 술병입니다.",
-  "keywords": [
-   {
-    "sentence": 2,
-    "text": "1859 샌후안 제도"
-   },
-   {
-    "sentence": 4,
-    "text": "돼지 한 마리"
-   },
-   {
-    "sentence": 7,
-    "text": "미군 461명 · 대포 14문"
-   },
-   {
-    "sentence": 11,
-    "text": "독일 황제 중재"
-   }
-  ],
-  "compare": null,
-  "recap": "돼지 한 마리가 불러온 대치는 독일 황제의 중재로 끝났다.",
-  "broll": [
-   "pacific northwest island coast",
-   "old warship sailing",
-   "pig farm field"
-  ],
-  "clip_queries": [
-   "pacific northwest island coast",
-   "old warship sailing",
-   "pig farm field"
-  ],
-  "clips": [
-   {
-    "query": "pacific northwest island coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_01.mp4",
-    "source": "pixabay",
-    "user": "AleckInThePhoto",
-    "page": "https://pixabay.com/videos/id-359885/",
-    "id": "pixabay359885",
-    "check": "unknown"
-   },
-   {
-    "query": "old warship sailing",
-    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_02.mp4",
-    "source": "pixabay",
-    "user": "LAWJR",
-    "page": "https://pixabay.com/videos/id-21528/",
-    "id": "pixabay21528",
-    "check": "unknown"
-   },
-   {
-    "query": "pig farm field",
-    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_03.mp4",
-    "source": "pixabay",
-    "user": "JustYøu",
-    "page": "https://pixabay.com/videos/id-66810/",
-    "id": "pixabay66810",
-    "check": "unknown"
-   }
-  ],
-  "images": [],
-  "compare_at": 0,
-  "title1": "돼지 한 마리",
-  "title2": "샌후안 제도, 1859",
-  "bridge_to": "",
-  "model": "hand-written",
-  "created": "2026-12-06 12:42",
-  "locked": true,
-  "edited": "2026-12-06 12:42",
-  "infographic": {
-   "on": true,
-   "kind": "timeline",
-   "title": "샌후안 제도 연표",
-   "s": 1,
-   "dur": 5.0,
-   "unit": "",
-   "rows": [
-    {
-     "label": "1859",
-     "value": null,
-     "text": "섬 영·미 애매"
-    },
-    {
-     "label": "7월 27일",
-     "value": null,
-     "text": "미군 64명 상륙"
-    },
-    {
-     "label": "8월 말",
-     "value": null,
-     "text": "미군 461명, 대포 14문"
-    },
-    {
-     "label": "1872년 10월 21일",
-     "value": null,
-     "text": "독일 중재, 미국 영토"
-    }
-   ],
-   "none": false,
-   "nh": "816d3cd38dc7"
-  },
-  "audio": "/home/runner/work/shorts/shorts/audio/lf_0649_미국_영국.mp3",
-  "timing": "/home/runner/work/shorts/shorts/audio/lf_0649_미국_영국_timing.json",
-  "tts_hash": "b6d61a11f36b"
- },
- "658": {
-  "narration": "이번에는 북극입니다. 그린란드와 캐나다 엘즈미어 섬 사이, 케네디 해협 한가운데에 한스 섬이 있습니다. 넓이는 약 1.3제곱킬로미터, 사람이 살지 않는 척박한 바위섬입니다. 두 나라의 해상 경계선이 하필 이 섬에서 겹치면서, 덴마크와 캐나다가 서로 자기 땅이라고 주장했습니다. 1984년, 캐나다 군인들이 섬에 캐나다 국기를 꽂고 캐나다산 위스키 한 병을 두고 갔습니다. 얼마 뒤 덴마크의 그린란드 담당 장관이 직접 섬을 찾아왔습니다. 그는 덴마크 국기와 슈납스 한 병, 그리고 덴마크 섬에 오신 것을 환영한다는 쪽지를 남겼습니다. 그 뒤로 양국은 번갈아 국기를 바꿔 꽂고 술병을 놓고 가는 기묘한 경쟁을 이어 갔습니다. 그래서 붙은 이름이 위스키 전쟁입니다. 총은 한 발도 쏘지 않았습니다. 1973년에 시작된 분쟁은 2022년 6월, 섬을 가로지르는 국경에 합의하면서 끝났습니다. 섬은 캐나다 누나부트 쪽과 그린란드 쪽으로 나뉘었고, 49년 분쟁이 사실상 화해로 마무리된 겁니다. 하지만 모든 섬 분쟁이 이렇게 유쾌하지는 않습니다. 이제 정말로 총소리가 났던 섬으로 갑니다.",
-  "keywords": [
-   {
-    "sentence": 2,
-    "text": "한스 섬 · 약 1.3km²"
-   },
-   {
-    "sentence": 5,
-    "text": "1984 국기와 술병"
-   },
-   {
-    "sentence": 9,
-    "text": "위스키 전쟁"
-   },
-   {
-    "sentence": 11,
-    "text": "2022 국경 합의"
-   }
-  ],
-  "compare": null,
-  "recap": "한스 섬은 술병을 주고받다 2022년 국경으로 나뉘며 끝났다.",
-  "broll": [
-   "arctic sea ice",
-   "arctic island aerial",
-   "whiskey bottle glass"
-  ],
-  "clip_queries": [
-   "arctic sea ice",
-   "arctic island aerial",
-   "whiskey bottle glass"
-  ],
-  "clips": [
-   {
-    "query": "arctic sea ice",
-    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Cristian-Manieri",
-    "page": "https://pixabay.com/videos/id-236893/",
-    "id": "pixabay236893",
-    "check": "unknown"
-   },
-   {
-    "query": "arctic island aerial",
-    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_02.mp4",
-    "source": "pixabay",
-    "user": "OsloMetX",
-    "page": "https://pixabay.com/videos/id-181177/",
-    "id": "pixabay181177",
-    "check": "unknown"
-   },
-   {
-    "query": "whiskey bottle glass",
-    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_03.mp4",
-    "source": "pixabay",
-    "user": "Da_Vid_Acre",
-    "page": "https://pixabay.com/videos/id-36548/",
-    "id": "pixabay36548",
-    "check": "unknown"
-   }
-  ],
-  "images": [],
-  "compare_at": 0,
-  "title1": "술병으로 싸운 섬",
-  "title2": "한스 섬, 1984~2022",
-  "bridge_to": "",
-  "model": "hand-written",
-  "created": "2026-12-06 12:42",
-  "locked": true,
-  "edited": "2026-12-06 12:42",
-  "infographic": {
-   "on": true,
-   "kind": "timeline",
-   "title": "위스키 전쟁 연표",
-   "s": 5,
-   "dur": 5.0,
-   "unit": "",
-   "rows": [
-    {
-     "label": "1973년",
-     "value": null,
-     "text": "분쟁 시작"
-    },
-    {
-     "label": "1984년",
-     "value": null,
-     "text": "캐나다 국기·위스키"
-    },
-    {
-     "label": "2022년",
-     "value": null,
-     "text": "합의·분쟁 종료"
-    }
-   ],
-   "none": false,
-   "nh": "8d32e70ba02d"
-  },
-  "audio": "/home/runner/work/shorts/shorts/audio/lf_0658_덴마크.mp3",
-  "timing": "/home/runner/work/shorts/shorts/audio/lf_0658_덴마크_timing.json",
-  "tts_hash": "975793c07ac2"
- },
- "615": {
-  "narration": "남태평양 프랑스령 뉴칼레도니아에서 동쪽으로 약 300킬로미터. 매튜 섬과 헌터 섬은 사람이 한 명도 살지 않는 작은 화산섬입니다. 물도 없고, 배를 대기도 어려운 곳입니다. 그런데 프랑스와 바누아투가 이 두 섬을 서로 자기 땅이라고 주장합니다. 프랑스는 1929년 이 섬들의 영유권을 공식 선언했습니다. 바누아투는 1980년 독립하기 전까지 프랑스와 영국이 함께 다스린 땅이었고, 식민지 시절의 섬 배정은 현지 주민과 협의 없이 이뤄졌다고 봅니다. 쓸모없어 보이는 바위 두 개가 중요한 이유는 주권이 정해지면 주변 바다에 대한 권리가 함께 달라지기 때문입니다. 어업권과 해저 자원에 접근할 수 있는 권리가 여기에 걸려 있습니다. 지난 9월 바누아투는 이 문제를 헤이그의 국제사법재판소에 제기했습니다. 다만 프랑스가 재판소의 관할권에 동의하지 않는 한 재판은 시작되지 않습니다. 앞의 세 곳과 달리 이 분쟁은 아직 끝나지 않았습니다. 그리고 끝나지 않은 분쟁은 이것만이 아닙니다. 이번에는 일본 북쪽 바다로 가 보겠습니다.",
-  "keywords": [
-   {
-    "sentence": 1,
-    "text": "뉴칼레도니아 동쪽 300km"
-   },
-   {
-    "sentence": 5,
-    "text": "1929 프랑스 영유권 선언"
-   },
-   {
-    "sentence": 7,
-    "text": "섬 하나 = 바다의 권리"
-   },
-   {
-    "sentence": 9,
-    "text": "ICJ 제소 · 프랑스 동의 필요"
-   }
-  ],
-  "compare": null,
-  "recap": "무인 화산섬 두 개의 주인은 아직 정해지지 않았다.",
-  "broll": [
-   "volcanic island ocean",
-   "south pacific island aerial",
-   "ocean waves rocky coast"
-  ],
-  "clip_queries": [
-   "volcanic island ocean",
-   "south pacific island aerial",
-   "ocean waves rocky coast"
-  ],
-  "clips": [
-   {
-    "query": "volcanic island ocean",
-    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Shutter_Footage",
-    "page": "https://pixabay.com/videos/id-344380/",
-    "id": "pixabay344380",
-    "check": "unknown"
-   },
-   {
-    "query": "south pacific island aerial",
-    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_02.mp4",
-    "source": "pixabay",
-    "user": "javlemus",
-    "page": "https://pixabay.com/videos/id-24216/",
-    "id": "pixabay24216",
-    "check": "unknown"
-   },
-   {
-    "query": "ocean waves rocky coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_03.mp4",
-    "source": "pixabay",
-    "user": "kurt_BID",
-    "page": "https://pixabay.com/videos/id-227136/",
-    "id": "pixabay227136",
-    "check": "unknown"
-   }
-  ],
-  "images": [],
-  "compare_at": 0,
-  "title1": "물 없는 두 섬",
-  "title2": "매튜·헌터 섬",
-  "bridge_to": "",
-  "model": "hand-written",
-  "created": "2026-12-06 12:42",
-  "locked": true,
-  "edited": "2026-12-06 12:42",
-  "infographic": {
-   "on": true,
-   "kind": "timeline",
-   "title": "분쟁 연대기",
-   "s": 5,
-   "dur": 5.0,
-   "unit": "",
-   "rows": [
-    {
-     "label": "1929",
-     "value": null,
-     "text": "프랑스 영유권 선언"
-    },
-    {
-     "label": "1980",
-     "value": null,
-     "text": "바누아투 독립 전까지 영국·프랑스 통치"
-    },
-    {
-     "label": "지난 9월",
-     "value": null,
-     "text": "바누아투, 헤이그 사법재판소 제기"
-    }
-   ],
-   "none": false,
-   "nh": "2867a3237ebb"
-  },
-  "audio": "/home/runner/work/shorts/shorts/audio/lf_0615_피지.mp3",
-  "timing": "/home/runner/work/shorts/shorts/audio/lf_0615_피지_timing.json",
-  "tts_hash": "ec7d9dcd2c2d"
- },
- "659": {
-  "narration": "일본 홋카이도 동쪽 바다에는 네 개의 섬이 있습니다. 이투루프, 쿠나시르, 시코탄, 하보마이. 러시아는 남쿠릴, 일본은 북방영토라고 부릅니다. 2차 세계대전 말기인 1945년 소련이 이 섬들을 점령했고, 지금까지 러시아가 실제로 다스리고 있습니다. 섬들은 오호츠크해와 태평양을 가르는 전략적 요충지에 있습니다. 일본은 이곳이 원래 자국 땅이라며 반환을 요구해 왔습니다. 1951년 샌프란시스코 평화조약에서 일본은 쿠릴 열도에 대한 모든 권리를 포기했습니다. 그런데 조약에는 그 섬이 누구에게 넘어가는지가 적혀 있지 않았고, 일본은 이 네 섬이 쿠릴 열도에 속하지 않는다고 해석합니다. 1956년 소련과 일본은 공동선언으로 전쟁 상태를 끝냈습니다. 소련은 평화조약을 맺은 뒤 시코탄과 하보마이를 넘기겠다고 했지만, 평화조약은 끝내 맺어지지 않았습니다. 2022년 3월에는 러시아가 우크라이나 침공을 둘러싼 제재에 반발해 평화조약 협상을 중단한다고 발표했습니다. 그 결과 80년이 넘도록 두 나라 사이에는 평화조약이 없습니다. 마지막은 지도에서 가장 이상한 선이 있는 곳, 아프리카입니다.",
-  "keywords": [
-   {
-    "sentence": 2,
-    "text": "이투루프 · 쿠나시르 · 시코탄 · 하보마이"
-   },
-   {
-    "sentence": 4,
-    "text": "1945 소련 점령"
-   },
-   {
-    "sentence": 9,
-    "text": "1956 공동선언"
-   },
-   {
-    "sentence": 11,
-    "text": "2022 협상 중단"
-   }
-  ],
-  "compare": null,
-  "recap": "네 섬을 둘러싼 러시아와 일본의 평화조약은 아직 없다.",
-  "broll": [
-   "okhotsk sea coast",
-   "northern japan sea waves",
-   "foggy island coast"
-  ],
-  "clip_queries": [
-   "okhotsk sea coast",
-   "northern japan sea waves",
-   "foggy island coast"
-  ],
-  "clips": [
-   {
-    "query": "okhotsk sea coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Artvan93",
-    "page": "https://pixabay.com/videos/id-22183/",
-    "id": "pixabay22183",
-    "check": "unknown"
-   },
-   {
-    "query": "northern japan sea waves",
-    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_02.mp4",
-    "source": "pixabay",
-    "user": "Kanenori",
-    "page": "https://pixabay.com/videos/id-319751/",
-    "id": "pixabay319751",
-    "check": "unknown"
-   },
-   {
-    "query": "foggy island coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_03.mp4",
-    "source": "pixabay",
-    "user": "bellergy",
-    "page": "https://pixabay.com/videos/id-1917/",
-    "id": "pixabay1917",
-    "check": "unknown"
-   }
-  ],
-  "images": [],
-  "compare_at": 0,
-  "title1": "끝나지 않은 평화조약",
-  "title2": "쿠릴 네 섬",
-  "bridge_to": "",
-  "model": "hand-written",
-  "created": "2026-12-06 12:42",
-  "locked": true,
-  "edited": "2026-12-06 12:42",
-  "infographic": {
-   "on": true,
-   "kind": "timeline",
-   "title": "주요 연도",
-   "s": 4,
-   "dur": 5.0,
-   "unit": "",
-   "rows": [
-    {
-     "label": "1945",
-     "value": null,
-     "text": "소련 점령"
-    },
-    {
-     "label": "1951",
-     "value": null,
-     "text": "샌프란시스코 조약"
-    },
-    {
-     "label": "1956",
-     "value": null,
-     "text": "공동선언"
-    },
-    {
-     "label": "2022",
-     "value": null,
-     "text": "협상 중단"
-    }
-   ],
-   "none": false,
-   "nh": "d9bf7c23c9e1"
-  },
-  "audio": "/home/runner/work/shorts/shorts/audio/lf_0659_일본.mp3",
-  "timing": "/home/runner/work/shorts/shorts/audio/lf_0659_일본_timing.json",
-  "tts_hash": "b14968bbe6e6"
- },
- "505": {
-  "narration": "마지막 땅은 아프리카 북단입니다. 모로코 북쪽 해안에 스페인 땅이 있습니다. 세우타와 멜리야입니다. 두 도시에는 각각 약 8만 4천 명, 8만 6천 명이 삽니다. 멜리야는 1497년 스페인 귀족이 점령했습니다. 세우타는 1415년 포르투갈이 차지했다가 1580년 스페인 영토가 됐고, 1640년 포르투갈이 독립한 뒤에도 스페인이 계속 다스렸습니다. 두 도시는 유럽이 아프리카 대륙에 가진 영토로 남았고, 유럽연합의 육지 국경이기도 합니다. 해안 앞의 작은 섬들도 있습니다. 페뇽 데 벨레스 데 라 고메라, 알후세마스, 차파리나스 제도입니다. 모로코는 1956년 프랑스로부터 독립한 뒤 이 땅들이 자국 영토라며 돌려 달라고 요구해 왔습니다. 스페인은 이곳을 자국 영토로 보고 있고, 두 나라 사이의 입장은 지금도 좁혀지지 않았습니다. 이곳은 돼지처럼 우스운 사건에서 시작된 분쟁도 아니고, 재판 한 번으로 정리된 분쟁도 아닙니다. 수백 년의 점유와 역사가 얽혀 있어서 해법이 가장 어려운 쪽에 속합니다.",
-  "keywords": [
-   {
-    "sentence": 3,
-    "text": "세우타 · 멜리야"
-   },
-   {
-    "sentence": 4,
-    "text": "인구 약 8만 4천 / 8만 6천"
-   },
-   {
-    "sentence": 5,
-    "text": "멜리야 1497 · 세우타 1415"
-   },
-   {
-    "sentence": 10,
-    "text": "모로코 1956 이후 반환 요구"
-   }
-  ],
-  "compare": null,
-  "recap": "수백 년을 이어 온 점유라서 해법이 가장 어렵다.",
-  "broll": [
-   "mediterranean port city",
-   "border fence coast",
-   "strait of gibraltar ship"
-  ],
-  "clip_queries": [
-   "mediterranean port city",
-   "border fence coast",
-   "strait of gibraltar ship"
-  ],
-  "clips": [
-   {
-    "query": "mediterranean port city",
-    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Vimeo-Free-Videos",
-    "page": "https://pixabay.com/videos/id-680/",
-    "id": "pixabay680",
-    "check": "unknown"
-   },
-   {
-    "query": "border fence coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_02.mp4",
-    "source": "pixabay",
-    "user": "ChristianBodhi",
-    "page": "https://pixabay.com/videos/id-215710/",
-    "id": "pixabay215710",
-    "check": "unknown"
-   },
-   {
-    "query": "strait of gibraltar ship",
-    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_03.mp4",
-    "source": "pixabay",
-    "user": "Kanenori",
-    "page": "https://pixabay.com/videos/id-253558/",
-    "id": "pixabay253558",
-    "check": "unknown"
-   }
-  ],
-  "images": [],
-  "compare_at": 0,
-  "title1": "아프리카 속 스페인",
-  "title2": "세우타·멜리야",
-  "bridge_to": "",
-  "model": "hand-written",
-  "created": "2026-12-06 12:42",
-  "locked": true,
-  "edited": "2026-12-06 12:42",
-  "infographic": {
-   "on": true,
-   "kind": "timeline",
-   "title": "역사 연표",
-   "s": 5,
-   "dur": 5.0,
-   "unit": "",
-   "rows": [
-    {
-     "label": "1497년",
-     "value": null,
-     "text": "스페인 점령"
-    },
-    {
-     "label": "1415년",
-     "value": null,
-     "text": "포르투갈 차지"
-    },
-    {
-     "label": "1580년",
-     "value": null,
-     "text": "스페인 영토"
-    },
-    {
-     "label": "1640년",
-     "value": null,
-     "text": "포르투갈 독립"
-    },
-    {
-     "label": "1956년",
-     "value": null,
-     "text": "모로코 독립"
-    }
-   ],
-   "none": false,
-   "nh": "8b705ec4ca0d"
-  },
-  "audio": "/home/runner/work/shorts/shorts/audio/lf_0505_모로코.mp3",
-  "timing": "/home/runner/work/shorts/shorts/audio/lf_0505_모로코_timing.json",
-  "tts_hash": "6d0caf6cf1ef"
  }
 }
