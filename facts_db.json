@@ -64742,7 +64742,7 @@
     "verify_note": "Bowing in Japan",
     "confidence": "source",
     "created_at": "2026-11-03T17:55:48.949357+00:00",
-    "status": "verified",
+    "status": "rejected",
     "need": "curiosity",
     "emotion": "curiosity",
     "scene_count": 10,
@@ -64763,7 +64763,86 @@
     "prev_status": "scripted",
     "prev_narration": "사무라이는 절대 무릎을 꿇지 않는다! 대신 이렇게 인사한다? 일본식 인사, 즉 お辞儀는 머리와 상체를 숙이는 동작으로, 인사·사과·감사의 의미를 동시에 담고 있습니다. 이 자세는 원래 무사 계급이 전쟁 시절에 체계화한 예절 매뉴얼에 포함돼 있었으며, 상대에게 존경과 겸손을 표하는 실용적인 방법으로 자리 잡았습니다.  \n\n그런데 ‘오지기(お時宜)’라는 말은 처음엔 ‘적절한 시기’를 뜻했습니다. 시간이 흐르면서 ‘시기에 맞는 행동’이라는 의미가 확대돼, 결국 오늘날 우리가 알고 있는 ‘인사’라는 뜻으로 변했습니다.  \n\n현대 일본에서도 상황에 따라 깊게 숙이는 정도가 달라지고, 서구식 악수와 병행되기도 합니다. 하지만 기본적인 원리는 여전히 ‘머리를 숙여 상대를 존중한다’는 점에 있습니다. 그래서 오늘도 거리에서, 사무실에서, 신사 앞에서 우리는 같은 몸짓으로 서로에게 예의를 전하고 있는 것이죠.  \n\n그럼, 사무라이가 무릎을 꿇지 않고도 깊은 존경을 표현할 수 있었던 비밀, 바로 お辞儀 에 있었다는 사실, 기억해 주세요.",
     "resolve_n": 2,
-    "rap_score": 2
+    "rap_score": 2,
+    "hook_variant": "A",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 5번 문장 '오늘날 일본에서는 무릎을 꿇는 ‘좌례(座礼)’와 서서 …' — 각도 수치 근거 없음",
+        "근거 없음/틀림: 6번 문장 '즉, 사무라이가 무릎을 꿇지 않은 이유는 전투 시에도 …' — 이유 근거 없음"
+      ],
+      "advice": [
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "무릎을 꿇지 못한 사무라이는 어떻게 인사했을까요?",
+      "sentences": 6
+    },
+    "review_needed": true,
+    "narration": "무릎을 꿇지 못한 사무라이는 어떻게 인사했을까요? 일본에서 ‘오시(お辞儀)’는 머리와 상체를 허리까지 숙이는 동작으로, 인사·사과·감사의 뜻을 담습니다. 이 예절은 12세기 가마쿠라 시대에 무사 계급이 만든 매뉴얼에 처음 기록됐으며, 전쟁 전후에 상대에게 존경을 표하는 수단이었습니다. ‘오시(お時宜)’는 원래 ‘적절한 시기’를 의미했지만, 에도 말기(1603‑1868)까지는 실제 절동작을 가리키지 않았고, 사무라이가 체계화한 예절이 일반인에게 퍼지면서 현재의 인사 의미로 바뀌었습니다. 오늘날 일본에서는 무릎을 꿇는 ‘좌례(座礼)’와 서서 하는 ‘립례(立礼)’ 두 형태가 존재하지만, 사무라이는 주로 서서 허리를 곧게 펴고 몸을 15도~30도 정도 숙이는 ‘립례’를 사용했습니다. 즉, 사무라이가 무릎을 꿇지 않은 이유는 전투 시에도 일관된 위엄을 유지하기 위해, 허리만 굽히는 절법을 선택했기 때문입니다.",
+    "title_line1": "일본 사무라이는",
+    "title_line2": "12세기 절법 15도",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*사무라이*는 무릎 안"
+      },
+      {
+        "s": 3,
+        "text": "*가마쿠라* 오시"
+      },
+      {
+        "s": 5,
+        "text": "전투에도 *위엄* 유지"
+      }
+    ],
+    "image_queries": [
+      "samurai standing bow",
+      "Japanese bowing ceremony",
+      "Kamakura era samurai bow",
+      "Edo period bowing posture",
+      "samurai battle standing bow",
+      "samurai waist bow"
+    ],
+    "hashtags": [
+      "가마쿠라시대",
+      "사무라이",
+      "오시",
+      "좌례",
+      "립례"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "steps",
+      "title": "사무라이 인사법",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "인사질문",
+          "value": null,
+          "text": "무릎을 꿇지 못한 사무라이는?"
+        },
+        {
+          "label": "역사기록",
+          "value": null,
+          "text": "12세기 가마쿠라"
+        },
+        {
+          "label": "립례형태",
+          "value": null,
+          "text": "허리 15~30도"
+        },
+        {
+          "label": "위엄유지",
+          "value": null,
+          "text": "전투 시 위엄"
+        }
+      ],
+      "none": false
+    },
+    "reject_reason": "자동 정리: 문장 [5, 6] 삭제 후 대본이 부족/불량 — 새로 써도 점검 미통과(2회)"
   },
   {
     "topic": "이란 마지막 샤의 다중 칭호",
@@ -79909,7 +79988,7 @@
     "verify_note": "Naming law",
     "confidence": "source",
     "created_at": "2026-11-11T07:08:54.137672+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -79932,7 +80011,95 @@
     "prev_status": "scripted",
     "prev_narration": "헝가리에서는 라틴 알파벳이 아닌 문자로 이름을 짓는 순간, 국가가 바로 등록을 거부합니다.  \n이 나라의 이름법은 부모가 제안한 이름을 사전에 검토하도록 의무화하고, ‘모욕적이거나 부적절한’ 의미가 발견되면 허가를 내리지 않죠.  \n예를 들어, 키릴 문자·한글·그 외 비라틴 스크립트를 포함한 이름은 서류를 제출하는 순간 거절 사유가 됩니다.  \n특히 일상적인 단어라도 아이에게 부정적인 의미로 해석될 경우, ‘웃음’처럼 순수해 보이는 이름조차 허가받지 못합니다.  \n이러한 기준은 헝가리 관할 등록소에서 일괄 적용되며, 거부된 경우 부모는 라틴 알파벳으로 다시 이름을 제시해야 합니다.  \n따라서 헝가리에서 아이에게 이름을 짓고 싶다면, 라틴 알파벳을 사용하고 의미가 부정적이지 않은지 사전에 확인하는 것이 필수입니다.  \n\n(문자와 의미, 두 가지 기준이 동시에 작동한다는 점, 기억해 두세요.)",
     "resolve_n": 2,
-    "rap_score": 2
+    "rap_score": 2,
+    "hook_variant": "B",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 제목·썸네일이 약속한 내용을 대본이 지키지 않음(다른 이야기로 샘)",
+        "근거 없음/틀림: 1번 문장 '헝가리에서는 라틴 알파벳이 아닌 문자로 이름을 적으면 …' — 본문에 헝가리 언급 없음",
+        "근거 없음/틀림: 2번 문장 '이 나라의 이름 검열법은 의미뿐 아니라 쓰인 스크립트까…' — 본문에 헝가리 규정 없음",
+        "근거 없음/틀림: 3번 문장 '또한, 모욕적이거나 부적절한 의미를 가진 이름도 동일하…' — 본문에 해당 내용 없음",
+        "근거 없음/틀림: 4번 문장 '실제로 라틴 알파벳 외의 기호·특수문자를 포함한 신청은…' — 본문에 해당 사례 없음",
+        "근거 없음/틀림: 5번 문장 '따라서 헝가리 영토 안에서 아이 이름을 정할 때는 라틴…' — 본문에 헝가리 내용 없음",
+        "근거 없음/틀림: 6번 문장 '결국, 비라틴 문자를 넣은 이름은 허가받을 수 없다는 …' — 본문에 해당 규정 없음"
+      ],
+      "advice": [
+        "첫 문장에 숫자·대비·질문·걸린 것이 없음",
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "헝가리에서는 라틴 알파벳이 아닌 문자로 이름을 적으면 즉시 등록이 거부됩니다.",
+      "sentences": 6
+    },
+    "review_needed": true,
+    "narration": "헝가리에서는 라틴 알파벳이 아닌 문자로 이름을 적으면 즉시 등록이 거부됩니다. 이 나라의 이름 검열법은 의미뿐 아니라 쓰인 스크립트까지 검사하도록 규정돼, ‘웃음’처럼 긍정적인 단어라도 라틴 알파벳으로 표기되지 않으면 승인되지 않죠. 또한, 모욕적이거나 부적절한 의미를 가진 이름도 동일하게 거절됩니다. 실제로 라틴 알파벳 외의 기호·특수문자를 포함한 신청은 모두 “스크립트 위반”이라는 사유로 무효 처리됩니다. 따라서 헝가리 영토 안에서 아이 이름을 정할 때는 라틴 알파벳만 사용해야 하며, 이는 의미와 형태를 동시에 통제하는 독특한 제도라 할 수 있습니다. 결국, 비라틴 문자를 넣은 이름은 허가받을 수 없다는 것이 헝가리의 핵심 규제입니다.",
+    "title_line1": "헝가리 이름 제한",
+    "title_line2": "라틴 알파벳만 허용",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*라틴*만허용"
+      },
+      {
+        "s": 2,
+        "text": "스크립트 *검열*"
+      },
+      {
+        "s": 4,
+        "text": "특수문자 *위반* 무효"
+      },
+      {
+        "s": 6,
+        "text": "비라틴 *금지* 규제"
+      }
+    ],
+    "image_queries": [
+      "Hungarian birth certificate Latin letters",
+      "Hungarian name registration form",
+      "Hungarian document crossed out name",
+      "Hungarian name application with symbols",
+      "Hungarian parents baby name book",
+      "Hungarian notice banning non-Latin"
+    ],
+    "hashtags": [
+      "이름검열법",
+      "라틴알파벳",
+      "스크립트위반",
+      "비라틴문자"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "steps",
+      "title": "헝가리 이름 규정",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "라틴필수",
+          "value": null,
+          "text": "라틴 알파벳만"
+        },
+        {
+          "label": "스크립트검사",
+          "value": null,
+          "text": "스크립트까지 검사"
+        },
+        {
+          "label": "의미검토",
+          "value": null,
+          "text": "모욕·부적절 거절"
+        },
+        {
+          "label": "특수문자거절",
+          "value": null,
+          "text": "특수문자 무효"
+        }
+      ],
+      "none": false
+    },
+    "reject_reason": "자동 정리: 제목이 약속한 내용과 대본이 다름 — 새로 써도 점검 미통과(2회)"
   },
   {
     "country": "말레이시아",
@@ -81931,7 +82098,7 @@
     "verify_note": "Kuril Islands dispute",
     "confidence": "source",
     "created_at": "2026-11-13T14:19:00.910044+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -82041,7 +82208,8 @@
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
     "render_fail": 3,
-    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEHOLD"
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEHOLD",
+    "reject_reason": "자동 정리: 영상 제작 3회 연속 실패: RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기'"
   },
   {
     "topic": "사바이 섬, 유일한 마을을 통한 입출입",
@@ -103863,7 +104031,7 @@
     "verify_note": "Thirty-Three Orientals",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:24.674928+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -103915,7 +104083,11 @@
       "Uruguay river crossing boat",
       "Cisplatine War battlefield",
       "Thirty-Three Orientals monument",
-      "historic riverbank Uruguay"
+      "historic riverbank Uruguay",
+      "Thirty-Three Orientals",
+      "Uruguay landmark",
+      "Uruguay culture",
+      "Uruguay street"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -103945,7 +104117,116 @@
         }
       ],
       "none": false
-    }
+    },
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0855_우루과이_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0855_우루과이_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A misty dawn view from above the Uruguay River, showing a narrow wooden raft carrying thirty-three determined figures silhouetted against the water, low-angle perspective.",
+      "A wide panoramic shot of the riverbank at night, moonlight reflecting on the water as thirty-three shadowy silhouettes gather near a small landing, seen from a ground-level side angle.",
+      "Close-up of two rugged men in early 19th‑century attire whispering to a small group of thirty-three revolutionaries beside a flickering campfire on the riverbank, shot from a low, intimate angle.",
+      "A dramatic overhead view of the thirty-three rebels loading a modest wooden boat with simple gear, the river's surface shimmering under a starry sky, captured from a bird's‑eye perspective.",
+      "Mid‑river scene showing the tiny boat propelled by oars, the thirty-three insurgents rowing against a calm current, viewed from a dynamic low angle looking up at the sky.",
+      "A tense shoreline confrontation with Brazilian imperial soldiers spotting the approaching boat, smoke rising, captured from a tilted side angle emphasizing motion.",
+      "A sweeping battlefield vista of the early Cisplatine War, cannon smoke and cavalry clashing on rolling hills, seen from a high horizon line, emphasizing scale.",
+      "A close, gritty view of a rebel’s weathered hand gripping a musket, background blurred battlefield debris, shot from a tight, low angle.",
+      "A serene modern Uruguay landscape with rolling pampas and a distant historic monument, the sun setting, photographed from a wide, elevated viewpoint.",
+      "An artistic composition of a single solitary stone on a riverbank, moss-covered, symbolizing the seed of a nation, captured from a low, dramatic angle with soft morning light."
+    ],
+    "ai_prompts_done": [
+      "A misty dawn view from above the Uruguay River, showing a narrow wooden raft carrying thirty-three determined figures silhouetted against the water, low-angle perspective.",
+      "A wide panoramic shot of the riverbank at night, moonlight reflecting on the water as thirty-three shadowy silhouettes gather near a small landing, seen from a ground-level side angle.",
+      "Close-up of two rugged men in early 19th‑century attire whispering to a small group of thirty-three revolutionaries beside a flickering campfire on the riverbank, shot from a low, intimate angle.",
+      "A dramatic overhead view of the thirty-three rebels loading a modest wooden boat with simple gear, the river's surface shimmering under a starry sky, captured from a bird's‑eye perspective.",
+      "Mid‑river scene showing the tiny boat propelled by oars, the thirty-three insurgents rowing against a calm current, viewed from a dynamic low angle looking up at the sky.",
+      "A tense shoreline confrontation with Brazilian imperial soldiers spotting the approaching boat, smoke rising, captured from a tilted side angle emphasizing motion.",
+      "A sweeping battlefield vista of the early Cisplatine War, cannon smoke and cavalry clashing on rolling hills, seen from a high horizon line, emphasizing scale.",
+      "A close, gritty view of a rebel’s weathered hand gripping a musket, background blurred battlefield debris, shot from a tight, low angle.",
+      "A serene modern Uruguay landscape with rolling pampas and a distant historic monument, the sun setting, photographed from a wide, elevated viewpoint.",
+      "An artistic composition of a single solitary stone on a riverbank, moss-covered, symbolizing the seed of a nation, captured from a low, dramatic angle with soft morning light."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A misty dawn view from above the Uruguay River, showing a narrow wooden raft car"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide panoramic shot of the riverbank at night, moonlight reflecting on the wat"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close-up of two rugged men in early 19th‑century attire whispering to a small gr"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic overhead view of the thirty-three rebels loading a modest wooden boat"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Mid‑river scene showing the tiny boat propelled by oars, the thirty-three insurg"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A tense shoreline confrontation with Brazilian imperial soldiers spotting the ap"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping battlefield vista of the early Cisplatine War, cannon smoke and caval"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close, gritty view of a rebel’s weathered hand gripping a musket, background b"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A serene modern Uruguay landscape with rolling pampas and a distant historic mon"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An artistic composition of a single solitary stone on a riverbank, moss-covered,"
+      }
+    ],
+    "image_queries_done": [
+      "Thirty-Three boat crossing",
+      "night boat launch",
+      "Uruguay river crossing boat",
+      "Cisplatine War battlefield",
+      "Thirty-Three Orientals monument",
+      "historic riverbank Uruguay",
+      "Thirty-Three Orientals",
+      "Uruguay landmark",
+      "Uruguay culture",
+      "Uruguay street"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0855_우루과이.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0855_우루과이.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "Koq0BiMQJgA",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-07T07:36:53.902867+09:00"
   },
   {
     "topic": "작은 공작이 해외 식민지를 가졌다",
@@ -104183,7 +104464,7 @@
     "verify_note": "Treaty of Badajoz (1801) | 직접 보강: 2026-12-07 위키 War of the Oranges·Olivenza 확인(기간 5/20~6/9, 바다호스 6/6, 빈 의정서 105조, 인구 약 1.2만)",
     "confidence": "source",
     "created_at": "2026-12-01T21:56:54.903729+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-01",
@@ -104245,7 +104526,91 @@
     "infographic": {
       "on": false
     },
-    "review_ok": true
+    "review_ok": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0861_스페인·포르투갈_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0861_스페인·포르투갈_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A sweeping aerial view of the fortified town of Olivenza in 1801, smoke rising as Spanish troops march through the streets, the early morning light casting long shadows over the stone walls.",
+      "A dimly lit 1800s war council room in Portugal, with French advisors pointing at a map while Portuguese officers in British red coats listen, candlelight flickering on wooden tables.",
+      "A dynamic low-angle shot of General Godoy on a hill near Elvas, handing a basket of ripe oranges to a courier, the orange trees bright against a cloudy sky, hinting at the upcoming march to Lisbon.",
+      "A solemn seaside scene on June 6, 1801, showing a Spanish flag lowered beside a Portuguese harbor, British warships anchored nearby, and diplomats signing the Treaty of Badajoz under a gray sky.",
+      "An opulent 1815 Vienna conference hall, diplomats gathered around a massive oak table, with a parchment titled 'Final Act' spread out, while a Spanish delegate gestures toward the map of Olivenza.",
+      "A modern panoramic view of present‑day Olivenza, bustling market streets filled with residents, the town’s mixed architecture reflecting Spanish and Portuguese influences, under a clear blue sky."
+    ],
+    "ai_prompts_done": [
+      "A sweeping aerial view of the fortified town of Olivenza in 1801, smoke rising as Spanish troops march through the streets, the early morning light casting long shadows over the stone walls.",
+      "A dimly lit 1800s war council room in Portugal, with French advisors pointing at a map while Portuguese officers in British red coats listen, candlelight flickering on wooden tables.",
+      "A dynamic low-angle shot of General Godoy on a hill near Elvas, handing a basket of ripe oranges to a courier, the orange trees bright against a cloudy sky, hinting at the upcoming march to Lisbon.",
+      "A solemn seaside scene on June 6, 1801, showing a Spanish flag lowered beside a Portuguese harbor, British warships anchored nearby, and diplomats signing the Treaty of Badajoz under a gray sky.",
+      "An opulent 1815 Vienna conference hall, diplomats gathered around a massive oak table, with a parchment titled 'Final Act' spread out, while a Spanish delegate gestures toward the map of Olivenza.",
+      "A modern panoramic view of present‑day Olivenza, bustling market streets filled with residents, the town’s mixed architecture reflecting Spanish and Portuguese influences, under a clear blue sky."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping aerial view of the fortified town of Olivenza in 1801, smoke rising a"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit 1800s war council room in Portugal, with French advisors pointing at"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dynamic low-angle shot of General Godoy on a hill near Elvas, handing a basket"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn seaside scene on June 6, 1801, showing a Spanish flag lowered beside a "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An opulent 1815 Vienna conference hall, diplomats gathered around a massive oak "
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern panoramic view of present‑day Olivenza, bustling market streets filled "
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "User:Alfons024",
+        "license": "Public domain",
+        "title": "Castillo de Olivenza.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Olivenza.jpg",
+        "id": "c:1399357"
+      }
+    ],
+    "map_first_done": true,
+    "image_queries_done": [
+      "Olivenza town Spain",
+      "Olivenza castle",
+      "Elvas Portugal fortress",
+      "Manuel Godoy portrait",
+      "oranges orchard Portugal",
+      "Badajoz Spain Portugal border",
+      "Treaty of Badajoz 1801"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0861_스페인·포르투갈.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0861_스페인·포르투갈.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "hrbmWopyxhw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-07T07:38:32.097752+09:00"
   },
   {
     "topic": "1508년 카도레 전투, 베네치아가 하스부르크 침공을 저지하고 트리에스를 포위한다",
