@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-06 16:37:03 (KST) · 기록 2737건 · 소재 923개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-06 16:39:58 (KST) · 기록 2738건 · 소재 923개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -17,7 +17,7 @@
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
-| curate | 9 | 0 | 27분 37초 |
+| curate | 10 | 0 | 27분 47초 |
 | cuts | 2 | 0 | 10초 |
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 16:39 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 10초 |  |
 | 16:36 | PC | yt_report | yt_report.py --days 28 --no-discord | ✅ | 12초 |  |
 | 16:35 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 13초 |  |
 | 14:37 | PC | upload_to_youtube | upload_to_youtube.py --indexes 866 --daily-max 20 | ✅ | 1분 56초 |  |
