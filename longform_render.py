@@ -266,10 +266,24 @@ def load_sources(paths, label):
     return out, real
 
 
-def motion_clip(srcs, dur, starts=None, zoom=0.10, xfade=0.5):
+def motion_clip(srcs, dur, starts=None, zoom=0.10, xfade=0.5, scene_texts=None):
+    """scene_texts(장면별 대사)가 있으면 camera.py 가 장면 내용에 맞는 카메라 무빙(줌·팬·틸트·펀치인·핸드헬드)을 고른다"""
     import build_video as B
-    c = B.make_image_box_clip(srcs, dur, zoom=zoom, xfade=xfade, starts=starts)
+    c = B.make_image_box_clip(srcs, dur, zoom=zoom, xfade=xfade, starts=starts, scene_texts=scene_texts)
     return c.set_position((0, 0))
+
+
+def scene_texts_for(starts, dur, sents, sent_time):
+    """장면(starts 시각 구간)마다 그 구간에 들어가는 문장들을 이어 붙인 글 -> 카메라 무빙 선택용"""
+    ends = list(starts[1:]) + [dur]
+    out = []
+    for k, (a, b) in enumerate(zip(starts, ends)):
+        got = [sents[j - 1] for j in range(1, len(sents) + 1) if a - 0.05 <= sent_time(j) < b - 0.05]
+        if not got:      # 구간에 시작하는 문장이 없으면 그 구간을 덮는 문장
+            j = max([j for j in range(1, len(sents) + 1) if sent_time(j) <= a] or [1])
+            got = [sents[j - 1]]
+        out.append(" ".join(got))
+    return out
 
 
 _VID = {}
@@ -296,12 +310,18 @@ def close_videos():
     _VID.clear()
 
 
-def hybrid_bg(entries, dur, starts, zoom=0.10, xfade=0.5):
-    """entries: [("img", PIL, 번호) | ("vid", 경로)] 가 starts 시각에 바뀌는 배경. 사진은 확대/이동, 영상은 그대로 재생"""
+def hybrid_bg(entries, dur, starts, zoom=0.10, xfade=0.5, scene_texts=None):
+    """entries: [("img", PIL, 번호) | ("vid", 경로)] 가 starts 시각에 바뀌는 배경. 사진은 확대/이동(장면 내용에 맞춘 카메라 무빙), 영상은 그대로 재생"""
     import build_video as B
     from moviepy.editor import VideoClip
     n = len(entries)
     ends = list(starts[1:]) + [dur]
+    motions = None
+    if scene_texts is not None:
+        import camera as CAM
+        if CAM.smart():
+            motions = CAM.plan([scene_texts[k] if k < len(scene_texts) else "" for k in range(n)], [ends[k] - starts[k] for k in range(n)])
+            print("카메라 무빙: " + ", ".join(f"{k + 1}:{m['name']}" + ("(영상)" if entries[k][0] == "vid" else "") for k, m in enumerate(motions)), flush=True)
 
     def one(i, local, sd):
         e = entries[i]
@@ -310,7 +330,7 @@ def hybrid_bg(entries, dur, starts, zoom=0.10, xfade=0.5):
             if im is not None:
                 return im
             return Image.new("RGB", (W, H), (20, 20, 30))
-        return B.render_motion_frame(e[1], e[2], min(local / max(sd, 0.01), 1.0), zoom)
+        return B.render_motion_frame(e[1], e[2], min(local / max(sd, 0.01), 1.0), zoom, motions[i] if motions else None)
 
     def frame(t):
         i = n - 1
@@ -747,10 +767,11 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         for j, c in enumerate(clips[:3]):
             pos = min(n_img - 1, max(1, round((j + 1) * n_img / (min(len(clips), 3) + 1))))
             entries[pos] = ("vid", c["path"])
+    _stx = scene_texts_for(starts_bg, dur, sents, sent_time)
     if any(e[0] == "vid" for e in entries):
-        bg = hybrid_bg(entries, dur, starts_bg)
+        bg = hybrid_bg(entries, dur, starts_bg, zoom=0.15, scene_texts=_stx)
     else:
-        bg = motion_clip([e[1] for e in entries], dur, starts=starts_bg)
+        bg = motion_clip([e[1] for e in entries], dur, starts=starts_bg, zoom=0.15, scene_texts=_stx)
 
     # 항상 보이는 표시(위/아래 그라데이션 포함)는 위·아래 띠 영역만 계산한다
     hud = np.asarray(make_hud(no, total, country, channel, handle, av_path, credit), dtype=np.float32)
