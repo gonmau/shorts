@@ -310,6 +310,16 @@ def fetch_item(session, key, idx, item, force):
             print(f"    scene_{n:02d}: 실패 ({type(e).__name__}: {e}) -> 대체 카드")
         time.sleep(0.7)
 
+    try:    # 영토·국경·전쟁 소재는 첫 장면(훅)을 지도로 (조사: 같은 틈새에서 지도 첫 화면 영상이 작은 채널에서도 크게 터짐)
+        import map_scene as _ms
+        _mine = list(Path("my_images").glob(f"{idx}_1.*")) if Path("my_images").exists() else []
+        if _ms.wanted(item, idx) and not _mine:
+            if _ms.make_map(item, folder / "scene_01.png", idx):
+                item["map_first_done"] = True
+                got = max(got, 1)
+                print("    scene_01: 지도 첫 장면 (map_scene)")
+    except Exception as e:
+        print(f"    지도 첫 장면 건너뜀 ({type(e).__name__}: {e})")
     item["image_queries_done"] = list(queries)
     merged = {**{k: v for k, v in old.items() if k not in changed_scenes and (folder / f"scene_{int(k):02d}.png").exists()}, **new_credits}
     if merged:
