@@ -133,7 +133,7 @@ def make_map(item, dest, idx=None):
     d = ImageDraw.Draw(im, "RGBA")
     fl = _font(54)
     for i, c in enumerate(cs):                            # 나라 이름표
-        mp = _main_polys(W[c]["p"]); bb = _bbox(mp)
+        mp = _main_polys(W[c]["p"]); bb = _bbox([max(mp, key=lambda p: (max(x for x, _ in p) - min(x for x, _ in p)) * (max(y for _, y in p) - min(y for _, y in p)))])
         lx, ly = P((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2)
         name = CC.NAMES.get(c, (W[c]["n"],))[0]
         if not (70 < lx < SIZE - 70 and 60 < ly < SIZE - 60):
