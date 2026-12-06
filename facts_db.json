@@ -107169,7 +107169,7 @@
     "verify_note": "Sino-Soviet border conflict",
     "confidence": "source",
     "created_at": "2026-12-03T20:50:17.154635+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-05",
@@ -107179,6 +107179,95 @@
       "reason": "다만스크 섬 충돌은 소련·중국이라는 특정 국가·지역 사건이며, 연도·기간·위치·배경(19세기 조약) 등 구체적 정보가 풍부하지만 전쟁 선언 여부 등 일부는 제한된 자료에 의존.",
       "avg": 8.7,
       "flags": []
+    },
+    "need": "curiosity",
+    "emotion": "surprise",
+    "hook_variant": "A",
+    "source_text": "The Sino-Soviet border conflict, also known as the Sino-Soviet crisis, was a seven-month undeclared military conflict between the Soviet Union and China in 1969, following the Sino-Soviet split. The most serious border clash, which brought the world's two largest communist states to the brink of war, occurred near Damansky (Zhenbao) Island on the Ussuri (Wusuli) River in Manchuria. Clashes also took place in Xinjiang.\nIn 1964, the Chinese revisited the matter of the Sino-Soviet border demarcated in the 19th century, claiming the region of Outer Manchuria originally ceded by the Qing dynasty to the Russian Empire by way of unequal treaties. Negotiations broke down amid heightening tensions and both sides began dramatically increasing military presence along the border. Sino-Soviet relations worsened further following the Soviet invasion of Czechoslovakia in 1968. Border confrontations escalated in March 1969 when a group of People's Liberation Army (PLA) troops launched a surprise attack on Soviet border guards on Zhenbao Island in Manchuria, resulting in dozens of casualties on both sides. Soviet leadership feared that despite superior nuclear and conventional weapons technology, the Soviet Army would struggle against the PLA's numbers, guerrilla warfare experience, and people's war doctrine. Historians have suggested Mao Zedong provoked the clash to further the radical sentiments of the Cultural Revolution or to elevate China's international standing towards the Cold War's two superpowers.\nFurther clashes occurred in August at Tielieketi in Xinjiang and raised the prospect of an all-out nuclear exchange. The crisis de-escalated after Soviet Premier Alexei Kosygin met with Chinese Premier Zhou Enlai on 11 September in Beijing, and a ceasefire was ordered with a return to the status quo ante bellum. In October, the Soviet Union contemplated a massive nuclear strike on China, prompting a government and military evacuation of Beijing.\nTo counterbalance the Soviet threat, the Chinese government sought a rapprochement with the United States. This resulted in a secret visit to China by Henry Kissinger in 1971, which in turn paved the way for President Richard Nixon's official visit to China in 1972. Sino-Soviet relations remained sour after the conflict despite the re-opening of border negotiations, which continued inconclusively for a decade. Serious talks did not occur until 1991, when an agreement was reached shortly before the fall of the Soviet Union. The border issues were conclusively resolved between China and Russia following a treaty signed in 2003 and an additional agreement in 2008.\n== Background ==\nDisputes between China and Russia on border issues date back to the eighteenth century.\n=== History ===\nUnder the governorship of Sheng Shicai (1933–1944) in Northwest China's Xinjiang Province, China's Kuomintang recognized for the first time the ethnic category of a Uyghur people by following the Soviet ethnic policy. That ethnogenesis of a \"national\" people eligible for territorialized autonomy broadly benefited the Soviet Union, which organized conferences in Fergana and Semirechye (in Soviet Central Asia) to cause \"revolution\" in Altishahr (southern Xinjiang) and Dzungaria (northern Xinjiang).\nBoth the Soviet Union and the White Movement covertly allied with the Ili National Army to fight the Kuomintang in the Three Districts Revolution. Although the mostly Muslim Uyghur rebels participated in pogroms against Han Chinese generally, the turmoil eventually resulted in the replacement of Kuomintang rule in Xinjiang with that of the Chinese Communist Party.\nIn 1949, the People's Republic of China and the Soviet Union formed an alliance and both countries accepted the status quo along their border. In 1951, the two countries sign",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 6번 문장 '11월, 코시긴 총리와 주엔라이 총리가 베이징에서 만나…' — 월이 11월이 아니라 9월임"
+      ],
+      "advice": [
+        "궁금증 전환 0번 (알찬 소재라면 새 궁금증을 더 열 수 있음)",
+        "중반 전환·재훅 문장 없음"
+      ],
+      "rounds": 2,
+      "first": "우수리 강 진바오 섬에서 1969년 소련·중국이 7개월간 비공식 전쟁을 벌였어요.",
+      "sentences": 8
+    },
+    "review_needed": true,
+    "narration": "우수리 강 진바오 섬에서 1969년 소련·중국이 7개월간 비공식 전쟁을 벌였어요.  \n1964년부터 중국이 19세기 조약으로 정해진 외만주 경계에 대해 다시 주장하면서 긴장이 고조되었죠.  \n3월, PLA가 서프라이즈 공격을 감행해 양측 사상자 수십 명이 발생했습니다.  \n소련은 핵과 대량전력에도 불구하고, PLA의 대수와 게릴라 전술에 압박을 느꼈습니다.  \n8월에는 신장·티엘레케티에서도 충돌이 일어나 핵전쟁 가능성이 현실화됐어요.  \n11월, 코시긴 총리와 주엔라이 총리가 베이징에서 만나 휴전이 선언되었습니다.  \n결국 양국은 전쟁을 멈추고, 2003년과 2008년에 국경 문제를 최종 해결했습니다.  \n한 섬이 두 초강대국을 핵전쟁 직전까지 끌어들인 그 긴장, 역사 속 숨은 전쟁의 그림자입니다.",
+    "title_line1": "소중국 다만스크 전투",
+    "title_line2": "7개월 후 휴전 선언",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "우수리·진바오 *전쟁*"
+      },
+      {
+        "s": 5,
+        "text": "*핵전쟁* 위기"
+      },
+      {
+        "s": 8,
+        "text": "숨은 전쟁 *그림자*"
+      }
+    ],
+    "image_queries": [
+      "Ussuri River island",
+      "Sino-Soviet border tension",
+      "PLA surprise attack",
+      "Soviet military pressure",
+      "Nuclear war threat",
+      "Peace talks in Beijing",
+      "Border dispute resolution",
+      "Hidden war shadow"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "Ussuri",
+      "Zhenbao",
+      "Daman",
+      "PLA",
+      "Border"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "우수리 전쟁 흐름",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1964",
+          "value": null,
+          "text": "중국 외만주 주장"
+        },
+        {
+          "label": "1969",
+          "value": null,
+          "text": "소련·중국 7개월 전쟁"
+        },
+        {
+          "label": "3월",
+          "value": null,
+          "text": "PLA 서프라이즈 공격"
+        },
+        {
+          "label": "8월",
+          "value": null,
+          "text": "신장·티엘레케티 충돌"
+        },
+        {
+          "label": "11월",
+          "value": null,
+          "text": "베이징 휴전 선언"
+        }
+      ],
+      "none": false
     }
   },
   {
