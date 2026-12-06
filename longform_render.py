@@ -581,6 +581,114 @@ def chapter_card(no, total, country, title1, title2, bg_img, out_path, seconds=2
     return seconds
 
 
+_ORD_START = re.compile(r"^\s*(하나|둘|셋|넷|다섯|여섯|일곱|여덟|아홉|열|열하나|열둘|첫|두|세|네|[0-9]+)\s*(번째)?\s*[,.:]")
+
+
+def _agenda_marks(text, n, dur):
+    """소개 멘트에서 목차 항목(\"하나, …\" 문장)이 시작되는 시각을 글자 수 비례로 추정. 못 찾으면 중간 구간을 균등 분할"""
+    sents = [x.strip() for x in re.split(r"(?<=[.!?。！？])\s+", str(text or "").strip()) if x.strip()]
+    lens = [max(6, len(re.sub(r"\s", "", x)) + 3 * len(re.findall(r"\d", x))) for x in sents]
+    tot = float(sum(lens)) or 1.0
+    start, acc = [], 0.0
+    for L_ in lens:
+        start.append(acc / tot * dur)
+        acc += L_
+    hits = [i for i, x in enumerate(sents) if _ORD_START.match(x)]
+    if len(hits) == n:
+        return [max(0.4, start[i] - 0.15) for i in hits]
+    a, b = dur * 0.30, dur * 0.88
+    return [a + (b - a) * i / max(1, n) for i in range(n)]
+
+
+def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path):
+    """목차형 인트로: 제목은 위에 작게, 아래에 N개 칸이 먼저 비어 있다가 멘트에 맞춰 항목(번호+대표 이미지+이름)이 하나씩 채워진다.
+    agenda = [{'label': 이름, 'img': PIL.Image}]"""
+    from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip
+    audio = AudioFileClip(exact_audio(audio_path)) if audio_path and Path(audio_path).exists() else None
+    n = len(agenda)
+    dur = max(8.0, (audio.duration if audio else 0) + 0.9)
+    marks = _agenda_marks(text, n, audio.duration if audio else dur)
+    bg = motion_clip([agenda[0]["img"]], dur, starts=[0], zoom=0.08, xfade=0.3)
+    shade = np.zeros((H, W, 4), np.uint8)
+    shade[..., 3] = 185
+    clips = [ImageClip(arr(Image.fromarray(shade, "RGBA"))).set_duration(dur)]
+    head = new_layer()
+    d = ImageDraw.Draw(head)
+    if BRAND.get("intro_logo", True):
+        av = avatar(av_path, 76, channel)
+        head.paste(av, (70, 52), av)
+    if BRAND.get("intro_name", True) and channel:
+        d.text((166, 66), str(channel), font=font(40), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+    y = 138
+    for j, t in enumerate(title_lines):
+        f, ls = fit_lines(d, t, W - 260, 72, 46, 2)
+        for x in ls:
+            text_c(d, W // 2, y, x, f, "white" if j == 0 else YELLOW, 5)
+            y += f.getmetrics()[0] + f.getmetrics()[1] + 4
+    pw = 300
+    rrect(head, (W - 70 - pw, 60, W - 70, 124), 32, PURPLE + (255,))
+    text_c(d, W - 70 - pw // 2, 68, L["stories"](n), font(40), "white")
+    clips.append(ImageClip(arr(head)).set_duration(dur).crossfadein(0.35))
+    top = y + 36
+    two = n > 6
+    per = (n + 1) // 2 if two else n
+    colw = 900 if two else 1280
+    rh = min(128, (H - top - 50) // max(1, per))
+    th_h = rh - 18
+    th_w = int(th_h * 1.55)
+
+    def cell(i):
+        col, row = (i // per, i % per) if two else (0, i)
+        x0 = (W - 2 * colw - 50) // 2 + col * (colw + 50) if two else (W - colw) // 2
+        return x0, top + row * rh
+
+    for i, a in enumerate(agenda):
+        x0, y0 = cell(i)
+        box = (x0, y0, x0 + colw, y0 + rh - 14)
+        slot = new_layer()
+        rrect(slot, box, 24, (255, 255, 255, 34))
+        ImageDraw.Draw(slot).ellipse((x0 + 14, y0 + (rh - 14) // 2 - 30, x0 + 74, y0 + (rh - 14) // 2 + 30), outline=(255, 255, 255, 120), width=3)
+        text_c(ImageDraw.Draw(slot), x0 + 44, y0 + (rh - 14) // 2 - 24, str(i + 1), font(40), (255, 255, 255, 140))
+        t0 = marks[i]
+        clips.append(ImageClip(arr(slot)).set_start(0.3).set_duration(max(0.4, t0 - 0.3 + 0.2)))
+        # 채워진 항목
+        for hl in (False, True):
+            lay = new_layer()
+            dd = ImageDraw.Draw(lay)
+            rrect(lay, box, 24, (10, 10, 18, 235))
+            if hl:
+                dd.rounded_rectangle(box, 24, outline=YELLOW, width=5)
+            dd.ellipse((x0 + 14, y0 + (rh - 14) // 2 - 30, x0 + 74, y0 + (rh - 14) // 2 + 30), fill=PURPLE)
+            text_c(dd, x0 + 44, y0 + (rh - 14) // 2 - 24, str(i + 1), font(40), "white")
+            im = a["img"].convert("RGB")
+            sc = max(th_w / im.width, th_h / im.height)
+            im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))))
+            l, t = (im.width - th_w) // 2, (im.height - th_h) // 2
+            thumb = im.crop((l, t, l + th_w, t + th_h)).convert("RGBA")
+            m = Image.new("L", (th_w, th_h), 0)
+            ImageDraw.Draw(m).rounded_rectangle((0, 0, th_w - 1, th_h - 1), 16, fill=255)
+            lay.paste(thumb, (x0 + 92, y0 + 2), m)
+            f2, ls = fit_lines(dd, str(a["label"]), colw - 92 - th_w - 40, 54, 30, 2)
+            asc, desc = f2.getmetrics()
+            yy = y0 + (rh - 14 - (asc + desc) * len(ls)) // 2
+            for x in ls:
+                dd.text((x0 + 92 + th_w + 24, yy), x, font=f2, fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+                yy += asc + desc
+            nxt = marks[i + 1] if i + 1 < n else dur
+            if hl:
+                s_, e_ = t0, max(t0 + 0.8, min(dur, nxt))
+            else:
+                s_, e_ = max(t0, min(dur, nxt)) if False else t0, dur
+            clip = ImageClip(arr(lay)).set_start(s_).set_duration(max(0.4, e_ - s_))
+            clips.append(clip.crossfadein(0.25) if not hl else clip)
+    final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.35)
+    final = final.set_audio(padded_audio(audio, dur, 0.3) if audio else silent(dur))
+    write_clip(final, out_path)
+    close_all(final, audio) if audio else close_all(final)
+    return dur
+
+
+
 def intro(title_lines, n, imgs, audio_path, channel, handle, av_path, out_path):
     from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip
     audio = AudioFileClip(exact_audio(audio_path)) if audio_path and Path(audio_path).exists() else None

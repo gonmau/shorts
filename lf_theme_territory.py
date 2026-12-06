@@ -15,10 +15,14 @@ BASE = Path(__file__).resolve().parent
 TITLE = "돼지 한 마리가 전쟁 직전까지? 작은 땅 하나로 세계가 맞선 6가지 순간"
 
 INTRO = ("1859년, 돼지 한 마리가 미국과 영국을 전쟁 직전까지 몰고 갔습니다. "
-         "술병을 주고받으며 49년을 버틴 섬도 있고, 사흘 만에 군인이 죽고 3년 뒤 재판으로 주인이 뒤집힌 섬도 있습니다. "
-         "오늘은 아주 작은 땅 하나 때문에 나라들이 맞섰던 여섯 가지 순간을 따라갑니다. "
-         "돼지에서 시작해 북극, 홍해, 남태평양, 일본 북쪽 바다, 그리고 아프리카까지 갑니다. "
-         "분쟁이 어떻게 시작됐는지, 어떻게 끝났는지, 혹은 왜 아직 끝나지 않았는지 차례로 보겠습니다. 시작합니다.")
+         "오늘은 작은 땅 하나로 세계가 맞선 여섯 가지 순간을 봅니다. "
+         "하나, 돼지 한 마리가 부른 샌후안 제도. "
+         "둘, 술병을 주고받은 한스 섬. "
+         "셋, 사흘 전쟁의 하니시 제도. "
+         "넷, 주인 없는 화산섬 매튜와 헌터. "
+         "다섯, 평화조약이 없는 쿠릴 네 섬. "
+         "여섯, 아프리카 속 스페인 세우타와 멜리야. "
+         "끝까지 보시면 어떤 분쟁이 재판으로 끝나고 어떤 분쟁이 아직 남았는지 알게 됩니다.")
 
 OUTRO = ("오늘의 여섯 가지를 정리해 보겠습니다. "
          "돼지 한 마리로 시작된 샌후안 분쟁은 독일 황제의 중재로 끝났습니다. "
@@ -183,7 +187,7 @@ def build():
         members.append(c["idx"])
         print(f"{c['idx']}: {len(re.sub(chr(32), '', c['narration']))}자, 문장 {len(sents)}, 키워드 {len(kws)}")
     plan = {"members": members, "mode": "manual", "theme": "작은 땅 하나로 세계가 맞선 6가지 순간", "title": TITLE, "clips": True,
-            "created": time.strftime("%Y-%m-%d %H:%M"), "intro_text": INTRO, "outro_text": OUTRO}
+            "created": time.strftime("%Y-%m-%d %H:%M"), "intro_text": INTRO, "outro_text": OUTRO, "intro_style": "agenda", "thumb": {"mode": "final", "image": "thumb_custom/territory.png"}}
     (BASE / "longform_plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     return members
 

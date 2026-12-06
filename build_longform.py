@@ -533,6 +533,10 @@ def make_description(db, members, durations, intro_len, title, extra=None):
 
 def make_thumbnail(db, members, title, out_path, thumb=None):
     thumb = thumb or {}
+    if thumb.get("mode") == "final" and thumb.get("image") and Path(thumb["image"]).exists():   # 이미 완성된 썸네일 그대로 사용
+        from PIL import Image as _I
+        _I.open(thumb["image"]).convert("RGB").resize((1280, 720)).save(out_path)
+        return
     if thumb:   # 직접 꾸민 썸네일 (UI 에서 저장한 longform_plan.json 의 thumb)
         try:
             import lf_thumb
@@ -817,12 +821,32 @@ def run_rich(args, db, lf_db, members):
     intro_txt = (custom_.get("intro_text") or "").strip() or LS.intro_text(countries, total, [str(((recs[i].get("compare") or {}).get("right") or "")) if LS.compare_on() else "" for i in members])
     if custom_.get("intro_text"):
         print("오프닝 멘트: 직접 고친 문구 사용", flush=True)
+    # 목차형 인트로: 이야기 2~10개면 기본. 처음에 무엇을 보여줄지 항목별(번호·대표 이미지·이름)로 짧게 알려 이탈을 줄인다 (plan의 intro_style="classic"이면 예전 방식)
+    agenda_ = []
+    if 2 <= total <= 10 and str(custom_.get("intro_style") or "agenda") != "classic" and not LS.IS_EN:
+        _num = ["하나", "둘", "셋", "넷", "다섯", "여섯", "일곱", "여덟", "아홉", "열"]
+        for k_, idx_ in enumerate(members):
+            _p = B.get_visual_paths(idx_, db[idx_])
+            _im = None
+            for _pp in _p[:2]:
+                try:
+                    _im = R.load_sources([_pp], "")[0][0]
+                    break
+                except Exception:
+                    pass
+            agenda_.append({"label": (recs[idx_].get("title1") or db[idx_].get("country") or f"{k_ + 1}번").strip(), "img": _im if _im is not None else imgs[k_ % len(imgs)], "num": _num[k_]})
+        if not custom_.get("intro_text"):
+            intro_txt = (f"오늘은 {total}가지 이야기를 하나씩 보겠습니다. " + " ".join(f"{a_['num']}, {a_['label']}." for a_ in agenda_)
+                         + " 끝까지 보시면 각 이야기가 어떻게 끝났는지 알게 됩니다. 시작합니다.")
     intro_rec = LS.prepare_extra("lf_intro", intro_txt) if (client or LS.enabled()) and not args.no_expand else None
     parts, durs, seg_cues = [], [], {}
     intro_path = WORK / "seg_00_intro.mp4"
     n_stage = total + 2
     R.stage("인트로", 1, n_stage)
-    intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
+    if agenda_:
+        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
+    else:
+        intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
     parts.append(intro_path)
 
     # 3) 챕터 카드 + 본편
