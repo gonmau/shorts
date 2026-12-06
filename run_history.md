@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-06 16:50:22 (KST) · 기록 2740건 · 소재 935개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-06 16:55:29 (KST) · 기록 2741건 · 소재 935개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -17,7 +17,7 @@
 | check_country | 20 | 0 | 6초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
-| curate | 11 | 0 | 28분 11초 |
+| curate | 12 | 0 | 28분 42초 |
 | cuts | 2 | 0 | 10초 |
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 16:55 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 31초 |  |
 | 16:43 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 23초 |  |
 | 16:42 | PC | generate_culture_facts | generate_culture_facts.py --count 12 --keywords 미국, 영토, 역사 | ✅ | 2분 36초 |  |
 | 16:39 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 10초 |  |
