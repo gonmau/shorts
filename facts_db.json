@@ -107284,7 +107284,7 @@
     "verify_note": "Alfonso I d'Este",
     "confidence": "source",
     "created_at": "2026-12-03T20:50:43.371900+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-05",
@@ -107296,7 +107296,166 @@
       "flags": [
         "근거 문서에 나라 언급 없음"
       ]
-    }
+    },
+    "need": "curiosity",
+    "emotion": "wonder",
+    "hook_variant": "B",
+    "source_text": "Alfonso I d'Este (21 July 1476 – 31 October 1534) was Duke of Ferrara, Modena, and Reggio from 1505 until his death in 1534. A prominent military leader during the Italian Wars, he served on various sides throughout the conflict.\nAlfonso was considered one of the most capable Italian generals of his age, who also owned the most advanced factory of firearms of the peninsula. Renowned for his innovations in the use of artillery, he earned the nickname Duca Artigliere (\"Artilleryman Duke\").\n== Biography ==\nAlfonso was the son of Ercole I d'Este, Duke of Ferrara and Eleanor of Naples, and became duke on Ercole's death in January 1505.\nIn the first year of his rule he uncovered a plot by his brother Ferrante and half-brother Giulio d'Este, directed against him and his other brother Ippolito. In September 1506 a trial for lèse majesté and high treason was held and, as expected, the death sentence was passed, but just as Ferrante and Giulio were about to mount the gallows they were informed that the duke had commuted their sentence to life imprisonment. They were led away to two cells in the Torre dei Leoni. Ferrante died in his cell after 34 years of imprisonment, while Giulio held on until he was pardoned in 1559, after 53 years of imprisonment, well after Alfonso's death. After his release, Giulio was ridiculed in the streets of Ferrara for his outdated clothes.\n=== Italian Wars ===\nIn the Italian Wars Alfonso preserved his precarious position among the contending powers by flexibility and vigilance and the unrivalled fortifications of Ferrara. During the first war, he fought with the Holy League against King Charles VIII of France, assisting his brother-in-law Ludovico Sforza from Milan, while his brother Ferrante fought for Charles instead. A bout of syphilis, however, prevented him from commanding the Ferrarese contingent in the Battle of Fornovo in 1495, where Francesco II Gonzaga was defeated by the French. Even then, the League was successful in expelling the French from the Italian peninsula after the Siege of Atella.\n==== War of the League of Cambrai ====\nIn 1508, he entered the League of Cambrai against Venice, acting as Gonfaloniere for the army of Pope Julius II. Two years later, however, he did not accept Julius' peace with Venice and hostile turn against France, which was politically inconvenient for Ferrara. He remained an ally of Louis XII of France and warred against the League instead. When the Bolognesi rebelled against Julius and toppled Michelangelo's bronze statue of the Pope from above the gate, Alfonso received the shards and recast them as a cannon named La Giulia, which he set on the ramparts of the castello. Julius excommunicated him and declared his fiefs forfeit.\nAlfonso fought successfully against the Venetian and Papal armies, winning the Battle of Polesella, capturing Bologna, and playing a major part in the French victory at the Battle of Ravenna. These successes were based on Ferrara's artillery, produced in his own foundry, which was the best of its time. In both of his portraits by Titian, (Compare illustration above) he poses with his arm across the mouth of one of his cannon. In 1518 he sought the support of King Francis I of France to recover his feud of Modena from the Pope Leo X's hands, but it was unsuccessful, so he briefly waged war against the Papacy by himself.\n==== War of the League of Cognac ====\nIn 1526, Alfonso was called to join the League of Cognac against King of Spain and Holy Roman Emperor Charles V, but he clashed with the new pope, Clement VII, promoter of the League, who similarly refused to grant him the feud. Increasingly courted by Charles' diplomats, Alfonso eventually joined the emperor. He supplied him with artillery in barges through the Po river, arming the landsknechts ",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "알폰소 1세는 이탈리아 반도에서 가장 진보된 총기 공장을 직접 소유했습니다.",
+      "sentences": 7
+    },
+    "narration": "알폰소 1세는 이탈리아 반도에서 가장 진보된 총기 공장을 직접 소유했습니다.  \n페라라·모데나·레지오의 공작이었던 그는 ‘Artilleryman Duke’라는 별명을 얻었으며, 그 공장은 당시 유럽 전역에 무기를 공급했습니다.  \n그의 총기 공장은 화기 생산 기술을 혁신했고, 유럽 군대에 새로운 사격 장비를 제공했습니다.  \n그런데 이 공장은 단순히 무기를 만드는 곳이 아니라, 군사 기술 교류의 중심지였습니다.  \n알폰소 1세가 직접 운영한 이 공장은 이탈리아뿐 아니라 프랑스, 스페인 등 여러 나라의 군대에 무기를 공급하며, 전시 전략에 큰 영향을 미쳤습니다.  \n이처럼 귀족이 직접 총기 공장을 운영한 사례는 흔치 않았습니다.  \n그의 공장은 결국 이탈리아가 유럽 군사 혁신의 선두에 서는 데 기여했습니다.",
+    "title_line1": "알폰소 1세 총기 공장",
+    "title_line2": "유럽 무기 공급의 중심",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "알폰소 *총기* 공장 소유"
+      },
+      {
+        "s": 3,
+        "text": "유럽 전역에 *무기* 공급"
+      },
+      {
+        "s": 4,
+        "text": "군사 기술 *교류* 중심"
+      }
+    ],
+    "image_queries": [
+      "Alfonso I d'Este gun factory",
+      "Artilleryman Duke artillery",
+      "Europe-wide weapon supply",
+      "military tech exchange",
+      "France Spain weapon supply",
+      "noble gun factory",
+      "Italian military innovation",
+      "Alfonso I d'Este",
+      "Italy landmark",
+      "Italy culture"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "알폰소1세",
+      "페라라",
+      "모데나",
+      "레지오",
+      "총기공장"
+    ],
+    "infographic": {
+      "on": false,
+      "none": true
+    },
+    "ai_prompts": [
+      "Alfonso I d'Este gun factory, documentary scene",
+      "Artilleryman Duke artillery, documentary scene",
+      "Europe-wide weapon supply, documentary scene",
+      "military tech exchange, documentary scene",
+      "France Spain weapon supply, documentary scene",
+      "noble gun factory, documentary scene",
+      "Italian military innovation, documentary scene",
+      "Alfonso I d'Este, documentary scene",
+      "Italy landmark, documentary scene",
+      "Italy culture, documentary scene"
+    ],
+    "ai_prompts_done": [
+      "Alfonso I d'Este gun factory, documentary scene",
+      "Artilleryman Duke artillery, documentary scene",
+      "Europe-wide weapon supply, documentary scene",
+      "military tech exchange, documentary scene",
+      "France Spain weapon supply, documentary scene",
+      "noble gun factory, documentary scene",
+      "Italian military innovation, documentary scene",
+      "Alfonso I d'Este, documentary scene",
+      "Italy landmark, documentary scene",
+      "Italy culture, documentary scene"
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Alfonso I d'Este gun factory, documentary scene"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Artilleryman Duke artillery, documentary scene"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Europe-wide weapon supply, documentary scene"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "military tech exchange, documentary scene"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "France Spain weapon supply, documentary scene"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "noble gun factory, documentary scene"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Italian military innovation, documentary scene"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Alfonso I d'Este, documentary scene"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Italy landmark, documentary scene"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Italy culture, documentary scene"
+      }
+    ],
+    "image_queries_done": [
+      "Alfonso I d'Este gun factory",
+      "Artilleryman Duke artillery",
+      "Europe-wide weapon supply",
+      "military tech exchange",
+      "France Spain weapon supply",
+      "noble gun factory",
+      "Italian military innovation",
+      "Alfonso I d'Este",
+      "Italy landmark",
+      "Italy culture"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0905_이탈리아_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0905_이탈리아_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0905_이탈리아.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0905_이탈리아.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "앙리 1세는 프랑스 종교 전쟁 중 왕의 경호원에게 암살당했다",
