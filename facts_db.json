@@ -109942,5 +109942,237 @@
       "avg": 6.3,
       "flags": []
     }
+  },
+  {
+    "topic": "매튜 섬·헌터 섬, 물도 없는데 왜?",
+    "hook": "신선 물 없이도 두 나라가 영토를 두고 다툰다면?",
+    "body": "매튜 섬(Matthew Island)과 헌터 섬(Hunter Island)은 남태평양에 위치한 무인 화산섬으로, 신선한 물이 없고 접근도 어려워서 바누아투(Vanuatu)와 프랑스(France)가 각각 소유권을 주장했습니다. 프랑스는 1929년에 공식적으로 영유권을 주장했고, 영국(United Kingdom)은 1965년에 추가로 청구했습니다.",
+    "twist": "그럼에도 불구하고 현지 주민은 없으며, 섬은 완전히 건조한 사막과 같습니다.",
+    "caveat": "이 섬들은 뉴칼레도니아(New Caledonia) 동쪽 약 300km, 바누아투 남동쪽에 위치해 있습니다.",
+    "country": "피지",
+    "theme": "영토/국경",
+    "wiki_title": "Matthew Island and Hunter Island",
+    "source_url": "https://en.wikipedia.org/wiki/Matthew_Island_and_Hunter_Island",
+    "verify_note": "Matthew Island and Hunter Island",
+    "confidence": "source",
+    "created_at": "2026-11-09T08:04:43.081579+00:00",
+    "status": "video_done",
+    "grounding": {
+      "v": 1,
+      "at": "2026-11-17",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "피지·프랑스 영유권 분쟁은 구체적 사건이며 연도·위치 등 상세 정보가 있어 근거가 탄탄함",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+      ]
+    },
+    "curate_why": "영토 다툼·물 부재 대비 강렬, 구체적 숫자 포함",
+    "curate_top": false,
+    "need": "curiosity",
+    "emotion": "curiosity",
+    "source_text": "Matthew Island and Hunter Island are two uninhabited volcanic islands in the South Pacific, 300 kilometres (190 mi) east of New Caledonia and south-east of Vanuatu. The pair, which lie 70 km (43 mi) apart, are claimed by Vanuatu as part of Tafea Province, and considered by the people of Aneityum part of their custom ownership, but also claimed by France as part of New Caledonia.\nSmall, arid, without fresh water and not easily accessible, the islands had no interest for Britain or France during their colonisation of the Pacific in the course of the 18th and 19th centuries. France officially annexed both islands in 1929. In 1965, the United Kingdom also claimed the two islands, as part of the New Hebrides. France conducted a symbolic occupation in 1975. In 1980, on its independence, Vanuatu claimed sovereignty, but made no occupation of the islands. In 1979, Météo-France set up an automatic weather station on one of the islands, and the French Navy regularly visits both of them.\n== Hunter Island ==\nHunter Island (French: île Hunter) is also known, as \"Fern or Fearn Island\", or \"Leka\" in the local language of Futuna island in southern Vanuatu. The first recorded European sighting of the island was by Captain Thomas Fearn from his trading ship Hunter in 1798. It lies about 70 km (43 mi) east of Matthew Island. About 0.6 square kilometres (0.23 sq mi) in area, the island has a domed shape, and some sources suggest a height of its highest peak, Mont Favard, of 242 metres (794 ft), but others are higher. It was first surveyed by the British between 1853 and 1856 at 974 ft (297 m) 297 metres (974 ft) high which is still given in a recent English source. There has been volcanic activity since 1856 and before 1982 French aviation photographic studies were interpreted to give an approximate height of 260 m (850 ft). Other French sources are slightly higher. It is composed of andesite – dacitic lavas and numerous explosion craters dot the stratovolcano. A cone makes up the south part of the island, with its central crater filled by a lava dome. A 100 m (330 ft)-deep crater is located on the north-west side of the island.\nHunter Island has been symbolically claimed by a micronation, the Federal Republic of Lostisland.\n=== Volcanic activity ===\nFumarolic and solfataric activity continues in the north of the island, as well as on the northeast and southeast coasts. Two small eruptions took place in the mid-1800s. In 1835, a lava flow erupted and on 15 March 1841, an explosive eruption took place. In 1895, lava was seen flowing from two craters on the east side of the island. A minor fissure eruption took place in 1903, on the northern side of the island, and produced lava.\n=== Important Bird Area ===\nThe island has been designated an Important Bird Area (IBA) by BirdLife International because it supports a breeding population of red-tailed tropicbirds, with some 100–200 pairs estimated in 2007.\n== Matthew Island ==\nMatthew Island (French: île Matthew) is also known as Umaenupne island in the indigenous language of Aneityum island in southern Vanuatu, the closest inhabited island. It is  0.7 square kilometres (0.27 sq mi) in area, 177-metre (581 ft). The volcanic island is composed of two andesitic-to-dactic volcanic cones, East Matthew and West Matthew, separated by a rocky 200-metre-wide isthmus. The island was discovered by Captain Thomas Gilbert, of Charlotte, on 27 May 1788, who named it after the owner of his ship. At the time of the discovery, only East Matthew existed and it was described as having only one peak prior to the Second World War.\nEast Matthew is the older part of the island, formed from basalt with a half-destroyed, 142 m (466 ft) high composite volcanic cone that is thought to be composed of three lava flows. There is still ",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "rounds": 0,
+      "first": "신선 물 하나 없이도 바누아투와 프랑스가 영토를 두고 다투면 어떤 일이 벌어질까요?",
+      "sentences": 7
+    },
+    "narration": "Vanuatu와 France, 물 없는 땅 두고 섬.\n누가 차지하든 결국 다 섬.\n남태평양 매튜·헌터, 물도 없고 발도 못 닿는 청구.\n그곳은 손 닿지 않아도 청구.\n1929년 France, 영유권 선언했지 주장.\n1965년 영국, 또 한 번 주장.\n바누아투도 이 섬 차지한다며 외치 사막.\n그 말에 파도도 메말라 사막.\n사람 없는 땅, 완전 건조 사막, 분쟁.\n그 건조함이 불씨가 돼 분쟁.\n뉴칼레도니아 동쪽 300km, 바누아투 남동, 아이러니.\n물도 없고 기반도 없어, 아이러니.\n물 한 방울 없는 땅, 갈등 일으키는 아이러니.\n바다와 섬만이 전부인 그곳, 아이러니.",
+    "title_line1": "매튜·헌터 섬 물도 없어",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "영토 다툼, *물* 없이"
+      },
+      {
+        "s": 3,
+        "text": "*무인* 화산섬, 사막"
+      },
+      {
+        "s": 5,
+        "text": "프랑스·영국, *청구*"
+      },
+      {
+        "s": 13,
+        "text": "물 없는 땅에 *갈등*"
+      }
+    ],
+    "image_queries": [
+      "desert island dispute",
+      "Matthew Island volcanic desert",
+      "French and British flags",
+      "Vanuatu flag island",
+      "Hunter Island barren landscape",
+      "Map of Matthew and Hunter Islands",
+      "waterless land conflict",
+      "Matthew Island and Hunter",
+      "Fiji landmark",
+      "Fiji culture"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "매튜섬",
+      "헌터섬",
+      "무인화산섬",
+      "영유권분쟁",
+      "사막섬"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "영유권 연대기",
+      "s": 3,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1929년",
+          "value": null,
+          "text": "프랑스 영유권 선언"
+        },
+        {
+          "label": "1965년",
+          "value": null,
+          "text": "영국 추가 청구"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "A dramatic aerial view of a barren volcanic island chain in the South Pacific, with stormy clouds swirling above, emphasizing the contested territory between Vanuatu and France, no people visible.",
+      "A low-angle shot from the shoreline of a desolate volcanic rock, showing cracked dry ground and jagged cliffs, symbolizing the conflict over the island without any fresh water.",
+      "A wide panoramic perspective of the uninhabited Matthew and Hunter Islands, barren volcanic peaks rising from a turquoise horizon, under a bright sun, emphasizing isolation.",
+      "A vintage 1920s style map illustration coming to life as a bird's-eye view of the islands, with French flags subtly overlayed, hinting at the 1929 claim, no text.",
+      "An overhead view of the same islands with faint British and Vanuatuan flag colors faintly tinted in the sky, representing the 1965 British claim and Vanuatu's assertion, no faces.",
+      "A close-up ground-level shot of cracked, sun‑bleached desert sand covering the island surface, wind blowing dust, highlighting the complete lack of inhabitants.",
+      "A satellite‑style perspective showing the islands positioned east of New Caledonia and southeast of Vanuatu, surrounded by endless ocean, underscoring their remote, waterless nature.",
+      "A tilted horizon shot from a distant boat looking toward the tiny, stark islands on the horizon, illustrating their role as a stage for international dispute.",
+      "A dramatic twilight scene with the islands silhouetted against a deep purple sky, emphasizing their barren state and geopolitical tension.",
+      "A sweeping cinematic crane shot pulling back from the dry, rocky terrain to reveal the vast surrounding sea, conveying the irony of a waterless land sparking national conflict."
+    ],
+    "ai_prompts_done": [
+      "A dramatic aerial view of a barren volcanic island chain in the South Pacific, with stormy clouds swirling above, emphasizing the contested territory between Vanuatu and France, no people visible.",
+      "A low-angle shot from the shoreline of a desolate volcanic rock, showing cracked dry ground and jagged cliffs, symbolizing the conflict over the island without any fresh water.",
+      "A wide panoramic perspective of the uninhabited Matthew and Hunter Islands, barren volcanic peaks rising from a turquoise horizon, under a bright sun, emphasizing isolation.",
+      "A vintage 1920s style map illustration coming to life as a bird's-eye view of the islands, with French flags subtly overlayed, hinting at the 1929 claim, no text.",
+      "An overhead view of the same islands with faint British and Vanuatuan flag colors faintly tinted in the sky, representing the 1965 British claim and Vanuatu's assertion, no faces.",
+      "A close-up ground-level shot of cracked, sun‑bleached desert sand covering the island surface, wind blowing dust, highlighting the complete lack of inhabitants.",
+      "A satellite‑style perspective showing the islands positioned east of New Caledonia and southeast of Vanuatu, surrounded by endless ocean, underscoring their remote, waterless nature.",
+      "A tilted horizon shot from a distant boat looking toward the tiny, stark islands on the horizon, illustrating their role as a stage for international dispute.",
+      "A dramatic twilight scene with the islands silhouetted against a deep purple sky, emphasizing their barren state and geopolitical tension.",
+      "A sweeping cinematic crane shot pulling back from the dry, rocky terrain to reveal the vast surrounding sea, conveying the irony of a waterless land sparking national conflict."
+    ],
+    "rap_score": 2,
+    "narration_original": "신선 물 하나 없이도 바누아투와 프랑스가 영토를 두고 다투면 어떤 일이 벌어질까요? 남태평양에 떠 있는 무인 화산섬, 매튜 섬과 헌터 섬은 물이 전혀 없고 접근도 힘든 곳입니다. 프랑스는 1929년에 이 섬들의 영유권을 공식 선언했고, 영국은 1965년에 추가 청구를 했습니다. 바누아투 역시 같은 섬들을 차지한다며 주장했습니다. 그런데 현지에 사람은 없으며, 섬은 완전히 건조한 사막과 같습니다. 이 두 섬은 뉴칼레도니아 동쪽 약 300km, 바누아투 남동쪽에 자리 잡고 있어, 물도 없고 생활 기반도 없는 채로 국제적인 영토 분쟁의 무대가 되었습니다. 결국 물 한 방울도 없는 사막 같은 땅이 국가 간 갈등을 일으킨다는 점이, 바다와 섬이 전부인 이 지역의 아이러니를 보여줍니다.",
+    "rap": true,
+    "rap_of": 615,
+    "review_ok": true,
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "pixelRaw",
+        "page": "https://pixabay.com/photos/desert-beach-sand-gran-canaria-6812927/",
+        "id": 6812927
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "RuggyBearLA",
+        "license": "CC BY 2.0",
+        "title": "Mono Lake - 48816289367.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mono_Lake_-_48816289367.jpg",
+        "id": "c:99732779"
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "PourquoiPas",
+        "page": "https://pixabay.com/photos/flags-french-france-girl-woman-1068001/",
+        "id": 1068001
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "David_Peterson",
+        "page": "https://pixabay.com/photos/flag-banner-nation-emblem-country-2529417/",
+        "id": 2529417
+      },
+      {
+        "scene": 6,
+        "source": "commons",
+        "user": "Jd.girard",
+        "license": "CC BY-SA 3.0",
+        "title": "Matthew Island cut.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Matthew_Island_cut.jpg",
+        "id": "c:19623479"
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Jd.girard",
+        "license": "CC BY-SA 3.0",
+        "title": "Matthew island.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Matthew_island.jpg",
+        "id": "c:16460024"
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "Befa34",
+        "license": "CC BY-SA 3.0",
+        "title": "Ile hunter.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Ile_hunter.JPG",
+        "id": "c:7681826"
+      },
+      {
+        "scene": 9,
+        "source": "commons",
+        "user": "Carlquist, Sherwin John, 1930-2021",
+        "license": "CC BY 4.0",
+        "title": "(Fiji Museum in Suva, Fiji) - DPLA - 9930d1cec43795d6e99dd05009fa88e9.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:(Fiji_Museum_in_Suva,_Fiji)_-_DPLA_-_9930d1cec43795d6e99dd05009fa88e9.jpg",
+        "id": "c:195185826"
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Keith Pomakis",
+        "license": "CC BY-SA 2.5",
+        "title": "Polynesian Cultural Centre Fiji Temple.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Polynesian_Cultural_Centre_Fiji_Temple.jpg",
+        "id": "c:533157"
+      }
+    ],
+    "image_queries_done": [
+      "desert island dispute",
+      "Matthew Island volcanic desert",
+      "French and British flags",
+      "Vanuatu flag island",
+      "Hunter Island barren landscape",
+      "Map of Matthew and Hunter Islands",
+      "waterless land conflict",
+      "Matthew Island and Hunter",
+      "Fiji landmark",
+      "Fiji culture"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "audio/0935_rap_v2.mp3",
+    "timing_path_v2": "audio/0935_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0935_피지.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0935_피지_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/0935_피지.mp4",
+    "youtube_id": "cUD16JZbEAU",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-07T12:55:51.533246+09:00"
   }
 ]
