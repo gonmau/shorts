@@ -47,16 +47,34 @@ def pig(size):
         d.ellipse((s*(nx-.05), s*.66, s*(nx+.05), s*.78), fill=dark)
     return im
 
-def make(out):
+T = {
+    "ko": ("돼지 한 마리", "전쟁 직전?", ["샌후안 제도", "한스 섬", "하니시 제도", "매튜·헌터 섬", "쿠릴 네 섬", "세우타·멜리야"], "작은 땅 하나로 세계가 맞선 6곳"),
+    "en": ("ONE PIG", "NEAR WAR?", ["San Juan Islands", "Hans Island", "Hanish Islands", "Matthew & Hunter", "4 Kuril Islands", "Ceuta & Melilla"], "6 tiny lands the world fought over"),
+    "ja": ("豚1匹で", "開戦寸前?", ["サンファン諸島", "ハンス島", "ハニシュ諸島", "マシュー・ハンター島", "北方四島", "セウタ・メリリャ"], "小さな土地をめぐり世界が対立した6か所"),
+    "id": ("SATU BABI", "HAMPIR PERANG?", ["Kep. San Juan", "Pulau Hans", "Kep. Hanish", "Matthew & Hunter", "4 Pulau Kuril", "Ceuta & Melilla"], "6 tanah kecil yang diperebutkan dunia"),
+}
+
+
+def fit(d, text, maxw, start):
+    sz = start
+    while sz > 22:
+        f = _font(sz)
+        if d.textlength(text, font=f) + 28 <= maxw:
+            return f
+        sz -= 4
+    return _font(22)
+
+
+def make(out, lang="ko"):
+    l1, l2, names, foot = T[lang]
     im = bg(); d = ImageDraw.Draw(im)
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(sh).rectangle((0, 0, W, 330), fill=(0, 0, 0, 70)); im.alpha_composite(sh); d = ImageDraw.Draw(im)
-    f1, f2, f3, f4 = _font(150), _font(128), _font(54), _font(40)
-    stroke(d, (50, 18), "돼지 한 마리", f1, (255, 226, 0), 14)
-    stroke(d, (50, 180), "전쟁 직전?", f2, (255, 255, 255), 14)
+    f1, f2, f3 = fit(d, l1, 880, 150), fit(d, l2, 880, 128), _font(54)
+    stroke(d, (50, 18), l1, f1, (255, 226, 0), 14)
+    stroke(d, (50, 180), l2, f2, (255, 255, 255), 14)
     p = pig(300); im.alpha_composite(p, (W - 340, 14)); d = ImageDraw.Draw(im)
     # 6곳 이름표
-    names = ["샌후안 제도", "한스 섬", "하니시 제도", "매튜·헌터 섬", "쿠릴 네 섬", "세우타·멜리야"]
     cols = [(86, 222, 255), (255, 214, 10), (255, 92, 214)]
     x0, y0, cw, ch, g = 40, 372, 392, 118, 20
     for i, n in enumerate(names):
@@ -65,9 +83,10 @@ def make(out):
         d.rounded_rectangle((x, y, x + cw, y + ch), 26, fill=(10, 20, 50, 235), outline=cols[c], width=6)
         d.ellipse((x + 14, y + 22, x + 88, y + 96), fill=cols[c], outline=(0, 0, 0), width=4)
         d.text((x + 51, y + 59), str(i + 1), font=f3, fill=(0, 0, 0), anchor="mm")
-        d.text((x + 104, y + 59), n, font=f4, fill=(255, 255, 255), anchor="lm")
-    stroke(d, (W // 2, 665), "작은 땅 하나로 세계가 맞선 6곳", _font(46), (255, 255, 255), 8, "mm")
+        d.text((x + 104, y + 59), n, font=fit(d, n, cw - 120, 40), fill=(255, 255, 255), anchor="lm")
+    stroke(d, (W // 2, 665), foot, fit(d, foot, 1200, 46), (255, 255, 255), 8, "mm")
     im.convert("RGB").save(out, quality=93)
 
 if __name__ == "__main__":
-    make("thumb_custom/territory.png")
+    for lg in T:
+        make("thumb_custom/territory.png" if lg == "ko" else f"thumb_custom/territory_{lg}.png", lg)

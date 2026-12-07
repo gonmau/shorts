@@ -531,6 +531,18 @@ def make_description(db, members, durations, intro_len, title, extra=None):
     return "\n\n".join([head, note + "\n" + "\n".join(used)] + tail)
 
 
+def _lead_thumb(custom_):
+    """완성 썸네일(plan.thumb.image)이 있으면 인트로 첫 화면에 쓸 이미지로"""
+    try:
+        t = (custom_ or {}).get("thumb") or {}
+        if t.get("image") and Path(t["image"]).exists():
+            from PIL import Image as _I
+            return _I.open(t["image"])
+    except Exception:
+        pass
+    return None
+
+
 def make_thumbnail(db, members, title, out_path, thumb=None):
     thumb = thumb or {}
     if thumb.get("mode") == "final" and thumb.get("image") and Path(thumb["image"]).exists():   # 이미 완성된 썸네일 그대로 사용
@@ -844,7 +856,8 @@ def run_rich(args, db, lf_db, members):
     n_stage = total + 2
     R.stage("인트로", 1, n_stage)
     if agenda_:
-        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
+        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path,
+                                 lead_img=_lead_thumb(custom_))
     else:
         intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
     parts.append(intro_path)

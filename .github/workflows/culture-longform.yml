@@ -200,6 +200,8 @@ jobs:
           [ -f deep_db.json ] && git add deep_db.json || true
           [ -f topic_ko.json ] && git add topic_ko.json || true
           [ -d my_images ] && git add my_images || true
+          mkdir -p longform_srt && cp -f longform_out/*.srt longform_srt/ 2>/dev/null || true
+          [ -d longform_srt ] && git add longform_srt || true
           git diff --cached --quiet || git commit -m "chore: update longform_db.json [skip ci]"
           for i in 1 2 3; do
             git pull --rebase -X theirs origin "${GITHUB_REF_NAME:-main}" && git push && exit 0

@@ -600,7 +600,7 @@ def _agenda_marks(text, n, dur):
     return [a + (b - a) * i / max(1, n) for i in range(n)]
 
 
-def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path):
+def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path, lead_img=None):
     """목차형 인트로: 제목은 위에 작게, 아래에 N개 칸이 먼저 비어 있다가 멘트에 맞춰 항목(번호+대표 이미지+이름)이 하나씩 채워진다.
     agenda = [{'label': 이름, 'img': PIL.Image}]"""
     from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip
@@ -681,6 +681,9 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
                 s_, e_ = max(t0, min(dur, nxt)) if False else t0, dur
             clip = ImageClip(arr(lay)).set_start(s_).set_duration(max(0.4, e_ - s_))
             clips.append(clip.crossfadein(0.25) if not hl else clip)
+    if lead_img is not None:     # 첫 1.3초: 썸네일 그대로 (클릭한 화면과 바로 이어져 이탈을 줄인다)
+        lead = lead_img.convert("RGB").resize((W, H))
+        clips.append(ImageClip(np.array(lead)).set_start(0).set_duration(1.3).crossfadeout(0.45))
     final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.35)
     final = final.set_audio(padded_audio(audio, dur, 0.3) if audio else silent(dur))
     write_clip(final, out_path)

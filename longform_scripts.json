@@ -3663,7 +3663,7 @@
   ]
  },
  "556": {
-  "narration": "세 번째 섬은 홍해입니다. 예멘 해안 앞바다에 하니시 제도가 있습니다. 이번 분쟁에서는 실제로 사람이 죽었습니다. 1995년 11월, 에리트레아가 예멘에 철수하라는 최후통첩을 보냅니다. 기한이 지나자 12월 15일, 에리트레아군 약 500명이 어선과 징발한 페리까지 동원해 섬에 상륙했습니다. 섬을 지키던 예멘군은 약 200명이었습니다. 전투는 17일까지 사흘간 이어졌고, 에리트레아가 섬을 모두 장악했습니다. 알려진 사망자는 에리트레아 12명, 예멘 15명이었고 예멘군 196명이 포로가 됐습니다. 군사적으로는 에리트레아의 압승이었습니다. 그런데 두 나라는 총을 내려놓고 헤이그의 상설중재재판소로 갔습니다. 그리고 1998년 판정은 전혀 다른 방향으로 났습니다. 재판소는 제도의 대부분에 대한 주권을 예멘에 인정했습니다. 일부 작은 섬만 에리트레아 몫이었고, 두 나라 어부의 전통 어업권은 모두 보장됐습니다. 1998년 11월 예멘 국방장관이 그레이터 하니시 섬에 예멘 국기를 올렸고, 에리트레아군은 철수했습니다. 총으로 차지한 땅과 법이 인정한 땅은 달랐던 겁니다. 그렇다면 물 한 방울 없는 섬 두 개를 두고 지금 벌어지는 분쟁은 왜 시작됐을까요.",
+  "narration": "세 번째 섬은 홍해입니다. 예멘 해안 앞바다에 하니시 제도가 있습니다. 이번 분쟁에서는 실제로 사람이 죽었습니다. 1995년 11월, 에리트레아가 예멘에 철수하라는 최후통첩을 보냅니다. 기한이 지나자 12월 15일, 에리트레아군 약 500명이 어선과 징발한 페리까지 동원해 섬에 상륙했습니다. 섬을 지키던 예멘군은 약 200명이었습니다. 전투는 17일까지 사흘간 이어졌고, 에리트레아가 섬을 모두 장악했습니다. 알려진 사망자는 에리트레아 12명, 예멘 15명이었고 예멘군 196명이 포로가 됐습니다. 군사적으로는 에리트레아의 압승이었습니다. 그런데 두 나라는 총을 내려놓고 헤이그의 상설중재재판소로 갔습니다. 그리고 1998년 판정은 전혀 다른 방향으로 났습니다. 재판소는 제도의 대부분에 대한 주권을 예멘에 인정했습니다. 일부 작은 섬만 에리트레아 몫이었고, 두 나라 어부의 전통 어업권은 모두 보장됐습니다. 1998년 11월 예멘 국방장관이 그레이터 하니시 섬에 예멘 국기를 올렸고, 에리트레아군은 철수했습니다. 총으로 차지한 땅과 법이 인정한 땅은 달랐던 겁니다. 여기서 생각해 볼 질문이 있습니다. 전투에서 이긴 쪽이 재판에서 지는 걸 본 나라들은, 다음 분쟁에서 총과 재판 중 무엇을 고르게 될까요? 그렇다면 물 한 방울 없는 섬 두 개를 두고 지금 벌어지는 분쟁은 왜 시작됐을까요.",
   "keywords": [
    {
     "sentence": 4,
@@ -3697,51 +3697,88 @@
   },
   "sig": "74f364c36fa4",
   "model": "hand-written",
-  "created": "2026-12-07 08:28",
+  "created": "2026-12-07 16:14",
   "bridge_to": "",
   "audio": "/home/runner/work/shorts/shorts/audio/lf_0556_예멘.mp3",
   "timing": "/home/runner/work/shorts/shorts/audio/lf_0556_예멘_timing.json",
   "tts_hash": "48eba66bced7",
-  "clips": [
-   {
-    "query": "red sea coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_01.mp4",
-    "source": "pixabay",
-    "user": "MotionMedia",
-    "page": "https://pixabay.com/videos/id-37898/",
-    "id": "pixabay37898",
-    "check": "unknown"
-   },
-   {
-    "query": "arabian sea warship",
-    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_02.mp4",
-    "source": "pixabay",
-    "user": "MustaKor",
-    "page": "https://pixabay.com/videos/id-204565/",
-    "id": "pixabay204565",
-    "check": "unknown"
-   },
-   {
-    "query": "court of arbitration hall",
-    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_03.mp4",
-    "source": "pixabay",
-    "user": "xat-ch",
-    "page": "https://pixabay.com/videos/id-50109/",
-    "id": "pixabay50109",
-    "check": "unknown"
-   }
-  ],
+  "clips": [],
   "clip_queries": [
    "red sea coast",
    "arabian sea warship",
    "court of arbitration hall"
   ],
-  "images": [],
+  "images": [
+   {
+    "sentence": 1,
+    "scene": 1
+   },
+   {
+    "sentence": 3,
+    "scene": 2
+   },
+   {
+    "sentence": 4,
+    "scene": 3
+   },
+   {
+    "sentence": 5,
+    "scene": 3
+   },
+   {
+    "sentence": 6,
+    "scene": 9
+   },
+   {
+    "sentence": 7,
+    "scene": 3
+   },
+   {
+    "sentence": 8,
+    "scene": 2
+   },
+   {
+    "sentence": 9,
+    "scene": 5
+   },
+   {
+    "sentence": 10,
+    "scene": 4
+   },
+   {
+    "sentence": 11,
+    "scene": 7
+   },
+   {
+    "sentence": 12,
+    "scene": 8
+   },
+   {
+    "sentence": 13,
+    "scene": 8
+   },
+   {
+    "sentence": 14,
+    "scene": 5
+   },
+   {
+    "sentence": 15,
+    "scene": 7
+   },
+   {
+    "sentence": 16,
+    "scene": 7
+   },
+   {
+    "sentence": 18,
+    "scene": 1
+   }
+  ],
   "compare_at": 0,
   "title1": "사흘간의 전쟁",
   "title2": "하니시 제도, 1995",
   "locked": true,
-  "edited": "2026-12-07 08:28",
+  "edited": "2026-12-07 16:14",
   "infographic": {
    "on": true,
    "kind": "timeline",
@@ -4225,7 +4262,7 @@
   }
  },
  "649": {
-  "narration": "첫 번째 땅은 미국과 캐나다 사이 바다에 흩어진 샌후안 제도입니다. 1859년, 이 섬들이 미국 땅인지 영국 땅인지는 아직 애매하게 남아 있었습니다. 그 섬의 감자밭에 영국 허드슨 베이 회사의 돼지가 들어왔습니다. 미국인 정착민 라이먼 커틀러는 이 돼지를 총으로 쏴 죽였습니다. 회사는 배상을 요구했지만 커틀러는 거부했고, 영국 쪽에서 그를 체포하겠다는 말까지 나왔습니다. 그해 7월 27일, 조지 피켓 대위가 이끄는 미군 64명이 섬에 상륙합니다. 영국도 군함을 보냈고, 8월 말에는 섬의 미군이 461명, 대포는 14문까지 늘어납니다. 섬 하나를 두고 두 나라 군대가 마주 보고 선 겁니다. 하지만 양쪽 현지 지휘관들은 끝까지 먼저 쏘지 않았습니다. 결국 두 나라는 섬을 함께 점령하기로 했고, 이 어색한 동거는 약 12년 이어졌습니다. 1872년 10월 21일, 독일 황제 빌헬름 1세의 중재 판정으로 섬은 미국 땅이 됩니다. 이 전쟁에서 죽은 것은 돼지 한 마리뿐이었습니다. 총 한 발 쏘지 않고 중재로 끝난 사례로 지금도 자주 언급됩니다. 그런데 이런 분쟁이 돼지에서 끝난 것은 아닙니다. 이번에는 술병입니다.",
+  "narration": "첫 번째 땅은 미국과 캐나다 사이 바다에 흩어진 샌후안 제도입니다. 1859년, 이 섬들이 미국 땅인지 영국 땅인지는 아직 애매하게 남아 있었습니다. 그 섬의 감자밭에 영국 허드슨 베이 회사의 돼지가 들어왔습니다. 미국인 정착민 라이먼 커틀러는 이 돼지를 총으로 쏴 죽였습니다. 회사는 배상을 요구했지만 커틀러는 거부했고, 영국 쪽에서 그를 체포하겠다는 말까지 나왔습니다. 그해 7월 27일, 조지 피켓 대위가 이끄는 미군 64명이 섬에 상륙합니다. 영국도 군함을 보냈고, 8월 말에는 섬의 미군이 461명, 대포는 14문까지 늘어납니다. 섬 하나를 두고 두 나라 군대가 마주 보고 선 겁니다. 하지만 양쪽 현지 지휘관들은 끝까지 먼저 쏘지 않았습니다. 결국 두 나라는 섬을 함께 점령하기로 했고, 이 어색한 동거는 약 12년 이어졌습니다. 1872년 10월 21일, 독일 황제 빌헬름 1세의 중재 판정으로 섬은 미국 땅이 됩니다. 이 전쟁에서 죽은 것은 돼지 한 마리뿐이었습니다. 총 한 발 쏘지 않고 중재로 끝난 사례로 지금도 자주 언급됩니다. 제 생각에 이 사건이 오래 기억되는 이유는, 양쪽 현지 지휘관이 명령보다 현장의 판단을 앞세웠기 때문입니다. 만약 그날 누군가 먼저 방아쇠를 당겼다면 어떻게 됐을까요? 그런데 이런 분쟁이 돼지에서 끝난 것은 아닙니다. 이번에는 술병입니다.",
   "keywords": [
    {
     "sentence": 2,
@@ -4256,44 +4293,69 @@
    "old warship sailing",
    "pig farm field"
   ],
-  "clips": [
+  "clips": [],
+  "images": [
    {
-    "query": "pacific northwest island coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_01.mp4",
-    "source": "pixabay",
-    "user": "AleckInThePhoto",
-    "page": "https://pixabay.com/videos/id-359885/",
-    "id": "pixabay359885",
-    "check": "unknown"
+    "sentence": 1,
+    "scene": 1
    },
    {
-    "query": "old warship sailing",
-    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_02.mp4",
-    "source": "pixabay",
-    "user": "LAWJR",
-    "page": "https://pixabay.com/videos/id-21528/",
-    "id": "pixabay21528",
-    "check": "unknown"
+    "sentence": 3,
+    "scene": 3
    },
    {
-    "query": "pig farm field",
-    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_03.mp4",
-    "source": "pixabay",
-    "user": "JustYøu",
-    "page": "https://pixabay.com/videos/id-66810/",
-    "id": "pixabay66810",
-    "check": "unknown"
+    "sentence": 4,
+    "scene": 3
+   },
+   {
+    "sentence": 6,
+    "scene": 4
+   },
+   {
+    "sentence": 7,
+    "scene": 5
+   },
+   {
+    "sentence": 8,
+    "scene": 5
+   },
+   {
+    "sentence": 9,
+    "scene": 5
+   },
+   {
+    "sentence": 10,
+    "scene": 6
+   },
+   {
+    "sentence": 11,
+    "scene": 9
+   },
+   {
+    "sentence": 12,
+    "scene": 7
+   },
+   {
+    "sentence": 13,
+    "scene": 8
+   },
+   {
+    "sentence": 15,
+    "scene": 5
+   },
+   {
+    "sentence": 17,
+    "scene": 2
    }
   ],
-  "images": [],
   "compare_at": 0,
   "title1": "돼지 한 마리",
   "title2": "샌후안 제도, 1859",
   "bridge_to": "",
   "model": "hand-written",
-  "created": "2026-12-07 08:28",
+  "created": "2026-12-07 16:14",
   "locked": true,
-  "edited": "2026-12-07 08:28",
+  "edited": "2026-12-07 16:14",
   "infographic": {
    "on": true,
    "kind": "timeline",
@@ -4331,7 +4393,7 @@
   "tts_hash": "b6d61a11f36b"
  },
  "658": {
-  "narration": "이번에는 북극입니다. 그린란드와 캐나다 엘즈미어 섬 사이, 케네디 해협 한가운데에 한스 섬이 있습니다. 넓이는 약 1.3제곱킬로미터, 사람이 살지 않는 척박한 바위섬입니다. 두 나라의 해상 경계선이 하필 이 섬에서 겹치면서, 덴마크와 캐나다가 서로 자기 땅이라고 주장했습니다. 1984년, 캐나다 군인들이 섬에 캐나다 국기를 꽂고 캐나다산 위스키 한 병을 두고 갔습니다. 얼마 뒤 덴마크의 그린란드 담당 장관이 직접 섬을 찾아왔습니다. 그는 덴마크 국기와 슈납스 한 병, 그리고 덴마크 섬에 오신 것을 환영한다는 쪽지를 남겼습니다. 그 뒤로 양국은 번갈아 국기를 바꿔 꽂고 술병을 놓고 가는 기묘한 경쟁을 이어 갔습니다. 그래서 붙은 이름이 위스키 전쟁입니다. 총은 한 발도 쏘지 않았습니다. 1973년에 시작된 분쟁은 2022년 6월, 섬을 가로지르는 국경에 합의하면서 끝났습니다. 섬은 캐나다 누나부트 쪽과 그린란드 쪽으로 나뉘었고, 49년 분쟁이 사실상 화해로 마무리된 겁니다. 하지만 모든 섬 분쟁이 이렇게 유쾌하지는 않습니다. 이제 정말로 총소리가 났던 섬으로 갑니다.",
+  "narration": "이번에는 북극입니다. 그린란드와 캐나다 엘즈미어 섬 사이, 케네디 해협 한가운데에 한스 섬이 있습니다. 넓이는 약 1.3제곱킬로미터, 사람이 살지 않는 척박한 바위섬입니다. 두 나라의 해상 경계선이 하필 이 섬에서 겹치면서, 덴마크와 캐나다가 서로 자기 땅이라고 주장했습니다. 1984년, 캐나다 군인들이 섬에 캐나다 국기를 꽂고 캐나다산 위스키 한 병을 두고 갔습니다. 얼마 뒤 덴마크의 그린란드 담당 장관이 직접 섬을 찾아왔습니다. 그는 덴마크 국기와 슈납스 한 병, 그리고 덴마크 섬에 오신 것을 환영한다는 쪽지를 남겼습니다. 그 뒤로 양국은 번갈아 국기를 바꿔 꽂고 술병을 놓고 가는 기묘한 경쟁을 이어 갔습니다. 그래서 붙은 이름이 위스키 전쟁입니다. 총은 한 발도 쏘지 않았습니다. 1973년에 시작된 분쟁은 2022년 6월, 섬을 가로지르는 국경에 합의하면서 끝났습니다. 섬은 캐나다 누나부트 쪽과 그린란드 쪽으로 나뉘었고, 49년 분쟁이 사실상 화해로 마무리된 겁니다. 저는 이 사례가 분쟁이 꼭 거칠게 풀릴 필요는 없다는 걸 보여 준다고 생각합니다. 서로 웃을 여지를 남겨 두면 합의는 더 쉬워질까요? 하지만 모든 섬 분쟁이 이렇게 유쾌하지는 않습니다. 이제 정말로 총소리가 났던 섬으로 갑니다.",
   "keywords": [
    {
     "sentence": 2,
@@ -4362,44 +4424,69 @@
    "arctic island aerial",
    "whiskey bottle glass"
   ],
-  "clips": [
+  "clips": [],
+  "images": [
    {
-    "query": "arctic sea ice",
-    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Cristian-Manieri",
-    "page": "https://pixabay.com/videos/id-236893/",
-    "id": "pixabay236893",
-    "check": "unknown"
+    "sentence": 1,
+    "scene": 2
    },
    {
-    "query": "arctic island aerial",
-    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_02.mp4",
-    "source": "pixabay",
-    "user": "OsloMetX",
-    "page": "https://pixabay.com/videos/id-181177/",
-    "id": "pixabay181177",
-    "check": "unknown"
+    "sentence": 3,
+    "scene": 6
    },
    {
-    "query": "whiskey bottle glass",
-    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_03.mp4",
-    "source": "pixabay",
-    "user": "Da_Vid_Acre",
-    "page": "https://pixabay.com/videos/id-36548/",
-    "id": "pixabay36548",
-    "check": "unknown"
+    "sentence": 4,
+    "scene": 7
+   },
+   {
+    "sentence": 5,
+    "scene": 5
+   },
+   {
+    "sentence": 6,
+    "scene": 2
+   },
+   {
+    "sentence": 7,
+    "scene": 4
+   },
+   {
+    "sentence": 8,
+    "scene": 3
+   },
+   {
+    "sentence": 9,
+    "scene": 1
+   },
+   {
+    "sentence": 10,
+    "scene": 6
+   },
+   {
+    "sentence": 11,
+    "scene": 8
+   },
+   {
+    "sentence": 12,
+    "scene": 7
+   },
+   {
+    "sentence": 13,
+    "scene": 6
+   },
+   {
+    "sentence": 15,
+    "scene": 2
    }
   ],
-  "images": [],
   "compare_at": 0,
   "title1": "술병으로 싸운 섬",
   "title2": "한스 섬, 1984~2022",
   "bridge_to": "",
   "model": "hand-written",
-  "created": "2026-12-07 08:28",
+  "created": "2026-12-07 16:14",
   "locked": true,
-  "edited": "2026-12-07 08:28",
+  "edited": "2026-12-07 16:14",
   "infographic": {
    "on": true,
    "kind": "timeline",
@@ -4432,7 +4519,7 @@
   "tts_hash": "975793c07ac2"
  },
  "615": {
-  "narration": "남태평양 프랑스령 뉴칼레도니아에서 동쪽으로 약 300킬로미터. 매튜 섬과 헌터 섬은 사람이 한 명도 살지 않는 작은 화산섬입니다. 물도 없고, 배를 대기도 어려운 곳입니다. 그런데 프랑스와 바누아투가 이 두 섬을 서로 자기 땅이라고 주장합니다. 프랑스는 1929년 이 섬들의 영유권을 공식 선언했습니다. 바누아투는 1980년 독립하기 전까지 프랑스와 영국이 함께 다스린 땅이었고, 식민지 시절의 섬 배정은 현지 주민과 협의 없이 이뤄졌다고 봅니다. 쓸모없어 보이는 바위 두 개가 중요한 이유는 주권이 정해지면 주변 바다에 대한 권리가 함께 달라지기 때문입니다. 어업권과 해저 자원에 접근할 수 있는 권리가 여기에 걸려 있습니다. 지난 9월 바누아투는 이 문제를 헤이그의 국제사법재판소에 제기했습니다. 다만 프랑스가 재판소의 관할권에 동의하지 않는 한 재판은 시작되지 않습니다. 앞의 세 곳과 달리 이 분쟁은 아직 끝나지 않았습니다. 그리고 끝나지 않은 분쟁은 이것만이 아닙니다. 이번에는 일본 북쪽 바다로 가 보겠습니다.",
+  "narration": "남태평양 프랑스령 뉴칼레도니아에서 동쪽으로 약 300킬로미터. 매튜 섬과 헌터 섬은 사람이 한 명도 살지 않는 작은 화산섬입니다. 물도 없고, 배를 대기도 어려운 곳입니다. 그런데 프랑스와 바누아투가 이 두 섬을 서로 자기 땅이라고 주장합니다. 프랑스는 1929년 이 섬들의 영유권을 공식 선언했습니다. 바누아투는 1980년 독립하기 전까지 프랑스와 영국이 함께 다스린 땅이었고, 식민지 시절의 섬 배정은 현지 주민과 협의 없이 이뤄졌다고 봅니다. 쓸모없어 보이는 바위 두 개가 중요한 이유는 주권이 정해지면 주변 바다에 대한 권리가 함께 달라지기 때문입니다. 어업권과 해저 자원에 접근할 수 있는 권리가 여기에 걸려 있습니다. 지난 9월 바누아투는 이 문제를 헤이그의 국제사법재판소에 제기했습니다. 다만 프랑스가 재판소의 관할권에 동의하지 않는 한 재판은 시작되지 않습니다. 이 분쟁이 흥미로운 건 땅이 아니라 바다를 두고 다툰다는 점입니다. 사람이 살 수 없는 바위에도 주변 바다의 권리를 줘야 할까요? 앞의 세 곳과 달리 이 분쟁은 아직 끝나지 않았습니다. 그리고 끝나지 않은 분쟁은 이것만이 아닙니다. 이번에는 일본 북쪽 바다로 가 보겠습니다.",
   "keywords": [
    {
     "sentence": 1,
@@ -4463,44 +4550,65 @@
    "south pacific island aerial",
    "ocean waves rocky coast"
   ],
-  "clips": [
+  "clips": [],
+  "images": [
    {
-    "query": "volcanic island ocean",
-    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Shutter_Footage",
-    "page": "https://pixabay.com/videos/id-344380/",
-    "id": "pixabay344380",
-    "check": "unknown"
+    "sentence": 1,
+    "scene": 1
    },
    {
-    "query": "south pacific island aerial",
-    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_02.mp4",
-    "source": "pixabay",
-    "user": "javlemus",
-    "page": "https://pixabay.com/videos/id-24216/",
-    "id": "pixabay24216",
-    "check": "unknown"
+    "sentence": 2,
+    "scene": 2
    },
    {
-    "query": "ocean waves rocky coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_03.mp4",
-    "source": "pixabay",
-    "user": "kurt_BID",
-    "page": "https://pixabay.com/videos/id-227136/",
-    "id": "pixabay227136",
-    "check": "unknown"
+    "sentence": 3,
+    "scene": 5
+   },
+   {
+    "sentence": 4,
+    "scene": 3
+   },
+   {
+    "sentence": 5,
+    "scene": 4
+   },
+   {
+    "sentence": 6,
+    "scene": 3
+   },
+   {
+    "sentence": 7,
+    "scene": 7
+   },
+   {
+    "sentence": 8,
+    "scene": 8
+   },
+   {
+    "sentence": 9,
+    "scene": 6
+   },
+   {
+    "sentence": 10,
+    "scene": 6
+   },
+   {
+    "sentence": 13,
+    "scene": 2
+   },
+   {
+    "sentence": 14,
+    "scene": 5
    }
   ],
-  "images": [],
   "compare_at": 0,
   "title1": "물 없는 두 섬",
   "title2": "매튜·헌터 섬",
   "bridge_to": "",
   "model": "hand-written",
-  "created": "2026-12-07 08:28",
+  "created": "2026-12-07 16:14",
   "locked": true,
-  "edited": "2026-12-07 08:28",
+  "edited": "2026-12-07 16:14",
   "infographic": {
    "on": true,
    "kind": "timeline",
@@ -4533,7 +4641,7 @@
   "tts_hash": "ec7d9dcd2c2d"
  },
  "659": {
-  "narration": "일본 홋카이도 동쪽 바다에는 네 개의 섬이 있습니다. 이투루프, 쿠나시르, 시코탄, 하보마이. 러시아는 남쿠릴, 일본은 북방영토라고 부릅니다. 2차 세계대전 말기인 1945년 소련이 이 섬들을 점령했고, 지금까지 러시아가 실제로 다스리고 있습니다. 섬들은 오호츠크해와 태평양을 가르는 전략적 요충지에 있습니다. 일본은 이곳이 원래 자국 땅이라며 반환을 요구해 왔습니다. 1951년 샌프란시스코 평화조약에서 일본은 쿠릴 열도에 대한 모든 권리를 포기했습니다. 그런데 조약에는 그 섬이 누구에게 넘어가는지가 적혀 있지 않았고, 일본은 이 네 섬이 쿠릴 열도에 속하지 않는다고 해석합니다. 1956년 소련과 일본은 공동선언으로 전쟁 상태를 끝냈습니다. 소련은 평화조약을 맺은 뒤 시코탄과 하보마이를 넘기겠다고 했지만, 평화조약은 끝내 맺어지지 않았습니다. 2022년 3월에는 러시아가 우크라이나 침공을 둘러싼 제재에 반발해 평화조약 협상을 중단한다고 발표했습니다. 그 결과 80년이 넘도록 두 나라 사이에는 평화조약이 없습니다. 마지막은 지도에서 가장 이상한 선이 있는 곳, 아프리카입니다.",
+  "narration": "일본 홋카이도 동쪽 바다에는 네 개의 섬이 있습니다. 이투루프, 쿠나시르, 시코탄, 하보마이. 러시아는 남쿠릴, 일본은 북방영토라고 부릅니다. 2차 세계대전 말기인 1945년 소련이 이 섬들을 점령했고, 지금까지 러시아가 실제로 다스리고 있습니다. 섬들은 오호츠크해와 태평양을 가르는 전략적 요충지에 있습니다. 일본은 이곳이 원래 자국 땅이라며 반환을 요구해 왔습니다. 1951년 샌프란시스코 평화조약에서 일본은 쿠릴 열도에 대한 모든 권리를 포기했습니다. 그런데 조약에는 그 섬이 누구에게 넘어가는지가 적혀 있지 않았고, 일본은 이 네 섬이 쿠릴 열도에 속하지 않는다고 해석합니다. 1956년 소련과 일본은 공동선언으로 전쟁 상태를 끝냈습니다. 소련은 평화조약을 맺은 뒤 시코탄과 하보마이를 넘기겠다고 했지만, 평화조약은 끝내 맺어지지 않았습니다. 2022년 3월에는 러시아가 우크라이나 침공을 둘러싼 제재에 반발해 평화조약 협상을 중단한다고 발표했습니다. 그 결과 80년이 넘도록 두 나라 사이에는 평화조약이 없습니다. 저는 이 문제가 법의 문제이기 전에 시간의 문제라고 봅니다. 섬에서 자란 세대가 늘어나는 동안, 80년 전의 해법이 지금도 통할까요? 마지막은 지도에서 가장 이상한 선이 있는 곳, 아프리카입니다.",
   "keywords": [
    {
     "sentence": 2,
@@ -4564,44 +4672,69 @@
    "northern japan sea waves",
    "foggy island coast"
   ],
-  "clips": [
+  "clips": [],
+  "images": [
    {
-    "query": "okhotsk sea coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Artvan93",
-    "page": "https://pixabay.com/videos/id-22183/",
-    "id": "pixabay22183",
-    "check": "unknown"
+    "sentence": 1,
+    "scene": 1
    },
    {
-    "query": "northern japan sea waves",
-    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_02.mp4",
-    "source": "pixabay",
-    "user": "Kanenori",
-    "page": "https://pixabay.com/videos/id-319751/",
-    "id": "pixabay319751",
-    "check": "unknown"
+    "sentence": 2,
+    "scene": 4
    },
    {
-    "query": "foggy island coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_03.mp4",
-    "source": "pixabay",
-    "user": "bellergy",
-    "page": "https://pixabay.com/videos/id-1917/",
-    "id": "pixabay1917",
-    "check": "unknown"
+    "sentence": 4,
+    "scene": 2
+   },
+   {
+    "sentence": 5,
+    "scene": 2
+   },
+   {
+    "sentence": 6,
+    "scene": 5
+   },
+   {
+    "sentence": 7,
+    "scene": 3
+   },
+   {
+    "sentence": 8,
+    "scene": 3
+   },
+   {
+    "sentence": 9,
+    "scene": 6
+   },
+   {
+    "sentence": 10,
+    "scene": 6
+   },
+   {
+    "sentence": 11,
+    "scene": 5
+   },
+   {
+    "sentence": 12,
+    "scene": 4
+   },
+   {
+    "sentence": 13,
+    "scene": 4
+   },
+   {
+    "sentence": 15,
+    "scene": 1
    }
   ],
-  "images": [],
   "compare_at": 0,
   "title1": "끝나지 않은 평화조약",
   "title2": "쿠릴 네 섬",
   "bridge_to": "",
   "model": "hand-written",
-  "created": "2026-12-07 08:28",
+  "created": "2026-12-07 16:14",
   "locked": true,
-  "edited": "2026-12-07 08:28",
+  "edited": "2026-12-07 16:14",
   "infographic": {
    "on": true,
    "kind": "timeline",
@@ -4670,44 +4803,69 @@
    "border fence coast",
    "strait of gibraltar ship"
   ],
-  "clips": [
+  "clips": [],
+  "images": [
    {
-    "query": "mediterranean port city",
-    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_01.mp4",
-    "source": "pixabay",
-    "user": "Vimeo-Free-Videos",
-    "page": "https://pixabay.com/videos/id-680/",
-    "id": "pixabay680",
-    "check": "unknown"
+    "sentence": 1,
+    "scene": 2
    },
    {
-    "query": "border fence coast",
-    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_02.mp4",
-    "source": "pixabay",
-    "user": "ChristianBodhi",
-    "page": "https://pixabay.com/videos/id-215710/",
-    "id": "pixabay215710",
-    "check": "unknown"
+    "sentence": 2,
+    "scene": 1
    },
    {
-    "query": "strait of gibraltar ship",
-    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_03.mp4",
-    "source": "pixabay",
-    "user": "Kanenori",
-    "page": "https://pixabay.com/videos/id-253558/",
-    "id": "pixabay253558",
-    "check": "unknown"
+    "sentence": 3,
+    "scene": 3
+   },
+   {
+    "sentence": 4,
+    "scene": 4
+   },
+   {
+    "sentence": 5,
+    "scene": 2
+   },
+   {
+    "sentence": 6,
+    "scene": 2
+   },
+   {
+    "sentence": 7,
+    "scene": 7
+   },
+   {
+    "sentence": 8,
+    "scene": 3
+   },
+   {
+    "sentence": 9,
+    "scene": 3
+   },
+   {
+    "sentence": 10,
+    "scene": 9
+   },
+   {
+    "sentence": 11,
+    "scene": 8
+   },
+   {
+    "sentence": 12,
+    "scene": 10
+   },
+   {
+    "sentence": 13,
+    "scene": 7
    }
   ],
-  "images": [],
   "compare_at": 0,
   "title1": "아프리카 속 스페인",
   "title2": "세우타·멜리야",
   "bridge_to": "",
   "model": "hand-written",
-  "created": "2026-12-07 08:28",
+  "created": "2026-12-07 16:14",
   "locked": true,
-  "edited": "2026-12-07 08:28",
+  "edited": "2026-12-07 16:14",
   "infographic": {
    "on": true,
    "kind": "timeline",
