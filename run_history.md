@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-07 21:55:44 (KST) · 기록 2794건 · 소재 938개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-07 22:35:27 (KST) · 기록 2795건 · 소재 950개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -23,7 +23,7 @@
 | discover_sns | 1 | 0 | 1분 22초 |
 | export_review | 99 | 0 | 24초 |
 | fetch_images | 273 | 9 | 3시간 17분 |
-| generate_culture_facts | 21 | 0 | 45분 32초 |
+| generate_culture_facts | 22 | 0 | 47분 20초 |
 | generate_script | 312 | 0 | 3시간 36분 |
 | generate_tts | 154 | 0 | 45분 25초 |
 | grounding | 3 | 0 | 3분 33초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 22:35 | PC | generate_culture_facts | generate_culture_facts.py --count 12 --keywords 국제 정세, 전쟁사, 세계사 비하인드, 산업 트렌드 | ✅ | 1분 47초 |  |
 | 21:55 | PC | upload_to_youtube | upload_to_youtube.py --indexes 523,538,540 --daily-max 20 | ✅ | 5분 37초 |  |
 | 21:49 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 523,538,540 | ✅ | 2초 |  |
 | 21:45 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 0 | ✅ | 5초 |  |
