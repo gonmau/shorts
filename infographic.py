@@ -287,10 +287,12 @@ def render(spec, w=960, h=560):
 
 
 def screen_layer(spec, W=1920, H=1080):
-    """롱폼용: 화면 전체 크기 레이어(어둡게 깔고 가운데에 카드)"""
-    layer = Image.new("RGBA", (W, H), (6, 6, 12, 190))
-    card = render(spec, int(W * 0.62), int(H * 0.6))
-    layer.alpha_composite(card, ((W - card.width) // 2, (H - card.height) // 2))
+    """롱폼용: 배경을 가리지 않도록 우상단에 작게, 반투명으로 (화면 전체를 어둡게 깔지 않는다)"""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    card = render(spec, int(W * 0.36), int(H * 0.40))
+    a = card.getchannel("A").point(lambda v: int(v * 0.82))
+    card.putalpha(a)
+    layer.alpha_composite(card, (W - 60 - card.width, 150))
     return layer
 
 

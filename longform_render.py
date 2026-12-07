@@ -351,7 +351,7 @@ def hybrid_bg(entries, dur, starts, zoom=0.10, xfade=0.5, scene_texts=None):
 
 
 # ---------------------------------------------------------------- 항상 보이는 표시 (HUD)
-def make_hud(no, total, country, channel, handle, av_path, credit):
+def make_hud(no, total, head, channel, handle, av_path, credit):
     ys = np.arange(H)
     bottom = np.clip((ys - (H - 430)) / 430.0, 0, 1) ** 1.6 * 205
     top = np.clip((230 - ys) / 230.0, 0, 1) ** 1.4 * 150
@@ -362,9 +362,10 @@ def make_hud(no, total, country, channel, handle, av_path, credit):
     # 왼쪽 위: 번호 / 나라
     nf, sf, cf = font(60), font(34, False), font(46)
     d.ellipse((56, 44, 56 + 104, 44 + 104), fill=PURPLE)
-    text_c(d, 56 + 52, 62, f"{no}", nf, "white")
-    d.text((184, 54), f"/ {total}", font=sf, fill=(235, 235, 245), stroke_width=2, stroke_fill=(0, 0, 0))
-    d.text((184, 94), _dc(country)[:24], font=cf, fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
+    d.text((56 + 52, 44 + 52), f"{no}", font=nf, fill="white", anchor="mm")      # 원 정중앙
+    d.text((184, 50), f"{no} / {total}", font=sf, fill=(235, 235, 245), stroke_width=2, stroke_fill=(0, 0, 0))
+    hf, hl = fit_lines(d, str(head or ""), 900, 44, 28, 1)
+    d.text((184, 92), hl[0], font=hf, fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
     # 오른쪽 위: 채널 (이름 / 주소 / 이미지를 각각 켜고 끄고, 문구도 바꿀 수 있음 - UI '채널 표시')
     if BRAND.get("hud", True):
         show_av = BRAND.get("hud_avatar", True)
@@ -496,17 +497,17 @@ def caption_img(text):
 def keyword_img(text):
     layer = new_layer()
     d = ImageDraw.Draw(layer)
-    f, lines = fit_lines(d, text, 760, 104, 56, 2)
+    f, lines = fit_lines(d, text, 560, 72, 40, 2)
     asc, desc = f.getmetrics()
     lh = asc + desc + 6
     wmax = max(d.textlength(x, font=f) for x in lines)
-    bw, bh = int(wmax) + 110, lh * len(lines) + 56
-    x0, y0 = W - 90 - bw, 260
-    rrect(layer, (x0, y0, x0 + bw, y0 + bh), 30, (10, 10, 16, 215))
+    bw, bh = int(wmax) + 90, lh * len(lines) + 36
+    x0, y0 = W - 60 - bw, 150
+    rrect(layer, (x0, y0, x0 + bw, y0 + bh), 24, (10, 10, 16, 120))
     d.rounded_rectangle((x0, y0, x0 + 16, y0 + bh), radius=8, fill=YELLOW)
-    y = y0 + 28
+    y = y0 + 18
     for x in lines:
-        d.text((x0 + 62, y), x, font=f, fill=YELLOW, stroke_width=2, stroke_fill=(0, 0, 0))
+        d.text((x0 + 52, y), x, font=f, fill=YELLOW, stroke_width=2, stroke_fill=(0, 0, 0))
         y += lh
     return layer, (x0, y0)
 
@@ -553,28 +554,31 @@ def blurred(img, dark=0.55):
     return Image.blend(b, Image.new("RGB", b.size, (8, 8, 14)), dark)
 
 
-def chapter_card(no, total, country, title1, title2, bg_img, out_path, seconds=2.6):
+def chapter_card(no, total, head, sub_q, bg_img, out_path, seconds=3.0):
+    """챕터 카드: 번호 + 소재 제목(한글(영어)) + 이 소재가 던지는 소주제 질문. (나라/장소 이름이 아니라 '무슨 이야기인지'가 먼저 보이게)"""
     from moviepy.editor import ImageClip
     im = blurred(bg_img).convert("RGBA")
     d = ImageDraw.Draw(im)
     cx = W // 2
-    d.ellipse((cx - 110, 150, cx + 110, 370), fill=PURPLE)
-    text_c(d, cx, 188, f"{no}", font(150), "white")
-    text_c(d, cx, 410, f"{no} / {total}", font(46, False), (235, 235, 245))
-    f, ls = fit_lines(d, _dc(country), 1500, 150, 80, 1)
-    text_c(d, cx, 480, ls[0], f, "white", 4)
-    y = 480 + f.getmetrics()[0] + f.getmetrics()[1] + 24
-    for t, col in ((title1, (235, 235, 245)), (title2, YELLOW)):
-        if str(t or "").strip():
-            tf, tl = fit_lines(d, t, 1500, 62, 38, 1)
-            text_c(d, cx, y, tl[0], tf, col, 2)
-            y += tf.getmetrics()[0] + tf.getmetrics()[1] + 10
-    # 챕터 점
+    d.ellipse((cx - 100, 140, cx + 100, 340), fill=PURPLE)
+    d.text((cx, 240), f"{no}", font=font(130), fill="white", anchor="mm")
+    text_c(d, cx, 360, f"{no} / {total}", font(42, False), (235, 235, 245))
+    f, ls = fit_lines(d, str(head), 1560, 110, 54, 2)
+    y = 440
+    for x in ls:
+        text_c(d, cx, y, x, f, "white", 4)
+        y += f.getmetrics()[0] + f.getmetrics()[1] + 6
+    if str(sub_q or "").strip():
+        y += 24
+        tf, tl = fit_lines(d, str(sub_q), 1500, 70, 40, 2)
+        for x in tl:
+            text_c(d, cx, y, x, tf, YELLOW, 3)
+            y += tf.getmetrics()[0] + tf.getmetrics()[1] + 8
     gap = min(64, 1300 // max(1, total))
     x0 = cx - gap * (total - 1) / 2
     for k in range(total):
         r = 14 if k + 1 == no else 8
-        d.ellipse((x0 + k * gap - r, 940 - r, x0 + k * gap + r, 940 + r), fill=PURPLE if k + 1 <= no else (255, 255, 255, 110))
+        d.ellipse((x0 + k * gap - r, 960 - r, x0 + k * gap + r, 960 + r), fill=PURPLE if k + 1 <= no else (255, 255, 255, 110))
     clip = ImageClip(arr(im.convert("RGB"))).set_duration(seconds).fadein(0.3).fadeout(0.25)
     write_clip(clip.set_audio(silent(seconds)), out_path)
     close_all(clip)
@@ -584,112 +588,128 @@ def chapter_card(no, total, country, title1, title2, bg_img, out_path, seconds=2
 _ORD_START = re.compile(r"^\s*(하나|둘|셋|넷|다섯|여섯|일곱|여덟|아홉|열|열하나|열둘|첫|두|세|네|[0-9]+)\s*(번째)?\s*[,.:]")
 
 
-def _agenda_marks(text, n, dur):
-    """소개 멘트에서 목차 항목(\"하나, …\" 문장)이 시작되는 시각을 글자 수 비례로 추정. 못 찾으면 중간 구간을 균등 분할"""
+def _agenda_marks(text, n, dur, timing_path=None):
+    """소개 멘트에서 목차 항목('하나, …' 문장)의 [시작, 끝) 시각. 음성 타이밍 파일이 있으면 실제 문장 시간, 없으면 글자 수 비례.
+    -> [(start, end)] * n"""
     sents = [x.strip() for x in re.split(r"(?<=[.!?。！？])\s+", str(text or "").strip()) if x.strip()]
-    lens = [max(6, len(re.sub(r"\s", "", x)) + 3 * len(re.findall(r"\d", x))) for x in sents]
+    lens = [max(1, len(re.sub(r"\s", "", x))) for x in sents]
     tot = float(sum(lens)) or 1.0
-    start, acc = [], 0.0
+    cum = [0]
     for L_ in lens:
-        start.append(acc / tot * dur)
-        acc += L_
+        cum.append(cum[-1] + L_)
+    timings = None
+    if timing_path and Path(str(timing_path)).exists():
+        try:
+            timings = B.load_timings(str(timing_path), dur, " ".join(sents))
+        except Exception:
+            timings = None
+
+    def at(k):      # k번째 문장 시작 시각 (k == len(sents) 이면 끝)
+        if k >= len(sents):
+            return dur
+        fr = cum[k] / tot
+        return B.time_at_fraction(fr, timings) if timings else fr * dur
+
     hits = [i for i, x in enumerate(sents) if _ORD_START.match(x)]
     if len(hits) == n:
-        return [max(0.4, start[i] - 0.15) for i in hits]
+        out = []
+        for j, i in enumerate(hits):
+            end = at(hits[j + 1]) if j + 1 < n else at(i + 1)
+            out.append((max(0.3, at(i) - 0.05), max(end, at(i) + 1.0)))
+        return out
     a, b = dur * 0.30, dur * 0.88
-    return [a + (b - a) * i / max(1, n) for i in range(n)]
+    step = (b - a) / max(1, n)
+    return [(a + step * i, a + step * (i + 1)) for i in range(n)]
 
 
-def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path, lead_img=None):
-    """목차형 인트로: 제목은 위에 작게, 아래에 N개 칸이 먼저 비어 있다가 멘트에 맞춰 항목(번호+대표 이미지+이름)이 하나씩 채워진다.
+def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path, timing_path=None):
+    """목차형 인트로: 위쪽에 점이 순서대로 이어지고, 멘트가 소개하는 소재만 밝고 크게(대표 이미지+짧은 이름) 나온다.
+    지난 소재는 작고 흐리게, 다음 소재는 작은 점으로만 보인다. 소개 시각은 실제 음성 문장 시간 기준.
     agenda = [{'label': 이름, 'img': PIL.Image}]"""
     from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip
     audio = AudioFileClip(exact_audio(audio_path)) if audio_path and Path(audio_path).exists() else None
     n = len(agenda)
-    dur = max(8.0, (audio.duration if audio else 0) + 0.9)
-    marks = _agenda_marks(text, n, audio.duration if audio else dur)
-    bg = motion_clip([agenda[0]["img"]], dur, starts=[0], zoom=0.08, xfade=0.3)
+    adur = audio.duration if audio else 0
+    dur = max(8.0, adur + 0.6)
+    marks = _agenda_marks(text, n, adur or dur, timing_path)
+    bg = motion_clip([agenda[0]["img"]], dur, starts=[0], zoom=0.06, xfade=0.3)
     shade = np.zeros((H, W, 4), np.uint8)
-    shade[..., 3] = 185
+    shade[..., 3] = 175
     clips = [ImageClip(arr(Image.fromarray(shade, "RGBA"))).set_duration(dur)]
+
     head = new_layer()
     d = ImageDraw.Draw(head)
     if BRAND.get("intro_logo", True):
-        av = avatar(av_path, 76, channel)
-        head.paste(av, (70, 52), av)
+        av = avatar(av_path, 64, channel)
+        head.paste(av, (60, 44), av)
     if BRAND.get("intro_name", True) and channel:
-        d.text((166, 66), str(channel), font=font(40), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
-    y = 138
+        d.text((140, 56), str(channel), font=font(34), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+    y = 130
     for j, t in enumerate(title_lines):
-        f, ls = fit_lines(d, t, W - 260, 72, 46, 2)
+        f, ls = fit_lines(d, t, W - 260, 60, 40, 2)
         for x in ls:
             text_c(d, W // 2, y, x, f, "white" if j == 0 else YELLOW, 5)
             y += f.getmetrics()[0] + f.getmetrics()[1] + 4
-    pw = 300
-    rrect(head, (W - 70 - pw, 60, W - 70, 124), 32, PURPLE + (255,))
-    text_c(d, W - 70 - pw // 2, 68, L["stories"](n), font(40), "white")
-    clips.append(ImageClip(arr(head)).set_duration(dur).crossfadein(0.35))
-    top = y + 36
-    two = n > 6
-    per = (n + 1) // 2 if two else n
-    colw = 900 if two else 1280
-    rh = min(128, (H - top - 50) // max(1, per))
-    th_h = rh - 18
-    th_w = int(th_h * 1.55)
+    clips.append(ImageClip(arr(head)).set_duration(dur).crossfadein(0.3))
 
-    def cell(i):
-        col, row = (i // per, i % per) if two else (0, i)
-        x0 = (W - 2 * colw - 50) // 2 + col * (colw + 50) if two else (W - colw) // 2
-        return x0, top + row * rh
+    dot_y = max(y + 70, 270)
+    gap = min(190, int(1500 / max(1, n - 1))) if n > 1 else 0
+    x0 = W // 2 - gap * (n - 1) / 2
 
-    for i, a in enumerate(agenda):
-        x0, y0 = cell(i)
-        box = (x0, y0, x0 + colw, y0 + rh - 14)
-        slot = new_layer()
-        rrect(slot, box, 24, (255, 255, 255, 34))
-        ImageDraw.Draw(slot).ellipse((x0 + 14, y0 + (rh - 14) // 2 - 30, x0 + 74, y0 + (rh - 14) // 2 + 30), outline=(255, 255, 255, 120), width=3)
-        text_c(ImageDraw.Draw(slot), x0 + 44, y0 + (rh - 14) // 2 - 24, str(i + 1), font(40), (255, 255, 255, 140))
-        t0 = marks[i]
-        clips.append(ImageClip(arr(slot)).set_start(0.3).set_duration(max(0.4, t0 - 0.3 + 0.2)))
-        # 채워진 항목
-        for hl in (False, True):
-            lay = new_layer()
-            dd = ImageDraw.Draw(lay)
-            rrect(lay, box, 24, (10, 10, 18, 235))
-            if hl:
-                dd.rounded_rectangle(box, 24, outline=YELLOW, width=5)
-            dd.ellipse((x0 + 14, y0 + (rh - 14) // 2 - 30, x0 + 74, y0 + (rh - 14) // 2 + 30), fill=PURPLE)
-            text_c(dd, x0 + 44, y0 + (rh - 14) // 2 - 24, str(i + 1), font(40), "white")
+    def state(k):        # k: 활성 소재 번호(0~n-1), -1 = 소개 전, n = 소개 끝
+        lay = new_layer()
+        dd = ImageDraw.Draw(lay)
+        if n > 1:
+            dd.line((x0, dot_y, x0 + gap * (n - 1), dot_y), fill=(255, 255, 255, 70), width=5)
+            if k > 0:
+                dd.line((x0, dot_y, x0 + gap * min(k, n - 1), dot_y), fill=PURPLE + (255,), width=7)
+        for i in range(n):
+            cx = x0 + gap * i
+            if i == k:
+                r = 44
+                dd.ellipse((cx - r - 7, dot_y - r - 7, cx + r + 7, dot_y + r + 7), outline=YELLOW, width=5)
+                dd.ellipse((cx - r, dot_y - r, cx + r, dot_y + r), fill=PURPLE + (255,))
+                dd.text((cx, dot_y), str(i + 1), font=font(50), fill="white", anchor="mm")
+            elif i < k or k >= n:       # 이미 소개한 소재: 작고 흐리게
+                r = 24
+                dd.ellipse((cx - r, dot_y - r, cx + r, dot_y + r), fill=(120, 120, 130, 150))
+                dd.text((cx, dot_y), str(i + 1), font=font(26), fill=(235, 235, 240, 170), anchor="mm")
+            else:                        # 아직 안 나온 소재: 작은 빈 점
+                r = 20
+                dd.ellipse((cx - r, dot_y - r, cx + r, dot_y + r), outline=(255, 255, 255, 110), width=3)
+        if 0 <= k < n:
+            a = agenda[k]
+            cw, ch = 880, 495
+            cx0, cy0 = (W - cw) // 2, dot_y + 90
             im = a["img"].convert("RGB")
-            sc = max(th_w / im.width, th_h / im.height)
+            sc = max(cw / im.width, ch / im.height)
             im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))))
-            l, t = (im.width - th_w) // 2, (im.height - th_h) // 2
-            thumb = im.crop((l, t, l + th_w, t + th_h)).convert("RGBA")
-            m = Image.new("L", (th_w, th_h), 0)
-            ImageDraw.Draw(m).rounded_rectangle((0, 0, th_w - 1, th_h - 1), 16, fill=255)
-            lay.paste(thumb, (x0 + 92, y0 + 2), m)
-            f2, ls = fit_lines(dd, str(a["label"]), colw - 92 - th_w - 40, 54, 30, 2)
+            l, t = (im.width - cw) // 2, (im.height - ch) // 2
+            thumb = im.crop((l, t, l + cw, t + ch)).convert("RGBA")
+            m = Image.new("L", (cw, ch), 0)
+            ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, ch - 1), 30, fill=255)
+            lay.paste(thumb, (cx0, cy0), m)
+            dd.rounded_rectangle((cx0, cy0, cx0 + cw, cy0 + ch), 30, outline=YELLOW, width=6)
+            f2, ls = fit_lines(dd, str(a["label"]), W - 200, 66, 36, 2)
             asc, desc = f2.getmetrics()
-            yy = y0 + (rh - 14 - (asc + desc) * len(ls)) // 2
+            yy = cy0 + ch + 34
             for x in ls:
-                dd.text((x0 + 92 + th_w + 24, yy), x, font=f2, fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+                text_c(dd, W // 2, yy, x, f2, "white", 4)
                 yy += asc + desc
-            nxt = marks[i + 1] if i + 1 < n else dur
-            if hl:
-                s_, e_ = t0, max(t0 + 0.8, min(dur, nxt))
-            else:
-                s_, e_ = max(t0, min(dur, nxt)) if False else t0, dur
-            clip = ImageClip(arr(lay)).set_start(s_).set_duration(max(0.4, e_ - s_))
-            clips.append(clip.crossfadein(0.25) if not hl else clip)
-    if lead_img is not None:     # 첫 1.3초: 썸네일 그대로 (클릭한 화면과 바로 이어져 이탈을 줄인다)
-        lead = lead_img.convert("RGB").resize((W, H))
-        clips.append(ImageClip(np.array(lead)).set_start(0).set_duration(1.3).crossfadeout(0.45))
-    final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.35)
+        return lay
+
+    edges = [0.3] + [m[0] for m in marks] + [marks[-1][1], dur]
+    # 소개 전(제목만 + 점)
+    clips.append(ImageClip(arr(state(-1))).set_start(0.3).set_duration(max(0.3, marks[0][0] - 0.3 + 0.15)).crossfadein(0.25))
+    for i, (s_, e_) in enumerate(marks):
+        nxt = marks[i + 1][0] if i + 1 < n else e_
+        clips.append(ImageClip(arr(state(i))).set_start(s_).set_duration(max(0.5, min(dur, nxt) - s_ + 0.1)).crossfadein(0.18))
+    clips.append(ImageClip(arr(state(n))).set_start(marks[-1][1]).set_duration(max(0.3, dur - marks[-1][1])).crossfadein(0.25))
+    final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.3)
     final = final.set_audio(padded_audio(audio, dur, 0.3) if audio else silent(dur))
     write_clip(final, out_path)
     close_all(final, audio) if audio else close_all(final)
     return dur
-
 
 
 def intro(title_lines, n, imgs, audio_path, channel, handle, av_path, out_path):
@@ -725,46 +745,78 @@ def intro(title_lines, n, imgs, audio_path, channel, handle, av_path, out_path):
     return dur
 
 
-def recap_screen(items, bg_img, audio_path, channel, handle, av_path, out_path, cards=True):
-    """items = [(번호, 나라, 한 줄 요약)]"""
+def recap_screen(items, bg_img, audio_path, channel, handle, av_path, out_path, cards=True, text=None, timing_path=None, key_phrase=None):
+    """items = [(번호, 소재 제목, 한 줄 요약)]
+    카드는 멘트가 그 소재를 말할 때 하나씩 나온다: 지금 말하는 소재는 밝고 크게(살짝 튀어나옴), 이미 말한 소재는 흐리게.
+    마지막 견해/질문 멘트가 나오면 카드를 모두 치우고 핵심 문구(key_phrase)만 보여 준다."""
     from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip
     audio = AudioFileClip(exact_audio(audio_path)) if audio_path and Path(audio_path).exists() else None
     n = len(items)
     A_ = audio.duration if audio else 0.0
-    # 카드는 엔딩 멘트가 흐르는 동안 차례로 모두 나오고, 영상은 멘트가 다 끝난 뒤(3.5초 여유)에 끝난다
-    t_line = max(1.6, min(3.5, (A_ - 1.0) / max(1, n))) if cards else 0.0
-    dur = max(10.0, A_ + 3.5, (0.8 + n * t_line + 2.5) if cards else 0.0)
+    dur = max(10.0, A_ + 3.0)
     bg = ImageClip(arr(blurred(bg_img, 0.62))).set_duration(dur)
-    two = n > 6
-    per = max(1, (n + 1) // 2) if two else n
-    colw = 840 if two else 1500
-    lh = min(112, (800 // max(1, per)))
+    marks = _agenda_marks(text, n, A_ or dur, timing_path) if (cards and text) else None
+    if cards and not marks:
+        step = max(1.6, min(3.5, (dur - 4.0) / max(1, n)))
+        marks = [(0.8 + i * step, 0.8 + (i + 1) * step) for i in range(n)]
     clips = []
-    head = new_layer()
-    if cards:
-        text_c(ImageDraw.Draw(head), W // 2, 70, L["recap"], font(86), "white", 3)
-    else:   # 요약 카드 없이 엔딩 멘트만: 흐린 배경 + 채널 이름
+    if not cards:
+        head = new_layer()
         text_c(ImageDraw.Draw(head), W // 2, H // 2 - 70, str(channel or ""), font(96), "white", 3)
         if handle:
             text_c(ImageDraw.Draw(head), W // 2, H // 2 + 50, str(handle), font(52), "white", 2)
-    clips.append(ImageClip(arr(head)).set_duration(dur).crossfadein(0.4))
-    for i, (no, country, line) in enumerate(items if cards else []):
-        col, row = (i // per, i % per) if two else (0, i)
-        x0 = (W - 2 * colw - 60) // 2 + col * (colw + 60) if two else (W - colw) // 2
-        y0 = 210 + row * lh
-        layer = new_layer()
-        d = ImageDraw.Draw(layer)
-        rrect(layer, (x0, y0, x0 + colw, y0 + lh - 14), 24, (10, 10, 18, 215))
-        d.ellipse((x0 + 14, y0 + (lh - 14) // 2 - 32, x0 + 78, y0 + (lh - 14) // 2 + 32), fill=PURPLE)
-        text_c(d, x0 + 46, y0 + (lh - 14) // 2 - 24, str(no), font(44), "white")
-        f, ls = fit_lines(d, f"{_dc(country)}  ·  {line}", colw - 130, 44, 26, 2, bold=False)
-        asc, desc = f.getmetrics()
-        yy = y0 + (lh - 14 - (asc + desc) * len(ls)) // 2
-        for x in ls:
-            d.text((x0 + 100, yy), x, font=f, fill="white")
-            yy += asc + desc
-        clips.append(ImageClip(arr(layer)).set_start(0.8 + i * t_line).set_duration(max(0.5, dur - 0.8 - i * t_line)).crossfadein(0.35))
-    cta = str(BRAND.get("cta") or "").strip()      # 마지막 구독/좋아요 띠는 직접 문구를 넣었을 때만 표시
+        clips.append(ImageClip(arr(head)).set_duration(dur).crossfadein(0.4))
+    else:
+        colw = 1500
+        lh = min(124, 800 // max(1, n))
+        top_ = 190
+
+        def state(k):         # k = 지금 말하는 소재(0~n-1)
+            lay = new_layer()
+            dh = ImageDraw.Draw(lay)
+            text_c(dh, W // 2, 60, L["recap"], font(76), "white", 3)
+            for i in range(k + 1):
+                x0, y0 = (W - colw) // 2, top_ + i * lh
+                cur = i == k
+                pad = 14 if cur else 0
+                box = (x0 - pad, y0 - pad // 2, x0 + colw + pad, y0 + lh - 14 + pad // 2)
+                a_bg, a_tx = (235, 255) if cur else (110, 120)
+                rrect(lay, box, 24, (10, 10, 18, a_bg))
+                if cur:
+                    dh.rounded_rectangle(box, 24, outline=YELLOW, width=5)
+                no, head_, line = items[i]
+                cy = (box[1] + box[3]) // 2
+                dh.ellipse((x0 + 14, cy - 32, x0 + 78, cy + 32), fill=(PURPLE + (255,)) if cur else (110, 110, 125, 200))
+                dh.text((x0 + 46, cy), str(no), font=font(44), fill=(255, 255, 255, a_tx), anchor="mm")
+                f, ls = fit_lines(dh, f"{head_}  ·  {line}", colw - 130, 46 if cur else 38, 26, 2, bold=cur)
+                asc, desc = f.getmetrics()
+                yy = cy - (asc + desc) * len(ls) / 2
+                for x in ls:
+                    dh.text((x0 + 100, yy), x, font=f, fill=(255, 255, 255, a_tx))
+                    yy += asc + desc
+            return lay
+
+        for i, (s_, e_) in enumerate(marks):
+            nxt = marks[i + 1][0] if i + 1 < n else e_
+            clips.append(ImageClip(arr(state(i))).set_start(s_).set_duration(max(0.5, nxt - s_ + 0.05)).crossfadein(0.25))
+        # 견해/질문 멘트: 카드를 치우고 핵심 문구
+        t_end = marks[-1][1]
+        kp = str(key_phrase or "").strip()
+        if kp:
+            lay = new_layer()
+            dk = ImageDraw.Draw(lay)
+            f, ls = fit_lines(dk, kp, W - 360, 104, 58, 3)
+            asc, desc = f.getmetrics()
+            hh = (asc + desc + 12) * len(ls)
+            y = (H - hh) // 2 - 20
+            rrect(lay, (150, y - 50, W - 150, y + hh + 50), 40, (10, 10, 18, 150))
+            for x in ls:
+                text_c(dk, W // 2, y, x, f, YELLOW, 5)
+                y += asc + desc + 12
+            if channel:
+                text_c(dk, W // 2, H - 170, str(channel) + (f"  {handle}" if handle else ""), font(44), (255, 255, 255, 230), 2)
+            clips.append(ImageClip(arr(lay)).set_start(t_end).set_duration(max(1.0, dur - t_end)).crossfadein(0.4))
+    cta = str(BRAND.get("cta") or "").strip()
     if cta:
         end = new_layer()
         de = ImageDraw.Draw(end)
@@ -885,7 +937,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         bg = motion_clip([e[1] for e in entries], dur, starts=starts_bg, zoom=0.15, scene_texts=_stx)
 
     # 항상 보이는 표시(위/아래 그라데이션 포함)는 위·아래 띠 영역만 계산한다
-    hud = np.asarray(make_hud(no, total, country, channel, handle, av_path, credit), dtype=np.float32)
+    hud = np.asarray(make_hud(no, total, str(rec.get("head") or (t1 + " " + t2).strip()), channel, handle, av_path, credit), dtype=np.float32)
     bands = [(0, 250), (H - 450, H)]
     hud_rgb = [hud[a:b, :, :3] for a, b in bands]
     hud_a = [hud[a:b, :, 3:4] / 255.0 for a, b in bands]
@@ -929,6 +981,37 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
     except Exception as e_:
         print(f"    [인포그래픽 건너뜀] {type(e_).__name__}: {e_}", flush=True)
 
+    vis_win = []
+    try:   # 대사에 맞춘 작은 시각 자료: 인물/물건 사진, 위치 지도, 분쟁(VS) / 협상(갈라짐)
+        import lf_visuals as VS
+        for v_ in sorted(rec.get("visuals") or [], key=lambda v: int(v.get("sentence", 1) or 1)):
+            n_ = max(1, min(int(v_.get("sentence", 1) or 1), len(sents)))
+            t0 = sent_time(n_) + 0.15
+            vd = float(v_.get("dur") or (5.5 if v_.get("type") in ("versus", "split") else 3.6))
+            vd = min(vd, max(2.0, dur - t0 - 0.8))
+            if t0 > dur - 2.5 or any(a - 0.3 < t0 < b + 0.3 for a, b in vis_win + ([ig_win] if ig_win else []) + ([cmp_win] if cmp_win else [])):
+                continue
+            typ = v_.get("type")
+            if typ == "inset":
+                p_ = VS.wiki_thumb(v_["wiki"], v_.get("lang", "en")) if v_.get("wiki") else (Path(v_["path"]) if v_.get("path") else None)
+                frames = VS.inset(Image.open(p_), v_.get("caption", "")) if p_ and Path(p_).exists() else None
+            elif typ == "locmap":
+                frames = VS.locmap(item, idx, v_.get("caption", ""))
+            elif typ == "versus":
+                frames = VS.versus(v_["left"], v_["right"])
+            elif typ == "split":
+                frames = VS.split(v_.get("title", ""), v_["left"], v_["right"], v_.get("shape", "island"))
+            else:
+                frames = None
+            if not frames:
+                continue
+            for k_, (dt, lay_) in enumerate(frames):
+                e_ = t0 + (frames[k_ + 1][0] if k_ + 1 < len(frames) else vd)
+                ovs.append(Ov(lay_, t0 + dt, min(e_, t0 + vd), fo=0.3 if k_ == len(frames) - 1 else 0.0))
+            vis_win.append((t0, t0 + vd))
+    except Exception as e_:
+        print(f"    [시각 자료 건너뜀] {type(e_).__name__}: {e_}", flush=True)
+
     kws_ = sorted(rec.get("keywords") or [], key=lambda k: int(k["sentence"]))
     max_kw = max(2, int(round(dur / 35.0)))          # 약 35초에 1개 (110초 챕터면 3개): 필요한 만큼만
     if len(kws_) > max_kw:                           # 많으면 처음·끝을 포함해 고르게 솎아냄
@@ -945,6 +1028,8 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         if cmp_win and cmp_win[0] - 1.0 < t0 < cmp_win[1] + 0.3:
             continue
         if ig_win and ig_win[0] - 1.0 < t0 < ig_win[1] + 0.3:
+            continue
+        if any(a - 1.0 < t0 < b + 0.3 for a, b in vis_win):
             continue
         layer, _pos = keyword_img(kw["text"])
         kd = min(2.8, dur - t0 - 0.2)

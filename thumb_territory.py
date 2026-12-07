@@ -87,6 +87,68 @@ def make(out, lang="ko"):
     stroke(d, (W // 2, 665), foot, fit(d, foot, 1200, 46), (255, 255, 255), 8, "mm")
     im.convert("RGB").save(out, quality=93)
 
+def _cover(im, w, h):
+    sc = max(w / im.width, h / im.height)
+    im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))))
+    l, t = (im.width - w) // 2, (im.height - h) // 2
+    return im.crop((l, t, l + w, t + h))
+
+
+def make_hero(paths, out, lang="ko"):
+    """실제 사진을 쓰는 썸네일: 큰 배경(첫 소재 사진) + 큰 후크 + 6곳 작은 사진 + 빨간 '6곳' 배지.
+    paths = 소재 6개의 대표 사진 경로 (없으면 그림 버전으로 대체)"""
+    l1, l2, names, foot = T[lang]
+    ims = []
+    for p in paths:
+        try:
+            ims.append(Image.open(p).convert("RGB"))
+        except Exception:
+            ims.append(None)
+    if not ims or ims[0] is None:
+        return make(out, lang)
+    im = _cover(ims[0], W, H).convert("RGBA")
+    g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gp = g.load()
+    for x in range(W):          # 왼쪽이 어둡고 오른쪽은 사진이 보이게
+        a = int(215 * max(0.0, 1 - x / (W * 0.85)) ** 1.1)
+        for y in range(H):
+            gp[x, y] = (6, 10, 28, a)
+    im.alpha_composite(g)
+    bt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(bt).rectangle((0, H - 250, W, H), fill=(0, 0, 0, 150))
+    im.alpha_composite(bt)
+    d = ImageDraw.Draw(im)
+    f1, f2 = fit(d, l1, 900, 150), fit(d, l2, 900, 150)
+    stroke(d, (44, 22), l1, f1, (255, 226, 0), 14)
+    stroke(d, (44, 190), l2, f2, (255, 255, 255), 14)
+    d.rounded_rectangle((52, 190 + int(f2.size * 1.42), 52 + min(820, int(d.textlength(l2, font=f2))), 190 + int(f2.size * 1.42) + 14), 7, fill=(235, 40, 40))
+    # 6곳 배지
+    d.ellipse((W - 250, 22, W - 36, 236), fill=(228, 32, 40), outline=(255, 255, 255), width=10)
+    d.text((W - 143, 112), "6" if lang != "ko" else "6곳", font=_font(96 if lang == "ko" else 120), fill="white", anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+    if lang != "ko":
+        d.text((W - 143, 192), {"en": "PLACES", "ja": "か所", "id": "TEMPAT"}[lang], font=_font(36), fill="white", anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+    # 아래 6곳 사진
+    n = 6
+    cw, gap = 190, 14
+    x0 = (W - (cw * n + gap * (n - 1))) // 2
+    y0 = H - 232
+    for i in range(n):
+        x = x0 + i * (cw + gap)
+        src = ims[i] if i < len(ims) and ims[i] is not None else None
+        tile = _cover(src, cw, 150) if src is not None else Image.new("RGB", (cw, 150), (40, 60, 100))
+        m = Image.new("L", (cw, 150), 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, 149), 20, fill=255)
+        im.paste(tile.convert("RGBA"), (x, y0), m)
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((x, y0, x + cw, y0 + 150), 20, outline=(255, 255, 255), width=4)
+        d.ellipse((x - 8, y0 - 14, x + 48, y0 + 42), fill=(255, 214, 10), outline=(0, 0, 0), width=4)
+        d.text((x + 20, y0 + 14), str(i + 1), font=_font(36), fill=(0, 0, 0), anchor="mm")
+        nm = names[i]
+        fnm = fit(d, nm, cw - 6, 30)
+        d.text((x + cw // 2, y0 + 150 + 22), nm, font=fnm, fill="white", anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+    im.convert("RGB").save(out, quality=93)
+
+
 if __name__ == "__main__":
     for lg in T:
         make("thumb_custom/territory.png" if lg == "ko" else f"thumb_custom/territory_{lg}.png", lg)

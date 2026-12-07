@@ -545,6 +545,18 @@ def _lead_thumb(custom_):
 
 def make_thumbnail(db, members, title, out_path, thumb=None):
     thumb = thumb or {}
+    if thumb.get("mode") == "module":      # 소재 사진을 그대로 쓰는 전용 썸네일 (예: thumb_territory.make_hero)
+        try:
+            import importlib
+            mod = importlib.import_module(thumb["module"])
+            paths = []
+            for i in members:
+                ps = B.get_visual_paths(i, db[i])
+                paths.append(ps[0] if ps else None)
+            mod.make_hero(paths, out_path, thumb.get("lang", "ko"))
+            return
+        except Exception as e:
+            print(f"전용 썸네일 실패({type(e).__name__}: {e}) → 기본 썸네일로", flush=True)
     if thumb.get("mode") == "final" and thumb.get("image") and Path(thumb["image"]).exists():   # 이미 완성된 썸네일 그대로 사용
         from PIL import Image as _I
         _I.open(thumb["image"]).convert("RGB").resize((1280, 720)).save(out_path)
@@ -846,7 +858,7 @@ def run_rich(args, db, lf_db, members):
                     break
                 except Exception:
                     pass
-            agenda_.append({"label": (recs[idx_].get("title1") or db[idx_].get("country") or f"{k_ + 1}번").strip(), "img": _im if _im is not None else imgs[k_ % len(imgs)], "num": _num[k_]})
+            agenda_.append({"label": (recs[idx_].get("head_short") or recs[idx_].get("title1") or db[idx_].get("country") or f"{k_ + 1}번").strip(), "img": _im if _im is not None else imgs[k_ % len(imgs)], "num": _num[k_]})
         if not custom_.get("intro_text"):
             intro_txt = (f"오늘은 {total}가지 이야기를 하나씩 보겠습니다. " + " ".join(f"{a_['num']}, {a_['label']}." for a_ in agenda_)
                          + " 끝까지 보시면 각 이야기가 어떻게 끝났는지 알게 됩니다. 시작합니다.")
@@ -856,8 +868,7 @@ def run_rich(args, db, lf_db, members):
     n_stage = total + 2
     R.stage("인트로", 1, n_stage)
     if agenda_:
-        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path,
-                                 lead_img=_lead_thumb(custom_))
+        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path, timing_path=(intro_rec or {}).get("timing"))
     else:
         intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
     parts.append(intro_path)
@@ -872,7 +883,7 @@ def run_rich(args, db, lf_db, members):
         sp = WORK / f"seg_{no:02d}.mp4"
         R.stage(f"챕터 {no}/{total} {B.safe_country(item)}", 1 + no, n_stage)
         print(f"\n== [{1 + no}/{n_stage}] 챕터 {no}/{total} {B.safe_country(item)} 합성 시작 ({time.strftime('%H:%M:%S')})", flush=True)
-        card_len = R.chapter_card(no, total, B.safe_country(item), t1, t2, imgs[(no - 1) % len(imgs)], cp)
+        card_len = R.chapter_card(no, total, str(recs[idx].get("head") or (t1 + " " + t2).strip()), recs[idx].get("sub_q") or "", imgs[(no - 1) % len(imgs)], cp)
         dur, cues, first_img = R.segment(idx, item, recs[idx], no, total, sp, args.channel, args.handle, args.avatar, burn=burn)
         bg_last = first_img
         parts += [cp, sp]
@@ -885,14 +896,14 @@ def run_rich(args, db, lf_db, members):
     cards_on = bool(R.BRAND.get("recap_cards", True)) and not args.no_recap_cards and os.environ.get("LF_RECAP_CARDS", "1") != "0" and custom_.get("recap_cards", True) is not False
     outro_txt, recap_len, recap_start = "", 0.0, None
     if recap_on:
-        items = [(no, countries[no - 1], recs[idx].get("recap") or str(db[idx].get("topic", ""))) for no, idx in enumerate(members, start=1)]
+        items = [(no, str(recs[idx].get("head_short") or recs[idx].get("title1") or countries[no - 1]), recs[idx].get("recap") or str(db[idx].get("topic", ""))) for no, idx in enumerate(members, start=1)]
         outro_txt = (custom_.get("outro_text") or "").strip() or LS.outro_text([x[2] for x in items])
         if custom_.get("outro_text"):
             print("엔딩 멘트: 직접 고친 문구 사용", flush=True)
         out_rec = LS.prepare_extra("lf_outro", outro_txt) if (client or LS.enabled()) and not args.no_expand else None
         rp = WORK / "seg_99_recap.mp4"
         R.stage("요약 화면", n_stage, n_stage)
-        recap_len = R.recap_screen(items, bg_last, (out_rec or {}).get("audio"), args.channel, args.handle, args.avatar, rp, cards=cards_on)
+        recap_len = R.recap_screen(items, bg_last, (out_rec or {}).get("audio"), args.channel, args.handle, args.avatar, rp, cards=cards_on, text=outro_txt, timing_path=(out_rec or {}).get("timing"), key_phrase=custom_.get("outro_key"))
         parts.append(rp)
         recap_start = t_acc
     else:
