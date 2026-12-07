@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "47 20 * * *"   # 한국시간 05:47 (정시는 밀려서 분을 어긋나게)
   workflow_dispatch:
+    inputs:
+      target:
+        description: "대기 소재(unverified+verified)가 이 개수가 될 때까지 보충 (기본 40, 최대 3회×20개)"
+        default: "40"
 
 concurrency:
   group: culture-shorts-pipeline
@@ -23,6 +27,7 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
       WEB_UI_URL: ${{ vars.WEB_UI_URL }}
+      TARGET: ${{ github.event.inputs.target || '40' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,7 +47,7 @@ jobs:
           PY
           )
             echo "대기 소재: $PENDING (회차 $round)"
-            [ "$PENDING" -ge 40 ] && break
+            [ "$PENDING" -ge "${TARGET:-40}" ] && break
             python generate_culture_facts.py --count 20 || { echo "소재 보충 실패"; break; }
           done
           python notify_topics.py --before "$BEFORE" --ch ko || true
