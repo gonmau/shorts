@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-07 22:39:31 (KST) · 기록 2796건 · 소재 950개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-07 22:39:45 (KST) · 기록 2797건 · 소재 950개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -14,7 +14,7 @@
 | approve | 90 | 0 | 23초 |
 | audience | 3 | 0 | 10분 47초 |
 | build_video | 147 | 0 | 22시간 26분 |
-| check_country | 21 | 0 | 7초 |
+| check_country | 22 | 0 | 7초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
 | curate | 13 | 0 | 29분 14초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 22:39 | PC | check_country | check_country.py --apply | ✅ | 0초 |  |
 | 22:39 | PC | check_country | check_country.py | ✅ | 0초 |  |
 | 22:35 | PC | generate_culture_facts | generate_culture_facts.py --count 12 --keywords 국제 정세, 전쟁사, 세계사 비하인드, 산업 트렌드 | ✅ | 1분 47초 |  |
 | 21:55 | PC | upload_to_youtube | upload_to_youtube.py --indexes 523,538,540 --daily-max 20 | ✅ | 5분 37초 |  |
