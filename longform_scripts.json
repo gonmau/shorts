@@ -3701,8 +3701,36 @@
   "bridge_to": "",
   "audio": "/home/runner/work/shorts/shorts/audio/lf_0556_예멘.mp3",
   "timing": "/home/runner/work/shorts/shorts/audio/lf_0556_예멘_timing.json",
-  "tts_hash": "591ec301cc45",
-  "clips": [],
+  "tts_hash": "79818743220b",
+  "clips": [
+   {
+    "query": "red sea coast",
+    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_01.mp4",
+    "source": "pixabay",
+    "user": "MotionMedia",
+    "page": "https://pixabay.com/videos/id-37898/",
+    "id": "pixabay37898",
+    "check": "unknown"
+   },
+   {
+    "query": "arabian sea warship",
+    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_02.mp4",
+    "source": "pixabay",
+    "user": "MustaKor",
+    "page": "https://pixabay.com/videos/id-204565/",
+    "id": "pixabay204565",
+    "check": "unknown"
+   },
+   {
+    "query": "court of arbitration hall",
+    "path": "/home/runner/work/shorts/shorts/clips/0556_예멘/clip_03.mp4",
+    "source": "pixabay",
+    "user": "xat-ch",
+    "page": "https://pixabay.com/videos/id-50109/",
+    "id": "pixabay50109",
+    "check": "unknown"
+   }
+  ],
   "clip_queries": [
    "red sea coast",
    "arabian sea warship",
@@ -3759,33 +3787,23 @@
    "on": true,
    "kind": "timeline",
    "title": "하니시 제도 분쟁 연표",
-   "s": 1,
+   "s": 4,
    "dur": 5.0,
    "unit": "",
    "rows": [
     {
-     "label": "1995년 11월",
+     "label": "1995‑12‑15",
      "value": null,
-     "text": "에리트레아 최후통첩"
-    },
-    {
-     "label": "12월 15일",
-     "value": null,
-     "text": "에리트레아 500명 상륙"
+     "text": "에리트레아 상륙"
     },
     {
      "label": "1998년",
      "value": null,
-     "text": "헤이그 재판 판정"
-    },
-    {
-     "label": "1998년 11월",
-     "value": null,
-     "text": "예멘 국기 게양·에리트레아 철수"
+     "text": "헤이그 판정"
     }
    ],
    "none": false,
-   "nh": "7c2cccb87432"
+   "nh": "3337a98c421d"
   },
   "head": "하니시 제도 전투 (Hanish Islands Conflict)",
   "head_short": "사흘 전투",
@@ -4310,7 +4328,35 @@
    "old warship sailing",
    "pig farm field"
   ],
-  "clips": [],
+  "clips": [
+   {
+    "query": "pacific northwest island coast",
+    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_01.mp4",
+    "source": "pixabay",
+    "user": "AleckInThePhoto",
+    "page": "https://pixabay.com/videos/id-359885/",
+    "id": "pixabay359885",
+    "check": "unknown"
+   },
+   {
+    "query": "old warship sailing",
+    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_02.mp4",
+    "source": "pixabay",
+    "user": "LAWJR",
+    "page": "https://pixabay.com/videos/id-21528/",
+    "id": "pixabay21528",
+    "check": "unknown"
+   },
+   {
+    "query": "pig farm field",
+    "path": "/home/runner/work/shorts/shorts/clips/0649_미국,영국/clip_03.mp4",
+    "source": "pixabay",
+    "user": "JustYøu",
+    "page": "https://pixabay.com/videos/id-66810/",
+    "id": "pixabay66810",
+    "check": "unknown"
+   }
+  ],
   "images": [
    {
     "sentence": 1,
@@ -4368,25 +4414,25 @@
   "infographic": {
    "on": true,
    "kind": "timeline",
-   "title": "샌후안 제도 연표",
+   "title": "샌후안 제도 분쟁 연표",
    "s": 1,
    "dur": 5.0,
    "unit": "",
    "rows": [
     {
-     "label": "1859",
+     "label": "1846년",
      "value": null,
-     "text": "섬 영유권 애매"
+     "text": "주 해협 경계 설정"
+    },
+    {
+     "label": "1859년",
+     "value": null,
+     "text": "돼지 진입·사살"
     },
     {
      "label": "7월 27일",
      "value": null,
      "text": "미군 64명 상륙"
-    },
-    {
-     "label": "8월 말",
-     "value": null,
-     "text": "미군 461명, 대포 14문"
     },
     {
      "label": "1872년 10월 21일",
@@ -4395,11 +4441,11 @@
     }
    ],
    "none": false,
-   "nh": "3bd6321fcff2"
+   "nh": "316aaafc27f8"
   },
   "audio": "/home/runner/work/shorts/shorts/audio/lf_0649_미국_영국.mp3",
   "timing": "/home/runner/work/shorts/shorts/audio/lf_0649_미국_영국_timing.json",
-  "tts_hash": "2e87c98a566d",
+  "tts_hash": "2c264ab22469",
   "head": "돼지 전쟁 (The Pig War)",
   "head_short": "돼지 한 마리",
   "sub_q": "돼지 한 마리가 어떻게 전쟁 직전까지 갔을까?",
@@ -4473,7 +4519,35 @@
    "arctic island aerial",
    "whiskey bottle glass"
   ],
-  "clips": [],
+  "clips": [
+   {
+    "query": "arctic sea ice",
+    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_01.mp4",
+    "source": "pixabay",
+    "user": "Cristian-Manieri",
+    "page": "https://pixabay.com/videos/id-236893/",
+    "id": "pixabay236893",
+    "check": "unknown"
+   },
+   {
+    "query": "arctic island aerial",
+    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_02.mp4",
+    "source": "pixabay",
+    "user": "OsloMetX",
+    "page": "https://pixabay.com/videos/id-181177/",
+    "id": "pixabay181177",
+    "check": "unknown"
+   },
+   {
+    "query": "whiskey bottle glass",
+    "path": "/home/runner/work/shorts/shorts/clips/0658_덴마크/clip_03.mp4",
+    "source": "pixabay",
+    "user": "Da_Vid_Acre",
+    "page": "https://pixabay.com/videos/id-36548/",
+    "id": "pixabay36548",
+    "check": "unknown"
+   }
+  ],
   "images": [
    {
     "sentence": 1,
@@ -4532,32 +4606,32 @@
    "on": true,
    "kind": "timeline",
    "title": "위스키 전쟁 연표",
-   "s": 5,
+   "s": 4,
    "dur": 5.0,
    "unit": "",
    "rows": [
     {
      "label": "1973년",
      "value": null,
-     "text": "분쟁 시작"
+     "text": "경계 설정, 섬 비워둠"
     },
     {
      "label": "1984년",
      "value": null,
-     "text": "캐나다 깃발·위스키"
+     "text": "캐나다 국기·위스키 남김"
     },
     {
-     "label": "2022년 6월",
+     "label": "2022년",
      "value": null,
-     "text": "국경 합의"
+     "text": "섬 절반·40%·60% 분할"
     }
    ],
    "none": false,
-   "nh": "b0d62aff8050"
+   "nh": "0892c5b269df"
   },
   "audio": "/home/runner/work/shorts/shorts/audio/lf_0658_덴마크.mp3",
   "timing": "/home/runner/work/shorts/shorts/audio/lf_0658_덴마크_timing.json",
-  "tts_hash": "f235e5a98a05",
+  "tts_hash": "13a18fa44be6",
   "head": "위스키 전쟁 (The Whisky War)",
   "head_short": "술병 위스키",
   "sub_q": "총 대신 술병을 놓고 간 이유는?",
@@ -4632,7 +4706,35 @@
    "south pacific island aerial",
    "ocean waves rocky coast"
   ],
-  "clips": [],
+  "clips": [
+   {
+    "query": "volcanic island ocean",
+    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_01.mp4",
+    "source": "pixabay",
+    "user": "Shutter_Footage",
+    "page": "https://pixabay.com/videos/id-344380/",
+    "id": "pixabay344380",
+    "check": "unknown"
+   },
+   {
+    "query": "south pacific island aerial",
+    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_02.mp4",
+    "source": "pixabay",
+    "user": "javlemus",
+    "page": "https://pixabay.com/videos/id-24216/",
+    "id": "pixabay24216",
+    "check": "unknown"
+   },
+   {
+    "query": "ocean waves rocky coast",
+    "path": "/home/runner/work/shorts/shorts/clips/0615_피지/clip_03.mp4",
+    "source": "pixabay",
+    "user": "kurt_BID",
+    "page": "https://pixabay.com/videos/id-227136/",
+    "id": "pixabay227136",
+    "check": "unknown"
+   }
+  ],
   "images": [
    {
     "sentence": 2,
@@ -4689,34 +4791,39 @@
   "edited": "2026-12-07 17:50",
   "infographic": {
    "on": true,
-   "kind": "timeline",
-   "title": "주요 연도",
-   "s": 5,
+   "kind": "bars",
+   "title": "주요 수치",
+   "s": 1,
    "dur": 5.0,
    "unit": "",
    "rows": [
     {
-     "label": "1929년",
-     "value": null,
-     "text": "프랑스 영유권 선언"
+     "label": "거리",
+     "value": 300.0,
+     "text": "300킬로미터"
     },
     {
-     "label": "1980년",
-     "value": null,
-     "text": "바누아투 독립 전 영국·프랑스 통치"
+     "label": "프랑스 선언",
+     "value": 1929.0,
+     "text": "1929년"
     },
     {
-     "label": "9월",
-     "value": null,
-     "text": "바누아투, ICJ 제소"
+     "label": "바누아투 독립",
+     "value": 1980.0,
+     "text": "1980년"
+    },
+    {
+     "label": "분쟁 기간",
+     "value": 80.0,
+     "text": "80년"
     }
    ],
    "none": false,
-   "nh": "e55209ffa0a4"
+   "nh": "21e71a7c0ed0"
   },
   "audio": "/home/runner/work/shorts/shorts/audio/lf_0615_피지.mp3",
   "timing": "/home/runner/work/shorts/shorts/audio/lf_0615_피지_timing.json",
-  "tts_hash": "b4d4b0abc476",
+  "tts_hash": "e037539b73f5",
   "head": "매튜·헌터 섬 분쟁 (Matthew and Hunter Islands)",
   "head_short": "물 없는 두 섬",
   "sub_q": "사람도 못 사는 바위를 왜 서로 가지려 할까?",
@@ -4770,7 +4877,35 @@
    "northern japan sea waves",
    "foggy island coast"
   ],
-  "clips": [],
+  "clips": [
+   {
+    "query": "okhotsk sea coast",
+    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_01.mp4",
+    "source": "pixabay",
+    "user": "Artvan93",
+    "page": "https://pixabay.com/videos/id-22183/",
+    "id": "pixabay22183",
+    "check": "unknown"
+   },
+   {
+    "query": "northern japan sea waves",
+    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_02.mp4",
+    "source": "pixabay",
+    "user": "Kanenori",
+    "page": "https://pixabay.com/videos/id-319751/",
+    "id": "pixabay319751",
+    "check": "unknown"
+   },
+   {
+    "query": "foggy island coast",
+    "path": "/home/runner/work/shorts/shorts/clips/0659_일본/clip_03.mp4",
+    "source": "pixabay",
+    "user": "bellergy",
+    "page": "https://pixabay.com/videos/id-1917/",
+    "id": "pixabay1917",
+    "check": "unknown"
+   }
+  ],
   "images": [
    {
     "sentence": 1,
@@ -4856,19 +4991,14 @@
      "label": "2022",
      "value": null,
      "text": "협상 중단"
-    },
-    {
-     "label": "80년",
-     "value": null,
-     "text": "평화조약 부재"
     }
    ],
    "none": false,
-   "nh": "fcec715e0978"
+   "nh": "bba77924c658"
   },
   "audio": "/home/runner/work/shorts/shorts/audio/lf_0659_일본.mp3",
   "timing": "/home/runner/work/shorts/shorts/audio/lf_0659_일본_timing.json",
-  "tts_hash": "7450f02879cb",
+  "tts_hash": "699743b80e3d",
   "head": "쿠릴 열도 분쟁 (Kuril Islands Dispute)",
   "head_short": "끝나지 않은 평화조약",
   "sub_q": "80년이 넘도록 평화조약이 없는 이유는?",
@@ -4943,7 +5073,35 @@
    "border fence coast",
    "strait of gibraltar ship"
   ],
-  "clips": [],
+  "clips": [
+   {
+    "query": "mediterranean port city",
+    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_01.mp4",
+    "source": "pixabay",
+    "user": "Vimeo-Free-Videos",
+    "page": "https://pixabay.com/videos/id-680/",
+    "id": "pixabay680",
+    "check": "unknown"
+   },
+   {
+    "query": "border fence coast",
+    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_02.mp4",
+    "source": "pixabay",
+    "user": "ChristianBodhi",
+    "page": "https://pixabay.com/videos/id-215710/",
+    "id": "pixabay215710",
+    "check": "unknown"
+   },
+   {
+    "query": "strait of gibraltar ship",
+    "path": "/home/runner/work/shorts/shorts/clips/0505_모로코/clip_03.mp4",
+    "source": "pixabay",
+    "user": "Kanenori",
+    "page": "https://pixabay.com/videos/id-253558/",
+    "id": "pixabay253558",
+    "check": "unknown"
+   }
+  ],
   "images": [
    {
     "sentence": 1,
@@ -5005,43 +5163,38 @@
   "infographic": {
    "on": true,
    "kind": "timeline",
-   "title": "역사 연표",
-   "s": 5,
+   "title": "스페인 영토 연대기",
+   "s": 6,
    "dur": 5.0,
    "unit": "",
    "rows": [
     {
-     "label": "1497년",
+     "label": "1415",
      "value": null,
-     "text": "스페인 점령"
+     "text": "포르투갈 차지[8]"
     },
     {
-     "label": "1415년",
+     "label": "1497",
      "value": null,
-     "text": "포르투갈 차지"
+     "text": "멜리야 점령[7]"
     },
     {
-     "label": "1580년",
+     "label": "1580",
      "value": null,
-     "text": "스페인 영토"
+     "text": "세우타 스페인 영토[8]"
     },
     {
-     "label": "1640년",
+     "label": "1640",
      "value": null,
-     "text": "포르투갈 독립"
-    },
-    {
-     "label": "1956년",
-     "value": null,
-     "text": "모로코 독립"
+     "text": "포르투갈 독립 후 스페인 지속[8]"
     }
    ],
    "none": false,
-   "nh": "8b705ec4ca0d"
+   "nh": "808cbe116b92"
   },
   "audio": "/home/runner/work/shorts/shorts/audio/lf_0505_모로코.mp3",
   "timing": "/home/runner/work/shorts/shorts/audio/lf_0505_모로코_timing.json",
-  "tts_hash": "6d0caf6cf1ef",
+  "tts_hash": "e035d81ad186",
   "head": "세우타·멜리야 (Ceuta and Melilla)",
   "head_short": "아프리카 속 스페인",
   "sub_q": "왜 아프리카 땅에 스페인 도시가 있을까?",
