@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-07 22:41:21 (KST) · 기록 2798건 · 소재 952개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-07 23:00:57 (KST) · 기록 2808건 · 소재 953개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -10,10 +10,10 @@
 | DB커밋 | 129 | 0 | 0초 |
 | ai_images | 9 | 5 | 3분 0초 |
 | ai_prompts | 7 | 0 | 6초 |
-| apply_review | 242 | 0 | 1분 5초 |
-| approve | 90 | 0 | 23초 |
+| apply_review | 243 | 0 | 1분 6초 |
+| approve | 91 | 0 | 23초 |
 | audience | 3 | 0 | 10분 47초 |
-| build_video | 147 | 0 | 22시간 26분 |
+| build_video | 148 | 0 | 22시간 32분 |
 | check_country | 22 | 0 | 7초 |
 | check_uploads | 28 | 0 | 2분 52초 |
 | cleanup_media | 8 | 0 | 9초 |
@@ -21,16 +21,16 @@
 | cuts | 2 | 0 | 10초 |
 | deep_topics | 2 | 0 | 7초 |
 | discover_sns | 1 | 0 | 1분 22초 |
-| export_review | 99 | 0 | 24초 |
-| fetch_images | 273 | 9 | 3시간 17분 |
+| export_review | 100 | 0 | 24초 |
+| fetch_images | 274 | 9 | 3시간 19분 |
 | generate_culture_facts | 22 | 0 | 47분 20초 |
-| generate_script | 312 | 0 | 3시간 36분 |
-| generate_tts | 154 | 0 | 45분 25초 |
+| generate_script | 314 | 0 | 3시간 42분 |
+| generate_tts | 155 | 0 | 45분 44초 |
 | grounding | 4 | 0 | 3분 38초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 155 | 0 | 4분 20초 |
-| promote_ready | 242 | 0 | 58초 |
+| make_thumbnail | 156 | 0 | 4분 22초 |
+| promote_ready | 243 | 0 | 58초 |
 | rap_short | 137 | 4 | 46분 38초 |
 | redo_videos | 43 | 0 | 15초 |
 | resync_meta | 6 | 0 | 38분 28초 |
@@ -49,6 +49,16 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 23:00 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 882 | ✅ | 1초 |  |
+| 23:00 | PC | build_video | build_video.py --limit 1 --start 882 --channel gonmauY --handle @gonmauY | ✅ | 6분 33초 |  |
+| 22:54 | PC | generate_tts | generate_tts.py --limit 1 --start 882 | ✅ | 19초 |  |
+| 22:53 | PC | fetch_images | fetch_images.py --limit 1 --start 882 --any | ✅ | 1분 9초 |  |
+| 22:52 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 882 | ✅ | 1초 |  |
+| 22:52 | PC | generate_script | generate_script.py --limit 1 --start 882 | ✅ | 5분 58초 |  |
+| 22:52 | PC | export_review | export_review.py --limit 1 --start 882 | ✅ | 0초 |  |
+| 22:46 | PC | approve | approve.py --limit 1 --start 882 | ✅ | 0초 |  |
+| 22:46 | PC | promote_ready | promote_ready.py --start 882 | ✅ | 0초 |  |
+| 22:46 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
 | 22:40 | PC | grounding | grounding.py --llm --recheck --thr 5.0 | ✅ | 5초 |  |
 | 22:39 | PC | check_country | check_country.py --apply | ✅ | 0초 |  |
 | 22:39 | PC | check_country | check_country.py | ✅ | 0초 |  |
