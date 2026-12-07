@@ -107409,7 +107409,7 @@
     "verify_note": "Horned helmet of Henry VIII",
     "confidence": "source",
     "created_at": "2026-12-03T20:46:28.746236+00:00",
-    "status": "verified",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -107421,7 +107421,195 @@
       "flags": [
         "근거 문서에 나라 언급 없음"
       ]
-    }
+    },
+    "need": "curiosity",
+    "emotion": "surprise",
+    "hook_variant": "B",
+    "source_text": "The horned helmet of Henry VIII (more properly called the parade armet) is the surviving part of a full suit of armour made by Konrad Seusenhofer between 1511 and 1514. The armour was a gift from the Holy Roman Emperor Maximilian I to the English king Henry VIII, following their alliance in the War of the League of Cambrai. The suit was elaborate and intended for display at tournament parades. It is unclear who was the intended wearer of the armour, but it appears to have been modelled on one of Henry's court fools. Henry may have worn the armour as a jest. The helmet has protruding eyes and a toothy grimace and is adorned with horns and spectacles. The helmet survived when the rest of the suit of armour was scrapped, probably after the English Civil War, and it is now in the collection of the Royal Armouries Museum in Leeds, which formerly used it as a symbol of the museum.\n== Background ==\nAlthough commonly known as the \"horned helmet\", the piece is an armet enclosing the entire head. It was commissioned, as part of a full suit of armour, by Maximilian I in 1511 as a gift for Henry VIII. Henry and Maximilian had recently forged an alliance, as part of the Holy League, in the War of the League of Cambrai against France. (The Holy Roman Empire had, until 1510, been on the French side.) In 1509, Henry had married Catherine of Aragon, whose sister, Joanna of Castile, was married to Maximilian's son Philip.\nMaximilian ordered his court armourer Konrad Seusenhofer to produce the armour, although its engraving was carried out by an Augsburg goldsmith, and the suit was completed in 1514. The suit was delivered to Henry later that year, at the same time as another suit that he had commissioned was delivered. The suit was the second gift of armour made to Henry by Maximilian. The first had been a suit of tournament parade armour made in 1510 by Flemish armourer Guillem Margot. Maximilian had the gift embossed with devices of the House of Burgundy, which Maximilian had joined through his wife Mary of Burgundy, and the pomegranate device of Catherine.\n== Description ==\nThe suit of armour was elaborate, intended for display purposes at tournament parades. Its design was inspired by intricate fabrics, which may have been worn alongside the armour. It is possible that the armour was designed to include interchangeable pieces to be swapped to suit different forms of tournament contests. The entire suit was put on display after Henry's death, but today only the helmet survives. The rest of the armour is presumed to have been sold for scrap after the English Civil War; it is thought that the helmet was saved from this fate on account of its bizarre appearance.\nThe helmet includes a face piece with protruding eyes, a toothy grimace and a stubbly chin. The face includes fine detail such as crow's feet around the eyes and a drip beneath the nose. Ram's horns, made from sheet iron, are rivetted to the upper part of the helmet. The helmet has hinged cheekpieces, with rosette decoration around the ear holes. The face of the helmet has a pair of copper-alloy spectacles. It is not known if these were original to the helmet, but they date from before 1547. The spectacles are of the hinged type, known in Europe since the mid-14th century. The spectacles may have originally been gilded and are non-functional, not being fitted for lenses.\n== Use ==\nIt is unclear if the armour was intended to be worn by Henry or another.  During the 16th century horns were associated with cuckolds or the devil, rendering the armour unsuitable for a royal person, but it might have been worn by Henry as a jest. The armour was used primarily during court pageants.\nThe appearance of the helmet is likely to have been modelled on one of Henry's court fools. During the 17th century ",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [
+        "첫 문장이 김"
+      ],
+      "rounds": 1,
+      "first": "전쟁의 장벽을 깨뜨린 ‘뿔 달린 헬멧’은 1511‑1514년, 콘라드 세우젠호퍼가 만든 전시용 갑옷의 일부로, 막시밀리안 1세가 헨리 8세에게 선물했습니다.",
+      "sentences": 5
+    },
+    "narration": "전쟁의 장벽을 깨뜨린 ‘뿔 달린 헬멧’은 1511‑1514년, 콘라드 세우젠호퍼가 만든 전시용 갑옷의 일부로, 막시밀리안 1세가 헨리 8세에게 선물했습니다.  \n이 헬멧은 눈이 튀어나오고 이빨 모양의 입, 두 개의 뿔, 그리고 구리 합금 안경이 달린 얼굴 장식이 특징이며, 광대처럼 보입니다.  \n목적은 전투가 아니라 궁정 연회에서 사용될 ‘전시용’ 갑옷이었고, 실제 착용자는 기록에 남아 있지 않습니다.  \n헨리는 이 장비를 연회에서 농담 삼아 착용했을 가능성이 높습니다.  \n현재는 리드의 로얄 아머리 박물관에 보존돼 있으며, 전투가 아니라 웃음이 왕실을 장식했다는 사실을 보여 줍니다.",
+    "title_line1": "리드 궁정 연회",
+    "title_line2": "뿔 달린 헬멧 등장",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "뿔 달린 *헬멧* 선물"
+      },
+      {
+        "s": 2,
+        "text": "광대 같은 *얼굴* 장식"
+      },
+      {
+        "s": 3,
+        "text": "연회용 *전시* 갑옷"
+      },
+      {
+        "s": 5,
+        "text": "왕실을 웃긴 *웃음*"
+      }
+    ],
+    "image_queries": [
+      "gift horned helmet",
+      "clown face decoration",
+      "banquet display armor",
+      "royal horned helmet",
+      "royal laughing",
+      "Horned helmet of Henry",
+      "United Kingdom landmark",
+      "United Kingdom culture",
+      "United Kingdom street",
+      "United Kingdom people"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "HenryVIII",
+      "RoyalArmoury",
+      "HornedHelmet",
+      "Tudor"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "전쟁의 장벽을 깨뜨린 헬멧",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1511-1514",
+          "value": null,
+          "text": "제작"
+        },
+        {
+          "label": "1514",
+          "value": null,
+          "text": "선물"
+        },
+        {
+          "label": "현재",
+          "value": null,
+          "text": "보존"
+        }
+      ],
+      "none": false
+    },
+    "ai_prompts": [
+      "gift horned helmet, documentary scene",
+      "clown face decoration, documentary scene",
+      "banquet display armor, documentary scene",
+      "royal horned helmet, documentary scene",
+      "royal laughing, documentary scene",
+      "Horned helmet of Henry, documentary scene",
+      "United Kingdom landmark, documentary scene",
+      "United Kingdom culture, documentary scene",
+      "United Kingdom street, documentary scene",
+      "United Kingdom people, documentary scene"
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "commons",
+        "user": "Royal Armouries from United Kingdom",
+        "license": "CC BY 2.0",
+        "title": "Royal Armouries - Up Close online exhibition - Detail of armet, the horned helmet, 1512-15",
+        "page": "https://commons.wikimedia.org/wiki/File:Royal_Armouries_-_Up_Close_online_exhibition_-_Detail_of_armet,_the_horned_helmet,_1512-1514,_IV.22_(53526993664).jpg",
+        "id": "c:152324089"
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "ArtTower",
+        "page": "https://pixabay.com/photos/doll-harlequin-face-mask-50180/",
+        "id": 50180
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "Geni",
+        "license": "CC BY-SA 4.0",
+        "title": "Horned Helmet Royal Armouries Museum leeds.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Horned_Helmet_Royal_Armouries_Museum_leeds.JPG",
+        "id": "c:52622032"
+      },
+      {
+        "scene": 4,
+        "source": "commons",
+        "user": "WordRidden",
+        "license": "CC BY 2.0",
+        "title": "Celtic Horned Helmet I-IIBC British-Museum.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Celtic_Horned_Helmet_I-IIBC_British-Museum.jpg",
+        "id": "c:3778219"
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "Michiel Coxie",
+        "license": "Public domain",
+        "title": "Wawel Arras - Grotesque - Royal Monogram with Laughing Satyrs.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wawel_Arras_-_Grotesque_-_Royal_Monogram_with_Laughing_Satyrs.jpg",
+        "id": "c:105929585"
+      },
+      {
+        "scene": 6,
+        "source": "commons",
+        "user": "West Berkshire, Kate Sutton, 2006-05-16 11:55:52",
+        "license": "CC BY-SA 4.0",
+        "title": "Early Anglo-Saxon mount in the form of a standing warrior with a horned helmet. (FindID 11",
+        "page": "https://commons.wikimedia.org/wiki/File:Early_Anglo-Saxon_mount_in_the_form_of_a_standing_warrior_with_a_horned_helmet._(FindID_118652).jpg",
+        "id": "c:55823045"
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "Julius_Silver",
+        "page": "https://pixabay.com/photos/london-landmark-tower-bridge-3078109/",
+        "id": 3078109
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "hurk",
+        "page": "https://pixabay.com/photos/museum-architecture-london-landmark-458321/",
+        "id": 458321
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "eduardovieiraphoto",
+        "page": "https://pixabay.com/photos/york-minster-road-town-street-5950966/",
+        "id": 5950966
+      }
+    ],
+    "image_queries_done": [
+      "gift horned helmet",
+      "clown face decoration",
+      "banquet display armor",
+      "royal horned helmet",
+      "royal laughing",
+      "Horned helmet of Henry",
+      "United Kingdom landmark",
+      "United Kingdom culture",
+      "United Kingdom street",
+      "United Kingdom people"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0882_영국_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\0882_영국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0882_영국.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\0882_영국.mp4",
+    "status_v6": "video_done"
   },
   {
     "topic": "베이예지드 2세, 스페인 유대인들을 오스만 땅으로 이주시킨 이유",
@@ -108144,7 +108332,7 @@
     "verify_note": "Korea under Japanese rule",
     "confidence": "source",
     "created_at": "2026-12-03T20:49:53.424686+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-12-05",
@@ -108154,7 +108342,8 @@
       "reason": "일본‑조선 관계는 특정 국가·시기의 사건이지만, 서술이 일반화돼 있어 다소 보편적이며, 연도·조약·용어 등 구체적 수치는 충분하지만 ‘불평등 조약’ 외에 상세 조항은 언급되지 않아 약간 낮음.",
       "avg": 7.3,
       "flags": []
-    }
+    },
+    "reject_reason": "UI에서 폐기"
   },
   {
     "topic": "텍사스 사령관이 남부 연합에 130만 달러 규모의 군수물자를 넘긴 사건",
@@ -111258,7 +111447,8 @@
     "verify_note": "Digital citizen",
     "confidence": "source",
     "created_at": "2026-12-07T13:34:27.102004+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "reject_reason": "UI에서 폐기"
   },
   {
     "topic": "이본느 에셔(Yvonne Escher)가 티루가우 주 시골 생활을 다큐로 기록",
@@ -111538,6 +111728,7 @@
     "verify_note": "Constitution of the United States",
     "confidence": "source",
     "created_at": "2026-12-07T13:35:13.514779+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "reject_reason": "UI에서 폐기"
   }
 ]
