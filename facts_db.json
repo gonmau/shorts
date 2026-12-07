@@ -86052,7 +86052,7 @@
     "verify_note": "Elf",
     "confidence": "source",
     "created_at": "2026-11-18T02:05:19.653129+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-18",
@@ -86130,7 +86130,8 @@
       "on": false,
       "none": true
     },
-    "rap_score": 3
+    "rap_score": 3,
+    "reject_reason": "중복 소재"
   },
   {
     "topic": "물총·양동이 등으로 하는 물 전쟁은 더위를 식히는 놀이 문화",
