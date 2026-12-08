@@ -109323,7 +109323,76 @@
       "advice": [],
       "auto_ok": "직접 검증(Wikipedia)"
     },
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/0910_로마 제국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/0910_로마 제국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A panoramic view of the Roman Forum under a stormy sky, bustling with soldiers and senators, illustrating the chaotic year of four emperors in AD 69, captured from a low-angle perspective.",
+      "A dramatic indoor scene in a dimly lit palace corridor, showing Galba collapsing on marble steps as Otho, backed by the Praetorian Guard, raises a dagger, shot from a close, over-the-shoulder angle.",
+      "An early morning battlefield beside the Rhine River, with Vitellius' defeated legion in disarray and his anguished figure standing alone, captured from a high aerial viewpoint.",
+      "A crowded street in Alexandria at sunset, with a crowd surrounding a fallen Vitellius on the ground, while Vespasian is crowned by soldiers on a raised platform, filmed from a worm's-eye view.",
+      "A solemn marble hall with three empty thrones draped in dark cloth, and Vespasian seated alone on a solitary throne, illuminated by a single torch, viewed from a centered, straight-on angle.",
+      "An expansive view of Rome's triumphal arches bathed in golden light, with Vespasian leading a procession, symbolizing the start of the Flavian dynasty, captured from a sweeping wide-angle perspective."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "Couleur",
+        "page": "https://pixabay.com/photos/sculpture-julius-caesar-statue-art-3357150/",
+        "id": 3357150
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "MARTINOPHUC",
+        "page": "https://pixabay.com/photos/italy-rome-colosseum-sunset-9505450/",
+        "id": 9505450
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "y_v_89",
+        "page": "https://pixabay.com/photos/lego-toy-legion-castle-soldiers-7077626/",
+        "id": 7077626
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "MARTINOPHUC",
+        "page": "https://pixabay.com/photos/italy-rome-colosseum-sunset-9505446/",
+        "id": 9505446
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "papazachariasa",
+        "page": "https://pixabay.com/photos/coins-ancient-roman-money-old-4786028/",
+        "id": 4786028
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "serghei_topor",
+        "page": "https://pixabay.com/photos/rome-the-statue-capitol-square-1265981/",
+        "id": 1265981
+      }
+    ],
+    "image_queries_done": [
+      "Roman emperor bust",
+      "Roman Forum ruins",
+      "Colosseum Rome",
+      "Roman legion soldiers",
+      "Ancient Rome ruins",
+      "Roman coin emperor",
+      "Capitoline Hill Rome"
+    ],
+    "image_source": "pixabay",
+    "render_fail": 1,
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [2] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEHOLDER=1)"
   },
   {
     "topic": "제임스 울프는 승리 직후 3발의 총탄에 쓰러졌다",
