@@ -83813,7 +83813,7 @@
     "verify_note": "Alaska boundary dispute",
     "confidence": "source",
     "created_at": "2026-11-13T14:49:59.126889+00:00",
-    "status": "scripted",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-11-17",
@@ -83897,7 +83897,8 @@
     },
     "narration_before_fix": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요? 19세기 말, 미국과 대영제국은 알래스카와 캐나다 사이의 정확한 경계를 두고 격렬히 다투었습니다. 그때 클론다이크 금광 열풍이 일어나면서 양측의 이익이 급증했고, 갈등은 더욱 격화되었습니다. \n\n그런데 이 분쟁은 단순히 금광 때문이 아니라, 1825년 러시아와 영국 사이에 있었던 영토 갈등에서 이어진 연장선이었습니다. 러시아가 알래스카를 미국에 매각한 뒤에도, 영국은 여전히 북서부 해안의 경계 해석을 두고 입장을 고수했죠. \n\n결국 1903년, 영국이 미국과 직접 협상에 나서 중재를 진행했고, 캐나다는 협상 과정에 직접 참여하지 않았습니다. 이 중재를 통해 현재 우리가 알고 있는 알래스카‑캐나다 경계선이 확정되었습니다. 눈 깜짝할 사이에 바뀐 선이, 실은 80년 전 갈등의 잔재였다는 점, 생각해 보시면 흥미롭지 않나요?",
     "review_ok": true,
-    "rap_score": 5
+    "rap_score": 5,
+    "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)"
   },
   {
     "topic": "에세키보 지역 영토 분쟁",
@@ -108207,14 +108208,14 @@
     "twist": "다양한 국가가 동시에 싸워 ‘국가들의 전투’라는 별명을 얻었습니다.",
     "caveat": "참전 인원은 기록에 따라 약간 차이가 있습니다.",
     "country": "독일",
-    "theme": "역사",
+    "theme": "전쟁",
     "wiki_title": "Battle of Leipzig",
     "source_url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
     "source_excerpt": "The Battle of Leipzig, also known as the Battle of the Nations, was fought from 16 to 19 October 1813 at Leipzig, Saxony. The Coalition armies of Austria, Prussia, Sweden, and Russia, led by Tsar Alexander I, Karl von Schwarzenberg, Gebhard von Blücher and Swedish Crown Prince Charles John, decisively defeated the Grande Armée of French Emperor Napoleon Bonaparte. Napoleon's army also contained Polish and Italian troops, as well as Germans from the Confederation of the Rhine (mainly Saxony and Württemberg). The battle was the culmination of the German campaign of 1813 and involved about 560,000 soldiers, 2,200 artillery pieces, the expenditure of 400,000 rounds of artillery ammunition, and 133,000 casualties. This made it the largest of the battles during the Napoleonic Wars and, arguably, the deciding battle of the wars. Decisively defeated, Napoleon was compelled to return to France wh",
-    "verify_note": "Battle of Leipzig",
+    "verify_note": "Battle of Leipzig (1813-10-16~19, 56만 명, 대포 2,200문·포탄 40만 발, 사상자 약 13.3만, 1차대전 전 유럽 최대 전투)",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:44.201452+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -108227,10 +108228,58 @@
         "근거 문서에 나라 언급 없음"
       ]
     },
-    "curate_score": 6,
+    "curate_score": 9,
     "curate_why": "전투 규모·흥미",
     "rap_score": 5,
-    "curate_top": false
+    "curate_top": true,
+    "narration": "한 전투에 56만 명이 모였다면 믿어지시나요? 1813년 10월 독일 라이프치히에서 벌어진 전투입니다. 16일부터 19일까지 나흘 동안 오스트리아, 프로이센, 러시아, 스웨덴 연합군이 나폴레옹의 대육군과 맞붙었고, 그래서 이 전투는 ‘민족들의 전투’라고도 불립니다. 이 전투에는 대포 2,200문이 동원됐고 포탄 40만 발이 쓰였습니다. 나폴레옹 쪽에는 프랑스군뿐 아니라 폴란드와 이탈리아 병사, 작센과 뷔르템베르크 같은 라인 동맹의 독일 병사들도 섞여 있었습니다. 결과는 연합군의 승리였고, 사상자는 집계마다 다르지만 약 13만 3천 명에 이릅니다. 이 패배로 나폴레옹은 프랑스로 물러났고, 연합군은 라인 동맹을 해체한 뒤 이듬해 프랑스로 쳐들어갔습니다. 1814년 나폴레옹은 퇴위해 엘바섬으로 떠났습니다. 라이프치히 전투는 1차 세계대전 전까지 유럽에서 가장 큰 전투였습니다.",
+    "title_line1": "한 전투에 56만 명",
+    "title_line2": "1813 라이프치히",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "한 전투에 *56만* 명"
+      },
+      {
+        "s": 3,
+        "text": "*나흘* 동안 연합군 대 나폴레옹"
+      },
+      {
+        "s": 4,
+        "text": "대포 *2,200*문"
+      },
+      {
+        "s": 6,
+        "text": "사상자 약 *13만* 명"
+      }
+    ],
+    "image_queries": [
+      "Battle of Leipzig painting",
+      "Napoleon Bonaparte portrait",
+      "Napoleonic cavalry",
+      "Napoleonic cannon",
+      "Leipzig Germany",
+      "Napoleonic soldiers",
+      "Monument to the Battle of the Nations"
+    ],
+    "hashtags": [
+      "라이프치히전투",
+      "나폴레옹",
+      "나폴레옹전쟁",
+      "독일",
+      "역사"
+    ],
+    "review_ok": true,
+    "hook_variant": "A",
+    "infographic": {
+      "on": false
+    },
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "직접 검증(Wikipedia)"
+    }
   },
   {
     "topic": "1900년 의화단 진압을 위해 8개국 연합군이 전쟁 선언 없이 45,000명 규모로 북중국을 침공",
@@ -108593,7 +108642,7 @@
     "verify_note": "Sino-Soviet border conflict",
     "confidence": "source",
     "created_at": "2026-12-03T20:50:17.154635+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-12-05",
@@ -108666,7 +108715,9 @@
       ],
       "none": false
     },
-    "redo_ts": 1796564975.7564697
+    "redo_ts": 1796564975.7564697,
+    "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)",
+    "curate_top": false
   },
   {
     "topic": "알폰소 1세는 이탈리아 반도에서 가장 진보된 총기 공장을 직접 소유했다",
@@ -108932,14 +108983,14 @@
     "twist": "가장 최근의 쿠데타 시도는 2024년에 장군 후니가 이끌었다.",
     "caveat": "쿠데타 횟수는 역사학자들의 추정에 따라 다를 수 있다.",
     "country": "볼리비아",
-    "theme": "역사",
+    "theme": "권력/정치",
     "wiki_title": "Coups d'état in Bolivia",
     "source_url": "https://en.wikipedia.org/wiki/Coups_d%27%C3%A9tat_in_Bolivia",
     "source_excerpt": "Bolivia has experienced more than 190 coups d'état and revolutions since its independence was declared in 1825. Since 1950, Bolivia has seen the most coups of any country. The most recent attempted coup d'état was in 2024, led by General Juan José Zúñiga.",
-    "verify_note": "Coups d'état in Bolivia",
+    "verify_note": "Coups d'état in Bolivia (190+ 쿠데타·혁명 집계, 1978-07~1980-07 네 차례 정권 교체, 2024-06-26 시도)",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:21.418842+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -108950,10 +109001,54 @@
       "avg": 7.3,
       "flags": []
     },
-    "curate_score": 7,
+    "curate_score": 9,
     "curate_why": "190번 쿠데타 숫자 가산, 단일 사건이 아님",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": true,
+    "narration": "볼리비아는 1825년 독립한 뒤 쿠데타와 혁명을 190번 넘게 겪었다고 집계됩니다. 다만 이 숫자는 집계 기준에 따라 달라지고, 실패한 시도도 섞여 있습니다. 특히 1978년 7월부터 1980년 7월까지, 2년 사이에 정권이 무력으로 네 번 뒤집혔습니다. 1978년 7월 페레다가 군사정권을 몰아냈고, 넉 달 뒤 파디야가 다시 페레다를 쫓아냈습니다. 1979년 11월에는 나타츠가 집권했다가 보름 만에 물러났고, 1980년 7월에는 가르시아 메사가 정권을 잡았습니다. 한 분석에서는 1950년 이후 쿠데타가 가장 많았던 나라로 볼리비아를 꼽았습니다. 2024년 6월 26일에도 육군 사령관이 병력과 탱크로 무리요 광장을 에워쌌지만, 곧 물러났고 그날 체포됐습니다. 독립 뒤 200년 동안 볼리비아에서 권력 교체는 선거만큼이나 무력으로도 이뤄진 셈입니다.",
+    "title_line1": "쿠데타 190번 넘게",
+    "title_line2": "2년 사이 정권 4번",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "쿠데타 *190번* 넘게"
+      },
+      {
+        "s": 3,
+        "text": "*2년* 사이 정권 *4번*"
+      },
+      {
+        "s": 7,
+        "text": "*2024*년에도 쿠데타 시도"
+      }
+    ],
+    "image_queries": [
+      "La Paz Bolivia",
+      "Plaza Murillo La Paz",
+      "Bolivia flag",
+      "Bolivian Andes",
+      "Bolivia soldiers",
+      "Bolivia city",
+      "Bolivia government palace"
+    ],
+    "hashtags": [
+      "볼리비아",
+      "쿠데타",
+      "남미",
+      "정치",
+      "역사"
+    ],
+    "review_ok": true,
+    "hook_variant": "A",
+    "infographic": {
+      "on": false
+    },
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "직접 검증(Wikipedia)"
+    }
   },
   {
     "topic": "파라과이 군대는 3개의 군단과 9개의 사단으로 구성돼 전쟁에 투입된다",
@@ -108993,14 +109088,14 @@
     "twist": "이러한 위기는 종종 전쟁이나 내란으로 비화했다.",
     "caveat": "연도와 사건은 위키백과에 정리된 내용에 한정됨",
     "country": "로마 제국",
-    "theme": "역사",
+    "theme": "권력/전쟁",
     "wiki_title": "Succession crisis",
     "source_url": "https://en.wikipedia.org/wiki/Succession_crisis",
     "source_excerpt": "A succession crisis is a crisis that arises when an order of succession fails, for example when a monarch dies without an indisputable heir. It may result in a war of succession. Examples include (see List of wars of succession): Multiple periods during the history of the Roman Empire: Year of the Four Emperors (69 AD) Year of the Five Emperors (193 AD) Year of the Six Emperors (238 AD) Bolesław I's intervention in the Kievan succession crisis (1018) Competitors for the Crown of Scotland (1290), followed by English intervention and Wars of Scottish Independence 1383–1385 Crisis, the 1383–1385 succession crisis over the throne of Portugal The Wars of The Roses (1455–1487) 1558–1559, English succession crisis after the death of Mary I of England Portuguese succession crisis of 1580, the 1580 succession crisis over the throne of Portugal The succession of Henry IV of France (1589), which pr",
-    "verify_note": "Succession crisis",
+    "verify_note": "Year of the Four Emperors (갈바 69-1-15 피살, 오토 4-15 자살, 비텔리우스 12-20 군중에 피살, 베스파시아누스 7-1 알렉산드리아 추대)",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:25.324223+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -109013,10 +109108,54 @@
         "근거 문서에 나라 언급 없음"
       ]
     },
-    "curate_score": 6,
+    "curate_score": 9,
     "curate_why": "연속 사망 숫자 가산, 단일 사건은 아님",
     "rap_score": 5,
-    "curate_top": false
+    "curate_top": true,
+    "narration": "서기 69년, 로마에서는 한 해 동안 황제가 네 명이나 바뀌었습니다. 그래서 이 해를 ‘네 황제의 해’라고 부릅니다. 네로가 스스로 목숨을 끊은 뒤 황제가 된 갈바는, 69년 1월 15일 근위대의 도움을 받은 오토에게 살해당했습니다. 오토도 석 달을 못 갔습니다. 4월 14일 비텔리우스군에 패하고 이튿날 스스로 목숨을 끊었죠. 비텔리우스는 1월 1일 라인강 군단이 황제로 추대했고, 4월 19일 원로원이 그를 황제로 인정했습니다. 하지만 7월 1일 알렉산드리아에서 베스파시아누스가 황제로 추대되면서 판이 뒤집혔고, 비텔리우스는 12월 20일 성난 군중에게 죽임을 당했습니다. 결국 네 명 가운데 앞의 세 명은 모두 제 명대로 살지 못했고, 끝까지 자리를 지킨 사람은 베스파시아누스뿐이었습니다. 로마는 이 혼란 끝에 그가 연 플라비우스 왕조의 시대로 들어갑니다.",
+    "title_line1": "한 해에 황제 4명",
+    "title_line2": "3명은 비명횡사",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "한 해에 황제 *4명*"
+      },
+      {
+        "s": 3,
+        "text": "*1월 15일* 갈바 피살"
+      },
+      {
+        "s": 7,
+        "text": "*12월 20일* 비텔리우스 최후"
+      }
+    ],
+    "image_queries": [
+      "Roman emperor bust",
+      "Roman Forum ruins",
+      "Colosseum Rome",
+      "Roman legion soldiers",
+      "Ancient Rome ruins",
+      "Roman coin emperor",
+      "Capitoline Hill Rome"
+    ],
+    "hashtags": [
+      "로마제국",
+      "네황제의해",
+      "고대로마",
+      "베스파시아누스",
+      "역사"
+    ],
+    "review_ok": true,
+    "hook_variant": "A",
+    "infographic": {
+      "on": false
+    },
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "직접 검증(Wikipedia)"
+    }
   },
   {
     "topic": "제임스 울프는 승리 직후 3발의 총탄에 쓰러졌다",
@@ -109065,7 +109204,7 @@
     "verify_note": "Carnatic wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:28.703293+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -109077,7 +109216,9 @@
       "flags": [
         "근거 문서에 나라 언급 없음"
       ]
-    }
+    },
+    "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)",
+    "curate_top": false
   },
   {
     "topic": "1921년 서명·1923년 발효된, 제2차 세계대전 발발 전까지 이어진 폴란드와 프랑스의 군사 동맹",
@@ -111693,7 +111834,9 @@
     "verify_note": "Senkaku Islands dispute",
     "confidence": "source",
     "created_at": "2026-12-07T13:34:08.103787+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)",
+    "curate_top": false
   },
   {
     "topic": "핀란드가 3개 이웃 나라와 맞닿은 총 2,563km 육상 경계",
