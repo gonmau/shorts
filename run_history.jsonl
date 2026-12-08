@@ -2814,3 +2814,4 @@
 {"id": "1796729685695-cb7ee7", "time": "2026-12-08 20:34:45", "channel": "KO", "source": "PC", "kind": "코드업데이트", "title": "gonmau/shorts: 1개 (camera.py)", "status": "success", "secs": null, "detail": ""}
 {"id": "1796730320502-8de198", "time": "2026-12-08 20:45:20", "channel": "KO", "source": "PC", "kind": "generate_culture_facts", "title": "generate_culture_facts.py --count 12 --keywords 크리스마스, 연말, 축구,  시상, 송년회", "status": "success", "secs": 265.3, "detail": ""}
 {"id": "1796730522937-95b11b", "time": "2026-12-08 20:48:42", "channel": "KO", "source": "PC", "kind": "curate", "title": "curate.py --cutoff 7 --top 20 --review-max 10 --dry-run", "status": "success", "secs": 14.0, "detail": ""}
+{"id": "1796765221600-7387a4", "time": "2026-12-09 06:27:01", "channel": "KO", "source": "Actions", "kind": "쇼츠", "title": "culture-shorts-pipeline #158", "status": "success", "secs": null, "detail": "https://github.com/gonmau/shorts/actions/runs/48160802744"}
