@@ -108563,15 +108563,15 @@
   "body": "1969년, 우수리 강의 다만스크(진바오) 섬 인근에서 소련과 중국이 무력 충돌을 벌였다. 이는 7개월간 이어진 비공식 전쟁으로, 양국을 핵전쟁 직전까지 몰아넣었다.",
   "twist": "충돌은 19세기 불평등 조약으로 정해진 국경을 두고, 1964년 중국이 다시 주장하면서 격화되었다.",
   "caveat": "양국 모두 공식 전쟁을 선언하지 않았으며, 사건에 대한 공식 기록은 제한적이다.",
-  "country": "소련(USSR)·중국(China)",
-  "theme": "역사",
+  "country": "중국·러시아",
+  "theme": "군사/전쟁사",
   "wiki_title": "Sino-Soviet border conflict",
   "source_url": "https://en.wikipedia.org/wiki/Sino-Soviet_border_conflict",
   "source_excerpt": "The Sino-Soviet border conflict, also known as the Sino-Soviet crisis, was a seven-month undeclared military conflict between the Soviet Union and China in 1969, following the Sino-Soviet split. The most serious border clash, which brought the world's two largest communist states to the brink of war, occurred near Damansky (Zhenbao) Island on the Ussuri (Wusuli) River in Manchuria. Clashes also took place in Xinjiang. In 1964, the Chinese revisited the matter of the Sino-Soviet border demarcated in the 19th century, claiming the region of Outer Manchuria originally ceded by the Qing dynasty to the Russian Empire by way of unequal treaties. Negotiations broke down amid heightening tensions and both sides began dramatically increasing military presence along the border. Sino-Soviet relations worsened further following the Soviet invasion of Czechoslovakia in 1968. Border confrontations esc",
   "verify_note": "Sino-Soviet border conflict",
   "confidence": "source",
   "created_at": "2026-12-03T20:50:17.154635+00:00",
-  "status": "verified",
+  "status": "scripted",
   "grounding": {
    "v": 1,
    "at": "2026-12-05",
@@ -108587,68 +108587,54 @@
   "hook_variant": "A",
   "source_text": "The Sino-Soviet border conflict, also known as the Sino-Soviet crisis, was a seven-month undeclared military conflict between the Soviet Union and China in 1969, following the Sino-Soviet split. The most serious border clash, which brought the world's two largest communist states to the brink of war, occurred near Damansky (Zhenbao) Island on the Ussuri (Wusuli) River in Manchuria. Clashes also took place in Xinjiang.\nIn 1964, the Chinese revisited the matter of the Sino-Soviet border demarcated in the 19th century, claiming the region of Outer Manchuria originally ceded by the Qing dynasty to the Russian Empire by way of unequal treaties. Negotiations broke down amid heightening tensions and both sides began dramatically increasing military presence along the border. Sino-Soviet relations worsened further following the Soviet invasion of Czechoslovakia in 1968. Border confrontations escalated in March 1969 when a group of People's Liberation Army (PLA) troops launched a surprise attack on Soviet border guards on Zhenbao Island in Manchuria, resulting in dozens of casualties on both sides. Soviet leadership feared that despite superior nuclear and conventional weapons technology, the Soviet Army would struggle against the PLA's numbers, guerrilla warfare experience, and people's war doctrine. Historians have suggested Mao Zedong provoked the clash to further the radical sentiments of the Cultural Revolution or to elevate China's international standing towards the Cold War's two superpowers.\nFurther clashes occurred in August at Tielieketi in Xinjiang and raised the prospect of an all-out nuclear exchange. The crisis de-escalated after Soviet Premier Alexei Kosygin met with Chinese Premier Zhou Enlai on 11 September in Beijing, and a ceasefire was ordered with a return to the status quo ante bellum. In October, the Soviet Union contemplated a massive nuclear strike on China, prompting a government and military evacuation of Beijing.\nTo counterbalance the Soviet threat, the Chinese government sought a rapprochement with the United States. This resulted in a secret visit to China by Henry Kissinger in 1971, which in turn paved the way for President Richard Nixon's official visit to China in 1972. Sino-Soviet relations remained sour after the conflict despite the re-opening of border negotiations, which continued inconclusively for a decade. Serious talks did not occur until 1991, when an agreement was reached shortly before the fall of the Soviet Union. The border issues were conclusively resolved between China and Russia following a treaty signed in 2003 and an additional agreement in 2008.\n== Background ==\nDisputes between China and Russia on border issues date back to the eighteenth century.\n=== History ===\nUnder the governorship of Sheng Shicai (1933–1944) in Northwest China's Xinjiang Province, China's Kuomintang recognized for the first time the ethnic category of a Uyghur people by following the Soviet ethnic policy. That ethnogenesis of a \"national\" people eligible for territorialized autonomy broadly benefited the Soviet Union, which organized conferences in Fergana and Semirechye (in Soviet Central Asia) to cause \"revolution\" in Altishahr (southern Xinjiang) and Dzungaria (northern Xinjiang).\nBoth the Soviet Union and the White Movement covertly allied with the Ili National Army to fight the Kuomintang in the Three Districts Revolution. Although the mostly Muslim Uyghur rebels participated in pogroms against Han Chinese generally, the turmoil eventually resulted in the replacement of Kuomintang rule in Xinjiang with that of the Chinese Communist Party.\nIn 1949, the People's Republic of China and the Soviet Union formed an alliance and both countries accepted the status quo along their border. In 1951, the two countries sign",
   "hook_check": {
-   "ok": false,
-   "issues": [
-    "근거 없음/틀림: 6번 문장 '11월, 코시긴 총리와 주엔라이 총리가 베이징에서 만나…' — 월이 11월이 아니라 9월임"
-   ],
-   "advice": [
-    "궁금증 전환 0번 (알찬 소재라면 새 궁금증을 더 열 수 있음)",
-    "중반 전환·재훅 문장 없음"
-   ],
-   "rounds": 2,
-   "first": "우수리 강 진바오 섬에서 1969년 소련·중국이 7개월간 비공식 전쟁을 벌였어요.",
-   "sentences": 8
+   "ok": true,
+   "issues": [],
+   "advice": [],
+   "auto_ok": "직접 검증(Wikipedia Zhenbao Island)"
   },
-  "review_needed": false,
   "scene_count": 10,
   "hashtags": [
-   "Ussuri",
-   "Zhenbao",
-   "Daman",
-   "PLA",
-   "Border"
+   "다만스키섬",
+   "전바오다오",
+   "소련",
+   "중국",
+   "1969"
   ],
   "infographic": {
-   "on": true,
-   "kind": "timeline",
-   "title": "우수리 전쟁 흐름",
-   "s": 1,
-   "dur": 5.0,
-   "unit": "",
-   "rows": [
-    {
-     "label": "1964",
-     "value": null,
-     "text": "중국 외만주 주장"
-    },
-    {
-     "label": "1969",
-     "value": null,
-     "text": "소련·중국 7개월 전쟁"
-    },
-    {
-     "label": "3월",
-     "value": null,
-     "text": "PLA 서프라이즈 공격"
-    },
-    {
-     "label": "8월",
-     "value": null,
-     "text": "신장·티엘레케티 충돌"
-    },
-    {
-     "label": "11월",
-     "value": null,
-     "text": "베이징 휴전 선언"
-    }
-   ],
-   "none": false
+   "on": false
   },
   "redo_ts": 1796564975.7564697,
   "curate_score": 9,
   "curate_why": "영토·섬·전쟁 계열(실적 상위)+소련·중국 직접 충돌",
   "rap_score": 6,
-  "curate_top": true
+  "curate_top": true,
+  "narration": "소련과 중국은 축구장 약 100개 크기의 섬 하나 때문에 3차 세계대전 우려까지 불러왔습니다. 1969년, 러시아와 중국 국경의 우수리강에 있는 이 섬을 소련은 다만스키, 중국은 전바오다오라고 불렀고 넓이는 약 0.74제곱킬로미터입니다. 3월 2일 이 섬에서 두 나라 국경 수비대가 총격전을 벌였고, 3월 15일에는 더 큰 전투가 이어졌습니다. 양쪽에서 많은 사상자가 나왔고, 누가 먼저 쏘았는지는 지금도 두 나라 설명이 다릅니다. 같은 해 9월 두 나라 총리가 베이징 공항에서 만나 긴장을 낮췄고, 11월에 일단 수습됐습니다. 하지만 섬의 주인은 오랫동안 정해지지 않았습니다. 1991년 5월 19일 두 나라는 이 섬이 중국 땅이라고 합의했고, 소련군은 물러났습니다. 사소해 보이는 섬 하나가 세계적 위기로 번졌던 겁니다.",
+  "title_line1": "소련 vs 중국 섬 전투",
+  "title_line2": "축구장 100개 크기",
+  "highlights": [
+   {
+    "s": 1,
+    "text": "*3차 대전* 우려"
+   },
+   {
+    "s": 2,
+    "text": "약 *0.74km²* 섬"
+   },
+   {
+    "s": 7,
+    "text": "1991년 *중국 땅*"
+   }
+  ],
+  "image_queries": [
+   "Ussuri River",
+   "Heilongjiang China border river",
+   "Soviet border guards 1969",
+   "Primorsky Krai Russia river",
+   "China Russia border map",
+   "Khabarovsk Amur river",
+   "Soviet tank 1960s"
+  ],
+  "review_ok": true
  },
  {
   "topic": "알폰소 1세는 이탈리아 반도에서 가장 진보된 총기 공장을 직접 소유했다",
@@ -109039,7 +109025,7 @@
   "body": "카르나틱 전쟁은 1740년부터 1748년까지 인도 남부 해안에서 프랑스와 영국 동인도 회사가 맞붙으며 일어났다. 여러 현지 군주와 후계 구도가 얽혀 있었다.",
   "twist": "이 전쟁의 결과, 영국 동인도 회사가 인도에서 주도권을 잡게 되었다.",
   "caveat": "주요 전장은 하이데라바드에 속한 카르나틱 지역이었다.",
-  "country": "카르나틱 전쟁(Carnatic wars)",
+  "country": "인도·프랑스·영국",
   "theme": "역사",
   "wiki_title": "Carnatic wars",
   "source_url": "https://en.wikipedia.org/wiki/Carnatic_wars",
@@ -109047,7 +109033,7 @@
   "verify_note": "Carnatic wars",
   "confidence": "source",
   "created_at": "2026-12-03T20:51:28.703293+00:00",
-  "status": "verified",
+  "status": "scripted",
   "grounding": {
    "v": 1,
    "at": "2026-12-03",
@@ -109063,7 +109049,51 @@
   "curate_score": 8,
   "curate_why": "8년 전쟁 기간, 숫자·비교·전쟁 가산",
   "rap_score": 7,
-  "curate_top": true
+  "curate_top": true,
+  "narration": "1746년 인도 동남쪽 마드라스는 유럽의 전쟁 때문에 하루아침에 프랑스 손에 넘어갔습니다. 유럽에서 오스트리아 왕위 계승 전쟁이 벌어지자 영국과 프랑스 동인도회사도 인도 해안에서 맞붙었습니다. 9월 4일 프랑스의 라 부르도네가 마드라스를 공격했고, 며칠간의 포격 끝에 영국이 항복했습니다. 프랑스 총독 뒤플렉스는 도시를 현지 나와브에게 넘기겠다던 약속을 깨고 계속 차지하려 했습니다. 화가 난 나와브는 1만 명의 군대를 보냈습니다. 하지만 프랑스군 930명은 이 군대를 막아냈습니다. 현지 군대보다 훈련과 전술이 앞선 소수 병력이 유리하다는 것이 확인된 순간이었습니다. 1748년 유럽의 조약으로 마드라스는 영국에 돌아갔습니다. 인도에서 유럽 세력의 싸움이 본격화한 시작이었습니다.",
+  "title_line1": "유럽 전쟁이 인도로",
+  "title_line2": "마드라스 점령",
+  "highlights": [
+   {
+    "s": 5,
+    "text": "나와브 *1만 명*"
+   },
+   {
+    "s": 6,
+    "text": "프랑스 *930명* 승리"
+   },
+   {
+    "s": 8,
+    "text": "1748 마드라스 *반환*"
+   }
+  ],
+  "image_queries": [
+   "Fort St George Chennai",
+   "Madras Chennai coast",
+   "French East India Company",
+   "18th century India battle",
+   "Pondicherry",
+   "sepoy soldiers 18th century",
+   "Chennai marina beach"
+  ],
+  "hashtags": [
+   "마드라스",
+   "카르나틱전쟁",
+   "동인도회사",
+   "영국",
+   "프랑스"
+  ],
+  "hook_check": {
+   "ok": true,
+   "issues": [],
+   "advice": [],
+   "auto_ok": "직접 검증(Wikipedia First Carnatic War)"
+  },
+  "review_ok": true,
+  "infographic": {
+   "on": false
+  },
+  "hook_variant": "A"
  },
  {
   "topic": "1921년 서명·1923년 발효된, 제2차 세계대전 발발 전까지 이어진 폴란드와 프랑스의 군사 동맹",
@@ -111671,7 +111701,7 @@
   "body": "센카쿠 섬(센카쿠 Islands)·다이오우 섬(Diaoyu Islands)·티아오위타이 섬(Tiaoyutai Islands)은 무인 섬이며, 일본이 1895년에 편입해 1945년까지 지배했어요. 전쟁 후 미국이 류큐 제도(Ryukyu Islands)의 일부로 관리하다가 1972년에 일본에 반환했죠.",
   "twist": "그런데 섬 주변은 주요 항로와 풍부한 어장이 있어, 실제로는 석유 매장 가능성까지 얽혀 있습니다.",
   "caveat": "이 내용은 일본·중국·대만 간의 영유권 주장에 한정된 사실입니다.",
-  "country": "중국",
+  "country": "일본·중국·대만",
   "theme": "영토/국경",
   "wiki_title": "Senkaku Islands dispute",
   "source_url": "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute",
@@ -111679,11 +111709,55 @@
   "verify_note": "Senkaku Islands dispute",
   "confidence": "source",
   "created_at": "2026-12-07T13:34:08.103787+00:00",
-  "status": "unverified",
+  "status": "scripted",
   "curate_score": 8,
   "curate_why": "영유권 다툼 숫자·전쟁·권력 연결",
   "rap_score": 7,
-  "curate_top": true
+  "curate_top": true,
+  "narration": "동중국해의 무인도 여덟 개를 두고 일본, 중국, 대만이 주권을 주장합니다. 일본은 센카쿠, 중국과 대만은 댜오위다오라고 부르는 이 섬들은 오키나와와 대만 사이 바다에 있고, 사람이 살지 않는 섬 다섯 개와 바위 세 개로 가장 큰 섬도 약 4.3제곱킬로미터입니다. 일본은 1895년 1월 14일 이 섬들을 아무 나라 땅도 아닌 곳으로 보고 오키나와현에 편입했다고 설명합니다. 중국은 이 편입이 청일전쟁 중에 이뤄졌다며 받아들이지 않습니다. 2차 세계대전 뒤에는 미국이 1972년까지 오키나와와 함께 이 섬들을 관리했습니다. 1968년 무렵 유엔 조사에서 주변 바다에 석유가 있을 가능성이 알려지자, 1971년 대만과 중국이 차례로 영유권을 공식 주장했습니다. 1972년 오키나와가 일본에 반환되면서 일본이 이 섬들을 관리하게 됐고, 미국은 주권 문제에는 입장을 내지 않았습니다. 2012년 9월 일본 정부가 개인 소유주에게서 섬 세 개를 사들이자 중국과 대만에서 큰 항의가 일어났습니다. 지금도 일본이 실제로 관리하지만, 세 나라의 주장은 그대로입니다.",
+  "title_line1": "섬 8개, 나라 3곳",
+  "title_line2": "센카쿠·댜오위다오",
+  "highlights": [
+   {
+    "s": 1,
+    "text": "섬 *8개*, 나라 *3곳*"
+   },
+   {
+    "s": 3,
+    "text": "*1895*년 일본 편입"
+   },
+   {
+    "s": 6,
+    "text": "*1971*년 대만·중국 주장"
+   }
+  ],
+  "image_queries": [
+   "Senkaku Islands",
+   "Diaoyu Islands",
+   "East China Sea islands aerial",
+   "Ishigaki Okinawa coast",
+   "Japan Coast Guard ship",
+   "East China Sea map",
+   "Taiwan northeast coast"
+  ],
+  "hashtags": [
+   "센카쿠",
+   "댜오위다오",
+   "영토분쟁",
+   "일본",
+   "중국"
+  ],
+  "hook_check": {
+   "ok": true,
+   "issues": [],
+   "advice": [],
+   "auto_ok": "직접 검증(Wikipedia Diaoyu Islands dispute)"
+  },
+  "review_ok": true,
+  "infographic": {
+   "on": false
+  },
+  "hook_variant": "A"
  },
  {
   "topic": "핀란드가 3개 이웃 나라와 맞닿은 총 2,563km 육상 경계",
