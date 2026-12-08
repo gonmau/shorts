@@ -67664,7 +67664,8 @@
     "status_v6": "video_done",
     "youtube_id": "ktb4RyvvnYk",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-09T06:23:24.534161+09:00"
+    "uploaded_at": "2026-12-09T06:23:24.534161+09:00",
+    "note": "대본 오류(1994 재선 규정·다른 나라에 없다는 표현) — 공개하지 말 것"
   },
   {
     "topic": "800 위켓을 잡은 유일한 투수",
@@ -109261,7 +109262,7 @@
     "verify_note": "Year of the Four Emperors (갈바 69-1-15 피살, 오토 4-15 자살, 비텔리우스 12-20 군중에 피살, 베스파시아누스 7-1 알렉산드리아 추대)",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:25.324223+00:00",
-    "status": "rejected",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -109322,7 +109323,7 @@
       "advice": [],
       "auto_ok": "직접 검증(Wikipedia)"
     },
-    "reject_reason": "성/민감 소재 자동 제외(자살)"
+    "narration_user_edited": true
   },
   {
     "topic": "제임스 울프는 승리 직후 3발의 총탄에 쓰러졌다",
