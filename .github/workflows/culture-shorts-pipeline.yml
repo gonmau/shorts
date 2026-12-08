@@ -61,6 +61,10 @@ on:
         type: choice
         options: ["off", "scan", "fix"]
         default: "off"
+      skip_fill:
+        description: "소재 자동 보충 단계를 건너뜀 (그록 한도에 걸려 오래 걸릴 때)"
+        type: boolean
+        default: false
       grounding:
         description: "소재 단계 근거 점검 (apply=근거 부실 소재를 폐기, dry=점검 결과만 로그에 표시, off=안 함)"
         type: choice
@@ -173,7 +177,7 @@ jobs:
 
       # ---------- 준비 단계 (prepare / all) ----------
       - name: 소재 보충 (대기 소재가 40개 밑이면 채움, 최대 3회)
-        if: ${{ env.STAGE != 'render' }}
+        if: ${{ env.STAGE != 'render' && github.event.inputs.skip_fill != 'true' }}
         run: |
           BEFORE=$(python -c "import json,os;print(len(json.load(open('facts_db.json',encoding='utf-8'))) if os.path.exists('facts_db.json') else 0)")
           for round in 1 2 3; do
