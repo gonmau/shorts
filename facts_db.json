@@ -109262,7 +109262,7 @@
     "verify_note": "Year of the Four Emperors (갈바 69-1-15 피살, 오토 4-15 자살, 비텔리우스 12-20 군중에 피살, 베스파시아누스 7-1 알렉산드리아 추대)",
     "confidence": "source",
     "created_at": "2026-12-03T20:51:25.324223+00:00",
-    "status": "scripted",
+    "status": "video_done",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -109346,6 +109346,13 @@
         "id": 3357150
       },
       {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "djedj",
+        "page": "https://pixabay.com/photos/street-pantheon-rome-italy-3401918/",
+        "id": 3401918
+      },
+      {
         "scene": 3,
         "source": "pixabay",
         "user": "MARTINOPHUC",
@@ -109383,7 +109390,7 @@
     ],
     "image_queries_done": [
       "Roman emperor bust",
-      "Roman Forum ruins",
+      "Pantheon Rome",
       "Colosseum Rome",
       "Roman legion soldiers",
       "Ancient Rome ruins",
@@ -109391,8 +109398,12 @@
       "Capitoline Hill Rome"
     ],
     "image_source": "pixabay",
-    "render_fail": 1,
-    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [2] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEHOLDER=1)"
+    "srt_path": "/home/runner/work/shorts/shorts/videos/0910_로마 제국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/0910_로마 제국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "WKtNGNlthk0",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-09T06:43:41.660667+09:00"
   },
   {
     "topic": "제임스 울프는 승리 직후 3발의 총탄에 쓰러졌다",
