@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07 05:55",
- "channel_videos": 242,
- "normal": 186,
- "rap": 26,
- "both": 22,
+ "updated": "2026-12-08 11:33",
+ "channel_videos": 253,
+ "normal": 194,
+ "rap": 27,
+ "both": 23,
  "privacy": {
-  "public": 210,
+  "public": 219,
   "private": 2,
   "?": 1
  },
@@ -883,7 +883,7 @@
     "privacy": "public",
     "date": "2026-10-22",
     "views": 1,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1591,6 +1591,18 @@
    }
   },
   {
+   "idx": 523,
+   "title": "이란 샤, 세 칭호 왕중의왕’은 왜?",
+   "normal": {
+    "idx": 523,
+    "id": "4EiArECql8o",
+    "privacy": "public",
+    "date": "2026-12-07",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 527,
    "title": "미국 국기 별·줄 비밀 9줄에 50별, 셀 수?",
    "normal": {
@@ -1607,6 +1619,30 @@
     "privacy": "public",
     "date": "2026-11-27",
     "views": 167,
+    "missing": false
+   }
+  },
+  {
+   "idx": 538,
+   "title": "네덜란드 카니발 사장↔직원,주민↔왕!",
+   "normal": {
+    "idx": 538,
+    "id": "tZFVB_ziBvw",
+    "privacy": "public",
+    "date": "2026-12-07",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 540,
+   "title": "포스 유대인 혈통 네덜란드 거리, 그 후예?",
+   "normal": {
+    "idx": 540,
+    "id": "nojndHNGRcE",
+    "privacy": "public",
+    "date": "2026-12-07",
+    "views": null,
     "missing": false
    }
   },
@@ -1924,6 +1960,14 @@
     "date": "2026-11-20",
     "views": 384,
     "missing": false
+   },
+   "rap": {
+    "idx": 937,
+    "id": "cUD16JZbEAU",
+    "privacy": "public",
+    "date": "2026-12-07",
+    "views": null,
+    "missing": false
    }
   },
   {
@@ -1943,7 +1987,7 @@
     "privacy": "public",
     "date": "2026-12-01",
     "views": 135,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2139,6 +2183,18 @@
     "privacy": "public",
     "date": "2026-12-01",
     "views": 34,
+    "missing": false
+   }
+  },
+  {
+   "idx": 674,
+   "title": "알래스카 국경 재판 캐나다 서명 거부",
+   "normal": {
+    "idx": 674,
+    "id": "R1Jg3T00HRc",
+    "privacy": "public",
+    "date": "2026-12-08",
+    "views": null,
     "missing": false
    }
   },
@@ -2407,6 +2463,18 @@
    }
   },
   {
+   "idx": 855,
+   "title": "우루과이 강을 건넌 33명 우루과이 건국 탄생",
+   "normal": {
+    "idx": 855,
+    "id": "Koq0BiMQJgA",
+    "privacy": "public",
+    "date": "2026-12-07",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 860,
    "title": "러중국경검문소160 24시간 언제든 열려!",
    "rap": {
@@ -2414,6 +2482,18 @@
     "id": "bGyzjDvoshI",
     "privacy": "public",
     "date": "2026-12-05",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 861,
+   "title": "올리벤사 3주 전쟁 220년째 스페인 땅",
+   "normal": {
+    "idx": 861,
+    "id": "hrbmWopyxhw",
+    "privacy": "public",
+    "date": "2026-12-07",
     "views": null,
     "missing": false
    }
@@ -2465,19 +2545,53 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 953,
+   "title": "축구 3경기 뒤 전쟁 100시간 전쟁",
+   "normal": {
+    "idx": 953,
+    "id": "-2H1NjQw5DM",
+    "privacy": "public",
+    "date": "2026-12-08",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 954,
+   "title": "호주 서부 군대에 뿌리 에뮤 무적 986마리",
+   "normal": {
+    "idx": 954,
+    "id": "iEcJFcx10ic",
+    "privacy": "public",
+    "date": "2026-12-08",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   274,
+   789,
    919
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
    {
+    "id": "LpMOIQca-5I",
+    "title": "돼지·술병·무인도·쿠릴·세우타… 작은 땅에 세계가 맞선 6곳",
+    "privacy": "public"
+   },
+   {
+    "id": "iPJiL_q_K6E",
+    "title": "세계 문화 상식돼지 한 마리가 전쟁 직전까지? 작은 땅 하나로 세계가 맞",
+    "privacy": "private"
+   },
+   {
     "id": "CvP5NIG1HAc",
     "title": "돼지 한 마리가 전쟁 직전까지? 작은 땅 하나로 세계가 맞선 6가지 순간",
-    "privacy": "public"
+    "privacy": "private"
    },
    {
     "id": "l4UaXwvmgWw",
@@ -2625,7 +2739,7 @@
     "privacy": "private"
    }
   ],
-  "완성됐지만 업로드 기록 없음(일반)": 205,
+  "완성됐지만 업로드 기록 없음(일반)": 211,
   "완성됐지만 업로드 기록 없음(랩)": [
    735,
    736,
