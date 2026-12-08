@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-08 20:39:50 (KST) · 기록 2814건 · 소재 989개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-08 20:45:32 (KST) · 기록 2815건 · 소재 998개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -23,7 +23,7 @@
 | discover_sns | 1 | 0 | 1분 22초 |
 | export_review | 100 | 0 | 24초 |
 | fetch_images | 274 | 9 | 3시간 19분 |
-| generate_culture_facts | 22 | 0 | 47분 20초 |
+| generate_culture_facts | 23 | 0 | 51분 45초 |
 | generate_script | 314 | 0 | 3시간 42분 |
 | generate_tts | 155 | 0 | 45분 44초 |
 | grounding | 4 | 0 | 3분 38초 |
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 20:45 | PC | generate_culture_facts | generate_culture_facts.py --count 12 --keywords 크리스마스, 연말, 축구,  시상, 송년회 | ✅ | 4분 25초 |  |
 | 20:34 | PC | 코드업데이트 | gonmau/shorts: 1개 (camera.py) | ✅ |  |  |
 | 17:33 | Actions | 쇼츠 | culture-shorts-pipeline #157 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/48016782731 |
 | 17:07 | Actions | 쇼츠 | culture-shorts-pipeline #156 | ❌ cancelled |  | https://github.com/gonmau/shorts/actions/runs/48014374250 |
