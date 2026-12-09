@@ -294,6 +294,7 @@ def youtube_meta(item):
     country = str(item.get("country", "")).strip()
     if country and country not in title:
         title = f"{country} {title}"
+    title = re.sub(r"\s*[?？]+", "", title).strip() if not item.get("title_user_edited") else title   # 물음표 제목은 조회가 낮았다(중앙값 103 vs 337) → 올릴 때 제거
     title = title[:100].rstrip()   # 제목에는 #Shorts 를 붙이지 않는다 (설명 끝 해시태그에만 둔다)
 
     parts = []

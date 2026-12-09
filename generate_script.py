@@ -61,9 +61,9 @@ def _rate_mult():
 _SEC = os.environ.get("SCRIPT_TARGET_SEC", "").strip()   # UI에서 목표 초를 지정하면 고정 분량, 비우면 소재에 따라 유연
 FLEX_LEN = not _SEC
 if FLEX_LEN:   # 할 말이 적으면 핵심만 짧게(약 8초~), 알찬 소재는 1분 안팎까지
-    MIN_CHARS, TARGET_MIN_CHARS, TARGET_MAX_CHARS, HARD_MAX_CHARS = 60, 100, 480, 560
+    MIN_CHARS, TARGET_MIN_CHARS, TARGET_MAX_CHARS, HARD_MAX_CHARS = 60, 100, 420, 500   # 2026-12 분석: 40초 미만이 도달 최고(100회 미만 6%), 50초 이상은 이탈↑ → 본문 약 350자(≈43초)까지가 기본
 if _SEC.replace(".", "", 1).isdigit() and float(_SEC) > 0:
-    _c = float(_SEC) * 8.0 * _rate_mult()  # 한국어 약 8자/초 (속도 설정 반영)
+    _c = float(_SEC) * 6.7 * _rate_mult()  # 한국어 약 6.7자/초 × 속도(+22% → 실측 약 8.2자/초). 예전 8.0은 실제보다 길게(45초 목표 → 약 54초) 만들었다
     TARGET_MIN_CHARS = max(60, int(round(_c * 0.88, -1)))
     TARGET_MAX_CHARS = max(TARGET_MIN_CHARS + 20, int(round(_c * 1.12, -1)))
     MIN_CHARS = int(TARGET_MIN_CHARS * 0.8)
@@ -217,7 +217,7 @@ def _hook_variant_block(fact):
 def _len_guide():
     if FLEX_LEN:
         return (f"할 말이 적은 소재는 억지로 늘리지 말고 핵심만 짧게(약 {MIN_CHARS}~200자, 몇 문장) 끝내도 됩니다. "
-                f"보통은 250~380자, 알찬 소재는 최대 {TARGET_MAX_CHARS}자(약 1분)까지 허용합니다.")
+                f"보통은 260~350자(35~43초), 알찬 소재도 최대 {TARGET_MAX_CHARS}자(약 50초)를 넘기지 않습니다. 짧을수록 끝까지 보는 사람이 늘어납니다. 같은 말을 되풀이하거나 배경 설명을 늘리지 말고 사건의 핵심 → 반전 순서로 끝냅니다.")
     return f"전체 {TARGET_MIN_CHARS}~{TARGET_MAX_CHARS}자 사이를 목표로 합니다."
 
 
@@ -264,7 +264,7 @@ def _build_prompt_base(fact):
 2. 실제 유튜브 쇼츠에서 사람이 말하는 것처럼 자연스럽게 작성합니다.
 3. 존댓말을 사용합니다.
 4. 첫 문장(3초 안에 끝나는 한 문장)이 영상의 전부입니다. 구체적인 숫자·대비(A인데 B)·걸린 것(금지·처벌·돈·목숨·영토)을 드러내거나, 자료 속 구체적 상황을 묻는 질문("~하면 어떻게 될까요?")으로 시작합니다. "오늘은 ~를 알아보겠습니다" 같은 인사·진행 멘트는 쓰지 않습니다. 자료에 없는 사실은 만들지 않습니다.
-   (이 채널 성과 분석: 첫 문장에 연도 외의 구체적 숫자(개수·규모·거리·금액, 예: 18km, 3,000명)가 있는 영상은 평균 시청률이 약 78%로, 없는 영상 58%보다 높았습니다. 반대로 첫 문장에 연도가 들어간 영상은 낮았습니다. 첫 문장은 연도로 열지 말고, 대본에 있는 규모·개수 숫자 하나로 여세요. 질문형·가정형 여부는 성과 차이가 없었습니다. 자료에 없는 숫자는 만들지 않습니다.)
+   (이 채널 2026-11~12 성과 분석, 최근 88편: 첫 문장에 숫자(연도·규모·개수)가 있으면 조회 중앙값 약 300회(100회 미만 25%), 없으면 약 170회(100회 미만 40%). 질문으로 여는 첫 문장은 중앙값 207회, 단정문으로 여는 첫 문장은 334회였고 "!"로 끝나는 단정문이 가장 높았습니다. 그러므로 첫 문장은 질문("~궁금하시나요?", "~일까요?")으로 열지 말고, 대본에 있는 숫자 하나(연도나 규모)와 구체적 대상·결과를 넣은 단정문으로 여세요. 예) "돼지 한 마리를 쏜 뒤, 미국과 영국의 군대가 맞붙었습니다!" 자료에 없는 숫자는 만들지 않습니다.)
 5. [핵심 내용]에 있는 사실을 설명합니다.
 6. [반전/흥미로운 포인트]를 자연스럽게 포함합니다. 영상 중반(약 1/3 지점)에서 시청자가 떠나기 쉬우니, 그 지점에 "그런데"로 시작하는 두 번째 전환이나 새 정보를 한 번 넣어 계속 보게 만듭니다.
 7. 제공된 자료에 없는 새로운 사실이나 숫자를 만들지 않습니다.
@@ -436,11 +436,13 @@ def build_title_prompt(fact, narration):
    국가명과 고유명사도 한국어 표기로 씁니다. (예: Uruguay → 우루과이)
    [주제]나 [훅]이 영어여도 자연스러운 한국어로 옮겨 씁니다.
 7. 이모지, 따옴표, 마침표, 번호, 라벨 없이 두 줄의 텍스트만 출력합니다.
-8. 질문으로 끝내지 않습니다("~일까?", "~했을까" 금지). 대신 결과·반전을 단정형 명사구로 끝냅니다. (질문형 제목은 평균보다 조회수가 낮았다는 분석이 있음)
+8. 물음표(?)를 절대 쓰지 않고 질문으로 끝내지 않습니다("~일까", "~했을까", "~왜" 금지). 대신 결과·반전을 단정형 명사구로 끝냅니다. (최근 분석: 물음표가 들어간 제목은 조회 중앙값 103회, 없는 제목은 337회로 3배 차이)
 9. 대본에 실제로 나오는 숫자·기간(예: 141일, 300만 명) 중 가장 강한 것 하나를 1줄이나 2줄에 넣습니다. 장식용·어림 숫자는 쓰지 않습니다.
 10. 대본이 정확히 그렇게 말할 때만 긴장 프레임("아무도 모르는", "금지", "절대 못", "~한 방법")을 씁니다. 대본에 근거가 없으면 쓰지 않습니다(규칙 5 우선).
 11. 구체적인 사건·사물을 앞세웁니다. "놀라운", "충격" 같은 막연한 감정어는 쓰지 않습니다.
 12. 대본에 나오는 나라·지명(섬, 도시, 조약 이름)이 있으면 그 이름을 1줄 앞쪽에 넣습니다(검색에 쓰이는 단어). 지명이 없으면 나라 이름을 앞에 둡니다.
+13. 띄어쓰기를 정확히 지킵니다. 낱말을 붙여 쓴 조각("대만한단축제 빨간반바지는왜")이나 끝이 잘린 문장, 뜻이 모호한 줄임말 제목은 금지합니다. 읽자마자 "누가/무엇이 어떻게 됐다"가 이해되어야 합니다.
+14. 소재에 갈등·결과가 있으면 그것을 앞세웁니다(전쟁·전투·몰수·패배·분쟁 등은 대본이 실제로 말할 때만). 사람들이 잘 아는 나라·세력(미국·영국·일본·프랑스·독일·러시아·중국 등)이 대본에 나오면 그 이름을 씁니다. 풍습·축제 소개처럼 보이지 않게, 구체적 사건이나 이상한 사실 한 가지를 제목으로 합니다.
 
 출력 형식:
 (1줄)
@@ -451,6 +453,12 @@ def build_title_prompt(fact, narration):
 def is_korean_title(line):
     """한글이 있고 영문 알파벳이 없는 제목 줄인지 (숫자는 허용)."""
     return bool(re.search(r"[가-힣]", line)) and not re.search(r"[A-Za-z]", line)
+
+
+def title_question(x):
+    """물음표가 있거나 질문 어미로 끝나는 제목 줄인지 (최근 분석: 물음표 제목 조회 중앙값 103회 vs 337회)"""
+    x = (x or "").strip()
+    return "?" in x or "？" in x or bool(re.search(r"(일까|할까|했을까|됐을까|될까|인가|는가|을까|이유는|왜)$", x))
 
 
 def title_truncated(x):
@@ -502,6 +510,8 @@ def parse_title(text):
         return None
     if any(len(x) > TITLE_MAX_CHARS for x in lines):
         return None
+    if any(title_question(x) for x in lines):
+        return None  # 물음표·질문형 제목은 도달이 낮았다 → 재시도
     if any(title_truncated(x) for x in lines):
         return None
     if not all(is_korean_title(x) for x in lines):
@@ -825,7 +835,11 @@ def factcheck_fact(client, models, fact, retries=3):
 
 def title_ok(fact):
     l1, l2 = fact.get("title_line1"), fact.get("title_line2")
-    return bool(l1 and l2 and is_korean_title(l1) and is_korean_title(l2)) and title_consistent(fact)
+    if fact.get("rap") or fact.get("title_user_edited"):
+        q = False
+    else:
+        q = bool(l1 and l2 and (title_question(l1) or title_question(l2)))      # 물음표 제목은 다시 만든다
+    return bool(l1 and l2 and is_korean_title(l1) and is_korean_title(l2)) and not q and title_consistent(fact)
 
 
 _TAG_BAD_END = ("날", "지", "터", "때", "게", "서", "면", "데", "는", "은", "을", "를", "의", "에", "로", "도", "다", "요", "까", "고")
