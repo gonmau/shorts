@@ -289,8 +289,8 @@ JSON만 출력: {{"claims": [{{"id": "c1", "ko": "...", "src": "S1", "quote": "�
 
 
 # ---------------------------------------------------------------- 4) 시청자 관점
-def _claims_text(it):
-    return "\n".join(f"{c['id']}{' ★' if c.get('wow') else ''}: {c['ko']}" for c in it["claims"])
+def _claims_text(it, ids=None):
+    return "\n".join(f"{c['id']}{' ★' if c.get('wow') else ''}: {c['ko']}" for c in it["claims"] if ids is None or c["id"] in ids)
 
 
 def stage_angle(it, llm):
@@ -301,13 +301,13 @@ def stage_angle(it, llm):
 {_claims_text(it)}
 
 한국 시청자가 이 문화를 처음 접한다고 가정하고 영상 방향을 정하세요.
-- viewer_question: 시청자가 가장 먼저 궁금해할 질문 한 개 (대본 첫 문장에서 질문으로 던지지는 않음, 방향용)
+- story_line: 이 영상 전체를 관통하는 한 줄 이야기(예: '돼지 한 마리가 두 나라 군대를 12년간 대치시켰다'). 모든 문장은 이 줄기에 이바지해야 하고, 곁가지(다른 행사·다른 나라·협회·제도 연혁 등)는 쓰지 않습니다\n- viewer_question: 시청자가 가장 먼저 궁금해할 질문 한 개 (대본 첫 문장에서 질문으로 던지지는 않음, 방향용)
 - hook_id: 첫 문장으로 쓸 가장 강한 사실 id (숫자가 있으면 우선)
 - turn_id: 중반 반전·새 정보로 쓸 사실 id
-- core_ids: 본문에 쓸 사실 id 4~6개 (순서대로, hook_id·turn_id 포함). 인구·면적·연도 나열 같은 건조한 통계는 정말 놀라울 때만 쓰고, '질문 → 의외의 답 → 반전 → 구체적 여운'으로 이어지는 이야기 흐름이 되게 고릅니다
+- core_ids: 본문에 쓸 사실 id 4~5개 (story_line 에 직접 이어지는 것만. 곁가지 사실은 과감히 버림) (순서대로, hook_id·turn_id 포함). 인구·면적·연도 나열 같은 건조한 통계는 정말 놀라울 때만 쓰고, '질문 → 의외의 답 → 반전 → 구체적 여운'으로 이어지는 이야기 흐름이 되게 고릅니다
 - payoff: 마지막 문장의 방향. 교훈·일반론("~를 보여줍니다", "~를 생각하게 합니다")이 아니라 구체적 장면이나 사실 하나로 끝낼 것. 한국에 대한 구체적 사실 주장은 금지
-- avoid: 과장·오해하기 쉬운 점 1~3개 (자료 범위를 넘는 일반화 등)
-JSON만 출력: {{"viewer_question": "", "hook_id": "c1", "turn_id": "c4", "core_ids": ["c1"], "payoff": "", "avoid": [""]}}"""
+- avoid: 과장·오해하기 쉬운 점 1~3개 (자료 범위를 넘는 일반화 등). '위험도가 낮다·안전하다·인기 있다' 같은 평가 표현은 사실표에 그대로 있을 때만 씁니다
+JSON만 출력: {{"story_line": "", "viewer_question": "", "hook_id": "c1", "turn_id": "c4", "core_ids": ["c1"], "payoff": "", "avoid": [""]}}"""
     res = llm.ask("당신은 시청자 입장에서 생각하는 쇼츠 기획자입니다. JSON만 출력합니다.", prompt, 1200, lambda t: jparse(t), temperature=0.4)
     if not res:
         return None
@@ -315,7 +315,7 @@ JSON만 출력: {{"viewer_question": "", "hook_id": "c1", "turn_id": "c4", "core
     core = [x for x in (res.get("core_ids") or []) if x in ids]
     if len(core) < 3 or res.get("hook_id") not in ids:
         return None
-    res["core_ids"] = core
+    res["core_ids"] = core[:6]
     if res.get("turn_id") not in ids:
         res["turn_id"] = core[len(core) // 2]
     it["angle"] = res
@@ -330,10 +330,11 @@ def stage_scenario(it, llm):
 마무리 방향: {a.get('payoff')}
 피할 것: {'; '.join(a.get('avoid') or [])}
 
-[사실]
-{_claims_text(it)}
+[사실 — 이것만 사용]
+{_claims_text(it, a['core_ids'])}
 
-35~42초 쇼츠의 시나리오(비트 시트)를 짜세요. 8~9개 비트, 각 비트는 문장 하나(한 문장 한 사실).
+이야기 줄기: {a.get('story_line')}
+35~42초 쇼츠의 시나리오(비트 시트)를 짜세요. 줄기에서 벗어나는 비트는 만들지 않습니다. 8~9개 비트, 각 비트는 문장 하나(한 문장 한 사실).
 - 비트 1(hook): 사실 {a['hook_id']} 로 시작. 질문·인사 금지, 숫자나 구체적 대상·결과를 단정문으로.
 - 중간(전체의 1/3 지점)에 '그런데'로 이어지는 새 정보 비트(role=turn, 사실 {a['turn_id']}).
 - 비트 하나는 한국 시청자 눈에 어떻게 낯선지/무엇이 놀라운지 관점을 넣는 문장(role=lens, 사실 주장 없이 관점만 → claim_ids는 빈 배열).
@@ -411,8 +412,10 @@ def _script_prompt(it, feedback=None, prev=None):
     exb = f"\n\n[이 채널에서 조회수가 높았던 대본 — 말투와 이야기 구조(결과 먼저 → 그런데 반전 → 구체적 마무리)만 참고하고 내용은 베끼지 않습니다]\n{ex}" if ex else ""
     return f"""소재: {it['seed']['country']} · {it['seed']['subject']}
 
+[이야기 줄기] {(it.get('angle') or {}).get('story_line', '')}
+
 [사실표 — 이 안의 내용만 사용]
-{_claims_text(it)}
+{_claims_text(it, (it.get('angle') or {}).get('core_ids'))}
 
 [시나리오]
 {beats}
@@ -460,20 +463,24 @@ def stage_critique(it, llm):
 엄격한 편집자로서 검수하세요.
 1) unsupported: 사실표로 뒷받침되지 않거나 사실표보다 과장·일반화한 문장 번호와 이유 (한국에 대한 사실 주장도 포함. 관점·감상만 있는 문장은 제외)
 2) weak: 첫 문장이 시청자를 멈추게 하는지, 흐름이 끊기는 곳, 같은 말 반복, 어색한 말투
-3) score: 전체 완성도 1~10
-JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "weak": ["..."], "score": 8}}"""
+3) off_topic: 이야기 줄기('{(it.get('angle') or {}).get('story_line', '')}')와 상관없는 곁가지 문장 번호
+4) flow: 각 문장이 앞 문장의 궁금증을 이어받아 한 줄기로 읽히는지 1~10 (사실 나열이면 낮게)
+5) score: 전체 완성도 1~10
+JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "off_topic": [3], "flow": 7, "weak": ["..."], "score": 8}}"""
         res = llm.ask("당신은 사실 확인에 엄격한 편집자입니다. JSON만 출력합니다.", prompt, 1500, lambda t: jparse(t), temperature=0.1)
         if not res:
             return None
         uns = [u for u in (res.get("unsupported") or []) if isinstance(u, dict)]
         score = int(res.get("score") or 0)
-        it["critique"] = {"unsupported": uns, "weak": (res.get("weak") or [])[:5], "score": score, "round": rnd + 1}
-        print(f"    검수 {rnd + 1}차: 근거 없는 문장 {len(uns)}개, 점수 {score}")
-        if not uns and score >= 8:
+        off = [int(x) for x in (res.get("off_topic") or []) if str(x).isdigit()]
+        flow = int(res.get("flow") or 0)
+        it["critique"] = {"unsupported": uns, "off_topic": off, "flow": flow, "weak": (res.get("weak") or [])[:5], "score": score, "round": rnd + 1}
+        print(f"    검수 {rnd + 1}차: 근거 없는 문장 {len(uns)}개, 곁가지 {len(off)}개, 흐름 {flow}, 점수 {score}")
+        if not uns and not off and score >= 8 and flow >= 8:
             break
         if rnd == 1:
             break
-        fb = [f"{u.get('n')}번 문장: {u.get('why')} → 사실표 범위로 고치거나 삭제" for u in uns] + [str(w) for w in (res.get("weak") or [])[:3]]
+        fb = [f"{u.get('n')}번 문장: {u.get('why')} → 사실표 범위로 고치거나 삭제" for u in uns] + [f"{n}번 문장은 이야기 줄기와 무관한 곁가지 → 삭제하거나 줄기에 맞게 고침" for n in off] + ([f"흐름 점수 {flow}: 사실 나열처럼 읽힘 → 앞 문장의 궁금증을 잇는 연결로 다시 쓰기"] if flow < 8 else []) + [str(w) for w in (res.get("weak") or [])[:3]]
         text = llm.ask("당신은 사실에 충실한 한국어 쇼츠 작가입니다.", _script_prompt(it, fb, it["narration"]), 1500, lambda t: gs.clean_narration(t) or None, temperature=0.4)
         if not text:
             return None
@@ -491,6 +498,9 @@ JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "weak": ["..."], "scor
             it["critique"]["unsupported"], it["script_issues"] = [], [x for x in check_script(it, txt) if not x.startswith("길이") and not x.startswith("문장")]
             c = it["critique"]
             print(f"    근거 없는 문장 {len(bad)}개 삭제 → {len(kept)}문장 {_nsp(txt)}자")
+    if (c.get("score") or 0) < 7 or (c.get("flow") or 0) < 7:
+        it["status"] = "review"
+        it["review_note"] = f"완성도 낮음(점수 {c.get('score')}, 흐름 {c.get('flow')}): " + "; ".join(c.get("weak") or [])[:200]
     if c.get("unsupported") or it.get("script_issues"):
         it["status"] = "review"
         it["review_note"] = "근거 없음 의심: " + "; ".join(f"{u.get('n')}번 {u.get('why')}" for u in c.get("unsupported", [])[:3]) + (" / 규칙: " + "; ".join(it["script_issues"][:3]) if it.get("script_issues") else "")
