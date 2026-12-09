@@ -109,21 +109,43 @@ def jparse(text, kind=dict):
 
 
 # ---------------------------------------------------------------- 1) 후보 제안
+_GEN = {"전통", "축제", "대회", "경기", "문화", "의식", "행사", "음식", "풍습", "세계", "나라", "독특한"}
+
+
+def _dup_topic(db, r):
+    """이미 만든 소재(거절 제외)와 겹치는지: 한국어 제목/소재의 핵심 단어가 같은 항목에 2개 이상 있으면 중복"""
+    words = {w for w in re.findall(r"[가-힣A-Za-z]{2,}", f"{r.get('ko_title','')} {r.get('subject','')}") if w not in _GEN}
+    words |= {w.lower() for w in re.findall(r"[A-Za-z]{4,}", str(r.get("wiki_title", "")))}
+    ws = str(r.get("wiki_title", "")).lower()
+    for en, ko in (("kok boru", "코크파르"), ("kokpar", "코크파르"), ("tomatina", "토마티나"), ("cheese-rolling", "치즈")):
+        if en in ws:
+            words |= {ko, ko[:2]}
+    if not words:
+        return False
+    for x in db:
+        if x.get("quality") or (x.get("status") == "rejected" and not x.get("narration")):
+            continue
+        t = f"{x.get('topic','')} {x.get('title','')} {(x.get('narration') or '')[:300]}".lower()
+        if sum(1 for w in words if w.lower() in t) >= 2:
+            return True
+    return False
+
+
 def propose(llm, n):
     db, q = common.load_db(), load()
     used = {str(x.get("wiki_title") or "").lower() for x in db} | {str(x["seed"].get("wiki_title") or "").lower() for x in q}
-    topics = "; ".join(str(x.get("topic"))[:24] for x in db[-260:])
+    topics = "; ".join(str(x.get("topic"))[:24] for x in db[-600:] if x.get('status') != 'rejected')
     have = "; ".join(f"{x['seed'].get('country')}:{x['seed'].get('subject')}" for x in q)
     prompt = f"""한국 시청자(20~40대)를 위한 '세계 문화' 쇼츠 소재 후보를 {n + 4}개 제안하세요.
 
 목표: 한국 사람이 거의 접해보지 못한 문화·관습·제도·사물·사건을, 한국 시청자 입장에서 "이게 진짜 있다고?"라고 느낄 만한 구체적 한 가지로 풀어 줍니다.
 조건:
-- 나쁜 예(너무 넓음): Maasai people, Gross National Happiness, Nazca Lines, Japanese cuisine. 좋은 예(구체적 한 가지, 결과가 의외임): Cooper's Hill Cheese-Rolling and Wake, Silbo Gomero, Wife-carrying 같은 대회 하나·규칙 하나·물건 하나·직업 하나.
+- 나쁜 예(너무 넓음): Maasai people, Gross National Happiness, Nazca Lines, Japanese cuisine. 좋은 예는 '구체적 한 가지'의 '형태'만 참고(이 예시 자체는 이미 다뤘으니 제안 금지): 대회 하나·규칙 하나·물건 하나·직업 하나 같은 대회 하나·규칙 하나·물건 하나·직업 하나.
 - '이게 왜 있지?' 또는 '결과가 뜻밖'이라 첫 문장에 숫자+의외의 결과를 던질 수 있어야 합니다.
 - 나라·민족·종교·지역 전체나 'ㅇㅇ 문화' 같은 넓은 주제는 제외하고, '하나의 구체적 대상'(대회 하나, 의식 하나, 법·제도 하나, 물건·음식 하나, 독특한 직업·규칙 하나)만. 문서 한 편이 그 대상 하나만 다루는 것.
 - 영어 위키백과에 '그 소재 하나를 다룬 독립 문서'가 실제로 있는 것만. wiki_title 에는 그 문서의 정확한 영어 제목을 씁니다(예: "Hanami", "Cooper's Hill Cheese-Rolling and Wake", "Eisteddfod"). 확신이 없거나 지어낸 풍습·단체·제도는 제외합니다.
 - 서로 다른 대륙·지역을 섞습니다. 선정적·혐오·민감(자살·성·종교 비하·학살 중심) 소재 제외. 전쟁·영토 분쟁 소재는 이번 목록에서 제외.
-- 이미 다룬 소재와 겹치지 않기: {topics[:1800]}
+- 이미 다룬 소재와 겹치지 않기: {topics[:5500]}
 - 이번 대기 목록: {have[:600]}
 
 JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한 줄(한국어, 20자 안팎)", "wiki_title": "영어 위키백과 문서 제목(정확히)", "ko_title": "한국어 위키백과 문서 제목(있으면 정확히, 모르면 빈 문자열)", "korean_view": "한국 시청자가 왜 낯설고 궁금해할지 한 문장", "interest": 1~10 정수}}]"""
@@ -137,7 +159,8 @@ JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한
         if added >= n:
             break
         wq = str(r["wiki_title"]).strip()
-        if wq.lower() in used:
+        if wq.lower() in used or _dup_topic(db, r):
+            print(f"[제안] 중복 건너뜀: {r.get('subject')}")
             continue
         used.add(wq.lower())
         q.append({"id": nid, "seed": {k: str(r.get(k, ""))[:120] for k in ("country", "subject", "wiki_title", "ko_title", "korean_view")} | {"interest": int(r.get("interest") or 5)},
