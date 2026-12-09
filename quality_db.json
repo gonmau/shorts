@@ -440,8 +440,8 @@
    "korean_view": "GDP 대신 행복을 국가 목표로 삼는다니, 실생활 적용이 신기합니다.",
    "interest": 8
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
@@ -449,7 +449,7 @@
    "scenario": 1,
    "script": 1,
    "critique": 1,
-   "finalize": 1
+   "finalize": 2
   },
   "created": "2026-12-09T09:25:45+00:00",
   "log": [
@@ -460,16 +460,8 @@
    "2026-12-09T09:39:08+00:00 angle ok",
    "2026-12-09T09:39:09+00:00 scenario ok",
    "2026-12-09T09:39:12+00:00 script ok",
-   "2026-12-09T09:40:11+00:00 critique ok"
-  ],
-  "sources": [
-   {
-    "title": "Gross National Happiness",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Gross_National_Happiness",
-    "text": "Gross National Happiness, (GNH; Dzongkha: རྒྱལ་ཡོངས་དགའ་སྐྱིད་དཔལ་འཛོམས།) sometimes called Gross Domestic Happiness (GDH), is a philosophy that the government of Bhutan follows. It includes an index for measuring a population's collective happiness and well-being. The Gross National Happiness Index was instituted as the goal of the government of Bhutan in the Constitution of Bhutan, enacted on 18 July 2008.\n== History ==\nThe concept of \"Gross National Happiness\" (GNH) was invented by the 4th King of Bhutan, Jigme Singye Wangchuck, building on \"Gaki Phuensum\" (Peace and Prosperity) and the modernization period of Bhutan during the reign of Druk Gyelpo, the 3rd King of Bhutan, Jigme Dorji Wangchuck.\nThe term \"Gross National Happiness\" as conceptualized by the 4th King of Bhutan, Jigme Singye Wangchuck, in 1972 was declared, \"more important than Gross Domestic Product.\" The concept implies that sustainable development should take a holistic approach towards notions of progress and give equal importance to non-economic aspects of wellbeing. When defining Gross National Happiness (GNH), the king drew inspiration from Bhutan’s long-standing tradition of compassion and non-violence toward all living beings, rooted in its 1,200-year Buddhist heritage.\nIn 2011, the UN General Assembly passed resolution 65/309, \"Happiness: towards a holistic approach to development\", urging member nations to follow the example of Bhutan and measure happiness and well-being and calling happiness a \"fundamental human goal.\"\nIn 2012, Bhutan's Prime Minister Jigme Y Thinley and the Secretary-General Ban Ki-moon of the United Nations convened the High-Level Meeting: Well-being and Happiness: Defining a New Economic Paradigm to encourage the spread of Bhutan's GNH philosophy. At the meeting, the first World Happiness Report was issued. Shortly afterward, 20 March was declared to be the International Day of Happiness by the UN in 2012 with resolution 66/28.\nBhutan's Prime Minister Tshering Tobgay proclaimed a preference for focusing on more concrete goals instead of promoting GNH when he took office in 2013, but subsequently has protected the GNH of his country and promoted the concept internationally. Other Bhutanese officials also promote the spread of GNH at the UN and internationally.\n== Definition ==\nGNH is distinguishable from Gross Domestic Product by attempting to be a more direct measure of collective happiness through emphasizing harmony with nature and select cultural values, as expressed in the 9 domains of happiness and 4 pillars of GNH. According to the Bhutanese government, the four pillars of GNH are:\nsustainable and equitable socio-economic development;\nenvironmental conservation;\npreservation and promotion of culture; and\ngood governance.\nThe nine domains of GNH are:\npsychological well-being\nhealth\ntime use\neducation\ncultural diversity and resilience\ngood governance\ncommunity vitality\necological diversity and resilience\nliving standards\nEach domain is composed of subjective (survey-based) and objective indicators. The domains weigh equally but the indicators within each domain differ by weight.\nIndividuals are then classified by their scores on the indicators, and reported as happy (deeply happy or extensively happy) or not-yet-happy (narrowly happy or unhappy).\nPolitical scientist Kent Schroeder notes that \"the values underlying the individual pillars of GNH are defined as distinctly Buddhist,\" and \"GNH constructs Buddhism as the core of the cultural values of the country (of Bhutan). They provide the foundation upon which the GNH rests.\" GNH is thus seen as part of the Buddhist Middle Way, where \"happiness is accrued from a balanced act rather than from an extreme approach.\"\n== Implementation in Bhutan ==\nThe body charged with implementing GNH in Bhutan is the Gross National Happiness Commission. The GNH Commission is composed of the Prime Minister as the Chairperson, Secretaries of each of the ministries of the government, and the Secretary of the GNH Commission.  The GNH Commission's tasks include conceiving and also implementing the nation's 5-year plan and promulgating policies. The GNH Index is used to measure the happiness and well-being of Bhutan's population. A GNH Policy Screening Tool and a GNH Project Screening Tool is used by the GNH commission to determine whether to pass policies or implement projects.  The GNH Screening tools are used by the Bhutanese GNH Commission for anticipating the impact of policy initiatives upon the levels of GNH in Bhutan.\nIn 2008, the first Bhutanese GNH survey was conducted. It was followed by a second one in 2010.  The third nationwide survey was conducted in 2015. The GNH survey covers all twenty districts (Dzonkhag) and results are reported for varying demographic factors such as gender, age, abode, and occupation.  The first GNH surveys consisted of long questionnaires that polled the citizens about living conditions and religious behavior, including questions about the time",
-    "id": "S1"
-   }
+   "2026-12-09T09:40:11+00:00 critique ok",
+   "2026-12-09T20:37:23+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -649,7 +641,8 @@
   },
   "removed_sentences": [
    "한국 시청자라면 ‘행복 점수’를 매일 기록하는 문화가 가장 낯설 겁니다."
-  ]
+  ],
+  "db_index": 1020
  },
  {
   "id": 5,
@@ -1094,5 +1087,830 @@
    "round": 2
   },
   "review_note": "근거 없음 의심: 5번 The fact table states that the tabot is rarely seen by believers and symbolizes the Messiah’s appearance at the Jordan, but the script claims it is \"mysterious\" and \"symbolizes the Messiah’s appearance\" without specifying it is rarely seen; the claim about rarity is not supported by the fact table.; 8번 The fact table does not mention that water is sprinkled at the end; it only states that water is blessed at dawn and participants receive it, but the script repeats the blessing at the end, which is not directly supported. / 규칙: 길이 237자 (목표 270~410자)"
+ },
+ {
+  "id": 7,
+  "seed": {
+   "country": "에스토니아",
+   "subject": "전통 목소리 전달 ‘실보 고메로’",
+   "wiki_title": "Silbo Gomero",
+   "ko_title": "",
+   "korean_view": "산악 지형에서 휘파람만으로 대화를 나눈다니 신기하지 않나요?",
+   "interest": 9
+  },
+  "stage": "finalize",
+  "status": "active",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
+  },
+  "created": "2026-12-09T20:37:18+00:00",
+  "log": [
+   "2026-12-09T20:37:23+00:00 research ok",
+   "2026-12-09T20:37:46+00:00 factsheet ok",
+   "2026-12-09T20:37:51+00:00 angle ok",
+   "2026-12-09T20:38:01+00:00 scenario ok",
+   "2026-12-09T20:38:24+00:00 script ok",
+   "2026-12-09T20:38:58+00:00 critique ok"
+  ],
+  "sources": [
+   {
+    "title": "Silbo Gomero",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Silbo_Gomero",
+    "text": "Silbo Gomero (Spanish: silbo gomero [ˈsilβo ɣoˈmeɾo], \"Gomeran whistle\"), also known as el silbo (\"the whistle\"), is a whistled register of Spanish that is used by inhabitants of La Gomera, in the Canary Islands. It was historically used to communicate across the deep ravines and narrow valleys that radiate through the island and enabled messages to be exchanged over a distance of up to five kilometres. Its loudness causes Silbo Gomero to be generally used for public communication. Messages that are conveyed range from event invitations to public information advisories. A speaker of Silbo Gomero is sometimes called a silbador (\"whistler\").\nSilbo Gomero is a transposition of Spanish from speech to whistling. The spoken–whistled phoneme substitution emulates Spanish phonology through a reduced set of whistled phonemes. In 2009, UNESCO declared it a Masterpiece of the Oral and Intangible Heritage of Humanity.\n== History ==\nLittle is known of the original Guanche language or the languages of the Canary Islands, but it is assumed that their phonological system must have been simple enough to allow an efficient whistled language. It was used by the island's original inhabitants, the Guanches. The whistled language existed before the arrival of Spanish settlers and was also spoken on El Hierro, Tenerife and Gran Canaria. Silbo was adapted to Spanish during the Spanish settlement in the 16th century and was widely spoken throughout into the 17th century. In 1976, Silbo barely remained on El Hierro, where it had flourished at the end of the 19th century. Use of the language declined in the 1950s, one factor being the economic decline, which led many speakers to move away to seek better jobs. Technological developments such as the telephone played a part in reducing the practicality and utility of the language. The language's earlier survival had been caused by its role in overcoming distance and terrain, in addition to the ease with which it is learned by native speakers. Most significantly, from the 1960s to 1980s, many people turned away from agriculture and so many middle-class families did not want their children to speak the language, as it was negatively associated with the rural peasants.\nIn the late 1990s, language revitalization efforts began, and initiatives from within the community started. By 1999, the revitalization of Silbo Gomero was furthered by education policies and other legislative measures. It now has official protection as an example of intangible cultural heritage.\n== Speakers ==\nMany people in La Gomera speak Silbo Gomero, but their expression of the language deviates in minor ways that show the speaker's origins. According to a 2009 UNESCO report, all of La Gomera's inhabitants understand the language, but only those born before 1950 and the younger generations who attended school since 1999 can speak it. Those born before 1950 were taught the language by their elders in their homes, and those who attended or are attending school since 1999 were taught it formally in school. Those born between 1950 and 1980 understand the language but are unable to speak it, as it was hardly used and negatively viewed during their time of language acquisition.\n== Revitalization ==\nWhen this medium of communication was endangered in the late 20th century, revitalization efforts were generated at both community level and governmental level. A combination of initiatives from the La Gomeran community and policies implemented by the authorities saw Silbo Gomero being revitalized and maintained as a cultural asset. These revitalization efforts were well-documented by UNESCO as part of the proceedings for the selection of the 2009 Representative List of the Intangible Cultural Heritage of Humanity.\n=== Community initiatives ===\nIn a bid to preserve Silbo Gomero for the island's youth, expert whistlers sought to obtain permission to teach the language on a free and voluntary basis at a dedicated centre. The initiative by the senior islanders garnered encouraging responses, with parent-teacher associations extending it to all schools. The first of many revitalization measures was thus adopted at the grassroots level not by public or private entities, which reflected the locals' attitude toward Silbo Gomero. Education policies implemented later were inspired as such, and revitalization began at the grassroots and escalated to the highest government bodies.\n=== Government policies ===\nOn 26 June 1997, the Parliament of the Canary Islands approved a motion calling on the government to include Silbo Gomero as part of the school curriculum. Silbo Gomero then became a mandatory subject in primary and secondary education, as of July 1999. The provincial government was supportive in its implementation of education policy and also the establishment of a formalized Silbo Gomero curriculum through the publication of El Silbo Gomero, Materiales didácticos (Educational Materials on the Silbo Gomero).\nIn addition to the compulsor",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "실보 고메로는 섬의 깊은 협곡과 좁은 골짜기를 가로질러 최대 5km까지 메시지를 전달할 수 있다.",
+    "src": "S1",
+    "quote": "It was historically used to communicate across the deep ravines and narrow valleys that radiate through the island and enabled messages to be exchanged over a distance of up to five kilometres.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "2009년 유네스코는 실보 고메로를 인류 무형문화유산 대표작품으로 지정했다.",
+    "src": "S1",
+    "quote": "In 2009, UNESCO declared it a Masterpiece of the Oral and Intangible Heritage of Humanity.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "실보 고메로는 원래 원주민인 과체(Guanche)들이 사용했으며, 스페인 정착 이전에도 존재했다.",
+    "src": "S1",
+    "quote": "It was used by the island's original inhabitants, the Guanches. The whistled language existed before the arrival of Spanish settlers.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "16세기 스페인 정착 시기에 실보 고메로는 스페인어로 전환되어 널리 쓰였다.",
+    "src": "S1",
+    "quote": "Silbo was adapted to Spanish during the Spanish settlement in the 16th century and was widely spoken throughout into the 17th century.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "1950년대 경제 침체와 전화 도입 등 기술 발전이 실보 고메로 사용 감소의 주요 원인이다.",
+    "src": "S1",
+    "quote": "Use of the language declined in the 1950s, one factor being the economic decline, which led many speakers to move away to seek better jobs. Technological developments such as the telephone played a part in reducing the practicality and utility of the language.",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "1990년대 후반부터 지역사회와 정부 차원의 언어 부활 노력이 시작되었다.",
+    "src": "S1",
+    "quote": "In the late 1990s, language revitalization efforts began, and initiatives from within the community started.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "1999년 7월부터 실보 고메로는 초·중등 교육에서 필수 과목으로 지정되었다.",
+    "src": "S1",
+    "quote": "Silbo Gomero then became a mandatory subject in primary and secondary education, as of July 1999.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "라 고메라 섬 주민 전체가 실보 고메로를 이해하지만, 1950년 이전 출생자와 1999년 이후 학교에서 배운 사람만 말할 수 있다.",
+    "src": "S1",
+    "quote": "According to a 2009 UNESCO report, all of La Gomera's inhabitants understand the language, but only those born before 1950 and the younger generations who attended school since 1999 can speak it.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "실보 고메로를 사용하는 사람을 때때로 ‘실바도르(silbador)’라고 부른다.",
+    "src": "S1",
+    "quote": "A speaker of Silbo Gomero is sometimes called a silbador (\"whistler\").",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "실보 고메로는 스페인어의 음운을 휘파람 소리로 전환한 체계이며, 제한된 휘파람 음소로 스페인어 음운을 모방한다.",
+    "src": "S1",
+    "quote": "Silbo Gomero is a transposition of Spanish from speech to whistling. The spoken–whistled phoneme substitution emulates Spanish phonology through a reduced set of whistled phonemes.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "viewer_question": "휘파람 하나로 몇 킬로미터까지 메시지를 전달할 수 있을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c5",
+    "c6",
+    "c8"
+   ],
+   "payoff": "오늘도 라 고메라 섬의 깊은 골짜기에서 주민들이 휘파람으로 서로에게 안부를 전하고 있다.",
+   "avoid": [
+    "실보 고메로가 현재도 전 세계적으로 널리 쓰인다고 일반화하기",
+    "모든 라 고메라 주민이 휘파람을 자유롭게 사용할 수 있다고 단정하기",
+    "기술 발전이 전통 문화 전체를 대체했다고 과장하기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "실보 고메로는 협곡을 가로질러 최대 5km까지 휘파람 메시지를 전달한다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "2009년 유네스코가 이 전통을 인류 무형문화유산으로 인정했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "원주민 과체가 스페인 정착 이전부터 사용해 온 고유한 소리 체계다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 16세기 스페인 정착 시기에 실보 고메로는 스페인어로 전환돼 널리 퍼졌다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "1950년대 전화 도입과 경제 침체가 사용 감소의 주요 원인이었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국에서는 휘파람으로 멀리까지 대화한다는 개념 자체가 신기하게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "1990년대 후반부터 지역사회와 정부가 언어 부활에 힘을 쏟았다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "1999년부터 초·중등 교육에 실보 고메로가 필수 과목으로 들어갔다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "오늘도 라 고메라 골짜기에서 휘파람은 세대를 이어 안부를 전한다."
+   }
+  ],
+  "narration": "실보 고메로는 섬의 깊은 협곡과 좁은 골짜기를 가로질러 최대 5 km까지 휘파람으로 메시지를 전달합니다. 2009년 유네스코가 이를 인류 무형문화유산 대표작품으로 지정했습니다. 원주민 과체가 스페인 정착 이전부터 사용한 고유한 소리 체계였던 실보 고메로는,  \n그런데 16세기 스페인 정착 시기에 스페인어로 전환돼 널리 퍼졌습니다. 1950년대 전화 도입과 경제 침체가 사용 감소의 주요 원인이었습니다. 1990년대 후반부터 지역사회와 정부가 언어 부활에 힘을 쏟았습니다. 1999년 7월부터 실보 고메로는 초·중등 교육에서 필수 과목으로 지정되었습니다. 오늘도 라 고메라 골짜기에서 실바도르가 휘파람을 불어 안부를 전하고 있습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "1",
+    "3",
+    "8"
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 휘파람으로 멀리까지 대화한다는 개념이 가장 낯설 겁니다."
+  ]
+ },
+ {
+  "id": 8,
+  "seed": {
+   "country": "영국",
+   "subject": "치즈 구르기 대회",
+   "wiki_title": "Cooper's Hill Cheese-Rolling and Wake",
+   "ko_title": "코퍼스 힐 치즈 구르기와 깨우기",
+   "korean_view": "언덕 아래로 굴러 떨어지는 치즈를 잡으러 달리는 사람들, 과연 누가 살아남을까?",
+   "interest": 8
+  },
+  "stage": "done",
+  "status": "done",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
+  },
+  "created": "2026-12-09T20:37:18+00:00",
+  "log": [
+   "2026-12-09T20:39:43+00:00 research ok",
+   "2026-12-09T20:39:57+00:00 factsheet ok",
+   "2026-12-09T20:40:15+00:00 angle ok",
+   "2026-12-09T20:40:17+00:00 scenario ok",
+   "2026-12-09T20:40:35+00:00 script ok",
+   "2026-12-09T20:41:25+00:00 critique ok",
+   "2026-12-09T20:41:59+00:00 finalize ok"
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "코퍼스 힐 치즈 굴리기 대회는 영국 글로스터셔 브록워스의 코퍼스 힐에서 봄 은행 휴일에 매년 열린다.",
+    "src": "S1",
+    "quote": "The Cooper's Hill Cheese-Rolling and Wake is an annual event held on the Spring Bank Holiday at Cooper's Hill in Brockworth, Gloucestershire, England.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "참가자들은 200야드(180 m) 길이의 경사면을 내려가 7~9파운드(3~4 kg)짜리 더블 글로스터 치즈 휠을 쫓는다.",
+    "src": "S1",
+    "quote": "Participants race down the 200-yard (180 m) long hill chasing a wheel of Double Gloucester cheese.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "치즈는 약 1초 앞서 출발해 높은 속도로 굴러 관중을 넘어뜨리거나 다치게 할 수 있다.",
+    "src": "S1",
+    "quote": "The competitors aim to catch the cheese; however, it has around a one-second head start and can reach high speeds, enough to knock over and injure a spectator.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "첫 번째로 결승선에 도착한 사람은 치즈를 잡지 못해도 그 치즈를 승리 상으로 받는다.",
+    "src": "S1",
+    "quote": "The first person over the finish line at the bottom of the hill wins the cheese, even though the cheese is never actually caught.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "업힐 레이스는 위험도가 낮아 미성년자도 참가할 수 있다.",
+    "src": "S1",
+    "quote": "Considerably less hazardous, these races are open to minors.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "첫 번째 서면 기록은 1836년 6월 9일 베로우스 워체스터 저널에 실렸다.",
+    "src": "S1",
+    "quote": "The first written evidence of cheese rolling is found in a message written to the Gloucester town crier, published in Berrow's Worcester Journal on 9 June 1836.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "전통은 600년 전까지 거슬러 올라갈 가능성이 있다는 설이 있다.",
+    "src": "S1",
+    "quote": "The BBC stated in 2025 that \"theories suggest it may have started at least 600 years ago\".",
+    "wow": true
+   },
+   {
+    "id": "c8",
+    "ko": "코로나19 팬데믹으로 2020·2021년 대회가 취소됐으며, 2022년 6월 5일에 복귀했다.",
+    "src": "S1",
+    "quote": "In 2020 and 2021, the event was cancelled as a result of the COVID-19 pandemic. It returned on Sunday 5 June 2022, ending a two-year absence.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c5: 인용구가 원문에 없음",
+   "c7: 숫자 2014 가 인용구에 없음",
+   "c10: 인용구가 원문에 없음",
+   "c11: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "viewer_question": "왜 사람들은 무거운 치즈 휠을 쫓아 내려가야 할까요?",
+   "hook_id": "c2",
+   "turn_id": "c3",
+   "core_ids": [
+    "c2",
+    "c3",
+    "c5",
+    "c7",
+    "c8"
+   ],
+   "payoff": "결승선에 도착한 사람이 치즈 휠을 손에 쥐고 환호하는 순간, 관중 전체가 박수와 함성으로 뒤덮인다.",
+   "avoid": [
+    "치즈가 관중을 다치게 한다는 것을 일반화해 위험성을 과장하기",
+    "전통이 600년 전까지 거슬러 올라간다는 설을 사실처럼 확정짓기",
+    "모든 참가자가 성인이라는 인식을 심어주기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "200야드 경사면을 내려가 7~9파운드 치즈 휠을 쫓는 모습이 바로 코퍼스 힐 대회의 핵심이다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "이 행사는 영국 글로스터셔 브록워스의 코퍼스 힐에서 매년 봄 은행 휴일에 열리는 전통 행사다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "위험도가 낮아 미성년자도 자유롭게 참여할 수 있다는 점이 많은 가족에게 인기를 끈다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "그런데 치즈는 1초 앞서 출발해 높은 속도로 굴러 관중을 넘어뜨리거나 다칠 위험이 있다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "첫 번째로 결승선에 도착한 사람은 치즈를 잡지 못해도 그 치즈 자체를 승리 상으로 받는다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국에서는 이렇게 무거운 치즈 휠을 쫓는 경기가 거의 없어서, 관객들은 놀라움과 동시에 흥미를 느낀다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "코로나19 팬데믹으로 2020·2021년은 취소됐지만, 2022년 6월 5일에 성공적으로 복귀했다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "첫 번째 서면 기록은 1836년 6월 9일 베로우스 워체스터 저널에 실려, 역사의 깊이를 보여준다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "결승선에 도착해 치즈 휠을 손에 쥔 순간, 관중 전체가 환호와 박수로 뒤덮이며 여운을 남긴다."
+   }
+  ],
+  "narration": "코퍼스 힐 치즈 굴리기 대회는 200야드 경사면을 내려가 7~9파운드 치즈 휠을 쫓는 것이 핵심입니다. 이 행사는 영국 글로스터셔 브록워스의 코퍼스 힐에서 매년 봄 은행 휴일에 열리는 전통 행사입니다. 위험도가 낮아 미성년자도 자유롭게 참여할 수 있습니다. 그런데 치즈는 약 1초 앞서 출발해 높은 속도로 굴러 관중을 넘어뜨리거나 다칠 위험이 있습니다. 그래서 첫 번째로 결승선에 도착한 사람은 치즈를 잡지 못해도 그 치즈 자체를 승리 상으로 받습니다. 코로나19 팬데믹으로 2020·2021년은 취소됐지만 2022년 6월 5일에 성공적으로 복귀했습니다. 첫 번째 서면 기록은 1836년 6월 9일 베로우스 워체스터 저널에 실려 역사의 깊이를 보여줍니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "5",
+    "6"
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 무거운 치즈 휠을 쫓는 경기가 가장 낯설 겁니다.",
+   "결승선에 도착해 치즈 휠을 손에 쥔 순간, 관중 전체가 환호와 박수로 뒤덮이며 여운을 남깁니다."
+  ],
+  "db_index": 1021
+ },
+ {
+  "id": 9,
+  "seed": {
+   "country": "아이슬란드",
+   "subject": "겨울 물속 수영 대회",
+   "wiki_title": "Icelandic swimming",
+   "ko_title": "",
+   "korean_view": "영하의 바다에 뛰어들어 5km를 헤엄한다니 상상도 못 할 겁니다.",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-09T20:37:18+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Icelandic swimming' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 10,
+  "seed": {
+   "country": "스페인",
+   "subject": "토마토 던지기 축제",
+   "wiki_title": "La Tomatina",
+   "ko_title": "라 토마티나",
+   "korean_view": "거리 전체가 토마토 물폭탄 전쟁터가 된다는 사실에 놀라실 겁니다.",
+   "interest": 7
+  },
+  "stage": "done",
+  "status": "done",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
+  },
+  "created": "2026-12-09T20:37:18+00:00",
+  "log": [
+   "2026-12-09T20:41:59+00:00 research ok",
+   "2026-12-09T20:42:15+00:00 factsheet ok",
+   "2026-12-09T20:42:30+00:00 angle ok",
+   "2026-12-09T20:42:38+00:00 scenario ok",
+   "2026-12-09T20:42:52+00:00 script ok",
+   "2026-12-09T20:43:37+00:00 critique ok",
+   "2026-12-09T20:44:49+00:00 finalize ok"
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "라 토마티나는 스페인 부뇰에서 매년 8월 마지막 수요일에 열리는 토마토 축제이다.",
+    "src": "S1",
+    "quote": "La Tomatina (Spanish pronunciation: [la tomaˈtina]) is a Spanish festival in Buñol, Spain where participants throw tomatoes at each other.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "프란시스코 프랑코 정권은 1950년대 초 라 토마티나를 금지했지만 시위와 체포 끝에 다시 허용되었다.",
+    "src": "S1",
+    "quote": "La Tomatina was banned in the early 1950s by Francisco Franco due to the festival's lack of religious significance, however, this did not stop the participants, who were later then arrested.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "2002년에 스페인 관광부는 라 토마티나를 국제 관광객 관심 축제로 지정했다.",
+    "src": "S1",
+    "quote": "In 2002, La Tomatina of Buñol was declared a Fiesta of International Tourist Interest by the Secretary Department of Tourism due to its popularity.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "2013년부터는 티켓제로 전환돼 참가자는 20,000명으로 제한된다.",
+    "src": "S1",
+    "quote": "Since 2013, participation in the event has been restricted to the 20,000 holders of paid tickets.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "2015년에는 약 145,000kg(320,000lb)의 토마토가 던져졌다.",
+    "src": "S1",
+    "quote": "In 2015, it was estimated that almost 145,000 kg (320,000 lb) of tomatoes were thrown.",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "전투는 보통 1시간 정도 지속되고, 이후 소방차가 거리와 광장을 물로 씻어낸다.",
+    "src": "S1",
+    "quote": "Usually, the fight lasts for about one hour, after which the town square is covered with tomato debris. Fire trucks then hose down the streets.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "토마토를 던지기 전에는 부드럽게 으깨서 부상을 방지하도록 규정돼 있다.",
+    "src": "S1",
+    "quote": "Squash tomatoes before throwing them to avoid hurting others",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "축제 전날에는 ‘팔로 하손’이라는 긴 기름진 기둥을 올라가 햄을 떨어뜨리는 행사가 열린다.",
+    "src": "S1",
+    "quote": "On Wednesday morning, the first event before the tomato battle is the \"Palo Jabón\", centred on a long greased pole with a piece of ham at its top.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "2020년과 2021년은 코로나19 팬데믹으로 인해 축제가 연속 취소되었다.",
+    "src": "S1",
+    "quote": "The 2020 event, which was to be its 75th anniversary, was cancelled in April 2020 due to the COVID-19 pandemic in Spain. Due to COVID-19, the 2021 event was also cancelled.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "2025년 8월 27일 80주년 행사에는 22,000명 이상이 참여했다.",
+    "src": "S1",
+    "quote": "On August 27, 2025, the 80th anniversary, more than 22,000 people participated.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c2: 인용구가 원문에 없음",
+   "c3: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "viewer_question": "왜 사람들은 매년 거리 전체를 토마토 물폭탄 전쟁터로 만들고 싶어 할까요?",
+   "hook_id": "c5",
+   "turn_id": "c8",
+   "core_ids": [
+    "c5",
+    "c2",
+    "c3",
+    "c8",
+    "c6",
+    "c4"
+   ],
+   "payoff": "축제 마지막에 소방차가 물을 뿌려 거리와 광장을 깨끗이 씻어내는 모습으로 마무리됩니다.",
+   "avoid": [
+    "‘스페인 전역에서 매일 토마토 전쟁이 벌어진다’는 과장",
+    "‘모든 참가자가 부상을 입는다’는 일반화",
+    "‘라 토마티나는 스페인 문화의 핵심이다’라는 절대적 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "2015년 라 토마티나에서는 무려 145,000kg의 토마토가 던져졌습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "이 축제는 스페인 부뇰에서 매년 8월 마지막 수요일에 열리는 전통 행사입니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "1950년대 초 프랑코 정권이 금지했지만 시민들의 시위와 체포 끝에 다시 허용되었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "2002년 스페인 관광부는 라 토마티나를 국제 관광객 관심 축제로 지정했습니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "그런데 축제 전날에는 ‘팔로 하손’이라는 긴 기름진 기둥을 올라가 햄을 떨어뜨리는 독특한 행사가 열립니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 거대한 토마토 전쟁보다 물에 씻어내는 소방차가 더 신선하게 다가올 수 있습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "전투는 보통 1시간 정도 지속되고, 이후 소방차가 물을 뿌려 거리와 광장을 깨끗이 씻어냅니다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "2013년부터는 티켓제로 전환돼 참가 인원이 20,000명으로 제한되어 안전하게 즐길 수 있습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "2025년 80주년 행사에는 22,000명 이상이 모여 또 하나의 전설을 만들었습니다."
+   }
+  ],
+  "narration": "2015년 라 토마티나에서는 무려 145,000 kg의 토마토가 던져졌습니다. 이 축제는 스페인 부뇰에서 매년 8월 마지막 수요일에 열리는 전통 행사입니다. 1950년대 초 프랑코 정권이 금지했지만 시민들의 시위와 체포 끝에 다시 허용되었습니다. 2002년 스페인 관광부가 라 토마티나를 국제 관광객 관심 축제로 지정했습니다. 그런데 축제 전날에는 ‘팔로 하손’이라는 긴 기름진 기둥을 올라가 햄을 떨어뜨리는 독특한 행사가 열립니다. 전투는 보통 1시간 정도 지속되고, 이후 소방차가 물을 뿌려 거리와 광장을 깨끗이 씻어냅니다. 2013년부터는 티켓제로 전환돼 참가 인원이 20,000명으로 제한되어 안전하게 즐길 수 있습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "6번 문장은 흐름이 끊기고 한국 시청자에 대한 불필요한 추측으로 어색함.",
+    "9번 문장은 과장된 표현과 중복된 내용으로 흐름을 방해함."
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 물에 씻어내는 소방차가 가장 낯설 겁니다.",
+   "2025년 8월 27일 80주년 행사에는 22,000 명 이상이 모여, 소방차가 물줄기를 뿜는 순간 또 하나의 전설을 만들었습니다."
+  ],
+  "db_index": 1022
+ },
+ {
+  "id": 11,
+  "seed": {
+   "country": "아르헨티나",
+   "subject": "전통 말 경기 ‘코크 보루’",
+   "wiki_title": "Kok Boru",
+   "ko_title": "",
+   "korean_view": "말 위에서 몸통을 던지는 경기, 승자는 어떻게 정해지는지 궁금하지 않나요?",
+   "interest": 6
+  },
+  "stage": "done",
+  "status": "done",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
+  },
+  "created": "2026-12-09T20:37:18+00:00",
+  "log": [
+   "2026-12-09T20:44:49+00:00 research ok",
+   "2026-12-09T20:45:03+00:00 factsheet ok",
+   "2026-12-09T20:45:12+00:00 angle ok",
+   "2026-12-09T20:45:18+00:00 scenario ok",
+   "2026-12-09T20:45:41+00:00 script ok",
+   "2026-12-09T20:46:20+00:00 critique ok",
+   "2026-12-09T20:46:47+00:00 finalize ok"
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "코크-보루는 쿠르드어로 ‘회색 늑대’라는 뜻이다.",
+    "src": "S1",
+    "quote": "The word kok-boru means gray wolf in Kyrgyz, reflecting the fact that when the game was first played by shepherds, they used a wolf carcass, rather than a goat.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "키르기스스탄에서는 팀당 4명의 선수가 경기한다.",
+    "src": "S1",
+    "quote": "In Kyrgystan, the game is played as a team sport, with four players on each team.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "키르기스스탄의 코크-보루 규칙은 1949년에 처음 공식화되었다.",
+    "src": "S1",
+    "quote": "Kyrgyzstan's kokboru rules were first officially defined and regulated in 1949.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "아프가니스탄에서는 부즈카시가 국가 스포츠이며 금요일에 수천 명의 관중이 모인다.",
+    "src": "S1",
+    "quote": "Buzkashi is the national sport of Afghanistan. It is often played on Fridays where matches tend to draw thousands of fans.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "첫 번째 탈레반 정권 시절 부즈카시가 금지되었고, 2001년 이후 재개되었다.",
+    "src": "S1",
+    "quote": "During the first reign of the Taliban government in Afghanistan, buzkashi was banned as they considered the game immoral. After the Afghan Taliban was ousted in 2001, the sport resumed.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "2021년 탈레반 재집권 후에도 부즈카시가 계속 허용된다.",
+    "src": "S1",
+    "quote": "When the Taliban regained power in 2021, they allowed the sport to continue.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "카자흐스탄은 2000년에 최초 국가 코크파르 협회를 설립하고 2001년부터 성인 챔피언십을 연다.",
+    "src": "S1",
+    "quote": "Kazakhstan's first National Kokpar Association was registered in 2000. The association has been holding annual kokpar championships among adults since 2001.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "카자흐스탄 전역 14개 지역에 프로 코크파르 팀이 존재한다.",
+    "src": "S1",
+    "quote": "All 14 regions of Kazakhstan have professional kokpar teams.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "남부 카자흐스탄에는 32개의 프로 팀이 있어 가장 많다.",
+    "src": "S1",
+    "quote": "The regions with the biggest number of professional kokpar teams are Southern Kazakhstan with 32 professional teams.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c4: 숫자 1949 가 인용구에 없음",
+   "c11: 숫자 11 가 인용구에 없음",
+   "c12: 숫자 1940 가 인용구에 없음"
+  ],
+  "angle": {
+   "viewer_question": "코크 보루 경기에서 승자는 어떻게 정해지는 걸까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c7",
+    "c8",
+    "c4"
+   ],
+   "payoff": "마지막 라운드에서 승리 팀이 승리 깃발을 들어 올리는 순간, 관중들의 함성이 울려 퍼진다.",
+   "avoid": [
+    "코크 보루가 전 세계적으로 동일한 규칙으로 진행된다고 일반화",
+    "아프가니스탄의 부즈카시와 코크 보루를 동일한 스포츠로 착각",
+    "카자흐스탄의 프로 팀 수가 전 세계에서 가장 많다고 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "코크-보루는 쿠르드어로 ‘회색 늑대’라는 뜻이며, 그 이름만큼이나 강렬한 경기다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "키르기스스탄에서는 팀당 4명의 선수가 동시에 경기장에 뛰어든다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "이 규칙은 1949년에 처음 공식화돼 현재까지도 기본 틀로 유지되고 있다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 아프가니스탄에서는 부즈카시가 국가 스포츠로, 코크-보루와는 전혀 다른 전통을 가진다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "첫 번째 탈레반 정권 시절 부즈카시는 금지됐지만, 2001년 이후 다시 허용되었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "2021년 탈레반 재집권 후에도 부즈카시는 계속해서 경기장에 모습을 드러낸다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 팀당 4명이라는 구성과 빠른 전환이 익숙하지 않아 새로움으로 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "카자흐스탄은 2000년에 국가 코크파르 협회를 설립하고, 2001년부터 성인 챔피언십을 개최한다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "마지막 라운드에서 승리 팀이 깃발을 들어 올리면, 관중들의 함성이 경기장을 뒤덮는다."
+   }
+  ],
+  "narration": "코크-보루는 쿠르드어로 ‘회색 늑대’라는 뜻이며, 그 이름처럼 강렬한 경기입니다. 키르기스스탄에서는 팀당 4명의 선수가 동시에 경기장에 뛰어듭니다. 이 규칙은 1949년에 처음 공식화되었습니다. 그런데 아프가니스탄에서는 부즈카시가 국가 스포츠로, 코크-보루와는 전혀 다른 전통을 가지고 있습니다. 첫 번째 탈레반 정권 시절 부즈카시는 금지됐지만, 2001년 이후 다시 허용되었습니다. 2021년 탈레반 재집권 후에도 부즈카시는 계속해서 경기장에 모습을 드러냅니다. 카자흐스탄은 2000년에 국가 코크파르 협회를 설립하고, 2001년부터 성인 챔피언십을 개최합니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "문장 7이 전체 흐름과 주제와 어색하게 연결되어 있다.",
+    "문장 9가 구체적인 사실 없이 일반적인 묘사만 제공해 흐름을 끊는다."
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 팀당 4명이라는 구성이 가장 낯설 겁니다.",
+   "마지막 라운드에서 승리 팀이 깃발을 들어 올리면, 관중들의 함성이 경기장을 뒤덮습니다."
+  ],
+  "db_index": 1023
  }
 ]
