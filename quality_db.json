@@ -28,11 +28,16 @@
    "korean_view": "공중에서만 온전히 보이는 거대한 지상화가 어떻게 만들어졌을까 궁금해요.",
    "interest": 9
   },
-  "stage": "angle",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
-   "factsheet": 1
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-09T09:25:45+00:00",
   "log": [
@@ -41,23 +46,12 @@
    "2026-12-09T09:25:49+00:00 angle ok",
    "2026-12-09T09:25:55+00:00 scenario ok",
    "2026-12-09T09:26:07+00:00 script ok",
-   "2026-12-09T09:26:42+00:00 critique ok"
-  ],
-  "sources": [
-   {
-    "title": "Nazca lines",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Nazca_lines",
-    "text": "The Nazca lines (, ) are a group of geoglyphs made in the soil of the Nazca Desert in southern Peru. The area was designated a UNESCO World Heritage Site in 1994. The lines were created between 500 BC and 500 AD by people making depressions or shallow incisions in the desert floor, removing pebbles and leaving different-colored dirt exposed.  There are two major phases of the Nazca lines, Paracas phase, from 400 to 200 BC, and Nazca phase, from 200 BC to 500 AD. In the 21st century, several hundred new figures have been found with the use of drones, and archaeologists believe that there are more to be found.\nMost lines run straight across the landscape, but there are also figurative designs of animals and plants. The combined length of all the lines is more than 1,300 km (800 mi), and the group covers an area of about 50 km2 (19 sq mi). The lines are typically 10 to 15 cm (4–6 in) deep. They were made by removing the top layer of reddish-brown ferric oxide–coated pebbles to reveal a yellow-grey subsoil. The width of the lines varies considerably, but more than half are slightly more than 33 cm (13 in) wide.  In some places they may be only 30 cm (12 in) wide, and in others reach 1.8 m (6 ft) wide.\nSome of the Nazca lines form shapes that are best seen from the air (at around 500 m [1,600 ft]), although they are also visible from the surrounding foothills and other high places. The shapes are usually made from one continuous line. The largest ones are about 370 m (400 yd) long.  Because of its isolation and the dry, windless, stable climate of the plateau, the lines have mostly been preserved naturally. Extremely rare changes in weather may temporarily alter the general designs. As of 2012, the lines are said to have been deteriorating because of an influx of squatters inhabiting the lands.\nThe figures vary in complexity. Hundreds are simple lines and geometric shapes; more than 70 are zoomorphic designs, including a hummingbird, arachnid, fish, condor, heron, monkey, lizard, dog, cat, and a human. Other shapes include trees and flowers.  Scholars differ in interpreting the purpose of the designs, but in general, they ascribe religious significance to them.\n== Location ==\nThe high, arid plateau stretches more than 80 km (50 mi) between the towns of Nazca and Palpa on the Pampas de Jumana, approximately 400 km (250 mi) south of Lima. The main PE-1S Panamericana Sur runs parallel to it. The main concentration of designs is in a 10 by 4 km (6 by 2 mi) rectangle, south of the hamlet of San Miguel de la Pascana. In this area, the most notable geoglyphs are visible.\n== Recorded history ==\nThe first published mention of the Nazca Lines was by Spanish conquistador Pedro Cieza de León in his 1553 book, where he described them as trail markers. In 1569, Spanish magistrate Luis Monzón reported having seen ancient ruins in Peru, including the remains of \"roads\".\nAlthough the lines were partially visible from nearby hills, the first to report them in the twentieth century were Peruvian military and civilian pilots. In 1927, Peruvian archaeologist Toribio Mejía Xesspe spotted them while he was hiking through the foothills. He discussed them at a conference in Lima in 1939.\nAmerican historian Paul Kosok is credited as the first scholar to study the lines in depth. While in Peru in 1940–41 to study ancient irrigation systems, he flew over the lines and realized that one was in the shape of a bird. Another chance observation helped him see how lines converged on the horizon at the winter solstice in the Southern Hemisphere. \nKosok began to study how the lines might have been created, as well as to try to determine their purpose. He was joined by archaeologist Richard P. Schaedel from the United States, and Maria Reiche, a German mathematician and archaeologist from Lima, to try to determine the purpose of the Nazca Lines. They proposed that the figures were designed as astronomical markers on the horizon to show where the sun and other celestial bodies rose on significant dates. Archaeologists, historians, and mathematicians have all tried to determine the purpose of the lines.\nDetermining how they were made has been easier than determining why they were made. Scholars have theorized that the Nazca people could have used simple tools and surveying equipment to construct the lines. Archaeological surveys have found wooden stakes in the ground at the end of some lines, which supports this theory. One such stake was carbon-dated and was the basis for establishing the age of the design complex.\nJoe Nickell, an American investigator of the paranormal, religious artifacts, and folk mysteries, reproduced the figures in the early twenty-first century by using the same tools and technology that would have been available to the Nazca people. In so doing, he refuted the 1969 hypothesis of Erich von Däniken, who suggested that \"ancient astronauts\" had constructed these works. With careful planning and simple technologies, Nickell proved",
-    "id": "S1"
-   },
-   {
-    "title": "나스카 지상화",
-    "lang": "ko",
-    "url": "https://ko.wikipedia.org/wiki/나스카_지상화",
-    "text": "나스카 지상화(스페인어: Líneas de Nazca)는 페루 남부의 건조한 분지 고원인 나스카 사막의 지표면에 그려진 거대한 지상화들로, 기하학적 도형이나 동식물의 그림이 그려져 있다.\n이 지상화들은 기원전 500년에서 기원후 500년 사이에 제작된 것으로 보이는데, 사막 바닥에 움푹 패인 곳이나 얕은 절개를 만들고, 자갈을 제거하고, 다양한 색깔의 흙을 노출시키는 방식으로 만들어졌다. 나스카 지상화는 유적으로서 크게 2개의 시기로 구분 가능한데 하나는 기원전 400년부터 기원전 200년까지의 파라카스 시기이고 하나는 기원전 200년부터 기원후 500년까지의 나스카 시기이다. 본격적인 발견이 시작된 것은 1940년대부터지만, 21세기에도 드론을 사용하여 수백 개의 그림이 새로 발견되었으며 고고학자들은 아직 발견되지 않은 그림이 더 있을 것으로 믿고 있다.\n대부분의 선은 풍경을 가로질러 직선으로 뻗어 있지만 동물과 식물을 형상화한 디자인도 있다. 모든 선의 총 길이는 1,300km가 넘고, 이들의 군집은 약 50km2에 달하는 면적을 덮는다. 선은 보통 10~15cm 깊이인데, 적갈색 산화철로 코팅된 자갈의 표층을 제거하여 황회색 표토를 드러냄으로써 만들어진 것이다. 선의 너비는 상당히 다양하지만 절반 이상은 너비가 33cm보다 약간 더 크다.\n일부 나스카 선은 공중(약 500m 상공)에서 가장 잘 보이는 모양을 이루지만 주변 산기슭이나 다른 높은 곳에서도 볼 수 있다. 모양은 일반적으로 연속된 하나의 선으로 그려져 있다. 가장 큰 것은 길이가 약 370m이다. 고립된 위치에 있는 이 고원은 건조하고 바람이 없으며 기후가 안정적인데, 그 덕분에 지상화는 대부분 자연적으로 보존되었다. 다만 극히 드문 날씨 변화로 인해 전반적인 문양이 일시적으로 변경될 수 있다.\n그림들의 복잡도는 다양하다. 수백 개는 단순한 선과 기하학적 모양으로 되어있는 한편, 70여 개는 벌새, 거미류, 물고기, 콘도르, 왜가리, 원숭이, 도마뱀, 개, 고양이 및 인간 등 동물 모양의 형태를",
-    "id": "S2"
-   }
+   "2026-12-09T09:26:42+00:00 critique ok",
+   "2026-12-09T09:34:56+00:00 angle ok",
+   "2026-12-09T09:34:57+00:00 scenario ok",
+   "2026-12-09T09:34:59+00:00 script ok",
+   "2026-12-09T09:35:05+00:00 critique ok",
+   "2026-12-09T09:36:05+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -138,7 +132,102 @@
     "wow": false
    }
   ],
-  "claim_notes": []
+  "claim_notes": [],
+  "angle": {
+   "viewer_question": "왜 이 거대한 그림들은 지상에서는 거의 보이지 않고, 공중에서만 선명하게 보일까?",
+   "hook_id": "c8",
+   "turn_id": "c9",
+   "core_ids": [
+    "c8",
+    "c5",
+    "c7",
+    "c11",
+    "c9"
+   ],
+   "payoff": "2021년 드론이 포착한, 아직 지도에 올리지 않은 새로운 나스카 지상화 한 점을 보여준다.",
+   "avoid": [
+    "선들의 제작 방법을 현대 기술로 완전히 재현했다고 단정짓기",
+    "모든 나스카 라인이 외계 문명과 연결돼 있다고 암시하기",
+    "전체 면적이나 길이를 과도하게 강조해 시청자를 압도하기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "페루 사막에 70여 종의 동물 형태가 거대한 그림으로 새겨져 있다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "이 지오글리프 군집은 나스카 사막의 토양 위에 새겨진다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "선은 10~15cm 깊이로, 적갈색 코팅 자갈을 제거해 황회색 토양을 드러낸다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "대부분의 선 폭은 33cm보다 약간 넓어 눈에 잘 띈다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "그런데 21세기 드론으로 수백 개의 새로운 지상화가 발견되었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "우리 눈에 익숙한 동물과는 다른, 사막 특유의 기하학적 형태가 신기하게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "선들은 약 500m 고도에서 가장 선명하게 보이며, 산기슭에서도 관찰 가능하다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c11"
+    ],
+    "note": "건조하고 바람이 없는 고원 기후 덕분에 그림이 자연스럽게 보존된다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "2021년 드론이 포착한, 아직 지도에 올리지 않은 새로운 나스카 지상화가 우리를 기다린다."
+   }
+  ],
+  "narration": "페루 사막에 70여 종의 동물 형태가 거대한 그림으로 새겨져 있습니다. 이 지오글리프 군집은 나스카 사막의 토양 위에 새겨집니다. 선은 10~15 cm 깊이로, 적갈색 코팅 자갈을 제거해 황회색 토양을 드러냅니다. 대부분의 선 폭은 33 cm보다 약간 넓어 눈에 잘 띕니다. 그런데 21세기 드론으로 수백 개의 새로운 지상화가 발견되었습니다. 우리 눈에 익숙한 동물과는 다른, 사막 특유의 기하학적 형태가 신기하게 다가옵니다. 선들은 약 500 m 고도에서 가장 선명하게 보이며, 산기슭에서도 관찰 가능합니다. 건조하고 바람이 없는 고원 기후 덕분에 그림이 자연스럽게 보존됩니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "6"
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "removed_sentences": [
+   "2021년 드론이 포착한 새로운 나스카 지상화가 아직 지도에 올리지 않은 채 남아 있습니다."
+  ],
+  "db_index": 1018
  },
  {
   "id": 3,
@@ -150,27 +239,28 @@
    "korean_view": "남자가 아내를 안고 2km를 뛰어야 하는 세계 대회라니 상상도 못했어요.",
    "interest": 8
   },
-  "stage": "angle",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
-   "factsheet": 1
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-09T09:25:45+00:00",
   "log": [
    "2026-12-09T09:27:36+00:00 research ok",
    "2026-12-09T09:27:50+00:00 factsheet ok",
    "2026-12-09T09:28:08+00:00 angle ok",
-   "2026-12-09T09:28:12+00:00 scenario ok"
-  ],
-  "sources": [
-   {
-    "title": "Wife-carrying",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Wife-carrying",
-    "text": "Wife carrying (Finnish: eukonkanto or akankanto, Swedish: kärringkånk or kärringbärning) is a contest in which competitors race while each carrying a partner. While most teams consist of a man carrying a woman, there are generally no rules about gender or marital status. The objective is for the runner to carry their team‑mate through a route in the fastest time. The sport was first introduced in 1992 in Sonkajärvi, Finland.\nSeveral types of carrying may be practiced: a classic piggyback, a fireman's carry (over the shoulder), or the Estonian‑style (the 'wife' upside‑down on the carrier's back, with her legs over their neck and shoulders).\n== History ==\nEukonkanto originated in Finland. Tales have been passed down of a man named Herkko Rosvo‑Ronkainen (also known as Ronkainen the Robber). This man was thought to be a robber in the late 1800s who lived in a forest. He supposedly ran around with his gang of thieves causing harm to villagers. From what has been found, there are three ideas as to why and how this sport was invented. Firstly, that Rosvo‑Ronkainen and his thieves were accused of stealing food and abducting women from villages in the area where he lived, then carrying these women on their backs as they ran away (hence the 'wife' or woman carrying). The second suggestion is that young men would go to neighboring villages and abduct women to forcibly marry, often women who were already married. These wives were also carried on the backs of the young men; this was referred to as 'the practice of wife stealing'. Lastly, there is the idea that Rosvo‑Ronkainen trained his thieves to be \"faster and stronger\" by carrying big, heavy sacks on their backs, from which this sport evolved. Though the sport is often considered a joke, competitors take it very seriously, just like any other sport.\nWife‑carrying contests have taken place in Australia, the United States, Hong Kong, India, Germany, the UK, and other parts of the world besides Finland and nearby Sweden, Estonia, and Latvia, and the sport has a category in the Guinness Book of Records.\n== World champions ==\n*Note: Contains at least one team championship won as part of a mixed-nationality or international squad.\n== Countries ==\n=== Australia ===\nAustralian Wife Carrying Championships have been held annually since 2005.\n=== Finland ===\nThe Finnish Wife Carrying Championships were first held in 1992 in Sonkajärvi, Finland. Following the rapid growth and international interest in the event, the national competition expanded into the official Wife Carrying World Championships in 1996. From 1992 to 1995, the event was run as a national Finnish championship before transitioning into the World Championship era.\n=== United Kingdom ===\nThe United Kingdom Wife Carrying Race was introduced in 2008, though the \"sport\" is claimed to have taken place \"with help from our Scandinavian cousins\" for around 1200 years from 793AD when Viking raiders raided villages and abducted wives. \n=== United States ===\nThe US final takes place on the second weekend of July in Menahga Minnesota (MN-St. Urho Wife Carry for Charity Challenge).  Wife-carrying competitions are also held in Monona, Wisconsin, Minocqua, Wisconsin and Marquette, Michigan.\nThe North American Wife Carrying Championships takes place every year since 1999 on Indigenous People's Day Weekend in October at Sunday River Ski Resort in Newry, Maine.\n== In popular culture ==\nNorth American champions Ehrin and April Armstrong were featured as guests on a first-season episode of GSN's revival of I've Got a Secret.\nBBC Presenters Mike Bushell and Steph McGovern reversed the roles when they took part in the UK annual wife-carrying competition in 2013, she carried him. Bushell said this was a first.\n",
-    "id": "S1"
-   }
+   "2026-12-09T09:28:12+00:00 scenario ok",
+   "2026-12-09T09:36:11+00:00 angle ok",
+   "2026-12-09T09:36:12+00:00 scenario ok",
+   "2026-12-09T09:36:37+00:00 script ok",
+   "2026-12-09T09:37:07+00:00 critique ok",
+   "2026-12-09T09:38:58+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -241,7 +331,104 @@
    "c1: 인용구가 원문에 없음",
    "c6: 인용구가 원문에 없음",
    "c9: 인용구가 원문에 없음"
-  ]
+  ],
+  "angle": {
+   "viewer_question": "왜 남자들이 아내를 등에 메고 2km를 달리는 걸 경쟁 종목으로 만들었을까?",
+   "hook_id": "c2",
+   "turn_id": "c4",
+   "core_ids": [
+    "c2",
+    "c3",
+    "c4",
+    "c6",
+    "c9"
+   ],
+   "payoff": "2024년 대회에서 우승자가 아내 대신 남편을 등에 메고 결승선을 통과하는 모습을 보여준다.",
+   "avoid": [
+    "핀란드 전역에서 모두 같은 방식으로 진행된다고 일반화",
+    "이 스포츠가 전 세계적으로 널리 퍼졌다고 과장",
+    "모든 참가자가 실제 부부라는 전제를 깔아놓음"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "1992년 핀란드 Sonkajärvi에서 처음 시작된 ‘아내 들고 달리기’는 지금도 매년 열리는 독특한 경기다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "팀 구성에 성별·혼인 여부 제한이 없어서 남녀 누구든 파트너를 골라 출전할 수 있다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "전통적인 돼지등, 소방관식, 에스토니아식 등 세 가지 운반 방식이 공식 규칙에 포함돼 있다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 이 경기명 ‘Eukonkanto’는 도둑 Herkko Rosvo‑Ronkainen 전설에서 유래했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "옛날에는 젊은 남성들이 이웃 마을에서 아내를 납치해 등에 메는 식으로 강제 결혼을 시도했다는 설도 전해진다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 ‘남편이 아내를 들어 올리는’ 모습 자체가 일상과는 동떨어진 이색 스포츠로 다가올 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "이 독특한 경기 방식은 기네스 세계 기록부에도 별도 카테고리로 등재돼 있다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "호주에서도 2005년부터 매년 ‘Wife Carrying’ 챔피언십을 개최하며 현지 팬들을 사로잡고 있다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "2024년 대회에서는 우승자가 아내 대신 남편을 등에 메고 결승선을 통과해 관객에게 새로운 충격을 안겨줬다."
+   }
+  ],
+  "narration": "1992년 핀란드 Sonkajärvi에서 처음 시작된 ‘아내 들고 달리기’는 지금도 매년 열리는 독특한 경기입니다. 팀 구성에 성별·혼인 여부 제한이 없어서 남녀 누구든 파트너를 골라 출전할 수 있습니다. 공식 규칙에는 전통적인 돼지등, 소방관식, 에스토니아식 세 가지 운반 방식이 포함됩니다. 그런데 이 경기명 ‘Eukonkanto’는 도둑 Herkko Rosvo‑Ronkainen 전설에서 유래했습니다. 옛날에는 젊은 남성들이 이웃 마을에서 아내를 납치해 등에 메는 식으로 강제 결혼을 시도했다는 설도 전해집니다. 이 독특한 경기 방식은 기네스 세계 기록부에도 별도 카테고리로 등재돼 있습니다. 호주에서도 2005년부터 매년 ‘Wife Carrying’ 챔피언십을 개최하며 현지 팬들을 사로잡고 있습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "6번 문장은 앞뒤 흐름과 맞지 않아 갑작스럽게 등장합니다.",
+    "9번 문장은 기존 규칙과 모순되는 내용으로 독자에게 혼란을 줄 수 있습니다."
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자에게는 ‘남편이 아내를 들어 올리는’ 모습이 가장 낯설 겁니다.",
+   "2024년 대회에서는 우승자가 아내 대신 남편을 등에 메고 결승선을 통과해 관객에게 새로운 충격을 안겨줬습니다."
+  ],
+  "db_index": 1019
  },
  {
   "id": 4,
@@ -253,18 +440,27 @@
    "korean_view": "GDP 대신 행복을 국가 목표로 삼는다니, 실생활 적용이 신기합니다.",
    "interest": 8
   },
-  "stage": "angle",
+  "stage": "finalize",
   "status": "active",
   "tries": {
    "research": 1,
-   "factsheet": 1
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-09T09:25:45+00:00",
   "log": [
    "2026-12-09T09:28:48+00:00 research ok",
    "2026-12-09T09:29:06+00:00 factsheet ok",
    "2026-12-09T09:29:20+00:00 angle ok",
-   "2026-12-09T09:29:25+00:00 scenario ok"
+   "2026-12-09T09:29:25+00:00 scenario ok",
+   "2026-12-09T09:39:08+00:00 angle ok",
+   "2026-12-09T09:39:09+00:00 scenario ok",
+   "2026-12-09T09:39:12+00:00 script ok",
+   "2026-12-09T09:40:11+00:00 critique ok"
   ],
   "sources": [
    {
@@ -361,7 +557,99 @@
     "wow": true
    }
   ],
-  "claim_notes": []
+  "claim_notes": [],
+  "angle": {
+   "viewer_question": "부탄이 왜 GDP 대신 ‘행복’을 국가 목표로 삼았을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "payoff": "부탄의 작은 마을에서 주민들이 하루를 마무리하며 ‘행복 점수’를 기록하는 모습이 화면에 비친다.",
+   "avoid": [
+    "과도한 ‘행복’ 과대평가, 모든 국가가 부탄처럼 적용할 수 있다는 일반화, 부탄의 불교 문화가 전부 행복의 원인이라는 오해"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "부탄 정부는 국민의 집단적 행복과 복지를 측정하는 지표인 Gross National Happiness Index를 헌법에 명시했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "‘Gross National Happiness’ 개념은 1972년에 부탄의 4대 왕인 Jigme Singye Wangchuck에 의해 고안되었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "GNH는 지속가능하고 공평한 사회경제 발전, 환경 보전, 문화 보존·촉진, 좋은 거버넌스의 4개 기둥으로 구성된다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "GNH 위원회는 총리와 각 부처 비서관, 그리고 GNH 위원회 비서관으로 구성된다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "첫 번째 부탄 GNH 설문조사는 2008년에 실시되었으며, 이후 2010년, 2015년에 전국 규모로 진행되었다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "GNH는 심리적 웰빙, 건강, 시간 사용, 교육, 문화 다양성·탄력성, 좋은 거버넌스, 공동체 활력, 생태 다양성·탄력성, 생활 수준의 9개 영역으로 정의된다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 ‘행복 점수’를 매일 기록하는 문화가 얼마나 낯설고 흥미로운지."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "GNH는 개인을 ‘깊이 행복한’, ‘광범위하게 행복한’ 혹은 ‘좁게 행복한’, ‘불행한’ 네 단계로 분류한다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c12"
+    ],
+    "note": "부탄의 작은 마을에서 주민들이 하루를 마무리하며 ‘행복 점수’를 기록하는 모습이 화면에 비친다."
+   }
+  ],
+  "narration": "부탄 정부는 국민의 집단적 행복과 복지를 측정하는 Gross National Happiness Index를 헌법에 명시했다. 1972년 부탄의 4대 왕 Jigme Singye Wangchuck이 이 개념을 고안했다. GNH는 지속가능하고 공평한 사회경제 발전, 환경 보전, 문화 보존·촉진, 좋은 거버넌스의 4개 기둥으로 구성된다. 위원회는 총리와 부처 비서관, GNH 비서관으로 이루어진다. 첫 설문은 2008년에, 이후 2010·2015년에 전국적으로 진행되었다. GNH는 심리적 웰빙, 건강, 시간 사용, 교육, 문화 다양성·탄력성, 좋은 거버넌스, 공동체 활력, 생태 다양성·탄력성, 생활 수준의 9개 영역으로 정의된다. GNH는 개인을 ‘깊이 행복한’, ‘광범위하게 행복한’, ‘좁게 행복한’, ‘불행한’ 네 단계로 분류한다. 부탄 작은 마을에서 주민들이 하루를 마무리하며 ‘행복 점수’를 기록하는 모습이 화면에 비친다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "Sentence 1 is a strong opening but could be more engaging by adding a hook about Bhutan’s unique approach to happiness. Sentence 3 repeats the idea of 'four pillars' already mentioned in sentence 2, creating redundancy. Sentence 5 uses a vague phrase '전국적으로 진행되었다' without specifying the scope or methodology, which may feel abrupt. Sentence 8 repeats the classification from sentence 4, which could be merged for smoother flow. Sentence 9 describes a scene that is not directly tied to the preceding factual statements, making the transition feel disjointed."
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 ‘행복 점수’를 매일 기록하는 문화가 가장 낯설 겁니다."
+  ]
  },
  {
   "id": 5,
@@ -373,11 +661,15 @@
    "korean_view": "전통 무장과 독특한 사회 구조를 가진 전사 집단, 실제 생활이 신비롭습니다.",
    "interest": 8
   },
-  "stage": "angle",
-  "status": "active",
+  "stage": "critique",
+  "status": "review",
   "tries": {
    "research": 1,
-   "factsheet": 1
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
   },
   "created": "2026-12-09T09:25:45+00:00",
   "log": [
@@ -385,7 +677,10 @@
    "2026-12-09T09:30:25+00:00 factsheet ok",
    "2026-12-09T09:30:39+00:00 angle ok",
    "2026-12-09T09:30:48+00:00 scenario ok",
-   "2026-12-09T09:30:56+00:00 script ok"
+   "2026-12-09T09:30:56+00:00 script ok",
+   "2026-12-09T09:41:42+00:00 angle ok",
+   "2026-12-09T09:41:43+00:00 scenario ok",
+   "2026-12-09T09:41:44+00:00 script ok"
   ],
   "sources": [
    {
@@ -465,7 +760,127 @@
    "c8: 인용구가 원문에 없음",
    "c9: 인용구가 원문에 없음",
    "c12: 숫자 22 가 인용구에 없음"
-  ]
+  ],
+  "angle": {
+   "viewer_question": "마사이 전사들은 왜 70미터 거리까지 클럽을 던질 수 있을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c7",
+    "c8"
+   ],
+   "payoff": "마사이 전사들이 전통 의상을 입고 클럽을 던지는 모습이 화면에 펼쳐집니다",
+   "avoid": [
+    "마사이 전사들을 전부 ‘무서운 전사’로만 묘사하는 것",
+    "모든 마사이인이 같은 전통 의상을 입고 있다는 일반화",
+    "전통이 완전히 변하지 않았다는 과장된 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "마사이 전사들은 70미터 거리까지 클럽을 던질 수 있다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "이 클럽은 오리나카라고 불리며, 창과 방패보다 더 무서웠다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "1852년에는 800명의 마사이 전사 무리가 이동 중이었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "마사이 사람들은 케냐 북부·중부·남부와 북탄자니아에 거주한다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "마사이의 모국어는 마아이며, 이는 나일-사하라어 계통이다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 70미터 거리에서 클럽을 던지는 모습이 상상하기 어려울 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "마사이와 투르카나, 삼부루는 목축민으로 유명하다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "전통은 현대에도 유지되며, 목축 생활을 고수한다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "마사이 전사들이 전통 의상을 입고 클럽을 던지는 모습이 화면에 펼쳐진다."
+   }
+  ],
+  "narration": "마사이 전사들은 70미터 거리까지 클럽을 던질 수 있었다.  \n이 클럽은 오리나카라고 불리며, 창과 방패보다 더 무서웠다.  \n1852년에는 800명의 마사이 전사 무리가 이동 중이었다.  \n마사이 사람들은 케냐 북부·중부·남부와 북탄자니아에 거주한다.  \n마사이의 모국어는 마아이며, 이는 나일-사하라어 계통이다.  \n한국 시청자라면 70미터 거리에서 클럽을 던지는 모습이 가장 낯설 겁니다.  \n마사이와 투르카나, 삼부루는 목축민으로 유명하다.  \n전통은 현대에도 유지되며, 목축 생활을 고수한다.  \n19세기 중반 마사이 영토는 마르사빗산에서 도도마까지 거의 전체 대리프 계곡을 포함했다.  \n2019년 케냐 인구 조사에서 마사이 인구는 1,189,522명으로 기록되었다.  \n전통 의상을 입은 마사이 전사들이 클럽을 던지는 모습이 화면에 펼쳐진다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 1,
+     "why": "No evidence that Maasai warriors could throw a club 70 meters; typical range is much shorter."
+    },
+    {
+     "n": 2,
+     "why": "The club is called a 'clubb' or 'orinka', but claim it was more feared than spear and shield is not supported by sources."
+    },
+    {
+     "n": 3,
+     "why": "No reliable record of an 800-man Maasai unit moving in 1852; the figure is unverified."
+    },
+    {
+     "n": 4,
+     "why": "Statement is correct but lacks citation; still considered unsupported without source."
+    },
+    {
+     "n": 5,
+     "why": "Maasai language is Maa, part of the Eastern Nilotic branch, not broadly 'Nilo-Saharan'; classification is more specific."
+    },
+    {
+     "n": 7,
+     "why": "Turkana and Samburu are distinct ethnic groups; claim they are 'famous' herders is vague and unsupported."
+    },
+    {
+     "n": 10,
+     "why": "The 2019 census figure for Maasai population is not 1,189,522; the number is likely inflated."
+    }
+   ],
+   "weak": [
+    "Line 6 is a subjective statement about Korean viewers and should be removed. ",
+    "Line 8 repeats the idea of maintaining tradition; could be merged with line 4. ",
+    "Line 11 is a visual description that does not add factual content. "
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 1번 No evidence that Maasai warriors could throw a club 70 meters; typical range is much shorter.; 2번 The club is called a 'clubb' or 'orinka', but claim it was more feared than spear and shield is not supported by sources.; 3번 No reliable record of an 800-man Maasai unit moving in 1852; the figure is unverified."
  },
  {
   "id": 6,
@@ -477,11 +892,15 @@
    "korean_view": "물에 씻으며 예수의 세례를 재현한다니, 색채가 화려한 종교 의식이 궁금해요.",
    "interest": 7
   },
-  "stage": "angle",
-  "status": "active",
+  "stage": "critique",
+  "status": "review",
   "tries": {
    "research": 1,
-   "factsheet": 1
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
   },
   "created": "2026-12-09T09:25:45+00:00",
   "log": [
@@ -489,7 +908,10 @@
    "2026-12-09T09:31:40+00:00 factsheet ok",
    "2026-12-09T09:31:52+00:00 angle ok",
    "2026-12-09T09:32:07+00:00 scenario ok",
-   "2026-12-09T09:32:23+00:00 script ok"
+   "2026-12-09T09:32:23+00:00 script ok",
+   "2026-12-09T09:42:21+00:00 angle ok",
+   "2026-12-09T09:42:40+00:00 scenario ok",
+   "2026-12-09T09:42:59+00:00 script ok"
   ],
   "sources": [
    {
@@ -575,6 +997,102 @@
   "claim_notes": [
    "c4: 인용구가 원문에 없음",
    "c8: 인용구가 원문에 없음"
-  ]
+  ],
+  "angle": {
+   "viewer_question": "왜 새벽에 물가에서 이 의식을 진행할까요?",
+   "hook_id": "c5",
+   "turn_id": "c4",
+   "core_ids": [
+    "c5",
+    "c4",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "payoff": "마지막으로 성직자들이 물에 몸을 담그며 세례를 재현하는 모습이 화면에 담긴다.",
+   "avoid": [
+    "과도한 서사적 과장",
+    "성별에 따른 역할을 일반화하는 표현",
+    "문화적 맥락을 무시한 단순화"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "새벽 2시, 물가에서 신성한 의식이 시작된다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "에티오피아와 에리트레아의 주현절, 타임캟은 예수의 요단강 침례를 기념한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "이 축제는 예수께서 요단에서 침례받은 순간을 재현한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "신도들은 물을 받아 축복을 받고, 일부는 몸을 담가 새롭게 세례를 받는다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데, 신비로운 타보트는 평소 신도들이 거의 볼 수 없으며 메시아 현현을 상징한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "성직자들은 다채로운 로브와 우산을 착용하며 찬송가를 부른다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 새벽의 물가에서 펼쳐지는 이 거대한 종교 의식이 얼마나 신비로운지 눈에 띈다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "마지막으로 성직자들이 물에 몸을 담그며 세례를 재현하는 모습이 화면에 담긴다."
+   }
+  ],
+  "narration": "새벽 2시, 물가에서 신성한 의식이 시작됩니다.  \n에티오피아와 에리트레아의 주현절, 타임캟은 예수의 요단강 침례를 기념합니다.  \n이 축제는 예수께서 요단에서 침례받은 순간을 재현합니다.  \n신도들은 물을 받아 축복을 받고, 일부는 몸을 담가 새롭게 세례를 받습니다.  \n그런데, 신비로운 타보트는 평소 신도들이 거의 볼 수 없으며 메시아 현현을 상징합니다.  \n성직자들은 다채로운 로브와 우산을 착용하며 찬송가를 부릅니다.  \n여성들은 ‘한 해 중 유일한 자유의 날’이라며 가장 좋은 옷을 입고 흥분합니다.  \n마지막으로 물이 새벽에 축복받아 참가자들에게 뿌려집니다.",
+  "script_issues": [
+   "길이 237자 (목표 270~410자)"
+  ],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 5,
+     "why": "The fact table states that the tabot is rarely seen by believers and symbolizes the Messiah’s appearance at the Jordan, but the script claims it is \"mysterious\" and \"symbolizes the Messiah’s appearance\" without specifying it is rarely seen; the claim about rarity is not supported by the fact table."
+    },
+    {
+     "n": 8,
+     "why": "The fact table does not mention that water is sprinkled at the end; it only states that water is blessed at dawn and participants receive it, but the script repeats the blessing at the end, which is not directly supported."
+    }
+   ],
+   "weak": [
+    "Line 1 starts abruptly with a time reference without context, which may not capture viewers’ attention. Line 4 repeats the blessing of water already mentioned in line 1, causing redundancy. The phrase \"신비로운 타보트\" (mysterious tabot) is vague and could be more precise. The overall flow jumps from the ceremony to the tabot without a clear transition."
+   ],
+   "score": 0,
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 5번 The fact table states that the tabot is rarely seen by believers and symbolizes the Messiah’s appearance at the Jordan, but the script claims it is \"mysterious\" and \"symbolizes the Messiah’s appearance\" without specifying it is rarely seen; the claim about rarity is not supported by the fact table.; 8번 The fact table does not mention that water is sprinkled at the end; it only states that water is blessed at dawn and participants receive it, but the script repeats the blessing at the end, which is not directly supported. / 규칙: 길이 237자 (목표 270~410자)"
  }
 ]
