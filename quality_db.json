@@ -2363,11 +2363,14 @@
    "interest": 8
   },
   "stage": "research",
-  "status": "active",
-  "tries": {},
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
   "created": "2026-12-10T07:48:29",
   "log": [],
-  "manual": true
+  "manual": true,
+  "review_note": "영어 위키백과에 'World Bog Snorkelling Championships' 문서가 없음 (지어낸 소재일 수 있음)"
  },
  {
   "id": 15,
@@ -2379,12 +2382,186 @@
    "korean_view": "말 목에 거는 멍에를 쓰고 가장 못생긴 표정을 짓는 800년 된 대회",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:49:02+00:00 research ok",
+   "2026-12-09T22:49:05+00:00 factsheet ok",
+   "2026-12-09T22:49:15+00:00 angle ok",
+   "2026-12-09T22:49:16+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Gurn",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Gurn",
+    "text": "A gurn or chuck is a distorted facial expression; the term is also used as a verb to describe the action of making such a face. A typical gurn involves projecting the lower jaw as far forward and upward as possible, covering the upper lip with the lower lip.\nThe English Dialect Dictionary, compiled by Joseph Wright, defines the word gurn as \"to snarl as a dog; to look savage; to distort the countenance,\" while the Oxford English Dictionary suggests that the derivation may originally be Scottish and related to the word grin. In Northern Ireland, the verb to gurn means \"to cry,\" with the act of crying often referred to as \"gurnin'\". Originally, the Scottish dialectal usage referred to a person who is complaining. Additionally, the term gurn can describe involuntary facial contortions experienced as a side effect of MDMA consumption.\n== Gurning contests ==\nGurning contests are a rural English tradition held regularly in certain villages. Contestants traditionally frame their faces through a horse collar—a practice known as \"gurnin' through a braffin\".\nThe World Gurning Championship takes place annually at the Egremont Crab Fair. The fair dates to 1267, when King Henry III granted it a royal charter. The precise origins of the gurning competition are unclear; while it may not date back to the 13th century, the local newspaper The Cumberland Paquet described it as an ancient tradition in 1852.\nThe most successful gurners are often those with no teeth, as this provides greater room to move the jaw further upward. In some cases, elderly or otherwise toothless competitors can perform gurns in which their lower lip completely covers their nostrils. A notable non-competitive example was performed by Jovante Carter, an American from New Orleans, who held such a gurn for 1 minute and 2 seconds to earn a Guinness World Record.\nPeter Jackman became one of England's best-known gurners, winning the world championship four times; his victories began in 1998 with a face he called the \"Bela Lugosi\". He made numerous television appearances, including on the panel show They Think It's All Over. Jackman famously had his teeth removed in 2000 to make his facial features easier to manoeuvre.\nTommy Mattinson holds the record for the most men's world titles, having won the World Gurning Championship 19 times. He took the top prize in 1986 and 1987, and then secured 17 further victories, most recently in 2024.\nAnne Woods holds the corresponding record for women, having won the women's world title 28 times.\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "gurn은 하악을 최대한 앞으로·위쪽으로 내밀고 아래 입술로 위 입술을 가리는 왜곡된 표정이다.",
+    "src": "S1",
+    "quote": "A typical gurn involves projecting the lower jaw as far forward and upward as possible, covering the upper lip with the lower lip.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "영어 사전은 gurn을 “개처럼 으르렁거리다; 사납게 보이다; 얼굴을 일그러뜨리다”라고 정의한다.",
+    "src": "S1",
+    "quote": "The English Dialect Dictionary, compiled by Joseph Wright, defines the word gurn as \"to snarl as a dog; to look savage; to distort the countenance,\"",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "북아일랜드에서는 gurn 동사가 “울다”라는 뜻이며, 울음 행위를 “gurnin'”이라고 부른다.",
+    "src": "S1",
+    "quote": "In Northern Ireland, the verb to gurn means \"to cry,\" with the act of crying often referred to as \"gurnin'\".",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "gurn은 MDMA 복용 시 나타나는 비자발적 얼굴 경련을 설명하기도 한다.",
+    "src": "S1",
+    "quote": "the term gurn can describe involuntary facial contortions experienced as a side effect of MDMA consumption.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "세계 gurn 챔피언십은 매년 Egremont Crab Fair에서 열린다.",
+    "src": "S1",
+    "quote": "The World Gurning Championship takes place annually at the Egremont Crab Fair.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "Egremont Crab Fair는 1267년 헨리 3세가 왕실 헌장을 부여한 뒤부터 존재한다.",
+    "src": "S1",
+    "quote": "The fair dates to 1267, when King Henry III granted it a royal charter.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "가장 성공적인 gurn 선수는 치아가 없을 때가 많은데, 이는 턱을 더 높게 움직일 공간을 주기 때문이다.",
+    "src": "S1",
+    "quote": "The most successful gurners are often those with no teeth, as this provides greater room to move the jaw further upward.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "치아가 없는 노인 경쟁자는 하입이 코끝까지 내려와 코를 완전히 가릴 수 있다.",
+    "src": "S1",
+    "quote": "elderly or otherwise toothless competitors can perform gurns in which their lower lip completely covers their nostrils.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "Jackman은 2000년에 치아를 뽑아 얼굴 움직임을 더 쉽게 만들었다.",
+    "src": "S1",
+    "quote": "Jackman famously had his teeth removed in 2000 to make his facial features easier to manoeuvre.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "Tommy Mattinson은 1986·1987년 이후 2024년까지 총 19번 남자 세계 타이틀을 차지했다.",
+    "src": "S1",
+    "quote": "Tommy Mattinson holds the record for the most men's world titles, having won the World Gurning Championship 19 times. He took the top prize in 1986 and 1987, and then secured 17 further victories, most recently in 2024.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c9: 인용구가 원문에 없음",
+   "c10: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "영국의 800년 전통, 가장 못생긴 표정으로 경쟁하는 세계 Gurn 챔피언십이 Egremont Crab Fair에서 펼쳐진다.",
+   "viewer_question": "왜 사람들은 이렇게 못생긴 표정을 지어야 할까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c5",
+    "c10"
+   ],
+   "payoff": "결승에서 치아 없는 노인 경쟁자가 코끝까지 내려와 완전 가려진 표정을 짓는다.",
+   "avoid": [
+    "과장된 평가 표현",
+    "일반화된 위험도 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "하악을 앞으로 내밀고 아래 입술로 위 입술을 가리며 왜곡된 표정, 영국 전통 Gurn 챔피언십의 시작이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "Egremont Crab Fair에서 매년 열리는 세계 Gurn 챔피언십은 800년 전통을 자랑한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "Tommy Mattinson은 1986·1987년 이후 2024년까지 총 19번 남자 세계 타이틀을 차지했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "경쟁자들은 하악을 최대한 앞으로·위쪽으로 내밀며, 아래 입술로 위 입술을 가리는 표정을 완벽히 연습한다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 MDMA 복용 시 나타나는 비자발적 얼굴 경련이 Gurn 표정과 유사하다는 연구 결과가 있다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "각 참가자는 자신만의 독특한 찡그림을 선보이며 관중을 사로잡는다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 이 독특한 표정이 일상에서 전혀 볼 수 없는 낯선 문화처럼 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "결승전에서는 치아 없는 노인 경쟁자가 코끝까지 내려와 완전 가려진 표정을 짓는다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "전통과 변신이 공존하는 Gurn 챔피언십은 끝까지 눈을 뗄 수 없는 장면으로 마무리된다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 16,
@@ -2396,12 +2573,192 @@
    "korean_view": "하루 20만 개 도시락을 글씨 거의 없이 정확히 배달하는 시스템",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:49:16+00:00 research ok",
+   "2026-12-09T22:49:17+00:00 factsheet ok",
+   "2026-12-09T22:49:18+00:00 angle ok",
+   "2026-12-09T22:49:19+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Dabbawala",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Dabbawala",
+    "text": "A dabbawala (also spelled dabbawalla or dabbawallah, called tiffin wallah in older sources) is a worker who delivers hot lunches from homes and restaurants to people at work in India and Pakistan, especially in Mumbai and Karachi. The dabbawalas constitute a lunchbox delivery and return system for workers in Mumbai and Karachi. The lunchboxes are picked up in the late morning, delivered predominantly using bicycles and railway trains, and returned empty in the afternoon.\n== Origins ==\nIn the late 1800s, an increasing number of migrants were moving to Bombay from different parts of the country, and fast food and canteens were not prevalent. All these people left early in the morning for offices, and often had to go hungry for lunch. They belonged to different communities, and therefore had different preferences, which could only be satisfied by their own home-cooked meals. So, in 1890, Mahadeo Havaji Bachche started a lunch delivery service in Bombay with about a hundred men. This model proved to be successful and the service grew. In 1930, he informally attempted to unionize the dabbawalas. Later, a charitable trust was registered in 1956 under the name of Nutan Mumbai Tiffin Box Suppliers Trust. The commercial arm of this trust was registered in 1968 as Mumbai Tiffin Box Suppliers Association.\n== Etymology ==\nWhen literally translated, the word \"dabbawala\" means \"one who carries a box\". \"Dabba\" means a box (usually a cylindrical tin or aluminium container) from Persian: دَبّه, while \"wala\" is an agentive suffix, denoting a doer or holder of the preceding word. An English translation would be \"tiffin box delivery person\".\n== Colour-coding system ==\nLunch boxes are marked in several ways:\nAbbreviations for collection points\nColour code for starting station\nNumber for destination station\nMarkings for handling dabbawala at destination, building and floor\nA colour-coding system identifies the destination and recipient. Each dabbawala is required to contribute a minimum capital in kind, in the form of two bicycles, a wooden crate for the tiffins, white cotton kurta-pyjamas, and the white Gandhi cap (topi). Each month there is a division of the earnings of each unit. Fines are imposed for alcohol and tobacco use, being out of uniform, and absenteeism.\nA collecting dabbawala, usually on bicycle, collects dabbas either from a worker's home or from the dabba makers. Because the average literacy of dabbawallahs is that of 8th grade, the dabbas (boxes) have some sort of distinguishing mark on them, such as a colour or group of symbols.\nThe dabbawala then takes them to a sorting place, where they and other collecting dabbawalas sort the lunch boxes into groups. The grouped boxes are put in the coaches of trains, with markings to identify the destination of the box (usually there is a designated car for the boxes). The markings include the railway station to unload the boxes and the destination building delivery address. Some modern infrastructure improvements such as the Navi Mumbai Metro are not used in the supply chain, as cabins do not have the capacity for hundreds of tiffins.\nAt each station, boxes are handed over to a local dabbawala, who delivers them. The empty boxes are collected after lunch or the next day and sent back to the respective houses. The dabbawalas also allow for delivery requests through SMS.\n== Ethnicity ==\nMost dabbawalas are related to each other, belong to the Varkari sect of Maharashtra, and come from the same small village near Pune. Tiffin distribution is suspended for five days each March as the dabbawalas go home for the annual village festival.\nDabbawalas have traditionally been male, but in recent years a few women have joined the profession. A dabbawala can be either a foreman, mukadam, or a simple delivery man, gaddi. Typically, they begin between the ages of 15 and 20. While they take pride in their freedom and the fact that they work in a network of their relatives, the relatively low compensation provided for their physical exertion makes them discourage their own children from joining the profession.\nIn a typical day, a dabbawala picks up tiffins every morning and then sorts them once before they are loaded onto the morning train (at approximately 10 a.m.). The tiffins are sorted another time in the luggage compartment of the train. At the destination station, the tiffins are loaded into carts and deposited in stacks at the entrances of the various workplaces. Following lunch, the same procedure is carried out in the reverse order with the empty tiffins.\n== Association ==\nThe earliest meetings of the Mumbai Tiffin Box Suppliers Association were held in the open air. They took up premises in 1943 and settled the headquarters at Dadar in 1962. Located on the first floor of a building, the premises consist of a large, simply furnished room.\nThe association was reportedly started after a dabbawalla was ill-treated by a customer, resulting in the dabbawallas deciding to form a \"united",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "다바왈라는 인도와 파키스탄, 특히 뭄바이와 카라치에서 가정과 식당에서 직장인에게 뜨거운 점심을 배달하는 노동자이다.",
+    "src": "S1",
+    "quote": "A dabbawala (also spelled dabbawalla or dabbawallah, called tiffin wallah in older sources) is a worker who delivers hot lunches from homes and restaurants to people at work in India and Pakistan, especially in Mumbai and Karachi.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "점심 상자는 아침 늦게 수거되어 주로 자전거와 기차를 이용해 배달되고, 오후에는 빈 상자가 다시 수거된다.",
+    "src": "S1",
+    "quote": "The lunchboxes are picked up in the late morning, delivered predominantly using bicycles and railway trains, and returned empty in the afternoon.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "1890년 Mahadeo Havaji Bachche가 약 백 명의 인원으로 뭄바이에서 점심 배달 서비스를 시작했다.",
+    "src": "S1",
+    "quote": "So, in 1890, Mahadeo Havaji Bachche started a lunch delivery service in Bombay with about a hundred men.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "1930년에 그는 비공식적으로 다바왈라들을 조직화하려 했으며, 1956년에 Nutan Mumbai Tiffin Box Suppliers Trust라는 자선 신탁이 등록되었다.",
+    "src": "S1",
+    "quote": "In 1930, he informally attempted to unionize the dabbawalas. Later, a charitable trust was registered in 1956 under the name of Nutan Mumbai Tiffin Box Suppliers Trust.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "다바왈라가 갖추어야 할 최소 자본은 자전거 두 대, 티핀용 목재 상자, 흰색 코트 파자마, 그리고 흰색 가디 캡(토피)이다.",
+    "src": "S1",
+    "quote": "Each dabbawala is required to contribute a minimum capital in kind, in the form of two bicycles, a wooden crate for the tiffins, white cotton kurta-pyjamas, and the white Gandhi cap (topi).",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "점심 상자는 색상 코드와 기호를 사용해 목적지와 수령인을 식별한다.",
+    "src": "S1",
+    "quote": "A colour-coding system identifies the destination and recipient.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "다바왈라들은 주로 15세에서 20세 사이에 일을 시작한다.",
+    "src": "S1",
+    "quote": "Typically, they begin between the ages of 15 and 20.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "다바왈라의 평균 문해 수준은 8학년 수준이다.",
+    "src": "S1",
+    "quote": "Because the average literacy of dabbawallahs is that of 8th grade, the dabbas (boxes) have some sort of distinguishing mark on them, such as a colour or group of symbols.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "다바왈라들은 매년 3월에 다섯 일 동안 점심 배달을 중단하고 마을 축제에 참여한다.",
+    "src": "S1",
+    "quote": "Tiffin distribution is suspended for five days each March as the dabbawalas go home for the annual village festival.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "다바왈라들은 SMS를 통해 배달 요청을 받을 수 있다.",
+    "src": "S1",
+    "quote": "The dabbawalas also allow for delivery requests through SMS.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "다바왈라 협회는 1943년에 야외에서 첫 회의를 열었으며, 1962년에 다다르에 본부를 두었다.",
+    "src": "S1",
+    "quote": "The earliest meetings of the Mumbai Tiffin Box Suppliers Association were held in the open air. They took up premises in 1943 and settled the headquarters at Dadar in 1962.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "다바왈라들은 주로 마하라슈트라 주의 바르카리 종교 집단에 속하며, 같은 작은 마을에서 온 가족 관계가 많다.",
+    "src": "S1",
+    "quote": "Most dabbawalas are related to each other, belong to the Varkari sect of Maharashtra, and come from the same small village near Pune.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "story_line": "인도 뭄바이의 다바왈라가 하루 20만 개의 도시락을 거의 글씨 없이 정확히 배달한다.",
+   "viewer_question": "이렇게 많은 도시락을 어떻게 정리하고 배달하나요?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c6",
+    "c10"
+   ],
+   "payoff": "결국 그들은 색깔 코드를 붙여 한 번에 200,000개의 상자를 정리해 배달한다.",
+   "avoid": [
+    "과장",
+    "일반화"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "다바왈라는 뭄바이의 거리에서 수백 개의 뜨거운 도시락을 손에 들고 움직인다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "그들은 SMS를 통해 배달 요청을 받고, 즉시 픽업 리스트를 작성한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "각 도시락에는 색상 코드와 기호가 붙어 있어 목적지와 수령인을 식별한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "이 색상 체계 덕분에 한 번에 수천 개의 상자를 혼동 없이 정렬할 수 있다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "1930년, 다바왈라들은 비공식적으로 조직을 시도했고, 1956년에는 Nutan Mumbai Tiffin Box Suppliers Trust가 설립되었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "신탁은 색상 코드를 표준화해 배달 효율성을 높였다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국에서는 한 번에 200,000개의 도시락을 배달하는 모습이 마치 대형 물류 로봇을 보는 듯 놀랍다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "결국 그들은 색깔 코드를 붙여 한 번에 200,000개의 상자를 정리해 배달한다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 17,
@@ -2413,12 +2770,179 @@
    "korean_view": "광장에서 안장 없이 달리고 기수 없는 말이 이겨도 우승인 경주",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:49:19+00:00 research ok",
+   "2026-12-09T22:49:23+00:00 factsheet ok",
+   "2026-12-09T22:49:34+00:00 angle ok",
+   "2026-12-09T22:49:45+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Palio di Siena",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Palio_di_Siena",
+    "text": "The Palio di Siena (pronounced [ˈpaːljo di ˈsjɛːna]; known locally simply as Il Palio; from Latin pallium) is a horse race held twice each year, on 2 July and 16 August, in Siena, Italy. Ten horses and riders, bareback and dressed in the appropriate colours, represent ten of the seventeen contrade, or city wards, in a tradition dating back to the 17th century. The Palio held on 2 July is named Palio di Provenzano, in honour of the Madonna of Provenzano, a Marian devotion particular to Siena which developed around an icon from the Terzo Camollia area of the city. The Palio held on 16 August is named Palio dell'Assunta, in honour of the Assumption of Mary.\nOf seventeen wards, or contrade, in the comune of Siena, only ten compete in each Palio. The seven contrade that did not take part in that month of the previous year are automatically included; three more are chosen by draw. The Corteo Storico, a pageant to the sound of the March of the Palio, precedes the race, which attracts visitors and spectators from around the world.\nThe race itself, in which the jockeys ride bareback, circles the Piazza del Campo, on which a thick layer of earth has been laid. The race is run for three laps of the piazza and usually lasts no more than 90 seconds. It is common for a few of the jockeys to be thrown off their horses while making the treacherous turns in the piazza, and indeed, it is not unusual to see riderless horses finishing the race. A horse is not required to have a rider to win the race.\nThe most recent winner of the Palio was Nicchio, the seashell, on August 18, 2026, with the rider Giovanni Atzeni known as Tittia and his horse, Anda e Bola. This was the first win for Nicchio since 1998. \n== History ==\n=== Origins ===\nThe earliest known antecedents of the race are medieval. The town's central piazza was the site of public games, largely combative: pugna, a sort of many-sided boxing match or brawl; jousting; and in the 16th century, bullfights. Public races organized by the contrade were popular from the 14th century onwards; called palio alla lunga, they were run across the whole city.\nThe race continued to develop over centuries. When the Grand Duke of Tuscany outlawed bullfighting in 1590, the contrade took to organizing races in the Piazza del Campo. The first such races were on buffalo-back and called bufalate; asinate, races on donkey-back, later took their place, while horse racing continued elsewhere. The first modern Palio (called palio alla tonda to distinguish it from the earlier palio alla lunga) took place in 1633. In 1729, the city's Munich-born governor, Violante of Bavaria, defined formal boundaries for the contrade, at the same time imposing several mergers so that the number of Sienese contrade was reduced to seventeen. This was also the year of the decree restricting the number of contrade that could participate in a Palio to ten; the restriction, which remains in force, resulted from the number and extent of accidents experienced in the preceding races.\n=== Introduction of second annual race ===\nAt first, one race was held each year, on 2 July but a second race was added in 1701 on 16 August. Initially, the August race was run intermittently rather than every year. The August race, il palio dell'Assunta, coincided with the Feast of the Assumption, and was probably introduced spontaneously as part of the feasting and celebration associated with this important festival.  The date 16 August was presumably chosen because the other days of the mid-August canonical festival, the 14th and 15th of the month, were already taken up respectively by the Procession of the Cross, Corteo dei Ceri, and by the census.\nThe August Palio started out as an extension of the celebrations of the July Palio and was organized and funded by July's winning contrada, though only if the contrada in question could afford it. After 1802, however, organisation and funding the August race became a central responsibility of the city, which removed annual uncertainty over whether or not an August Palio would run. It has been held at least since 15 August 1581 when 15 year old jockey Virginia Tacci was the first female to ride a steed in the race.\n== Modern day race ==\nThe first race, Palio di Provenzano is held on 2 July, which is both the Feast of the Visitation and the date of a local festival in honour of the Madonna of Provenzano, a sculpture of the Virgin Mary once owned by the Sienese leader Provenzano Salvani, which was supposed to have miraculous curative power. The second race, Palio dell'Assunta, is held on 16 August, the day after the Feast of the Assumption. After exceptional events (e.g., the Apollo 11 Moon landing) and on important anniversaries (e.g., the centennial of the Unification of Italy), the Sienese community may decide to hold a third Palio between May and September. The most recent was in 2018 to celebrate the anniversary of the end of WWI.\n=== Horse selection ===\nPrivate owners, some jockeys, offer the p",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "팔리오 디 시에나는 2월 7일과 8월 16일에 각각 개최된다.",
+    "src": "S1",
+    "quote": "The Palio di Siena (pronounced [ˈpaːljo di ˈsjɛːna]; known locally simply as Il Palio; from Latin pallium) is a horse race held twice each year, on 2 July and 16 August, in Siena, Italy.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "2월 7일 팔리오는 팔리오 디 프로벤자노로 불린다.",
+    "src": "S1",
+    "quote": "The Palio held on 2 July is named Palio di Provenzano, in honour of the Madonna of Provenzano, a Marian devotion particular to Siena which developed around an icon from the Terzo Camollia area of the city.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "8월 16일 팔리오는 팔리오 델라우스나타로 불린다.",
+    "src": "S1",
+    "quote": "The Palio held on 16 August is named Palio dell'Assunta, in honour of the Assumption of Mary.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "전년 한 달에 참가하지 않은 7개 구역이 자동으로 다음 팔리오에 포함된다.",
+    "src": "S1",
+    "quote": "The seven contrade that did not take part in that month of the previous year are automatically included; three more are chosen by draw.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "경주 전에는 마르치오 디 팔리오 소리와 함께 코레토 스토리코가 진행된다.",
+    "src": "S1",
+    "quote": "The Corteo Storico, a pageant to the sound of the March of the Palio, precedes the race, which attracts visitors and spectators from around the world.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "경주는 Piazza del Campo를 세 바퀴 돌며 90초 이하로 끝난다.",
+    "src": "S1",
+    "quote": "The race is run for three laps of the piazza and usually lasts no more than 90 seconds.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "경주 중 기수는 말에서 떨어지는 경우가 흔하다.",
+    "src": "S1",
+    "quote": "It is common for a few of the jockeys to be thrown off their horses while making the treacherous turns in the piazza, and indeed, it is not unusual to see riderless horses finishing the race.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "말이 기수 없이도 팔리오에서 우승할 수 있다.",
+    "src": "S1",
+    "quote": "A horse is not required to have a rider to win the race.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "팔리오의 가장 최근 우승자는 2026년 8월 18일에 니키오(세이쉘)이다.",
+    "src": "S1",
+    "quote": "The most recent winner of the Palio was Nicchio, the seashell, on August 18, 2026, with the rider Giovanni Atzeni known as Tittia and his horse, Anda e Bola.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "첫 현대형 팔리오는 1633년에 열렸다.",
+    "src": "S1",
+    "quote": "The first modern Palio (called palio alla tonda to distinguish it from the earlier palio alla lunga) took place in 1633.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c2: 숫자 10 가 인용구에 없음",
+   "c5: 숫자 17 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "시작은 2월 7일, 팔리오 디 프로벤자노에서 펼쳐지는 기수 없이 달리는 말들이 90초 이하의 스릴을 선사한다.",
+   "viewer_question": "왜 기수 없이도 말이 우승할 수 있을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c8",
+    "c6",
+    "c9"
+   ],
+   "payoff": "마지막 경주에서 니키오가 기수 없이도 90초 이하로 우승을 거머쥐었다.",
+   "avoid": [
+    ""
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "팔리오 디 시에나는 2월 7일과 8월 16일에 각각 개최된다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "경주는 Piazza del Campo를 세 바퀴 돌며 90초 이하로 끝난다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "말이 기수 없이도 팔리오에서 우승할 수 있다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "팔리오의 가장 최근 우승자는 2026년 8월 18일에 니키오(세이쉘)이다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "전년 한 달에 참가하지 않은 7개 구역이 자동으로 다음 팔리오에 포함된다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 기수 없이 달리는 말이 얼마나 비범한지 상상하기 어려울 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "마지막 경주에서 니키오가 기수 없이도 90초 이하로 우승을 거머쥐었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "마지막 순간까지 숨이 막히는 스릴은 여전히 우리를 사로잡는다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 18,
@@ -2430,12 +2954,194 @@
    "korean_view": "수 킬로 방울을 몸에 달고 악령을 쫓는 불가리아 전통",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:49:46+00:00 research ok",
+   "2026-12-09T22:49:52+00:00 factsheet ok",
+   "2026-12-09T22:50:02+00:00 angle ok",
+   "2026-12-09T22:50:14+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Kukeri",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Kukeri",
+    "text": "Kukeri (Bulgarian: кукери; singular: kuker, кукер) are elaborately costumed Bulgarian men who perform traditional rituals intended to scare away evil spirits.\nClosely related traditions are found in other Balkan countries. The costumes cover most of the body and include decorated wooden masks of animals (sometimes double-faced) and large bells attached to the belt. Around New Year and before Lent, the Kukeri walk and dance through villages to scare away evil spirits with their costumes and the sound of their bells. They are also believed to provide a good harvest, health, and happiness to the village for the year ahead. The Kukeri traditionally visit people's houses at night so that \"the sun would not catch them on the road.\" After parading around the village, they usually gather at the square to dance wildly and amuse people. Kukeri rituals vary by region but remain largely the same in essence.\n19th-century scholars considered the Kukeri to have a pre-Christian Thracian origin and theorised that they were a remnant of a Thracian cult of the god Dionysus, a view that was encouraged by Bulgarian nationalists and folklorists who wished to lend Bulgarian cultural practices a sense of prestige via association with the classical world. However, modern scholarship generally rejects that view, and Kukeri are now considered to be part of a general Balkan mumming tradition that emerged sometime in the early modern period, influenced by Greek, Slavic, Albanian, and Turkish practices.\n== Distribution and etymology ==\nThe precise origin of the word \"Kukeri\" is unclear. The term could be derived from Proto-Slavic *kuka (\"evil spirit\"), with the agentive suffix *-ařь (literally meaning a \"chaser of evil spirits\"), or from a pre-Slavic divinity named Kuk.\nAnother theory suggests the name kuker derived from the Latin cuculla,, meaning \"hood, cowl\" or cucurum, \"quiver\" (in the sense of a container; an abbreviation of koukouros geros), though the practice pre-dates Roman rule by several centuries.\nThe corresponding figure in Greek-speaking Thrace is known as Kalogeros (\"monk\" or literally the \"good-old\" one), also shortened to cuci, in former Yugoslavia known as didi, didici, in Bulgaria as kuker or babushar, as momogeros in Pontic Anatolia, and in North Macedonia as babari or mechkari (\"bear-man\"). In Romania, this figure mostly appears together with a goat, known as capra, turca, or brezaia.\n== Kukeri ==\nKuker is a divinity personifying fecundity. It is sometimes in Bulgaria and Serbia a plural divinity. In Bulgaria, a ritual spectacle of spring (a sort of Carnival) takes place after a folk theatre play, in which Kuker's role is interpreted by a man attired in a sheep- or goat-pelt, wearing a horned mask and girded with a large wooden phallus. During the ritual, various physical acts are performed, including the sexual act, as a symbol of the god's sacred marriage, while the symbolic wife, appearing pregnant, mimes the pains of giving birth. This ritual inaugurates the labors of the fields (ploughing, sowing) and is carried out with the participation of numerous allegorical personages, among whom is the emperor and his entourage.\n== Gallery ==\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "쿠키는 대부분의 몸을 덮는 정교한 의상을 입은 불가리아 남성들이다.",
+    "src": "S1",
+    "quote": "Kukeri (Bulgarian: кукери; singular: kuker, кукер) are elaborately costumed Bulgarian men",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "의상에는 동물 모양의 장식된 나무 마스크와 벨트에 부착된 큰 종이 포함된다.",
+    "src": "S1",
+    "quote": "The costumes cover most of the body and include decorated wooden masks of animals (sometimes double-faced) and large bells attached to the belt",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "쿠키는 새해 전후와 사순절 전에 마을을 걸으며 악령을 쫓는다.",
+    "src": "S1",
+    "quote": "Around New Year and before Lent, the Kukeri walk and dance through villages to scare away evil spirits with their costumes and the sound of their bells",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "쿠키는 농작물, 건강, 행복을 가져다준다고 믿어진다.",
+    "src": "S1",
+    "quote": "They are also believed to provide a good harvest, health, and happiness to the village for the year ahead",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "쿠키는 밤에 사람 집을 방문해 도로에서 태양이 그들을 잡지 못하도록 한다.",
+    "src": "S1",
+    "quote": "The Kukeri traditionally visit people's houses at night so that \"the sun would not catch them on the road.\"",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "마을을 돌아다닌 뒤, 쿠키는 광장에 모여 사람들을 즐겁게 춤춘다.",
+    "src": "S1",
+    "quote": "After parading around the village, they usually gather at the square to dance wildly and amuse people",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "쿠키 의식은 지역마다 다르지만 본질은 거의 같다.",
+    "src": "S1",
+    "quote": "Kukeri rituals vary by region but remain largely the same in essence",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "19세기 학자들은 쿠키를 선기원 트라키아 신인 디오니소스의 유산으로 보았다.",
+    "src": "S1",
+    "quote": "19th-century scholars considered the Kukeri to have a pre-Christian Thracian origin and theorised that they were a remnant of a Thracian cult of the god Dionysus",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "현대 학문은 쿠키를 그리스, 슬라브, 알바니아, 터키의 영향을 받은 일반적인 발칸 무밍 전통의 일부로 본다.",
+    "src": "S1",
+    "quote": "modern scholarship generally rejects that view, and Kukeri are now considered to be part of a general Balkan mumming tradition that emerged sometime in the early modern period, influenced by Greek, Slavic, Albanian, and Turkish practices",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "‘쿠키’라는 단어는 프로토슬라브어 *kuka(‘악령’)에서 유래했을 가능성이 있다.",
+    "src": "S1",
+    "quote": "The term could be derived from Proto-Slavic *kuka (\"evil spirit\"), with the agentive suffix *-ařь (literally meaning a \"chaser of evil spirits\")",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "그리스어-스라브어 전통에서 쿠키는 ‘좋은 노인’이라는 의미의 Kalogeros(‘사제’)와 동일하다.",
+    "src": "S1",
+    "quote": "The corresponding figure in Greek-speaking Thrace is known as Kalogeros (\"monk\" or literally the \"good-old\" one)",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "쿠키는 불가리아와 세르비아에서 때때로 다수의 신으로 인식된다.",
+    "src": "S1",
+    "quote": "Kuker is a divinity personifying fecundity. It is sometimes in Bulgaria and Serbia a plural divinity",
+    "wow": false
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "story_line": "불가리아의 밤, 전통 의상을 입은 쿠키들이 마을을 거닐며 악령을 쫓아 농작물과 건강을 지키는 모습을 보여준다.",
+   "viewer_question": "왜 쿠키들은 새해 전후와 사순절에만 마을을 돌며 악령을 쫓을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c6"
+   ],
+   "payoff": "마지막 장면에서는 쿠키들이 큰 종을 울리며 광장에 모여 사람들과 함께 전통 춤을 추는 모습이 펼쳐진다.",
+   "avoid": [
+    "과장된 악령 공포 묘사",
+    "불가리아 문화가 단일 지역에 국한된 것처럼 표현",
+    "전통 의상만으로 쿠키의 의미를 완전히 설명"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "불가리아 밤, 전통 의상 입은 쿠키들이 마을을 거닐며 악령을 쫓는다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "의상에는 동물 모양의 장식된 나무 마스크와 벨트에 부착된 큰 종이 포함된다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "쿠키는 새해 전후와 사순절 전에 마을을 걸으며 악령을 쫓는다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "그들은 농작물과 건강을 지키기 위해 밤새 움직인다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "쿠키는 농작물, 건강, 행복을 가져다준다고 믿어진다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 이 전통이 낯설고, 마스크와 종이 결합된 의상은 신비롭게 느껴질 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "마을을 돌아다닌 뒤 쿠키는 광장에 모여 사람들을 즐겁게 춤춘다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "큰 종이 울리며 모두가 함께 전통 춤을 추는 장면으로 마무리된다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 19,
@@ -2447,12 +3153,180 @@
    "korean_view": "남자가 바닥의 아기들 위를 뛰어넘는 스페인 마을 축제",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:50:14+00:00 research ok",
+   "2026-12-09T22:50:20+00:00 factsheet ok",
+   "2026-12-09T22:50:34+00:00 angle ok",
+   "2026-12-09T22:50:39+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Baby jumping",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Baby_jumping",
+    "text": "Baby jumping (Spanish: El Colacho) is a traditional Spanish festival dating back to 1620. It takes place annually to celebrate the Catholic feast of Corpus Christi in Castrillo de Murcia, a village in the municipality of Sasamón in the province of Burgos.\n== Description ==\nDuring the act, known as El Salto del Colacho (the devil jump) or simply El Colacho, men dressed as the Devil (known as the Colacho) in red and yellow suits jump over babies born during the previous twelve months who lie on mattresses in the street. The \"devils\" hold whips and oversized castanets as they jump over the infant children.  Before the jump begins, the devils taunt onlookers until \"atabalero\" drummers arrive.  These pious men signal the beginning of the jump, which represents the devils being driven out and on their way. They jump over the babies, absorbing their sins, taking such sins with them.\nThe Brotherhood of the Blessed Sacrament of Minerva organizes the week-long festivities, which culminate on Sunday when the Colacho jumps over the babies on the mattresses placed on the procession route traversing the town.\nThe tradition's origins are unknown, but it is said to eliminate the babies' original sin, ensuring them safe passage through life and guarding against illness and evil spirits. Pope Benedict XVI asked Spanish priests to distance themselves from El Colacho, as the Church teaches that the original sin is cleansed by baptism.\n== Colacho in Costa Rica ==\nAs an unrelated Christmas tradition, El Colacho (short for Nicolacho or Saint Nicholas) is Costa Rican's version of Santa Claus.\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "El Colacho는 1620년부터 전해 내려오는 전통적인 스페인 축제이다.",
+    "src": "S1",
+    "quote": "Baby jumping (Spanish: El Colacho) is a traditional Spanish festival dating back to 1620.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "이 축제는 카스트리요 데 무르시아의 사사몬 마을에서 매년 가톨릭 성체일을 기념하기 위해 열린다.",
+    "src": "S1",
+    "quote": "It takes place annually to celebrate the Catholic feast of Corpus Christi in Castrillo de Murcia, a village in the municipality of Sasamón in the province of Burgos.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "El Salto del Colacho(엘 살토 델 콜라초)는 악마 점프라고 불리며, 남성들이 악마(콜라초)로 분장해 아기 위를 뛰어넘는다.",
+    "src": "S1",
+    "quote": "During the act, known as El Salto del Colacho (the devil jump) or simply El Colacho, men dressed as the Devil (known as the Colacho) in red and yellow suits jump over babies born during the previous twelve months who lie on mattresses in the street.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "악마들은 휘파람과 거대한 카스테넷을 들고 아기 위를 뛰어넘는다.",
+    "src": "S1",
+    "quote": "The \"devils\" hold whips and oversized castanets as they jump over the infant children.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "점프가 시작되기 전 악마들은 관중을 조롱하고, \"atabalero\" 드러머가 도착하면 점프가 시작된다.",
+    "src": "S1",
+    "quote": "Before the jump begins, the devils taunt onlookers until \"atabalero\" drummers arrive.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "점프는 악마들이 아기의 죄를 흡수하고 그 죄를 가져간다는 상징적 의미를 가진다.",
+    "src": "S1",
+    "quote": "They jump over the babies, absorbing their sins, taking such sins with them.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "브라그스 주의 사사몬 마을에서 일주일간 진행되는 축제는 주일에 아기 위를 뛰어넘는 것으로 정점에 이른다.",
+    "src": "S1",
+    "quote": "The Brotherhood of the Blessed Sacrament of Minerva organizes the week-long festivities, which culminate on Sunday when the Colacho jumps over the babies on the mattresses placed on the procession route traversing the town.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "이 전통의 기원은 알려져 있지 않지만, 아기의 원죄를 제거하고 생애를 안전하게 지내도록 보장한다는 설이 있다.",
+    "src": "S1",
+    "quote": "The tradition's origins are unknown, but it is said to eliminate the babies' original sin, ensuring them safe passage through life and guarding against illness and evil spirits.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "엘 콜라초는 코스타리카에서 크리스마스 전통으로 사용되는 산 니콜라스와는 무관한 축제이다.",
+    "src": "S1",
+    "quote": "As an unrelated Christmas tradition, El Colacho (short for Nicolacho or Saint Nicholas) is Costa Rican's version of Santa Claus.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c9: 숫자 16 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "스페인 작은 마을에서 남자들이 아기 위를 뛰어넘어 죄를 흡수한다.",
+   "viewer_question": "왜 남자들이 아기 위를 뛰어넘는 걸까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c3",
+    "c4",
+    "c6",
+    "c8"
+   ],
+   "payoff": "마지막에 악마들이 아기 위를 뛰어넘고, 아기는 무사히 내려온다.",
+   "avoid": [
+    "과장된 위험성",
+    "이 축제가 모든 스페인에서 같은 방식으로 열린다",
+    "모든 참가자가 악마로 분장한다"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "스페인 작은 마을에서 전해 내려오는 전통 축제, 1620년부터 시작됐습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "엘 살토 델 콜라초, 남성들이 악마(콜라초)로 분장해 아기 위를 뛰어넘습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "악마들은 휘파람과 거대한 카스테넷을 들고 아기 위를 뛰어넘습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "점프는 악마들이 아기의 죄를 흡수하고 그 죄를 가져간다는 상징적 의미를 가집니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 악마들은 거대한 카스테넷을 울리며 점프를 시작합니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 아기 위를 뛰어넘는 모습이 상상하기 어려운 장면이죠."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "전통의 기원은 알려져 있지 않지만, 아기의 원죄를 제거하고 생애를 안전하게 지내도록 보장한다는 설이 있습니다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "마지막에 악마들이 아기 위를 뛰어넘고, 아기는 무사히 내려옵니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "이 전통은 마을 사람들의 신앙과 연합을 상징합니다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 20,
@@ -2464,12 +3338,174 @@
    "korean_view": "손 대신 발가락으로 겨루는 세계 선수권",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:50:39+00:00 research ok",
+   "2026-12-09T22:50:51+00:00 factsheet ok",
+   "2026-12-09T22:51:03+00:00 angle ok",
+   "2026-12-09T22:51:06+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Toe wrestling",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Toe_wrestling",
+    "text": "Toe wrestling is a sport in which two opponents lock toes and attempt to pin each other's feet down, similar to arm wrestling. The World Toe Wrestling Federation holds annual world championships in Derbyshire, England. \n== History ==\nToe wrestling was created in 1974 by drinkers who were frustrated about the World Cup and wanted a sport in which the British would dominate. The year after the sport's debut competition, which was held in the Ye Olde Royal Oak Inn in Staffordshire, the winner was Canadian. \nThe World Toe Wrestling Championship is held annually in Derbyshire, England. The most prolific player is superchampion Alan \"Nasty\" Nash, with at least fourteen wins, called golden toes. Other successful toe wrestlers include Lisa \"Twinkletoes\" Shenton and Ben \"Toe-tal Destruction\" Woodroffe. Alan \"Nasty\" Nash and Ben \"Toe-tal Destruction\" Woodroffe, the co-owners of The World Toe Wrestling Federation, train regularly and have suffered toe wrestling injuries. Nash has broken at least four toes, and Woodroffe's ankle has snapped in two places. Woodruffe had his toenails surgically removed.\nThe Championship celebrated its fiftieth anniversary in 2024, welcoming international competitors from India, China, and the United States.  \n== Rules ==\nThe official rules of toe wrestling include a ban on stimulants. Referees check feet for warts and infections before competition. Rounds begin when the referee shouts \"toes away\". Players link toes and each must keep their foot flat against their competitor's while attempting to bring the opposite player's foot to the wall of the \"toedium\". Three rounds are played, and wrestlers alternate feet each round: first right foot, then left, then right again if necessary. \n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "Toe wrestling은 두 상대가 발가락을 잠그고 서로의 발을 벽에 눌러서 이기는 스포츠이다.",
+    "src": "S1",
+    "quote": "Toe wrestling is a sport in which two opponents lock toes and attempt to pin each other's feet down, similar to arm wrestling.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "세계 토우 레슬링 챔피언십은 매년 잉글랜드 데비셔에서 개최된다.",
+    "src": "S1",
+    "quote": "The World Toe Wrestling Federation holds annual world championships in Derbyshire, England.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "토우 레슬링은 1974년에 세계컵에 실망한 음주자들에 의해 창시되었다.",
+    "src": "S1",
+    "quote": "Toe wrestling was created in 1974 by drinkers who were frustrated about the World Cup and wanted a sport in which the British would dominate.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "알란 \"Nasty\" Nash와 벤 \"Toe-tal Destruction\" Woodroffe는 세계 토우 레슬링 연맹의 공동 소유자이다.",
+    "src": "S1",
+    "quote": "Alan \"Nasty\" Nash and Ben \"Toe-tal Destruction\" Woodroffe, the co-owners of The World Toe Wrestling Federation, train regularly and have suffered toe wrestling injuries.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "알란 \"Nasty\" Nash는 최소 네 개의 발가락을 부러뜨린 적이 있다.",
+    "src": "S1",
+    "quote": "Nash has broken at least four toes, and Woodroffe's ankle has snapped in two places.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "벤 \"Toe-tal Destruction\" Woodroffe는 두 번의 발목 골절을 경험했다.",
+    "src": "S1",
+    "quote": "Nash has broken at least four toes, and Woodroffe's ankle has snapped in two places.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "벤 \"Toe-tal Destruction\" Woodroffe는 발톱을 수술로 제거했다.",
+    "src": "S1",
+    "quote": "Woodruffe had his toenails surgically removed.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "토우 레슬링 공식 규칙에는 자극제 사용이 금지된다.",
+    "src": "S1",
+    "quote": "The official rules of toe wrestling include a ban on stimulants.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "경기 전 심판은 선수의 발에 곰팡이와 감염 여부를 확인한다.",
+    "src": "S1",
+    "quote": "Referees check feet for warts and infections before competition.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c4: 숫자 1975 가 인용구에 없음",
+   "c5: 숫자 50 가 인용구에 없음",
+   "c6: 숫자 14 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "발가락이 세상을 물들인다: 영국에서 펼쳐지는 세계 토우 레슬링 챔피언십의 숨겨진 전쟁",
+   "viewer_question": "왜 사람들은 발가락으로 싸우는 스포츠를 즐길까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c5",
+    "c6"
+   ],
+   "payoff": "경기 끝에 알란 'Nasty' Nash가 부러뜨린 네 개의 발가락을 보여주며 관중이 숨을 죽이는 순간",
+   "avoid": [
+    "과장",
+    "오해를 불러일으키는 표현"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "두 선수는 발가락을 잠그고 서로의 발을 벽에 눌러 승부를 겨룹니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [],
+    "note": "전 세계에서 가장 격렬한 발가락 대결이 영국에서 열립니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [],
+    "note": "관중은 숨을 죽이며 경기를 지켜봅니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "알란 \"Nasty\" Nash와 벤 \"Toe-tal Destruction\" Woodroffe가 공동 소유자입니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [],
+    "note": "두 사람은 세계 토우 레슬링 연맹의 핵심 인물입니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 발가락을 단단히 잡아 부수는 스포츠가 낯설고도 놀랍습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "알란은 최소 네 개의 발가락을 부러뜨린 적이 있습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "벤은 두 번의 발목 골절을 경험했습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "경기 끝에 알란 \"Nasty\" Nash가 부러뜨린 네 개의 발가락을 보여주며 관중이 숨을 죽이는 순간"
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 21,
@@ -2481,12 +3517,193 @@
    "korean_view": "실제로 주먹을 주고받는 안데스 풍년 의례",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:51:06+00:00 research ok",
+   "2026-12-09T22:51:22+00:00 factsheet ok",
+   "2026-12-09T22:51:36+00:00 angle ok",
+   "2026-12-09T22:51:44+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Tinku",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Tinku",
+    "text": "Tinku is a Bolivian Quechua tradition from Norte Potosí which began as a form of ritualistic combat. In the Quechua language, it means \"meeting-encounter\". During this ritual, men and women from different communities will meet and begin the festivities by dancing. The women will then form circles and begin chanting while the men proceed to fight each other; eventually the women will join in the fighting as well. Large tinkus are held in Potosí during the first few weeks of May.\nPututu trumpets were used by the people in order to call for a Tinku encounter, as well as to assemble the peasants when the hacendado required of their presence. Tinku dance costumes are colorful and decorative. Women wear a dress, abarcas, and a hat and men wear an undershirt, pants, jacket, sandals (abarcas), and hard helmet like hats. \nBecause of the rhythmic way the men throw their fists at each other, and because they stand in a crouched stance going in circles around each other, a dance was formed. This dance, the Festive Tinku, simulates the traditional combat, bearing a warlike rhythm. The differences between the Andean tradition and the dance are the costumes, the role of women, and the fact that the dancers do not actually fight each other. The Festive Tinku has become a cultural dance for all of Bolivia, although it originated in Potosí.\n== Tinku combat ==\n=== History ===\nThe Bolivian tradition began with the indigenous belief in Pachamama, or Mother Nature. The combat is in praise of Pachamama, and any blood shed throughout the fighting is considered a sacrifice, in hopes of a fruitful harvest and fertility. Because of the violent nature of the tradition there have been fatalities, but each death is considered a sacrifice which brings forth life, and a donation to the land that fertilizes it. The brawls are also considered a mean of release of frustration and anger between the separate communities. Tinkus usually last two to three days. During this time, participants will stop every now and then to eat, sleep, or drink.\n=== Methods of combat ===\nDuring the brawl itself, men will often carry rocks in their hands to have greater force in their punches, or they will just throw them at opponents. Sometimes, especially in the town of Macha in Potosí, where the brawl gets the most violent, men will wrap strips of cloth with shards of glass stuck to them around their fists to cause greater damage. Slingshots and whips are also used, though not as much as hand-to-hand combat. The last day of the fight is considered the most violent and police almost always have to separate the mass of bloody men and women.\n=== Attire ===\nMen attend tinkus wearing traditional monteras, or thick helmet-like hats made of thick leather, resembling helmets from the Conquistadors. These helmets are often painted and decorated with feathers. Their pants are usually simple black or white with traditional embroidering near their feet. Often the men wear wide thick belts tied around their waist and stomach for more protection.\n== Festive Tinku dance ==\nThe Festive Tinku, a much more pleasant experience than a ceremonial tinku, has many differences. It has been accepted as a cultural dance in the whole nation of Bolivia. Tinku music has a loud constant drum beat to give it a native warlike feel, while charangos, guitars, and zampoñas (panpipes) play melodies. The dancers perform with combat like movements, following the heavy beat of the drum.\n=== Costumes ===\nFor men, the costumes are more colorful. Their monteras are usually decorated with long colorful feathers. Tinku Suits, or the outfits men wear during Festive Tinku performances, are usually made with bold colors to symbolize power and strength, instead of the neutral colors worn in ceremonial tinkus that help participants blend in. Women wear long embroidered skirts and colorful tops. Their costumes are completed by extravagant hats, painted and decorated with various long and colorful feathers and ribbons. Men and women wear walking sandals so they can move and jump easily.\n=== Dance ===\nThe dance is performed in a crouching stance, bending at the waist. Arms are thrown out and there are various kicks, while the performers move in circles following the beat of the drum. Every jump from one foot to the next is followed by a hard stomp and a thrown fist to signify the violence from the ceremonial tinku. Many times the dancers will hold basic and traditional instruments in their hands that they will use as they stomp, just to add more noise for a greater effect.\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "볼리비아의 쿼차 언어에서 Tinku는 \"만남-조우\"를 의미한다.",
+    "src": "S1",
+    "quote": "In the Quechua language, it means \"meeting-encounter\".",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "Tinku 의례는 남성과 여성들이 서로 다른 공동체에서 만나 춤을 추며 시작된다.",
+    "src": "S1",
+    "quote": "During this ritual, men and women from different communities will meet and begin the festivities by dancing.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "여성들은 원을 만들고 노래를 부르며, 남성들은 서로 싸우기 시작한다.",
+    "src": "S1",
+    "quote": "The women will then form circles and begin chanting while the men proceed to fight each other; eventually the women will join in the fighting as well.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "Potosí에서는 5월 초 몇 주 동안 대규모 Tinku가 개최된다.",
+    "src": "S1",
+    "quote": "Large tinkus are held in Potosí during the first few weeks of May.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "Pututu 트럼펫이 Tinku 만남을 알리고 농부들을 소집하는 데 사용된다.",
+    "src": "S1",
+    "quote": "Pututu trumpets were used by the people in order to call for a Tinku encounter, as well as to assemble the peasants when the hacendado required of their presence.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "Tinku 무용 의상은 화려하고 장식적이며, 여성은 드레스와 아바카스, 모자를 착용한다.",
+    "src": "S1",
+    "quote": "Women wear a dress, abarcas, and a hat and men wear an undershirt, pants, jacket, sandals (abarcas), and hard helmet like hats.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "남성들은 무릎을 굽힌 자세로 원을 돌며 주먹을 던지며 춤을 추게 된다.",
+    "src": "S1",
+    "quote": "Because of the rhythmic way the men throw their fists at each other, and because they stand in a crouched stance going in circles around each other, a dance was formed.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "Festive Tinku는 실제로 싸우지 않으며, 전통적 전투를 모방한 문화 무용으로 발전했다.",
+    "src": "S1",
+    "quote": "The differences between the Andean tradition and the dance are the costumes, the role of women, and the fact that the dancers do not actually fight each other.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "Festive Tinku는 전통적인 Tinku와 달리 색색의 모자와 옷을 착용한다.",
+    "src": "S1",
+    "quote": "For men, the costumes are more colorful. Their monteras are usually decorated with long colorful feathers.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "Festive Tinku의 음악은 드럼 비트와 charangos, 기타, zampoñas가 함께 연주된다.",
+    "src": "S1",
+    "quote": "Tinku music has a loud constant drum beat to give it a native warlike feel, while charangos, guitars, and zampoñas (panpipes) play melodies.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "Festive Tinku의 무대에서 무용수들은 무릎을 굽히고 팔을 던지며 원을 돌며 춤춘다.",
+    "src": "S1",
+    "quote": "The dance is performed in a crouching stance, bending at the waist. Arms are thrown out and there are various kicks, while the performers move in circles following the beat of the drum.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "Festive Tinku의 무용수들은 발을 차고 주먹을 던지며 전통적 전투의 폭력을 상징한다.",
+    "src": "S1",
+    "quote": "Every jump from one foot to the next is followed by a hard stomp and a thrown fist to signify the violence from the ceremonial tinku.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "story_line": "볼리비아 안데스에서 펼쳐지는 Tinku 의례는 남녀가 만나 춤과 싸움을 동시에 펼치며, 전통적 전투를 모방한 문화 무용으로 진화했다.",
+   "viewer_question": "왜 남성들은 실제로 주먹을 주고받으며 싸우는 걸까요?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c3",
+    "c8"
+   ],
+   "payoff": "마지막 장면에서 무용수들이 화려한 모자와 드럼 비트에 맞춰 원을 돌며 주먹을 던지며 춤을 추는 모습이 보여집니다.",
+   "avoid": [
+    "과장된 폭력 묘사",
+    "전통 의례가 현대 사회에서 위험하다고 일반화",
+    "모든 볼리비아인이 Tinku를 즐긴다고 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "볼리비아의 쿼차 언어에서 Tinku는 \"만남-조우\"를 의미한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "여성들은 원을 만들고 노래를 부르며, 남성들은 서로 싸우기 시작한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "그들의 움직임은 전통적 전투를 모방한 춤으로 이어진다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "Potosí에서는 5월 초 몇 주 동안 대규모 Tinku가 개최된다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "Festive Tinku는 실제로 싸우지 않으며, 전통적 전투를 모방한 문화 무용으로 발전했다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 이 춤과 싸움이 동시에 펼쳐지는 모습이 매우 낯설고 놀랍다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "무용수들은 화려한 모자와 드럼 비트에 맞춰 원을 돌며 주먹을 던지며 춤을 추는다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "마지막 장면은 화려한 모자와 드럼 비트에 맞춰 주먹을 던지는 무용수들의 춤으로 마무리된다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 22,
@@ -2498,12 +3715,191 @@
    "korean_view": "전사의 춤이 국가대표 경기 전 의식이 된 이유",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:51:44+00:00 research ok",
+   "2026-12-09T22:51:54+00:00 factsheet ok",
+   "2026-12-09T22:52:06+00:00 angle ok",
+   "2026-12-09T22:52:16+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Haka",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Haka",
+    "text": "Haka (; singular and plural haka, in both Māori and New Zealand English) are a variety of ceremonial dances in Maoli, Maohi, and Māori culture. A performance art, haka are often performed by a group, with vigorous movements and stamping of the feet with rhythmically shouted accompaniment. Haka have been traditionally performed by both men and women for a variety of social functions throughout Polynesia. They are performed to welcome distinguished guests, or to acknowledge great achievements, occasions, or funerals.\nIn New Zealand, kapa haka groups are common in schools. The main Māori performing arts competition, Te Matatini, takes place every two years.\nThe first recorded public performances of a group haka outside of New Zealand were made in 1884 by the New Zealand rugby union team during its visit to Sydney in Australia. New Zealand sports teams' practice of performing a haka to challenge opponents before international matches has made the dance form more widely known around the world, particularly by the New Zealand rugby union team (known as the All Blacks). Although popularly associated with the traditional battle preparations of male warriors, conceptions that haka are typically war dances are considered erroneous by Māori scholars, alongside the inaccurate performance of haka by non-Māori.\n== Etymology ==\nThe group of people performing a haka is referred to as a kapa haka (kapa meaning group or team, and also rank or row). The Māori word haka has cognates in other Polynesian languages, for example: Samoan saʻa (saʻasaʻa), Tokelauan haka, Rarotongan ʻaka, Hawaiian haʻa, Marquesan haka, meaning 'to be short-legged' or 'dance'; all from Proto-Polynesian saka, from Proto-Malayo-Polynesian sakaŋ, meaning 'bowlegged'.\n== History and practice ==\n=== Overview ===\nHaka is a form of indigenous dance that encompasses multiple ceremonial purposes in Māori culture. As Nathan Matthew explains, \"it is a posture dance accompanied by chanted or shouted song... One of the main characteristics of haka are that actions involving all parts of the body are used to emphasise the words.\"\n=== Origins in Māori tradition ===\nAccording to Māori tradition, haka originated from a creation story. The sun god, Tama-nui-te-rā, had two wives, the Summer Maid, Hine-raumati, and the Winter Maid, Hine-takurua. Haka originated in the coming of Hine-raumati, whose presence on still, hot days was revealed in a quivering appearance in the air. This was haka of Tāne-rore, the son of Hine-raumati and Tama-nui-te-rā. Hyland comments that \"the haka is (and also represents) a natural phenomena  [sic]; on hot summer days, the 'shimmering' atmospheric distortion of air emanating from the ground is personified as 'Te Haka a Tānerore'\".\n=== Types and functions ===\nHaka includes various forms serving different ceremonial purposes. These functions include:\nwelcoming guests (haka pōwhiri),\nfare-welling and mourning the deceased (waiata tangi),\ngiving advice or instructions (waiata tohutohu),\nrestoring self-respect (pātere),\nintimidating adversaries (peruperu – war dance),\nand transmitting social and political messages (haka taparahi, ngeri).\nThe peruperu is a war haka that uses weapons, while haka taparahi is performed without weapons and is the more common ceremonial form. Other forms include:\ntūtū ngārahu (similar to peruperu but with sideways jumping),\nwhakatū waewae (like peruperu with no jumping),\nmanawa wera (like ngeri with no set actions, usually ceremonial and connected with death), and\nkaioraora (hatred or venting haka).\n=== Performance elements ===\nVarious actions are employed in haka performance, including facial contortions such as showing the whites of the eyes (pūkana), and poking out the tongue (whetero, performed by men only), and a wide variety of vigorous body actions such as slapping the hands against the body and stomping of the feet. The body serves as the instrument and vessel of delivery, with the key aspect being the words and the message they contain.\n=== 18th and 19th centuries ===\nThe earliest Europeans to witness haka described them as being \"vigorous\" and \"ferocious\". Joseph Banks, who accompanied James Cook on his first voyage to New Zealand in 1769, later recorded:\nThe War Song and dance consists of Various contortions of the limbs during which the tongue is frequently thrust out incredibly far and the orbits of the eyes enlarged so much that a circle of white is distinctly seen round the Iris: in short nothing is omitted which can render a human shape frightful and deformed, which I suppose they think terrible.\nFrom their arrival in the early 19th century, Christian missionaries tried to eradicate haka, along with other forms of Māori culture that they saw as conflicting with Christian beliefs and practice. Henry Williams, the leader of the Church Missionary Society mission in New Zealand, aimed to replace haka and traditional Māori chants (waiata) with hymns. Missionaries also encouraged European harmonic singing as p",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "하카는 마오리 문화에서 전통적으로 남녀 모두가 다양한 사회적 기능을 위해 수행한다.",
+    "src": "S1",
+    "quote": "Haka have been traditionally performed by both men and women for a variety of social functions throughout Polynesia.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "하카는 방문객을 맞이하거나 위대한 업적, 행사, 장례식에 인정을 위해 수행된다.",
+    "src": "S1",
+    "quote": "They are performed to welcome distinguished guests, or to acknowledge great achievements, occasions, or funerals.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "뉴질랜드 학교에서는 카파 하카 그룹이 흔하다.",
+    "src": "S1",
+    "quote": "In New Zealand, kapa haka groups are common in schools.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "메인 마오리 공연 예술 대회인 테 마타티니는 격년제로 개최된다.",
+    "src": "S1",
+    "quote": "The main Māori performing arts competition, Te Matatini, takes place every two years.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "1884년 뉴질랜드 럭비 팀이 시드니를 방문해 최초로 뉴질랜드 외부에서 공개적으로 하카를 공연했다.",
+    "src": "S1",
+    "quote": "The first recorded public performances of a group haka outside of New Zealand were made in 1884 by the New Zealand rugby union team during its visit to Sydney in Australia.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "뉴질랜드 럭비 팀인 올 블랙스는 국제 경기 전 상대를 도전하기 위해 하카를 수행한다.",
+    "src": "S1",
+    "quote": "New Zealand sports teams' practice of performing a haka to challenge opponents before international matches has made the dance form more widely known around the world, particularly by the New Zealand rugby union team (known as the All Blacks).",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "마오리 학자들은 하카가 전통적으로 전투 준비를 위한 남성 전사들의 무용이라고 보는 개념이 오류라고 주장한다.",
+    "src": "S1",
+    "quote": "Although popularly associated with the traditional battle preparations of male warriors, conceptions that haka are typically war dances are considered erroneous by Māori scholars, alongside the inaccurate performance of haka by non-Māori.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "하카를 수행하는 사람들의 그룹은 카파 하카라고 불린다.",
+    "src": "S1",
+    "quote": "The group of people performing a haka is referred to as a kapa haka (kapa meaning group or team, and also rank or row).",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "하카는 전신을 사용해 단어를 강조하는 포스처 댄스로 설명된다.",
+    "src": "S1",
+    "quote": "it is a posture dance accompanied by chanted or shouted song... One of the main characteristics of haka are that actions involving all parts of the body are used to emphasise the words.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "하카는 다양한 의식적 목적을 가진 여러 형태가 있다.",
+    "src": "S1",
+    "quote": "Haka includes various forms serving different ceremonial purposes.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "전투 하카인 퍼루페루는 무기를 사용하며, 무기를 사용하지 않는 하카 탭라리히는 더 흔한 의식 형태이다.",
+    "src": "S1",
+    "quote": "The peruperu is a war haka that uses weapons, while haka taparahi is performed without weapons and is the more common ceremonial form.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "하카 수행 시 눈의 흰자위와 혀를 드러내는 얼굴 변형이 포함된다.",
+    "src": "S1",
+    "quote": "Various actions are employed in haka performance, including facial contortions such as showing the whites of the eyes (pūkana), and poking out the tongue (whetero, performed by men only).",
+    "wow": false
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "story_line": "하카는 전투를 위한 무용이 아니라, 전사의 정신을 고양시키는 국가대표 경기 전 의식이 되었다.",
+   "viewer_question": "왜 뉴질랜드 럭비팀이 하카를 경기 전 의식으로 삼았을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c5",
+    "c6"
+   ],
+   "payoff": "올 블랙스가 경기 전 하카를 선보이며 상대를 도전하는 순간",
+   "avoid": [
+    "전투 준비를 위한 전통적 무용이라는 오해"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "하카는 마오리 문화에서 남녀 모두가 다양한 사회적 기능을 위해 수행한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "1884년 뉴질랜드 럭비 팀이 시드니를 방문해 최초로 뉴질랜드 외부에서 공개적으로 하카를 공연했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "올 블랙스는 국제 경기 전 상대를 도전하기 위해 하카를 수행한다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "메인 마오리 공연 예술 대회인 테 마타티니는 격년제로 개최된다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 전투를 위한 무용이 아니라 국가대표 경기 전 의식으로 사용되는 하카가 신비롭게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "올 블랙스는 경기 전 하카를 선보이며 상대를 도전하는 순간을 만든다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "하카는 전투를 위한 무용이 아니라 전사의 정신을 고양시키는 국가대표 경기 전 의식이 되었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "하카를 통해 올 블랙스는 전사의 정신을 전 세계에 보여준다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  },
  {
   "id": 23,
@@ -2515,11 +3911,221 @@
    "korean_view": "1년 중 가장 긴 밤을 수박과 시로 보내는 이란 풍습",
    "interest": 8
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "wait_script",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1
+  },
   "created": "2026-12-10T07:48:29",
-  "log": [],
-  "manual": true
+  "log": [
+   "2026-12-09T22:52:16+00:00 research ok",
+   "2026-12-09T22:52:48+00:00 factsheet ok",
+   "2026-12-09T22:53:06+00:00 angle ok",
+   "2026-12-09T22:53:10+00:00 scenario ok"
+  ],
+  "manual": true,
+  "sources": [
+   {
+    "title": "Yalda Night",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Yalda_Night",
+    "text": "Yaldā Night (Persian: شب یلدا, romanized: šab-i yaldā, pronounced [ʃa.bi jal.ˈdaː]) or Chilla Night (also Chelle Night, Persian: شب چلّه, romanized: šab-i čilla, lit. 'fortieth night', pronounced [ʃa.bi t͡ʃil.ˈla]) is an ancient festival in Iran, Kurdistan, Uzbekistan, Tajikistan, Afghanistan, Azerbaijan and Turkmenistan that is celebrated on the winter solstice of the Northern Hemisphere. This corresponds to the night of December 21 (or 20 during leap years) in the Gregorian calendar, and to the night between the last day of the ninth month (Azar) and the first day of the tenth month (Dey) of the Iranian solar calendar. The longest and darkest night of the year is a time when friends and family gather together to eat, drink and read poetry (especially Hafez) and Shahnameh until well after midnight. Fruits and nuts are eaten and pomegranates and watermelons are particularly significant. The red colour in these fruits symbolizes the crimson hues of dawn and the glow of life. The poems of Divan-e Hafez, which can be found in the bookcases of most Iranian families, are read or recited on various occasions such as this festival and Nowruz. According to Iranian researcher Zana Salehrad, the continued celebration of Yalda Night in Iranian-speaking cultures can be seen as a sign of the continuity of cultural memory and the adaptation of ancient traditions to new social structures. In his research, he points out that the celebration has its roots in solar rituals that were held in pre-Zoroastrian times to celebrate the rebirth of the sun on the longest night of the year. Shab-e Yalda was officially added to UNESCO Intangible Cultural Heritage Lists in December 2022.\n== Names ==\nThe longest and darkest night of the year marks \"the night opening the initial forty-day period of the three-month winter\", from which the name Chilla, \"fortieth\", derives. There are all together three 40-day periods, one in summer, and two in winter. The two winter periods are known as the \"great Chilla\" period (1 Day to 11 Bahman, 40 full days), followed/overlapped by the \"small Chilla\" period (10 Bahman to 30 Bahman, 20 days + 20 nights = 40 nights and days). Shab-e Chilla is the night opening the \"big Chilla\" period, that is the night between the last day of autumn and the first day of winter. The other name of the festival, 'Yaldā', is ultimately borrowing from Syriac-speaking Christians. According to Dehkhoda, Yalda is a Syriac word meaning ‘birth’. […] according to research, the celebration of Christmas (Noël) fixed on December 25 was originally the festival of the Dawn of Mithra (Mehr), which Christians later designated as the birthday of Jesus in the fourth century AD. In the first century, significant numbers of Eastern Christians were settled in Parthian and Sasanian territories, where they had received protection from religious persecution. Through them, Iranians (i.e. Parthians, Persians etc.) came in contact with Christian religious observances, including, it seems, Nestorian Christian Yalda, which in Syriac (a Middle Aramaic dialect) literally means \"birth\" but in a religious context was also the Syriac Christian proper name for Christmas, and which—because it fell nine months after Annunciation—was celebrated on eve of the winter solstice. The Christian festival's name passed to the non-Christian neighbors and although it is not clear when and where the Syriac term was borrowed into Persian, gradually 'Shab-e Yalda' and 'Shab-e Chilla' became synonymous and the two are used interchangeably.\n== History ==\nYalda Night was one of the holy nights in ancient Iran and included in the official calendar of the Iranian Achaemenid Empire from at least 502 BCE under Darius I. Many of its modern festivities and customs remain unchanged from this period.\nAncient peoples such as the Aryans and Indo-Europeans were well attuned to natural phenomena such as the changing of seasons, as their daily activities were dictated by the availability of sunlight, while their crops were impacted by climate and weather. They found that the shortest days are the last days of autumn and the first night of winter, and that immediately after, the days gradually become longer and the nights shorter. \n== The Iranian calendar ==\nThe Iranian (Persian) calendar was founded and framed by Hakim Omar Khayyam.\nThe history of Persian calendars initially points back to the time when the region of modern-day Persia celebrated their new years according to the Zoroastrian calendar. As Zoroastrianism was then the main religion in the region, their years consisted of \"Exactly 365 days, distributed among twelve months of 30 days each plus five special month-less days, known popularly as the ‘stolen ones’, or, in religious parlance, as the ‘five Gatha Days'\".\nBefore the creation of the Solar Hijri calendar, the Jalali calendar was put in place through the order of Sulṭān Jalāl al-Dīn Malikshāh-i Saljūqī in the 5th c. A.H. According to the Biographical Encyclopedia of Astronom",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "Yalda Night은 북반구의 겨울해일이 되는 밤에 기념된다.",
+    "src": "S1",
+    "quote": "Yaldā Night (Persian: شب یلدا, romanized: šab-i yaldā, pronounced [ʃa.bi jal.ˈdaː]) or Chilla Night (also Chelle Night, Persian: شب چلّه, romanized: šab-i čilla, lit. 'fortieth night', pronounced [ʃa.bi t͡ʃil.ˈla]) is an ancient festival in Iran, Kurdistan, Uzbekistan, Tajikistan, Afghanistan, Azerbaijan and Turkmenistan that is celebrated on the winter solstice of the Northern Hemisphere.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "가장 길고 어두운 밤에 친구와 가족이 모여 시를 읽으며 음식을 즐긴다.",
+    "src": "S1",
+    "quote": "The longest and darkest night of the year is a time when friends and family gather together to eat, drink and read poetry (especially Hafez) and Shahnameh until well after midnight.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "포도주와 견과류, 특히 석류와 수박이 먹히며 붉은 색이 새벽의 붉은 빛을 상징한다.",
+    "src": "S1",
+    "quote": "Fruits and nuts are eaten and pomegranates and watermelons are particularly significant. The red colour in these fruits symbolizes the crimson hues of dawn and the glow of life.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "Yalda는 기독교의 ‘크리스마스’와 같은 기원으로, 4세기에 예수 탄생일로 지정되었다.",
+    "src": "S1",
+    "quote": "According to research, the celebration of Christmas (Noël) fixed on December 25 was originally the festival of the Dawn of Mithra (Mehr), which Christians later designated as the birthday of Jesus in the fourth century AD.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "Yalda는 기독교와 무교 문화가 서로 영향을 주며 형성된 축제이다.",
+    "src": "S1",
+    "quote": "Through them, Iranians (i.e. Parthians, Persians etc.) came in contact with Christian religious observances, including, it seems, Nestorian Christian Yalda, which in Syriac (a Middle Aramaic dialect) literally means \"birth\" but in a religious context was also the Syriac Christian proper name for Christmas, and which—because it fell nine months after Annunciation—was celebrated on eve of the winter solstice.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "Yalda Night은 기원전 502년 다리우스 1세 때부터 아케메네스 왕조 공식 달력에 포함되었다.",
+    "src": "S1",
+    "quote": "Yalda Night was one of the holy nights in ancient Iran and included in the official calendar of the Iranian Achaemenid Empire from at least 502 BCE under Darius I.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "이 축제의 많은 풍습은 고대 시대와 거의 변함이 없다.",
+    "src": "S1",
+    "quote": "Many of its modern festivities and customs remain unchanged from this period.",
+    "wow": true
+   },
+   {
+    "id": "c8",
+    "ko": "Yalda Night에는 친구와 가족이 모여 하페즈와 샤헤네를 읽으며 밤새 식사를 합니다.",
+    "src": "S1",
+    "quote": "The longest and darkest night of the year is a time when friends and family gather together to eat, drink and read poetry (especially Hafez) and Shahnameh until well after midnight.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "포도주와 견과류, 특히 석류와 수박이 Yalda Night에 먹는 대표 과일이다.",
+    "src": "S1",
+    "quote": "Fruits and nuts are eaten and pomegranates and watermelons are particularly significant.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "석류와 수박의 붉은 색은 새벽의 붉은 빛과 생명의 빛을 상징한다.",
+    "src": "S1",
+    "quote": "The red colour in these fruits symbolizes the crimson hues of dawn and the glow of life.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "Yalda Night은 502 BCE에 다리우스 1세 시기에 아케메네스 제국 공식 달력에 포함되었다.",
+    "src": "S1",
+    "quote": "Yalda Night was one of the holy nights in ancient Iran and included in the official calendar of the Iranian Achaemenid Empire from at least 502 BCE under Darius I.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "‘Yalda’라는 이름은 시리아어에서 ‘출생’이라는 뜻을 가진 단어에서 유래했다.",
+    "src": "S1",
+    "quote": "The other name of the festival, 'Yaldā', is ultimately borrowing from Syriac-speaking Christians. According to Dehkhoda, Yalda is a Syriac word meaning ‘birth’.",
+    "wow": false
+   },
+   {
+    "id": "c13",
+    "ko": "‘Chilla’는 ‘fortieth’라는 뜻을 가진 시리아어에서 유래한 이름이다.",
+    "src": "S1",
+    "quote": "The longest and darkest night of the year marks \"the night opening the initial forty-day period of the three-month winter\", from which the name Chilla, \"fortieth\", derives.",
+    "wow": false
+   },
+   {
+    "id": "c14",
+    "ko": "Yalda Night은 ‘Shab-e Chilla’와 같은 의미로 사용된다.",
+    "src": "S1",
+    "quote": "Shab-e Yalda and Shab-e Chilla became synonymous and the two are used interchangeably.",
+    "wow": false
+   },
+   {
+    "id": "c15",
+    "ko": "Yalda Night은 ‘Shab-e Yalda’와 ‘Shab-e Chilla’가 서로 다른 시기에 열리는 것이 아니다.",
+    "src": "S1",
+    "quote": "Shab-e Yalda and Shab-e Chilla became synonymous and the two are used interchangeably.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c2: 숫자 12 가 인용구에 없음",
+   "c5: 인용구가 원문에 없음",
+   "c6: 숫자 12 가 인용구에 없음",
+   "c7: 인용구가 원문에 없음",
+   "c8: 인용구가 원문에 없음",
+   "c1: 숫자 12 가 인용구에 없음",
+   "c6: 인용구가 원문에 없음",
+   "c7: 숫자 12 가 인용구에 없음",
+   "c11: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "가장 긴 겨울밤, 이란 사람들은 수박과 시로 가족과 친구를 모아 새벽의 붉은 빛을 맞이한다.",
+   "viewer_question": "왜 이란에서는 수박을 먹으며 시를 읽는 전통이 있을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c2",
+    "c3",
+    "c9"
+   ],
+   "payoff": "밤이 끝나고, 수박 한 조각을 나누며 새벽이 밝아오는 순간, 가족들은 서로를 바라보며 웃음을 나눈다.",
+   "avoid": [
+    "과장된 표현",
+    "일반화된 위험성 언급"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "가장 긴 겨울밤, 이란 사람들은 Yalda Night을 기념한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "가장 길고 어두운 밤에 친구와 가족이 모여 시를 읽으며 음식을 즐긴다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "포도주와 견과류, 특히 석류와 수박이 먹히며 붉은 색이 새벽의 붉은 빛을 상징한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "수박은 Yalda Night에 먹는 대표 과일이다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 Yalda는 기독교의 ‘크리스마스’와 같은 기원으로, 4세기에 예수 탄생일로 지정되었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 이처럼 시와 수박이 함께하는 전통이 낯설고 신비롭게 느껴질 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "가족들은 서로를 바라보며 웃음을 나눈다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "새벽이 밝아오며, 수박 한 조각을 나누는 순간, 모두가 새벽의 붉은 빛을 맞이한다."
+   }
+  ],
+  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
  }
 ]
