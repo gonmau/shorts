@@ -2383,13 +2383,13 @@
    "interest": 8
   },
   "stage": "critique",
-  "status": "active",
+  "status": "review",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -2562,9 +2562,30 @@
     "note": "전통과 변신이 공존하는 Gurn 챔피언십은 끝까지 눈을 뗄 수 없는 장면으로 마무리된다."
    }
   ],
-  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
+  "review_note": "근거 없음 의심: 1번 claims 19 titles without evidence; 9번 mentions only 1986, 1987, 2024 but not total 19",
   "narration": "가장 못생긴 표정을 짓는 대회에서 한 남자가 세계 챔피언을 무려 19번이나 차지했습니다. 영국 에그리먼트 크랩 페어에서 매년 열리는 '거닝' 세계 선수권 이야기입니다. 이 축제는 1267년 헨리 3세가 왕실 헌장을 내린 때부터 이어져 왔습니다. 거닝의 기본 동작은 아래턱을 최대한 앞으로, 위로 내밀어 아랫입술로 윗입술을 덮는 것입니다. 그런데 이 대회에서는 이가 없는 사람이 더 성공하는 경우가 많습니다. 턱을 더 높이 올릴 공간이 생기기 때문입니다. 실제로 한 참가자는 2000년에 얼굴을 더 쉽게 움직이려고 이를 뽑은 것으로 유명합니다. 이가 없는 노인 참가자는 아랫입술로 콧구멍까지 완전히 덮는 표정도 지을 수 있습니다. 가장 많이 우승한 토미 매티슨은 1986년과 1987년에 처음 우승했고, 가장 최근 우승은 2024년이었습니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 1,
+     "why": "claims 19 titles without evidence"
+    },
+    {
+     "n": 9,
+     "why": "mentions only 1986, 1987, 2024 but not total 19"
+    }
+   ],
+   "off_topic": [],
+   "flow": 7,
+   "weak": [
+    2,
+    5,
+    6
+   ],
+   "score": 7,
+   "round": 1
+  }
  },
  {
   "id": 16,
@@ -2577,13 +2598,13 @@
    "interest": 8
   },
   "stage": "critique",
-  "status": "active",
+  "status": "review",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -2762,9 +2783,62 @@
     "note": "결국 그들은 색깔 코드를 붙여 한 번에 200,000개의 상자를 정리해 배달한다."
    }
   ],
-  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
+  "review_note": "근거 없음 의심: 1번 The claim that 1890 saw a group of about a hundred men starting a lunch delivery service in Mumbai is not supported by the fact table, which attributes the start to Mahadeo Havaji Bachche but does not specify the year 1890 or the exact number of men.; 2번 The statement that 'Dabawalla' refers to workers delivering hot lunches in Mumbai and Karachi is partially supported, but the fact table does not mention Karachi and the term 'Dabawalla' is not explicitly defined as such.; 3번 The fact table does not mention the use of trains for delivery; it only states bicycles are used.",
   "narration": "1890년, 남자 약 백 명이 뭄바이에서 점심 도시락 배달을 시작했습니다. 이들이 바로 '다바왈라'로, 인도 뭄바이와 파키스탄 카라치 같은 도시에서 집과 식당의 따뜻한 점심을 직장인에게 전해 줍니다. 도시락은 늦은 아침에 모아서 주로 자전거와 기차로 나르고, 오후에는 빈 통을 다시 거둬 갑니다. 그런데 수많은 도시락이 주인을 찾아가는 비결은 색깔 코드입니다. 이 색깔 코드가 목적지와 받는 사람을 구분해 줍니다. 요즘은 문자 메시지로도 배달 요청을 받습니다. 대부분 15세에서 20세 사이에 이 일을 시작합니다. 또 다바왈라 대부분은 서로 친척이고, 푸네 근처의 같은 작은 마을 출신입니다. 점심을 나르는 이 조직은 같은 마을의 가족들이 이어 가고 있습니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 1,
+     "why": "The claim that 1890 saw a group of about a hundred men starting a lunch delivery service in Mumbai is not supported by the fact table, which attributes the start to Mahadeo Havaji Bachche but does not specify the year 1890 or the exact number of men."
+    },
+    {
+     "n": 2,
+     "why": "The statement that 'Dabawalla' refers to workers delivering hot lunches in Mumbai and Karachi is partially supported, but the fact table does not mention Karachi and the term 'Dabawalla' is not explicitly defined as such."
+    },
+    {
+     "n": 3,
+     "why": "The fact table does not mention the use of trains for delivery; it only states bicycles are used."
+    },
+    {
+     "n": 4,
+     "why": "The fact table does not provide evidence that color codes are used to identify destinations and recipients; it only states that lunch boxes use color codes and symbols."
+    },
+    {
+     "n": 5,
+     "why": "The fact table does not confirm that color codes identify destinations and recipients."
+    },
+    {
+     "n": 6,
+     "why": "The fact table does not mention SMS delivery requests."
+    },
+    {
+     "n": 7,
+     "why": "The fact table states that Dabawallas typically start working between ages 15 and 20, but does not confirm that this is the majority."
+    },
+    {
+     "n": 8,
+     "why": "The fact table does not state that most Dabawallas are relatives from the same small village near Pune; it only mentions that they belong to the Barakari religious group in Maharashtra."
+    },
+    {
+     "n": 9,
+     "why": "The fact table does not support the claim that the organization is continued by families from the same village."
+    }
+   ],
+   "off_topic": [
+    3,
+    5,
+    6,
+    8,
+    9
+   ],
+   "flow": 6,
+   "weak": [
+    "Sentence 1 is too vague and lacks a hook; sentence 3 repeats the idea of collecting lunch boxes late in the morning without adding new information; sentence 4 and 5 are redundant; sentence 7 repeats the age range already mentioned; sentence 8 repeats the family connection already stated; sentence 9 repeats the family continuity without new detail."
+   ],
+   "score": 7,
+   "round": 1
+  }
  },
  {
   "id": 17,
@@ -2777,13 +2851,13 @@
    "interest": 8
   },
   "stage": "critique",
-  "status": "active",
+  "status": "review",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -2949,9 +3023,36 @@
     "note": "마지막 순간까지 숨이 막히는 스릴은 여전히 우리를 사로잡는다."
    }
   ],
-  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
+  "review_note": "근거 없음 의심: 2번 Latin origin of 'Palio' not supported by fact table; 5번 Statement that the race does not end is not supported by any fact; 9번 Claim that Siena still runs the 90‑second race is not in the fact table",
   "narration": "기수가 없어도 말이 먼저 결승선을 넘으면 우승하는 경주가 있습니다. 이탈리아 시에나의 '팔리오'로, 이름은 라틴어 '팔리움'에서 왔고 매년 7월 2일과 8월 16일 두 번 열립니다. 경주는 광장을 세 바퀴 도는데, 보통 90초를 넘기지 않습니다. 그런데 광장의 급한 회전 구간이 위험해서 기수 몇 명이 말에서 떨어지는 일이 흔합니다. 그래도 경주는 끝나지 않습니다. 말이 우승하는 데 기수가 꼭 필요하지는 않기 때문입니다. 그래서 빈 말이 결승선을 통과하는 모습도 드물지 않게 볼 수 있습니다. 지금과 같은 형태의 팔리오, 즉 '팔리오 알라 톤다'는 1633년에 처음 열렸습니다. 시에나는 이 90초짜리 경주를 지금도 광장에서 이어 가고 있습니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 2,
+     "why": "Latin origin of 'Palio' not supported by fact table"
+    },
+    {
+     "n": 5,
+     "why": "Statement that the race does not end is not supported by any fact"
+    },
+    {
+     "n": 9,
+     "why": "Claim that Siena still runs the 90‑second race is not in the fact table"
+    }
+   ],
+   "off_topic": [
+    5,
+    9
+   ],
+   "flow": 6,
+   "weak": [
+    "5",
+    "9"
+   ],
+   "score": 7,
+   "round": 1
+  }
  },
  {
   "id": 18,
@@ -2964,13 +3065,13 @@
    "interest": 8
   },
   "stage": "critique",
-  "status": "active",
+  "status": "review",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -3151,9 +3252,39 @@
     "note": "큰 종이 울리며 모두가 함께 전통 춤을 추는 장면으로 마무리된다."
    }
   ],
-  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
+  "review_note": "근거 없음 의심: 1번 Large bell not mentioned in fact table; 2번 Dancing not mentioned in fact table; 4번 Two-faced mask not mentioned in fact table",
   "narration": "온몸을 덮는 의상에 큰 종을 차고 마을을 도는 불가리아 남자들이 있습니다. '쿠케리'라고 불리는 이들은 새해 전후와 사순절 전에 마을을 걸으며 춤을 춥니다. 목적은 의상과 종소리로 악령을 쫓는 것입니다. 의상은 몸 대부분을 덮고, 동물 모양으로 장식한 나무 가면에는 얼굴이 둘 달린 것도 있습니다. 허리띠에는 큰 종을 답니다. 그런데 이들은 전통적으로 밤에 사람들 집을 찾아갔습니다. 태양이 길에서 그들을 붙잡지 못하게 하려는 것이었습니다. 쿠케리는 다가오는 한 해 동안 마을에 풍년과 건강, 행복을 가져온다고 믿어졌습니다. 이름도 슬라브어로 악령을 뜻하는 옛말에서 왔을 가능성이 있습니다. 풀이하면 '악령을 쫓는 사람'이라는 뜻이 됩니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 1,
+     "why": "Large bell not mentioned in fact table"
+    },
+    {
+     "n": 2,
+     "why": "Dancing not mentioned in fact table"
+    },
+    {
+     "n": 4,
+     "why": "Two-faced mask not mentioned in fact table"
+    },
+    {
+     "n": 7,
+     "why": "Reason about sun not mentioned in fact table"
+    }
+   ],
+   "off_topic": [],
+   "flow": 6,
+   "weak": [
+    "1",
+    "2",
+    "4",
+    "7"
+   ],
+   "score": 6,
+   "round": 1
+  }
  },
  {
   "id": 19,
@@ -3166,13 +3297,13 @@
    "interest": 8
   },
   "stage": "critique",
-  "status": "active",
+  "status": "review",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -3339,9 +3470,33 @@
     "note": "이 전통은 마을 사람들의 신앙과 연합을 상징합니다."
    }
   ],
-  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
+  "review_note": "근거 없음 의심: 3번 No evidence of red/yellow clothing or whips in the facts.; 5번 Facts do not mention mattresses or that babies are born within the last year.; 10번 The protective interpretation is not directly supported by the provided facts.",
   "narration": "1620년부터 이어졌다는 스페인 축제에서는 악마 분장을 한 남자들이 아기 위를 뛰어넘습니다. 이름은 '엘 콜라초', 말 그대로 '악마의 점프'입니다. 붉은색과 노란색 옷을 입은 악마들은 채찍과 커다란 캐스터네츠를 들고 있습니다. 점프 전에는 구경꾼들을 놀리다가, 북 치는 사람이 도착하면 점프가 시작됩니다. 뛰어넘는 대상은 지난 한 해 안에 태어난 아기들로, 바닥의 매트리스 위에 누워 있습니다. 그런데 이 점프에는 의미가 있습니다. 악마가 아기의 죄를 흡수해서 가져간다는 상징입니다. 이 전통의 정확한 기원은 알려져 있지 않습니다. 다만 아기의 원죄를 없애고 평생 병과 악령을 막아 준다는 설이 있습니다. 그래서 악마가 아기를 뛰어넘는 장면이 오히려 보호 의식이 됩니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 3,
+     "why": "No evidence of red/yellow clothing or whips in the facts."
+    },
+    {
+     "n": 5,
+     "why": "Facts do not mention mattresses or that babies are born within the last year."
+    },
+    {
+     "n": 10,
+     "why": "The protective interpretation is not directly supported by the provided facts."
+    }
+   ],
+   "off_topic": [],
+   "flow": 7,
+   "weak": [
+    "6",
+    "10"
+   ],
+   "score": 7,
+   "round": 1
+  }
  },
  {
   "id": 20,
@@ -3353,32 +3508,26 @@
    "korean_view": "손 대신 발가락으로 겨루는 세계 선수권",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:50:39+00:00 research ok",
    "2026-12-09T22:50:51+00:00 factsheet ok",
    "2026-12-09T22:51:03+00:00 angle ok",
-   "2026-12-09T22:51:06+00:00 scenario ok"
+   "2026-12-09T22:51:06+00:00 scenario ok",
+   "2026-12-09T22:58:18+00:00 critique ok",
+   "2026-12-09T22:59:27+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Toe wrestling",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Toe_wrestling",
-    "text": "Toe wrestling is a sport in which two opponents lock toes and attempt to pin each other's feet down, similar to arm wrestling. The World Toe Wrestling Federation holds annual world championships in Derbyshire, England. \n== History ==\nToe wrestling was created in 1974 by drinkers who were frustrated about the World Cup and wanted a sport in which the British would dominate. The year after the sport's debut competition, which was held in the Ye Olde Royal Oak Inn in Staffordshire, the winner was Canadian. \nThe World Toe Wrestling Championship is held annually in Derbyshire, England. The most prolific player is superchampion Alan \"Nasty\" Nash, with at least fourteen wins, called golden toes. Other successful toe wrestlers include Lisa \"Twinkletoes\" Shenton and Ben \"Toe-tal Destruction\" Woodroffe. Alan \"Nasty\" Nash and Ben \"Toe-tal Destruction\" Woodroffe, the co-owners of The World Toe Wrestling Federation, train regularly and have suffered toe wrestling injuries. Nash has broken at least four toes, and Woodroffe's ankle has snapped in two places. Woodruffe had his toenails surgically removed.\nThe Championship celebrated its fiftieth anniversary in 2024, welcoming international competitors from India, China, and the United States.  \n== Rules ==\nThe official rules of toe wrestling include a ban on stimulants. Referees check feet for warts and infections before competition. Rounds begin when the referee shouts \"toes away\". Players link toes and each must keep their foot flat against their competitor's while attempting to bring the opposite player's foot to the wall of the \"toedium\". Three rounds are played, and wrestlers alternate feet each round: first right foot, then left, then right again if necessary. \n",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -3522,8 +3671,23 @@
    }
   ],
   "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
-  "narration": "1974년, 월드컵에 실망한 술꾼들이 영국인이 이길 수 있는 스포츠를 직접 만들었습니다. 그렇게 생긴 것이 발가락 씨름, '토 레슬링'입니다. 두 사람이 발가락을 서로 걸고, 팔씨름처럼 상대의 발을 눌러 넘기면 이깁니다. 세계 선수권은 매년 잉글랜드 더비셔에서 열립니다. 그런데 생각보다 거친 경기라서, 심판이 경기 전에 선수들 발에 사마귀나 감염이 없는지 검사합니다. 세계 토 레슬링 연맹을 공동 운영하는 앨런 내시는 지금까지 발가락을 최소 네 개 부러뜨렸습니다. 또 다른 공동 운영자 벤 우드로프는 발목이 두 군데 부러졌고, 발톱은 수술로 제거했습니다. 월드컵에 삐친 술꾼들의 장난에서 시작된 경기가 이제는 발 검사와 자극제 금지 규칙까지 갖췄습니다.",
-  "script_issues": []
+  "narration": "1974년, 월드컵에 실망한 술꾼들이 영국인이 이길 수 있는 스포츠를 직접 만들었습니다. 그렇게 생긴 것이 발가락 씨름, '토 레슬링'입니다. 두 사람이 발가락을 서로 걸고, 팔씨름처럼 상대의 발을 눌러 넘기면 이깁니다. 세계 선수권은 매년 잉글랜드 더비셔에서 열립니다. 세계 토 레슬링 연맹을 공동 운영하는 앨런 내시는 지금까지 발가락을 최소 네 개 부러뜨렸습니다. 또 다른 공동 운영자 벤 우드로프는 발목이 두 군데 부러졌고, 발톱은 수술로 제거했습니다. 월드컵에 삐친 술꾼들의 장난에서 시작된 경기가 이제는 발 검사와 자극제 금지 규칙까지 갖췄습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "off_topic": [],
+   "flow": 8,
+   "weak": [
+    "3",
+    "5"
+   ],
+   "score": 8,
+   "round": 1
+  },
+  "removed_sentences": [
+   "그런데 생각보다 거친 경기라서, 심판이 경기 전에 선수들 발에 사마귀나 감염이 없는지 검사합니다."
+  ],
+  "db_index": 1024
  },
  {
   "id": 21,
@@ -3536,13 +3700,13 @@
    "interest": 8
   },
   "stage": "critique",
-  "status": "active",
+  "status": "review",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -3722,9 +3886,40 @@
     "note": "마지막 장면은 화려한 모자와 드럼 비트에 맞춰 주먹을 던지는 무용수들의 춤으로 마무리된다."
    }
   ],
-  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
+  "review_note": "근거 없음 의심: 1번 ‘케추아어로 '만남'이라는 뜻의 의례가 안데스에서는 주먹다짐으로 이어집니다.'는 c1에서 'Tinku는 만남-조우'라고만 명시하고 주먹다짐과 연결된 근거가 없음.; 5번 ‘결국 여성들도 싸움에 함께 뛰어듭니다.’는 사실표에 없으며 여성들이 싸움에 참여한다는 근거가 없음.; 7번 ‘푸투투라는 나팔을 불어 띤쿠 모임을 알리고 농부들을 불러 모았습니다.’는 c5에서 Pututu 트럼펫이 사용된다고만 언급하고 ‘농부들을 소집’이라는 표현은 근거가 없음.",
   "narration": "케추아어로 '만남'이라는 뜻의 의례가 안데스에서는 주먹다짐으로 이어집니다. 볼리비아의 '띤쿠'입니다. 서로 다른 공동체의 남녀가 만나 먼저 춤을 추며 축제를 시작합니다. 그런데 여성들이 원을 만들어 노래하는 동안, 남성들이 서로 싸우기 시작합니다. 결국 여성들도 싸움에 함께 뛰어듭니다. 이런 큰 띤쿠는 포토시에서 5월 첫 몇 주 동안 열립니다. 옛날에는 푸투투라는 나팔을 불어 띤쿠 모임을 알리고 농부들을 불러 모았습니다. 띤쿠 춤을 출 때 남성들은 무릎을 굽힌 채 원을 돌며 주먹을 내던집니다. 반면 이 의례를 본뜬 축제용 춤 띤쿠는 실제로 싸우지 않습니다. 대신 점프할 때마다 발을 쾅 구르고 주먹을 내질러 의례의 폭력을 표현합니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 1,
+     "why": "‘케추아어로 '만남'이라는 뜻의 의례가 안데스에서는 주먹다짐으로 이어집니다.'는 c1에서 'Tinku는 만남-조우'라고만 명시하고 주먹다짐과 연결된 근거가 없음."
+    },
+    {
+     "n": 5,
+     "why": "‘결국 여성들도 싸움에 함께 뛰어듭니다.’는 사실표에 없으며 여성들이 싸움에 참여한다는 근거가 없음."
+    },
+    {
+     "n": 7,
+     "why": "‘푸투투라는 나팔을 불어 띤쿠 모임을 알리고 농부들을 불러 모았습니다.’는 c5에서 Pututu 트럼펫이 사용된다고만 언급하고 ‘농부들을 소집’이라는 표현은 근거가 없음."
+    },
+    {
+     "n": 10,
+     "why": "‘발을 쾅 구르고 주먹을 내질러 의례의 폭력을 표현합니다.’는 c12에서 ‘발을 차고 주먹을 던지며 전통적 전투의 폭력을 상징한다’는 내용이지만 ‘발을 쾅 구르다’는 표현은 근거가 없음."
+    }
+   ],
+   "off_topic": [
+    6
+   ],
+   "flow": 6,
+   "weak": [
+    "3",
+    "4",
+    "8"
+   ],
+   "score": 7,
+   "round": 1
+  }
  },
  {
   "id": 22,
@@ -3736,32 +3931,26 @@
    "korean_view": "전사의 춤이 국가대표 경기 전 의식이 된 이유",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:51:44+00:00 research ok",
    "2026-12-09T22:51:54+00:00 factsheet ok",
    "2026-12-09T22:52:06+00:00 angle ok",
-   "2026-12-09T22:52:16+00:00 scenario ok"
+   "2026-12-09T22:52:16+00:00 scenario ok",
+   "2026-12-09T22:59:28+00:00 critique ok",
+   "2026-12-09T23:00:51+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Haka",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Haka",
-    "text": "Haka (; singular and plural haka, in both Māori and New Zealand English) are a variety of ceremonial dances in Maoli, Maohi, and Māori culture. A performance art, haka are often performed by a group, with vigorous movements and stamping of the feet with rhythmically shouted accompaniment. Haka have been traditionally performed by both men and women for a variety of social functions throughout Polynesia. They are performed to welcome distinguished guests, or to acknowledge great achievements, occasions, or funerals.\nIn New Zealand, kapa haka groups are common in schools. The main Māori performing arts competition, Te Matatini, takes place every two years.\nThe first recorded public performances of a group haka outside of New Zealand were made in 1884 by the New Zealand rugby union team during its visit to Sydney in Australia. New Zealand sports teams' practice of performing a haka to challenge opponents before international matches has made the dance form more widely known around the world, particularly by the New Zealand rugby union team (known as the All Blacks). Although popularly associated with the traditional battle preparations of male warriors, conceptions that haka are typically war dances are considered erroneous by Māori scholars, alongside the inaccurate performance of haka by non-Māori.\n== Etymology ==\nThe group of people performing a haka is referred to as a kapa haka (kapa meaning group or team, and also rank or row). The Māori word haka has cognates in other Polynesian languages, for example: Samoan saʻa (saʻasaʻa), Tokelauan haka, Rarotongan ʻaka, Hawaiian haʻa, Marquesan haka, meaning 'to be short-legged' or 'dance'; all from Proto-Polynesian saka, from Proto-Malayo-Polynesian sakaŋ, meaning 'bowlegged'.\n== History and practice ==\n=== Overview ===\nHaka is a form of indigenous dance that encompasses multiple ceremonial purposes in Māori culture. As Nathan Matthew explains, \"it is a posture dance accompanied by chanted or shouted song... One of the main characteristics of haka are that actions involving all parts of the body are used to emphasise the words.\"\n=== Origins in Māori tradition ===\nAccording to Māori tradition, haka originated from a creation story. The sun god, Tama-nui-te-rā, had two wives, the Summer Maid, Hine-raumati, and the Winter Maid, Hine-takurua. Haka originated in the coming of Hine-raumati, whose presence on still, hot days was revealed in a quivering appearance in the air. This was haka of Tāne-rore, the son of Hine-raumati and Tama-nui-te-rā. Hyland comments that \"the haka is (and also represents) a natural phenomena  [sic]; on hot summer days, the 'shimmering' atmospheric distortion of air emanating from the ground is personified as 'Te Haka a Tānerore'\".\n=== Types and functions ===\nHaka includes various forms serving different ceremonial purposes. These functions include:\nwelcoming guests (haka pōwhiri),\nfare-welling and mourning the deceased (waiata tangi),\ngiving advice or instructions (waiata tohutohu),\nrestoring self-respect (pātere),\nintimidating adversaries (peruperu – war dance),\nand transmitting social and political messages (haka taparahi, ngeri).\nThe peruperu is a war haka that uses weapons, while haka taparahi is performed without weapons and is the more common ceremonial form. Other forms include:\ntūtū ngārahu (similar to peruperu but with sideways jumping),\nwhakatū waewae (like peruperu with no jumping),\nmanawa wera (like ngeri with no set actions, usually ceremonial and connected with death), and\nkaioraora (hatred or venting haka).\n=== Performance elements ===\nVarious actions are employed in haka performance, including facial contortions such as showing the whites of the eyes (pūkana), and poking out the tongue (whetero, performed by men only), and a wide variety of vigorous body actions such as slapping the hands against the body and stomping of the feet. The body serves as the instrument and vessel of delivery, with the key aspect being the words and the message they contain.\n=== 18th and 19th centuries ===\nThe earliest Europeans to witness haka described them as being \"vigorous\" and \"ferocious\". Joseph Banks, who accompanied James Cook on his first voyage to New Zealand in 1769, later recorded:\nThe War Song and dance consists of Various contortions of the limbs during which the tongue is frequently thrust out incredibly far and the orbits of the eyes enlarged so much that a circle of white is distinctly seen round the Iris: in short nothing is omitted which can render a human shape frightful and deformed, which I suppose they think terrible.\nFrom their arrival in the early 19th century, Christian missionaries tried to eradicate haka, along with other forms of Māori culture that they saw as conflicting with Christian beliefs and practice. Henry Williams, the leader of the Church Missionary Society mission in New Zealand, aimed to replace haka and traditional Māori chants (waiata) with hymns. Missionaries also encouraged European harmonic singing as p",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -3923,7 +4112,16 @@
   ],
   "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
   "narration": "하카가 전쟁 직전의 전사 춤이라는 생각은 마오리 학자들이 오해라고 말합니다. 하카는 전통적으로 남녀 모두가 여러 사회적 목적으로 춰 왔습니다. 귀한 손님을 맞이할 때, 큰 업적과 행사, 장례식을 기릴 때도 하카를 춥니다. 무기를 쓰는 전투 하카 '퍼루페루'가 있긴 하지만, 무기 없이 추는 '타파라히'가 더 흔한 의식 형태입니다. 전신을 쓰는 동작에는 눈의 흰자위를 드러내거나 혀를 내미는 표정도 들어갑니다. 뉴질랜드 학교에도 하카를 하는 단체, '카파 하카'가 흔합니다. 그런데 이 춤을 세계에 알린 건 스포츠였습니다. 1884년 뉴질랜드 럭비 팀이 시드니를 방문해, 뉴질랜드 밖에서 처음으로 기록된 단체 하카를 공개 공연했습니다. 지금도 올 블랙스는 국제 경기 전에 상대에게 도전하는 뜻으로 하카를 춥니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "off_topic": [],
+   "flow": 8,
+   "weak": [],
+   "score": 8,
+   "round": 1
+  },
+  "db_index": 1025
  },
  {
   "id": 23,
@@ -3935,32 +4133,26 @@
    "korean_view": "1년 중 가장 긴 밤을 수박과 시로 보내는 이란 풍습",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 0
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:52:16+00:00 research ok",
    "2026-12-09T22:52:48+00:00 factsheet ok",
    "2026-12-09T22:53:06+00:00 angle ok",
-   "2026-12-09T22:53:10+00:00 scenario ok"
+   "2026-12-09T22:53:10+00:00 scenario ok",
+   "2026-12-09T23:00:52+00:00 critique ok",
+   "2026-12-09T23:02:15+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Yalda Night",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Yalda_Night",
-    "text": "Yaldā Night (Persian: شب یلدا, romanized: šab-i yaldā, pronounced [ʃa.bi jal.ˈdaː]) or Chilla Night (also Chelle Night, Persian: شب چلّه, romanized: šab-i čilla, lit. 'fortieth night', pronounced [ʃa.bi t͡ʃil.ˈla]) is an ancient festival in Iran, Kurdistan, Uzbekistan, Tajikistan, Afghanistan, Azerbaijan and Turkmenistan that is celebrated on the winter solstice of the Northern Hemisphere. This corresponds to the night of December 21 (or 20 during leap years) in the Gregorian calendar, and to the night between the last day of the ninth month (Azar) and the first day of the tenth month (Dey) of the Iranian solar calendar. The longest and darkest night of the year is a time when friends and family gather together to eat, drink and read poetry (especially Hafez) and Shahnameh until well after midnight. Fruits and nuts are eaten and pomegranates and watermelons are particularly significant. The red colour in these fruits symbolizes the crimson hues of dawn and the glow of life. The poems of Divan-e Hafez, which can be found in the bookcases of most Iranian families, are read or recited on various occasions such as this festival and Nowruz. According to Iranian researcher Zana Salehrad, the continued celebration of Yalda Night in Iranian-speaking cultures can be seen as a sign of the continuity of cultural memory and the adaptation of ancient traditions to new social structures. In his research, he points out that the celebration has its roots in solar rituals that were held in pre-Zoroastrian times to celebrate the rebirth of the sun on the longest night of the year. Shab-e Yalda was officially added to UNESCO Intangible Cultural Heritage Lists in December 2022.\n== Names ==\nThe longest and darkest night of the year marks \"the night opening the initial forty-day period of the three-month winter\", from which the name Chilla, \"fortieth\", derives. There are all together three 40-day periods, one in summer, and two in winter. The two winter periods are known as the \"great Chilla\" period (1 Day to 11 Bahman, 40 full days), followed/overlapped by the \"small Chilla\" period (10 Bahman to 30 Bahman, 20 days + 20 nights = 40 nights and days). Shab-e Chilla is the night opening the \"big Chilla\" period, that is the night between the last day of autumn and the first day of winter. The other name of the festival, 'Yaldā', is ultimately borrowing from Syriac-speaking Christians. According to Dehkhoda, Yalda is a Syriac word meaning ‘birth’. […] according to research, the celebration of Christmas (Noël) fixed on December 25 was originally the festival of the Dawn of Mithra (Mehr), which Christians later designated as the birthday of Jesus in the fourth century AD. In the first century, significant numbers of Eastern Christians were settled in Parthian and Sasanian territories, where they had received protection from religious persecution. Through them, Iranians (i.e. Parthians, Persians etc.) came in contact with Christian religious observances, including, it seems, Nestorian Christian Yalda, which in Syriac (a Middle Aramaic dialect) literally means \"birth\" but in a religious context was also the Syriac Christian proper name for Christmas, and which—because it fell nine months after Annunciation—was celebrated on eve of the winter solstice. The Christian festival's name passed to the non-Christian neighbors and although it is not clear when and where the Syriac term was borrowed into Persian, gradually 'Shab-e Yalda' and 'Shab-e Chilla' became synonymous and the two are used interchangeably.\n== History ==\nYalda Night was one of the holy nights in ancient Iran and included in the official calendar of the Iranian Achaemenid Empire from at least 502 BCE under Darius I. Many of its modern festivities and customs remain unchanged from this period.\nAncient peoples such as the Aryans and Indo-Europeans were well attuned to natural phenomena such as the changing of seasons, as their daily activities were dictated by the availability of sunlight, while their crops were impacted by climate and weather. They found that the shortest days are the last days of autumn and the first night of winter, and that immediately after, the days gradually become longer and the nights shorter. \n== The Iranian calendar ==\nThe Iranian (Persian) calendar was founded and framed by Hakim Omar Khayyam.\nThe history of Persian calendars initially points back to the time when the region of modern-day Persia celebrated their new years according to the Zoroastrian calendar. As Zoroastrianism was then the main religion in the region, their years consisted of \"Exactly 365 days, distributed among twelve months of 30 days each plus five special month-less days, known popularly as the ‘stolen ones’, or, in religious parlance, as the ‘five Gatha Days'\".\nBefore the creation of the Solar Hijri calendar, the Jalali calendar was put in place through the order of Sulṭān Jalāl al-Dīn Malikshāh-i Saljūqī in the 5th c. A.H. According to the Biographical Encyclopedia of Astronom",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -4153,6 +4345,18 @@
   ],
   "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례",
   "narration": "이란에서는 1년 중 가장 길고 어두운 밤에 가족이 모여 시를 읽고 석류와 수박을 먹습니다. 이 '얄다 밤'은 겨울이 시작되는 동지 무렵의 밤입니다. 친구와 가족이 모여 먹고 마시며 하페즈 같은 시인의 시를 읽습니다. 과일과 견과류를 먹는데, 특히 석류와 수박이 중요합니다. 그 빨간색이 새벽의 붉은 빛과 생명의 빛을 상징하기 때문입니다. 이름 '얄다'는 시리아 기독교인에게서 빌려 온 말로, 탄생을 뜻합니다. 그런데 이 풍습은 아주 오래됐습니다. 기원전 502년부터 고대 이란 아케메네스 제국의 공식 달력에 들어 있었습니다. 지금의 풍습 중 상당수도 그 시대와 달라지지 않았습니다. 다른 이름인 '칠라'는 겨울 석 달 중 첫 마흔 날이 시작되는 밤이라는 뜻에서 나왔습니다.",
-  "script_issues": []
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "off_topic": [],
+   "flow": 8,
+   "weak": [
+    "7",
+    "10"
+   ],
+   "score": 9,
+   "round": 1
+  },
+  "db_index": 1026
  }
 ]
