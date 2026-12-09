@@ -111,7 +111,7 @@ def jparse(text, kind=dict):
 # ---------------------------------------------------------------- 1) 후보 제안
 def propose(llm, n):
     db, q = common.load_db(), load()
-    used = {str(x.get("wiki_title") or "").lower() for x in db} | {str(x["seed"].get("wiki_query") or "").lower() for x in q}
+    used = {str(x.get("wiki_title") or "").lower() for x in db} | {str(x["seed"].get("wiki_title") or "").lower() for x in q}
     topics = "; ".join(str(x.get("topic"))[:24] for x in db[-260:])
     have = "; ".join(f"{x['seed'].get('country')}:{x['seed'].get('subject')}" for x in q)
     prompt = f"""한국 시청자(20~40대)를 위한 '세계 문화' 쇼츠 소재 후보를 {n + 4}개 제안하세요.
@@ -119,26 +119,26 @@ def propose(llm, n):
 목표: 한국 사람이 거의 접해보지 못한 문화·관습·제도·사물·사건을, 한국 시청자 입장에서 "이게 진짜 있다고?"라고 느낄 만한 구체적 한 가지로 풀어 줍니다.
 조건:
 - 나라 소개·일반 풍습 나열이 아니라 '하나의 구체적 대상'(의식 한 가지, 법·제도 한 가지, 물건 한 가지, 독특한 직업/규칙/사건 한 가지).
-- 위키백과(영어)에 해당 문서가 실제로 있을 만한 것. 지어낸 풍습 금지.
+- 영어 위키백과에 '그 소재 하나를 다룬 독립 문서'가 실제로 있는 것만. wiki_title 에는 그 문서의 정확한 영어 제목을 씁니다(예: "Hanami", "Cooper's Hill Cheese-Rolling and Wake", "Eisteddfod"). 확신이 없거나 지어낸 풍습·단체·제도는 제외합니다.
 - 서로 다른 대륙·지역을 섞습니다. 선정적·혐오·민감(자살·성·종교 비하·학살 중심) 소재 제외. 전쟁·영토 분쟁 소재는 이번 목록에서 제외.
 - 이미 다룬 소재와 겹치지 않기: {topics[:1800]}
 - 이번 대기 목록: {have[:600]}
 
-JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한 줄(한국어, 20자 안팎)", "wiki_query": "영어 위키 검색어(고유명사 중심)", "ko_query": "한국어 위키 검색어", "korean_view": "한국 시청자가 왜 낯설고 궁금해할지 한 문장", "interest": 1~10 정수}}]"""
+JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한 줄(한국어, 20자 안팎)", "wiki_title": "영어 위키백과 문서 제목(정확히)", "ko_title": "한국어 위키백과 문서 제목(있으면 정확히, 모르면 빈 문자열)", "korean_view": "한국 시청자가 왜 낯설고 궁금해할지 한 문장", "interest": 1~10 정수}}]"""
     res = llm.ask("당신은 한국어 세계문화 채널의 기획자입니다. JSON만 출력합니다.", prompt, 2600, lambda t: jparse(t, list), temperature=0.8)
     if not res:
         print("[제안] 응답 없음")
         return 0
-    res = sorted([r for r in res if isinstance(r, dict) and r.get("wiki_query") and r.get("subject")], key=lambda r: -int(r.get("interest") or 0))
+    res = sorted([r for r in res if isinstance(r, dict) and r.get("wiki_title") and r.get("subject")], key=lambda r: -int(r.get("interest") or 0))
     added, nid = 0, max([x["id"] for x in q] or [0]) + 1
     for r in res:
         if added >= n:
             break
-        wq = str(r["wiki_query"]).strip()
+        wq = str(r["wiki_title"]).strip()
         if wq.lower() in used:
             continue
         used.add(wq.lower())
-        q.append({"id": nid, "seed": {k: str(r.get(k, ""))[:120] for k in ("country", "subject", "wiki_query", "ko_query", "korean_view")} | {"interest": int(r.get("interest") or 5)},
+        q.append({"id": nid, "seed": {k: str(r.get(k, ""))[:120] for k in ("country", "subject", "wiki_title", "ko_title", "korean_view")} | {"interest": int(r.get("interest") or 5)},
                   "stage": "research", "status": "active", "tries": {}, "created": now(), "log": []})
         print(f"[제안] #{nid} {r.get('country')} · {r.get('subject')} ({wq})")
         nid += 1
@@ -151,34 +151,35 @@ JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한
 _CUT = re.compile(r"\n==\s*(See also|References|External links|Further reading|Notes|Bibliography|Citations|Sources|각주|외부 링크|같이 보기|참고 문헌|참고 자료)\s*==.*", re.S)
 
 
-def _wiki_pages(lang, query, limit, chars):
+def _wiki_exact(lang, title, chars):
+    """제목이 정확히 일치하는(리디렉션 허용) 문서 본문. 없으면 None. 검색으로 엉뚱한 문서를 끌어오지 않는다."""
     base = f"https://{lang}.wikipedia.org/w/api.php"
-    h = {"User-Agent": UA}
-    r = requests.get(base, params={"action": "query", "list": "search", "srsearch": query, "srlimit": limit, "format": "json"}, headers=h, timeout=20)
+    r = requests.get(base, params={"action": "query", "prop": "extracts|pageprops", "explaintext": 1, "titles": title, "format": "json", "redirects": 1}, headers={"User-Agent": UA}, timeout=25)
     r.raise_for_status()
-    out = []
-    for hit in r.json().get("query", {}).get("search", []):
-        t = hit["title"]
-        r2 = requests.get(base, params={"action": "query", "prop": "extracts", "explaintext": 1, "titles": t, "format": "json", "redirects": 1}, headers=h, timeout=25)
-        r2.raise_for_status()
-        for p in r2.json().get("query", {}).get("pages", {}).values():
-            txt = _CUT.sub("", (p.get("extract") or "").strip())
-            txt = re.sub(r"\n{2,}", "\n", txt)
-            if len(txt) >= 400:
-                out.append({"title": t, "lang": lang, "url": f"https://{lang}.wikipedia.org/wiki/" + t.replace(" ", "_"), "text": txt[:chars]})
-    return out
+    for pid, p in r.json().get("query", {}).get("pages", {}).items():
+        if pid == "-1" or "missing" in p or "disambiguation" in (p.get("pageprops") or {}):
+            return None
+        txt = re.sub(r"\n{2,}", "\n", _CUT.sub("", (p.get("extract") or "").strip()))
+        if len(txt) >= 600:
+            return {"title": p.get("title", title), "lang": lang, "url": f"https://{lang}.wikipedia.org/wiki/" + p.get("title", title).replace(" ", "_"), "text": txt[:chars]}
+    return None
 
 
 def stage_research(it, llm):
     s = it["seed"]
-    pages = _wiki_pages("en", s["wiki_query"], 3, 7000)[:3]
-    if s.get("ko_query"):
+    # 토큰 한도(요청 크기)를 넘지 않도록 영어 본문 앞 5000자 + 한국어 1000자만 쓴다 (문서 앞부분이 가장 핵심)
+    pages = []
+    en = _wiki_exact("en", s["wiki_title"], 5000)
+    if not en:
+        return drop(it, f"영어 위키백과에 '{s['wiki_title']}' 문서가 없음 (지어낸 소재일 수 있음)")
+    pages.append(en)
+    if s.get("ko_title"):
         try:
-            pages += _wiki_pages("ko", s["ko_query"], 2, 4000)[:1]
+            ko = _wiki_exact("ko", s["ko_title"], 1000)
+            if ko:
+                pages.append(ko)
         except Exception as e:
             print(f"    (한국어 위키 건너뜀: {type(e).__name__})")
-    if not pages or sum(len(p["text"]) for p in pages) < 1500:
-        return drop(it, "위키 자료가 부족함(본문 1500자 미만)")
     for i, p in enumerate(pages, 1):
         p["id"] = f"S{i}"
     it["sources"] = pages
@@ -231,7 +232,7 @@ def stage_factsheet(it, llm):
     blocks = "\n\n".join(f"[{p['id']}] ({p['lang']}) {p['title']}\n{p['text']}" for p in srcs)
     prompt = f"""소재: {it['seed']['country']} · {it['seed']['subject']}
 
-아래 자료만 근거로, 쇼츠 대본에 쓸 수 있는 '확인된 사실' 12개를 뽑으세요. 자료에 없는 내용·기억·추측은 절대 넣지 않습니다.
+아래 자료만 근거로, 쇼츠 대본에 쓸 수 있는 '확인된 사실' 10~12개를 뽑으세요. 자료에 없는 내용·기억·추측은 절대 넣지 않습니다.
 각 사실에는 자료 본문에서 글자 그대로 복사한 인용구(quote, 25~160자, 번역·요약·말줄임 금지)를 붙이세요. 인용구는 해당 자료(src)에 실제로 있어야 하며, 없으면 그 사실은 버려집니다.
 - ko: 한 문장 한국어 사실. 숫자·연도·이름은 인용구와 정확히 일치. 과장·일반화("모든", "항상") 금지, 자료가 말한 범위로만.
 - 서로 다른 측면(유래·방법·규칙·숫자·반전·현재 모습)을 고르게. 가장 놀랍고 구체적인 것에 "wow": true.
@@ -241,7 +242,7 @@ def stage_factsheet(it, llm):
 JSON만 출력: {{"claims": [{{"id": "c1", "ko": "...", "src": "S1", "quote": "원문 그대로", "wow": false}}]}}"""
     ok, notes = [], []
     for rnd in range(2):
-        res = llm.ask("당신은 꼼꼼한 팩트 정리 담당입니다. JSON만 출력합니다.", prompt, 5000, lambda t: jparse(t), temperature=0.2)
+        res = llm.ask("당신은 꼼꼼한 팩트 정리 담당입니다. JSON만 출력합니다.", prompt, 3200, lambda t: jparse(t), temperature=0.2)
         if not res:
             return None
         for c in res.get("claims") or []:
@@ -352,7 +353,8 @@ def check_script(it, text):
     issues += h
     if sents and ("?" in sents[0] or re.search(r"(일까요|할까요|나요|까요)[.?]?$", sents[0])):
         issues.append("첫 문장이 질문형 (숫자·대상·결과를 담은 단정문으로)")
-    if sents and not re.search(r"\d", sents[0]) and not re.search(r"[한두세네다섯여섯일곱여덟아홉열]\s?(번|명|개|곳|해|달|주|시간|분|년|가지|나라)|단 한|유일|최초", sents[0]):
+    hook_has_num = any(v >= 10 for v in gs._num_values((next((c for c in it["claims"] if c["id"] == (it.get("angle") or {}).get("hook_id")), {}) or {}).get("ko", "")))
+    if sents and hook_has_num and not re.search(r"\d", sents[0]) and not re.search(r"[한두세네다섯여섯일곱여덟아홉열]\s?(번|명|개|곳|해|달|주|시간|분|년|가지|나라)|단 한|유일|최초", sents[0]):
         issues.append("첫 문장에 숫자나 규모 표현이 없음 (사실표에 숫자가 있으면 넣기)")
     ok = allowed_numbers(it)
     for v in gs._num_values(text):
