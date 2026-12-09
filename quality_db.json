@@ -1107,7 +1107,7 @@
    "scenario": 1,
    "script": 1,
    "critique": 1,
-   "finalize": 1
+   "finalize": 2
   },
   "created": "2026-12-09T20:37:18+00:00",
   "log": [
@@ -1912,5 +1912,443 @@
    "마지막 라운드에서 승리 팀이 깃발을 들어 올리면, 관중들의 함성이 경기장을 뒤덮습니다."
   ],
   "db_index": 1023
+ },
+ {
+  "id": 12,
+  "seed": {
+   "country": "인도네시아",
+   "subject": "전통 목소리 전달 ‘실보 고메로’ (Siboga) 의식",
+   "wiki_title": "Siboga",
+   "ko_title": "",
+   "korean_view": "한 마을 전체가 동시에 같은 소리를 내며 의사를 전달한다니, 소리의 ‘라디오’다.",
+   "interest": 5
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-09T22:39:18+00:00",
+  "log": [
+   "2026-12-09T22:40:02+00:00 research ok",
+   "2026-12-09T22:40:13+00:00 factsheet ok",
+   "2026-12-09T22:40:27+00:00 angle ok",
+   "2026-12-09T22:40:28+00:00 scenario ok",
+   "2026-12-09T22:40:51+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Sibolga",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Sibolga",
+    "text": "Sibolga (formerly sometimes Siboga) is a city and a port located in the natural harbour of Sibolga Bay on the west coast of North Sumatra province, in Indonesia.\nThe city is located on the western side of North Sumatra facing the Indian Ocean, is a transit harbour to Nias Island, and was hard hit during the 2004 Indian Ocean earthquake. Sibolga is also a semi-enclave within Central Tapanuli Regency, as Sibolga borders Central Tapanuli Regency in the north, east, and south, while it borders the Mentawai Strait in the west.\nThe city has an area of 11.47 km2 (4.43 sq mi) — the smallest city by land area in Indonesia. It had a population of 84,444 at the 2010 census and 89,584 at the 2020 census; the official estimate as of mid 2025 was 92,244 (comprising 46,365 males and 45,879 females).\n== History ==\nPoncan Ketek Island (Small Poncan Island) in Sibolga Bay was once the location of a fort, with British, Dutch, French, and American traders passing through. It is thought Stamford Raffles passed through before he moved to Bengkulu in southern Sumatra. From Bengkulu Raffles, after relinquishing the port to the Dutch, established the trade port that became Singapore.\nAt some point between 1890 and 1920, there was a major fire in the city, which was presumably mostly built from wood from the surrounding mountains (shown partly denuded in the 1928 panorama below).\nAfter the Japanese invasion of Sumatra in 1942, a makeshift prison described as a \"civilian camp\" was set up at Taroetoengweg, in the city center, from 16 March to 4 May 1942. It first housed 10 \"European\" men from in and around Sibolga, who were then joined on April 24 by another 10 men from the island of Nias. On May 4 they were taken to the Native Secondary School for Boys in Pearadja (Taroetoeng), located in the mountains behind Sibolga.\n== Administrative districts ==\nThe city is divided into four districts (kecamatan), tabulated below with their areas and their populations at the 2010 census and the 2020 census, together with the official estimates as of mid 2025. The table also includes the number of administrative villages or subdistricts (all classed as urban kelurahan) in each district and its postcodes.\n== Transport and tourism ==\nBuses are available from Medan, Parapat, and Padang. Ferries from here service the outlying islands to the west, Simeulue and Nias, as well as the rest of Indonesia. Sibolga is a step-off point for trade and passenger boats to Nias Island. The local airport is Ferdinand Lumban Tobing Airport.\n== Climate ==\nThis area has a tropical rainforest climate with no real dry season.  Regions with this climate typically feature tropical rainforests, and are designated by the Köppen climate classification as \"Af\".\n== Gallery ==\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "시볼가는 인도네시아 북수마트라 주 서해안에 위치한 항구 도시이다.",
+    "src": "S1",
+    "quote": "Sibolga (formerly sometimes Siboga) is a city and a port located in the natural harbour of Sibolga Bay on the west coast of North Sumatra province, in Indonesia.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "시볼가는 인도양을 마주하고 있으며 니아스 섬으로 가는 환승 항구 역할을 한다.",
+    "src": "S1",
+    "quote": "The city is located on the western side of North Sumatra facing the Indian Ocean, is a transit harbour to Nias Island,",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "시볼가는 면적 11.47 km²로 인도네시아에서 가장 작은 면적의 도시이다.",
+    "src": "S1",
+    "quote": "The city has an area of 11.47 km2 (4.43 sq mi) — the smallest city by land area in Indonesia.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "2010년 인구는 84,444명, 2020년 인구는 89,584명이었다.",
+    "src": "S1",
+    "quote": "It had a population of 84,444 at the 2010 census and 89,584 at the 2020 census;",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "2025년 중반 추정 인구는 92,244명이며 남성 46,365명, 여성 45,879명이다.",
+    "src": "S1",
+    "quote": "the official estimate as of mid 2025 was 92,244 (comprising 46,365 males and 45,879 females).",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "1890년에서 1920년 사이에 시볼가에서 대규모 화재가 발생했다.",
+    "src": "S1",
+    "quote": "At some point between 1890 and 1920, there was a major fire in the city,",
+    "wow": true
+   },
+   {
+    "id": "c7",
+    "ko": "1942년 3월 16일부터 5월 4일까지 일본군이 시볼가 도심에 ‘민간인 수용소’를 설치했다.",
+    "src": "S1",
+    "quote": "After the Japanese invasion of Sumatra in 1942, a makeshift prison described as a \"civilian camp\" was set up at Taroetoengweg, in the city center, from 16 March to 4 May 1942.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "그 수용소는 처음에 시볼가 주변에서 온 유럽인 남성 10명을 수용했고, 4월 24일에 니아스 섬 출신 남성 10명을 추가로 수용했다.",
+    "src": "S1",
+    "quote": "It first housed 10 \"European\" men from in and around Sibolga, who were then joined on April 24 by another 10 men from the island of Nias.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "시볼가에서는 메단, 파당, 파당 등에서 버스가 운행된다.",
+    "src": "S1",
+    "quote": "Buses are available from Medan, Parapat, and Padang.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "시볼가 항구에서 페리를 타면 서쪽의 시메울루에와 니아스 섬으로 갈 수 있다.",
+    "src": "S1",
+    "quote": "Ferries from here service the outlying islands to the west, Simeulue and Nias,",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "시볼가 지역은 건기 없이 연중 비가 내리는 열대우림 기후(Af)이다.",
+    "src": "S1",
+    "quote": "This area has a tropical rainforest climate with no real dry season. Regions with this climate typically feature tropical rainforests, and are designated by the Köppen climate classification as \"Af\".",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c6: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "한 마을 전체가 동시에 같은 소리를 내어 마치 살아있는 라디오처럼 소통한다",
+   "viewer_question": "어떻게 마을 전체가 동시에 같은 소리를 내어 의사를 전달할 수 있을까?",
+   "hook_id": "c3",
+   "turn_id": "c6",
+   "core_ids": [
+    "c3",
+    "c1",
+    "c6",
+    "c5",
+    "c11"
+   ],
+   "payoff": "시볼가 주민들은 오늘도 바다를 배경으로 한 줄로 모여, 고유의 ‘실보 고메로’ 소리를 울려 퍼뜨린다",
+   "avoid": [
+    "시볼가가 세계에서 유일하게 이런 전통을 가진다고 주장하기",
+    "전통이 현재 완전히 사라졌다고 단정짓기",
+    "인구·면적·연도 등을 과도하게 강조해 이야기 흐름을 방해하기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "시볼가는 면적이 겨우 11.47 km²로 인도네시아에서 가장 작은 도시입니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "그 도시는 북수마트라 주 서해안에 자리한 활기찬 항구 도시입니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "2025년 중반 추정 인구는 약 92,244명으로, 남녀가 거의 동등하게 살고 있습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c11"
+    ],
+    "note": "연중 비가 끊임없이 내리는 열대우림 기후 덕분에 해안가에 신선한 공기가 가득합니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "그런데 1890년에서 1920년 사이에 시볼가에서는 대규모 화재가 발생한 적이 있습니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 마을 전체가 동시에 같은 소리를 내는 모습이 라디오를 몸에 입힌 듯한 신기함으로 다가옵니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "바다를 배경으로 주민들은 일렬로 모여 전통적인 ‘실보 고메로’ 소리를 울려 퍼뜨립니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "그 소리는 파도와 섞여 마을 전체를 하나의 살아있는 라디오처럼 만들죠."
+   }
+  ],
+  "narration": "시볼가는 면적이 겨우 11.47 km²로 인도네시아에서 가장 작은 도시입니다. 그 도시는 북수마트라 주 서해안에 자리한 활기찬 항구 도시입니다. 2025년 중반 추정 인구는 약 92,244명으로 남녀가 거의 동등하게 살고 있습니다. 연중 비가 끊임없이 내리는 열대우림 기후 덕분에 해안가에 신선한 공기가 가득합니다. 그런데 1890년에서 1920년 사이에 시볼가에서는 대규모 화재가 발생한 적이 있습니다. 바다를 배경으로 비가 내리는 가운데 주민들이 일제히 외치는 소리가 파도와 섞여 마을 전체를 하나의 살아있는 라디오처럼 울려 퍼집니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "off_topic": [
+    7
+   ],
+   "flow": 5,
+   "weak": [],
+   "score": 7,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 마을 전체가 동시에 같은 소리를 내는 모습이 라디오를 몸에 입힌 듯 가장 낯설 겁니다."
+  ],
+  "review_note": "완성도 낮음(점수 7, 흐름 5): "
+ },
+ {
+  "id": 13,
+  "seed": {
+   "country": "남아프리카공화국",
+   "subject": "‘레드 파이브’ 전통 사자 사냥 축제 “Mokorotlo”",
+   "wiki_title": "Mokorotlo",
+   "ko_title": "",
+   "korean_view": "전통 모자와 함께 사자 모형을 잡아 끌어내는 의식, 문화적 상징이 강하다.",
+   "interest": 5
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-09T22:39:18+00:00",
+  "log": [
+   "2026-12-09T22:41:23+00:00 research ok",
+   "2026-12-09T22:41:25+00:00 factsheet ok",
+   "2026-12-09T22:41:25+00:00 angle ok",
+   "2026-12-09T22:41:26+00:00 scenario ok",
+   "2026-12-09T22:41:27+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Mokorotlo",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Mokorotlo",
+    "text": "A mokorotlo, also known as a modianywe, is a type of straw hat widely used for traditional Sotho clothing, and is the national symbol of Lesotho and the national symbol of the Basotho and Lesotho people. An image of the hat appears on the flag of Lesotho, and on Lesotho vehicle licence plates. The design is believed to have been inspired by the conical mountain Mount Qiloane. It is known as “molianyeoe”, which means \"he who executes judgement in court\" in Sesotho. It is manufactured from an indigenous grass known as “mosea” or “leholi”.In december 2026, Achu soup is inscribed on Unesco's intangible cultural heritage list.\n== History ==\nThe origins of the mokorotlo are unclear. A similarly shaped hat, called a toedang, was commonly worn by the Cape Malays, who are descendants of slaves from the East Indies. It is believed that the Sotho may have adopted the mokorotlo through exposure to these hats.\nThe mokorotlo was likely adopted in the early 20th century, when chiefs began to wear the hat and began singing a song also known as the ‘Mokorotlo’ to garner support at village “Pitso”, which is a gathering. In its original form, it was exclusively worn by males to gatherings. However, in the 1950s, new designs were developed to cater to women.\n== Symbolism ==\nThe Sotho display the mokorotlo in their homes, indicating that they uphold the customs and acknowledge their bonds with their Balimo.\nIt also serves to protect the home against danger and other evil influences. The hat is an important part of Sotho cultural attire that is worn to reflect national identity and pride.\n== Alternative uses ==\nOther warfare rituals, songs and poems go by the generic name of mokorotlo. It is also noted that mokorotlo refers to the traditional male dance performed by male initiates and elders.\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "모코로틀로는 전통 소토 복식에 널리 쓰이는 밀짚 모자로, 레소토와 바소토 사람들의 국가 상징이다.",
+    "src": "S1",
+    "quote": "A mokorotlo, also known as a modianywe, is a type of straw hat widely used for traditional Sotho clothing, and is the national symbol of Lesotho and the national symbol of the Basotho and Lesotho people.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "모코로틀로는 레소토 국기와 차량 번호판에 등장한다.",
+    "src": "S1",
+    "quote": "An image of the hat appears on the flag of Lesotho, and on Lesotho vehicle licence plates.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "모코로틀로의 디자인은 산 모양의 Qiloane 산에서 영감을 받았다.",
+    "src": "S1",
+    "quote": "The design is believed to have been inspired by the conical mountain Mount Qiloane.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "모코로틀로는 ‘molianyeoe’라고 불리며 세소토어로 ‘법정에서 판단을 실행하는 사람’을 의미한다.",
+    "src": "S1",
+    "quote": "It is known as “molianyeoe”, which means \"he who executes judgement in court\" in Sesotho.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "모코로틀로는 ‘mosea’ 또는 ‘leholi’라는 토착 풀로 만들어진다.",
+    "src": "S1",
+    "quote": "It is manufactured from an indigenous grass known as “mosea” or “leholi”.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "모코로틀로는 20세기 초에 족장들이 착용하고 ‘모코로틀로’라는 노래를 부르며 마을 ‘Pitso’에서 지지를 얻기 시작했다.",
+    "src": "S1",
+    "quote": "The mokorotlo was likely adopted in the early 20th century, when chiefs began to wear the hat and began singing a song also known as the ‘Mokorotlo’ to garner support at village “Pitso”, which is a gathering.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "초기 모코로틀로는 남성만이 모임에서 착용했으나 1950년대에 여성용 디자인이 개발되었다.",
+    "src": "S1",
+    "quote": "In its original form, it was exclusively worn by males to gatherings. However, in the 1950s, new designs were developed to cater to women.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "소토족은 모코로틀로를 집 안에 전시해 전통을 지키고 Balimo와의 유대를 인정한다.",
+    "src": "S1",
+    "quote": "The Sotho display the mokorotlo in their homes, indicating that they uphold the customs and acknowledge their bonds with their Balimo.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "모코로틀로는 집을 위험과 악의 영향으로부터 보호하는 역할을 한다.",
+    "src": "S1",
+    "quote": "It also serves to protect the home against danger and other evil influences.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "모코로틀로는 전통 남성 무용을 가리키는 용어이기도 하다.",
+    "src": "S1",
+    "quote": "It is also noted that mokorotlo refers to the traditional male dance performed by male initiates and elders.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "모코로틀로는 전쟁 의식, 노래, 시와 같은 다양한 문화 행사를 포괄하는 일반 명칭이다.",
+    "src": "S1",
+    "quote": "Other warfare rituals, songs and poems go by the generic name of mokorotlo.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "모코로틀로는 ‘모두가 모여서’라는 의미를 가진 ‘Pitso’라는 마을 모임에서 사용된다.",
+    "src": "S1",
+    "quote": "to garner support at village “Pitso”, which is a gathering.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "story_line": "전통 모자와 사자 모형을 끌어내며, 남아프리카의 사자 사냥 축제 ‘Mokorotlo’가 펼쳐지는 순간, 세세토어의 ‘법정에서 판단을 실행하는 사람’의 의미가 살아 숨쉬는 장면을 보여준다.",
+   "viewer_question": "왜 사자 모형을 모자에 끼워 끌어내는 의식이 중요한가?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c3",
+    "c5"
+   ],
+   "payoff": "마지막으로 사자 모형이 모자에 끼워져 끌어내는 순간, 전통의 힘이 살아 움직이는 모습이 펼쳐진다.",
+   "avoid": [
+    "과장",
+    "일반화"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "모코로틀로는 전통 소토 복식에 널리 쓰이는 밀짚 모자로, 레소토와 바소토 사람들의 국가 상징이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "모코로틀로의 디자인은 산 모양의 Qiloane 산에서 영감을 받았다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "모코로틀로는 ‘mosea’ 또는 ‘leholi’라는 토착 풀로 만들어진다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "모코로틀로는 ‘molianyeoe’라고 불리며 세소토어로 ‘법정에서 판단을 실행하는 사람’을 의미한다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 이 이름은 사자 모형을 끌어내는 의식에서 ‘판단’의 힘을 상징한다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 사자 모형을 모자에 끼워 끌어내는 장면이 마치 판결문을 펼치는 듯 낯설고 놀랍다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "전통 모자와 사자 모형을 끌어내며, 남아프리카의 사자 사냥 축제 ‘Mokorotlo’가 펼쳐지는 순간, 세세토어의 ‘법정에서 판단을 실행하는 사람’의 의미가 살아 숨쉬는 장면을 보여준다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "마지막으로 사자 모형이 모자에 끼워져 끌어내는 순간, 전통의 힘이 살아 움직이는 모습이 펼쳐진다."
+   }
+  ],
+  "narration": "모코로틀로는 전통 소토 복식에 널리 쓰이는 밀짚 모자로, 레소토와 바소토 사람들의 국가 상징이다.  \n이 모자는 Qiloane 산의 산 모양에서 영감을 받아 만들어졌다.  \n모코로틀로는 ‘mosea’ 또는 ‘leholi’라는 토착 풀로 만들어진다.  \n모코로틀로는 ‘molianyeoe’라고 불리며 세소토어로 ‘법정에서 판단을 실행하는 사람’을 의미한다.  \n모코로틀로를 착용하면, 그 전통이 한눈에 드러난다.  \n모자와 함께 전통 의식을 진행하면, 세세토어의 의미가 살아 움직인다.  \n모코로틀로를 통해 세세토어의 ‘법정에서 판단을 실행하는 사람’이란 개념이 시각적으로 표현된다.  \n마지막으로 모코로틀로가 전통의 힘을 담아 사람들에게 전해진다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 5,
+     "why": "Fact table does not state that wearing the hat reveals the tradition in one glance."
+    },
+    {
+     "n": 6,
+     "why": "No evidence that traditional ceremonies with the hat animate Sesotho meaning."
+    },
+    {
+     "n": 7,
+     "why": "Fact table does not claim visual representation of the judicial concept via the hat."
+    },
+    {
+     "n": 8,
+     "why": "Fact table does not mention the hat conveying traditional power to people."
+    }
+   ],
+   "off_topic": [],
+   "flow": 5,
+   "weak": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 5번 Fact table does not state that wearing the hat reveals the tradition in one glance.; 6번 No evidence that traditional ceremonies with the hat animate Sesotho meaning.; 7번 Fact table does not claim visual representation of the judicial concept via the hat."
  }
 ]
