@@ -478,7 +478,7 @@ JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "off_topic": [3], "flo
         print(f"    검수 {rnd + 1}차: 근거 없는 문장 {len(uns)}개, 곁가지 {len(off)}개, 흐름 {flow}, 점수 {score}")
         if not uns and not off and score >= 8 and flow >= 8:
             break
-        if rnd == 1:
+        if rnd == 1 or it.get("manual"):
             break
         fb = [f"{u.get('n')}번 문장: {u.get('why')} → 사실표 범위로 고치거나 삭제" for u in uns] + [f"{n}번 문장은 이야기 줄기와 무관한 곁가지 → 삭제하거나 줄기에 맞게 고침" for n in off] + ([f"흐름 점수 {flow}: 사실 나열처럼 읽힘 → 앞 문장의 궁금증을 잇는 연결로 다시 쓰기"] if flow < 8 else []) + [str(w) for w in (res.get("weak") or [])[:3]]
         text = llm.ask("당신은 사실에 충실한 한국어 쇼츠 작가입니다.", _script_prompt(it, fb, it["narration"]), 1500, lambda t: gs.clean_narration(t) or None, temperature=0.4)
@@ -574,6 +574,11 @@ def run(llm, max_items, max_minutes):
                 it["status"], it["review_note"] = "review", f"{st} 단계 {MAX_TRIES}회 실패 — 확인 후 --retry {it['id']}"
                 break
             if time.time() - t0 > max_minutes * 60:
+                break
+            if st == "script" and it.get("manual") and not it.get("narration"):
+                it["status"], it["review_note"] = "wait_script", "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
+                save(q)
+                print("  ⏸ 직접 대본 대기")
                 break
             print(f"  ▶ {st}")
             it["tries"][st] = it["tries"].get(st, 0) + 1

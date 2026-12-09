@@ -1099,7 +1099,7 @@
    "interest": 9
   },
   "stage": "finalize",
-  "status": "active",
+  "status": "review",
   "tries": {
    "research": 1,
    "factsheet": 1,
@@ -1295,7 +1295,8 @@
   },
   "removed_sentences": [
    "한국 시청자라면 휘파람으로 멀리까지 대화한다는 개념이 가장 낯설 겁니다."
-  ]
+  ],
+  "review_note": "품질 보통(7점) — 직접 대본 검토 후 결정"
  },
  {
   "id": 8,
@@ -1924,7 +1925,7 @@
    "interest": 5
   },
   "stage": "critique",
-  "status": "review",
+  "status": "dropped",
   "tries": {
    "research": 1,
    "factsheet": 1,
@@ -2120,7 +2121,7 @@
   "removed_sentences": [
    "한국 시청자라면 마을 전체가 동시에 같은 소리를 내는 모습이 라디오를 몸에 입힌 듯 가장 낯설 겁니다."
   ],
-  "review_note": "완성도 낮음(점수 7, 흐름 5): "
+  "review_note": "LLM이 잘못 뽑은 소재"
  },
  {
   "id": 13,
@@ -2133,7 +2134,7 @@
    "interest": 5
   },
   "stage": "critique",
-  "status": "review",
+  "status": "dropped",
   "tries": {
    "research": 1,
    "factsheet": 1,
@@ -2349,6 +2350,176 @@
    "score": 6,
    "round": 2
   },
-  "review_note": "근거 없음 의심: 5번 Fact table does not state that wearing the hat reveals the tradition in one glance.; 6번 No evidence that traditional ceremonies with the hat animate Sesotho meaning.; 7번 Fact table does not claim visual representation of the judicial concept via the hat."
+  "review_note": "LLM이 잘못 뽑은 소재"
+ },
+ {
+  "id": 14,
+  "seed": {
+   "country": "영국",
+   "subject": "웨일스 늪 스노클링 세계 선수권",
+   "wiki_title": "World Bog Snorkelling Championships",
+   "ko_title": "늪 스노클링 세계 선수권",
+   "korean_view": "한국에는 없는 '진흙탕 늪을 스노클로 헤엄치는' 대회",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 15,
+  "seed": {
+   "country": "영국",
+   "subject": "얼굴 찡그리기 세계 선수권",
+   "wiki_title": "Gurning",
+   "ko_title": "거닝",
+   "korean_view": "말 목에 거는 멍에를 쓰고 가장 못생긴 표정을 짓는 800년 된 대회",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 16,
+  "seed": {
+   "country": "인도",
+   "subject": "뭄바이 도시락 배달 다바왈라",
+   "wiki_title": "Dabbawala",
+   "ko_title": "다바왈라",
+   "korean_view": "하루 20만 개 도시락을 글씨 거의 없이 정확히 배달하는 시스템",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 17,
+  "seed": {
+   "country": "이탈리아",
+   "subject": "시에나 팔리오 말 경주",
+   "wiki_title": "Palio di Siena",
+   "ko_title": "팔리오",
+   "korean_view": "광장에서 안장 없이 달리고 기수 없는 말이 이겨도 우승인 경주",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 18,
+  "seed": {
+   "country": "불가리아",
+   "subject": "쿠케리 악귀 쫓는 가면 행렬",
+   "wiki_title": "Kukeri",
+   "ko_title": "쿠케리",
+   "korean_view": "수 킬로 방울을 몸에 달고 악령을 쫓는 불가리아 전통",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 19,
+  "seed": {
+   "country": "스페인",
+   "subject": "엘 콜라초 아기 넘기",
+   "wiki_title": "El Colacho",
+   "ko_title": "엘 콜라초",
+   "korean_view": "남자가 바닥의 아기들 위를 뛰어넘는 스페인 마을 축제",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 20,
+  "seed": {
+   "country": "영국",
+   "subject": "발가락 씨름 세계 선수권",
+   "wiki_title": "Toe wrestling",
+   "ko_title": "발가락 씨름",
+   "korean_view": "손 대신 발가락으로 겨루는 세계 선수권",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 21,
+  "seed": {
+   "country": "볼리비아",
+   "subject": "띤쿠 의례 싸움",
+   "wiki_title": "Tinku",
+   "ko_title": "띤쿠",
+   "korean_view": "실제로 주먹을 주고받는 안데스 풍년 의례",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 22,
+  "seed": {
+   "country": "뉴질랜드",
+   "subject": "마오리 하카",
+   "wiki_title": "Haka",
+   "ko_title": "하카",
+   "korean_view": "전사의 춤이 국가대표 경기 전 의식이 된 이유",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
+ },
+ {
+  "id": 23,
+  "seed": {
+   "country": "이란",
+   "subject": "얄다 밤",
+   "wiki_title": "Yalda Night",
+   "ko_title": "얄다 밤",
+   "korean_view": "1년 중 가장 긴 밤을 수박과 시로 보내는 이란 풍습",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "active",
+  "tries": {},
+  "created": "2026-12-10T07:48:29",
+  "log": [],
+  "manual": true
  }
 ]
