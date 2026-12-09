@@ -1,1 +1,1057 @@
-[]
+[
+ {
+  "id": 1,
+  "seed": {
+   "country": "일본",
+   "subject": "아기 울음 대회 “Naki Sumo”",
+   "wiki_title": "Naki Sumo",
+   "ko_title": "낙이 스모",
+   "korean_view": "아기가 울면 복을 부른다니, 실제로 아기 울음 대회가 있다니 놀라워요.",
+   "interest": 9
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-09T09:25:45+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Naki Sumo' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 2,
+  "seed": {
+   "country": "페루",
+   "subject": "사막에 새긴 거대한 그림 “Nazca Lines”",
+   "wiki_title": "Nazca Lines",
+   "ko_title": "나스카 라인",
+   "korean_view": "공중에서만 온전히 보이는 거대한 지상화가 어떻게 만들어졌을까 궁금해요.",
+   "interest": 9
+  },
+  "stage": "finalize",
+  "status": "active",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
+  },
+  "created": "2026-12-09T09:25:45+00:00",
+  "log": [
+   "2026-12-09T09:25:46+00:00 research ok",
+   "2026-12-09T09:25:49+00:00 factsheet ok",
+   "2026-12-09T09:25:49+00:00 angle ok",
+   "2026-12-09T09:25:55+00:00 scenario ok",
+   "2026-12-09T09:26:07+00:00 script ok",
+   "2026-12-09T09:26:42+00:00 critique ok"
+  ],
+  "sources": [
+   {
+    "title": "Nazca lines",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Nazca_lines",
+    "text": "The Nazca lines (, ) are a group of geoglyphs made in the soil of the Nazca Desert in southern Peru. The area was designated a UNESCO World Heritage Site in 1994. The lines were created between 500 BC and 500 AD by people making depressions or shallow incisions in the desert floor, removing pebbles and leaving different-colored dirt exposed.  There are two major phases of the Nazca lines, Paracas phase, from 400 to 200 BC, and Nazca phase, from 200 BC to 500 AD. In the 21st century, several hundred new figures have been found with the use of drones, and archaeologists believe that there are more to be found.\nMost lines run straight across the landscape, but there are also figurative designs of animals and plants. The combined length of all the lines is more than 1,300 km (800 mi), and the group covers an area of about 50 km2 (19 sq mi). The lines are typically 10 to 15 cm (4–6 in) deep. They were made by removing the top layer of reddish-brown ferric oxide–coated pebbles to reveal a yellow-grey subsoil. The width of the lines varies considerably, but more than half are slightly more than 33 cm (13 in) wide.  In some places they may be only 30 cm (12 in) wide, and in others reach 1.8 m (6 ft) wide.\nSome of the Nazca lines form shapes that are best seen from the air (at around 500 m [1,600 ft]), although they are also visible from the surrounding foothills and other high places. The shapes are usually made from one continuous line. The largest ones are about 370 m (400 yd) long.  Because of its isolation and the dry, windless, stable climate of the plateau, the lines have mostly been preserved naturally. Extremely rare changes in weather may temporarily alter the general designs. As of 2012, the lines are said to have been deteriorating because of an influx of squatters inhabiting the lands.\nThe figures vary in complexity. Hundreds are simple lines and geometric shapes; more than 70 are zoomorphic designs, including a hummingbird, arachnid, fish, condor, heron, monkey, lizard, dog, cat, and a human. Other shapes include trees and flowers.  Scholars differ in interpreting the purpose of the designs, but in general, they ascribe religious significance to them.\n== Location ==\nThe high, arid plateau stretches more than 80 km (50 mi) between the towns of Nazca and Palpa on the Pampas de Jumana, approximately 400 km (250 mi) south of Lima. The main PE-1S Panamericana Sur runs parallel to it. The main concentration of designs is in a 10 by 4 km (6 by 2 mi) rectangle, south of the hamlet of San Miguel de la Pascana. In this area, the most notable geoglyphs are visible.\n== Recorded history ==\nThe first published mention of the Nazca Lines was by Spanish conquistador Pedro Cieza de León in his 1553 book, where he described them as trail markers. In 1569, Spanish magistrate Luis Monzón reported having seen ancient ruins in Peru, including the remains of \"roads\".\nAlthough the lines were partially visible from nearby hills, the first to report them in the twentieth century were Peruvian military and civilian pilots. In 1927, Peruvian archaeologist Toribio Mejía Xesspe spotted them while he was hiking through the foothills. He discussed them at a conference in Lima in 1939.\nAmerican historian Paul Kosok is credited as the first scholar to study the lines in depth. While in Peru in 1940–41 to study ancient irrigation systems, he flew over the lines and realized that one was in the shape of a bird. Another chance observation helped him see how lines converged on the horizon at the winter solstice in the Southern Hemisphere. \nKosok began to study how the lines might have been created, as well as to try to determine their purpose. He was joined by archaeologist Richard P. Schaedel from the United States, and Maria Reiche, a German mathematician and archaeologist from Lima, to try to determine the purpose of the Nazca Lines. They proposed that the figures were designed as astronomical markers on the horizon to show where the sun and other celestial bodies rose on significant dates. Archaeologists, historians, and mathematicians have all tried to determine the purpose of the lines.\nDetermining how they were made has been easier than determining why they were made. Scholars have theorized that the Nazca people could have used simple tools and surveying equipment to construct the lines. Archaeological surveys have found wooden stakes in the ground at the end of some lines, which supports this theory. One such stake was carbon-dated and was the basis for establishing the age of the design complex.\nJoe Nickell, an American investigator of the paranormal, religious artifacts, and folk mysteries, reproduced the figures in the early twenty-first century by using the same tools and technology that would have been available to the Nazca people. In so doing, he refuted the 1969 hypothesis of Erich von Däniken, who suggested that \"ancient astronauts\" had constructed these works. With careful planning and simple technologies, Nickell proved",
+    "id": "S1"
+   },
+   {
+    "title": "나스카 지상화",
+    "lang": "ko",
+    "url": "https://ko.wikipedia.org/wiki/나스카_지상화",
+    "text": "나스카 지상화(스페인어: Líneas de Nazca)는 페루 남부의 건조한 분지 고원인 나스카 사막의 지표면에 그려진 거대한 지상화들로, 기하학적 도형이나 동식물의 그림이 그려져 있다.\n이 지상화들은 기원전 500년에서 기원후 500년 사이에 제작된 것으로 보이는데, 사막 바닥에 움푹 패인 곳이나 얕은 절개를 만들고, 자갈을 제거하고, 다양한 색깔의 흙을 노출시키는 방식으로 만들어졌다. 나스카 지상화는 유적으로서 크게 2개의 시기로 구분 가능한데 하나는 기원전 400년부터 기원전 200년까지의 파라카스 시기이고 하나는 기원전 200년부터 기원후 500년까지의 나스카 시기이다. 본격적인 발견이 시작된 것은 1940년대부터지만, 21세기에도 드론을 사용하여 수백 개의 그림이 새로 발견되었으며 고고학자들은 아직 발견되지 않은 그림이 더 있을 것으로 믿고 있다.\n대부분의 선은 풍경을 가로질러 직선으로 뻗어 있지만 동물과 식물을 형상화한 디자인도 있다. 모든 선의 총 길이는 1,300km가 넘고, 이들의 군집은 약 50km2에 달하는 면적을 덮는다. 선은 보통 10~15cm 깊이인데, 적갈색 산화철로 코팅된 자갈의 표층을 제거하여 황회색 표토를 드러냄으로써 만들어진 것이다. 선의 너비는 상당히 다양하지만 절반 이상은 너비가 33cm보다 약간 더 크다.\n일부 나스카 선은 공중(약 500m 상공)에서 가장 잘 보이는 모양을 이루지만 주변 산기슭이나 다른 높은 곳에서도 볼 수 있다. 모양은 일반적으로 연속된 하나의 선으로 그려져 있다. 가장 큰 것은 길이가 약 370m이다. 고립된 위치에 있는 이 고원은 건조하고 바람이 없으며 기후가 안정적인데, 그 덕분에 지상화는 대부분 자연적으로 보존되었다. 다만 극히 드문 날씨 변화로 인해 전반적인 문양이 일시적으로 변경될 수 있다.\n그림들의 복잡도는 다양하다. 수백 개는 단순한 선과 기하학적 모양으로 되어있는 한편, 70여 개는 벌새, 거미류, 물고기, 콘도르, 왜가리, 원숭이, 도마뱀, 개, 고양이 및 인간 등 동물 모양의 형태를",
+    "id": "S2"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "나스카 지상화는 페루 남부 나스카 사막의 토양에 만든 지오글리프 군집이다.",
+    "src": "S1",
+    "quote": "The Nazca lines (, ) are a group of geoglyphs made in the soil of the Nazca Desert in southern Peru.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "이 지역은 1994년에 유네스코 세계문화유산으로 지정되었다.",
+    "src": "S1",
+    "quote": "The area was designated a UNESCO World Heritage Site in 1994.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "선들은 기원전 500년부터 서기 500년 사이에 만든 것으로, 파라카스 시기(기원전 400~200년)와 나스카 시기(기원전 200~서기 500년) 두 단계로 나뉜다.",
+    "src": "S1",
+    "quote": "There are two major phases of the Nazca lines, Paracas phase, from 400 to 200 BC, and Nazca phase, from 200 BC to 500 AD.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "전체 선 길이는 1,300km가 넘으며, 약 50km² 면적을 차지한다.",
+    "src": "S1",
+    "quote": "The combined length of all the lines is more than 1,300 km (800 mi), and the group covers an area of about 50 km2 (19 sq mi).",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "선의 깊이는 보통 10~15cm이며, 적갈색 산화철 코팅 자갈을 제거해 황회색 토양을 드러내어 만든다.",
+    "src": "S1",
+    "quote": "The lines are typically 10 to 15 cm (4–6 in) deep. They were made by removing the top layer of reddish-brown ferric oxide–coated pebbles to reveal a yellow-grey subsoil.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "선의 폭은 다양하지만 절반 이상이 33cm보다 약간 넓다.",
+    "src": "S1",
+    "quote": "more than half are slightly more than 33 cm (13 in) wide.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "가장 큰 그림은 길이가 약 370m에 달한다.",
+    "src": "S1",
+    "quote": "The largest ones are about 370 m (400 yd) long.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "70여 개 이상의 동물 형태가 포함돼 벌새, 거미류, 물고기, 콘도르, 왜가리, 원숭이, 도마뱀, 개, 고양이, 인간 등이 있다.",
+    "src": "S1",
+    "quote": "more than 70 are zoomorphic designs, including a hummingbird, arachnid, fish, condor, heron, monkey, lizard, dog, cat, and a human.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "21세기에 드론을 이용해 수백 개의 새로운 지상화가 발견되었으며, 아직도 미발견된 것이 있을 것으로 추정된다.",
+    "src": "S1",
+    "quote": "In the 21st century, several hundred new figures have been found with the use of drones, and archaeologists believe that there are more to be found.",
+    "wow": true
+   },
+   {
+    "id": "c10",
+    "ko": "선들은 주로 500m 고도에서 가장 잘 보이지만 주변 산기슭에서도 관찰할 수 있다.",
+    "src": "S1",
+    "quote": "Some of the Nazca lines form shapes that are best seen from the air (at around 500 m [1,600 ft]), although they are also visible from the surrounding foothills and other high places.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "고립된 건조 고원과 바람이 없는 안정된 기후 덕분에 대부분 자연적으로 보존되고 있다.",
+    "src": "S1",
+    "quote": "Because of its isolation and the dry, windless, stable climate of the plateau, the lines have mostly been preserved naturally.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "viewer_question": "왜 고대인들은 이렇게 거대한 그림을 만들었을까?",
+   "hook_id": "c4",
+   "turn_id": "c9",
+   "core_ids": [
+    "c4",
+    "c5",
+    "c8",
+    "c11",
+    "c9"
+   ],
+   "payoff": "우리는 아직도 눈에 보이지 않는 과거의 흔적을 발견하고, 그 의미를 추측하며 상상하게 된다.",
+   "avoid": [
+    "나스카 선이 외계 문명과 직접 연관됐다는 주장",
+    "모든 선이 동일한 목적을 가지고 만들었다는 일반화",
+    "현대 기술로 완전히 복원할 수 있다는 과장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "나스카 선들의 총 길이는 1,300km가 넘으며, 사막을 가로질러 거대한 그림을 만든다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "이 지오글리프들은 페루 남부 나스카 사막의 토양에 새겨진다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "선은 10~15cm 깊이로, 적갈색 산화철 코팅 자갈을 제거해 황회색 토양을 드러내어 만든다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "대부분의 선 폭은 33cm 정도로, 눈에 띄게 넓다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "그런데 21세기에 드론을 활용해 수백 개의 새로운 지상화가 추가로 발견되었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 사막 한가운데 거대한 동물 형상이 나타나는 것이 마치 거대한 캔버스 위에 그린 초현실적인 예술처럼 신기하게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "70여 종 이상의 동물 형태가 포함돼 벌새, 거미, 물고기, 콘도르 등 다양한 생물을 묘사한다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "이 지역은 1994년에 유네스코 세계문화유산으로 지정되었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "우리는 아직도 눈에 보이지 않는 과거의 흔적을 발견하고, 그 의미를 추측하며 상상하게 된다."
+   }
+  ],
+  "narration": "나스카 선들의 총 길이는 1,300km가 넘습니다. 이 지오글리프들은 페루 남부 나스카 사막의 토양에 새겨집니다. 선은 10~15cm 깊이로, 적갈색 산화철 코팅 자갈을 제거해 황회색 토양을 드러냅니다. 절반 이상의 선 폭은 33cm보다 약간 넓습니다. 그런데 21세기에 드론을 활용해 수백 개의 새로운 지상화가 추가로 발견되었습니다. 사막 한가운데 거대한 동물 형상이 나타나는 모습은 마치 초현실적인 캔버스 위에 그린 예술처럼 신기합니다. 70여 개 이상의 동물 형태가 포함돼 벌새, 거미, 물고기, 콘도르 등 다양한 생물을 묘사합니다. 이 지역은 1994년에 유네스코 세계문화유산으로 지정되었습니다. 우리는 아직도 눈에 보이지 않는 과거의 흔적을 발견하고, 그 의미를 추측하며 상상합니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "weak": [
+    "6. 사막 한가운데 거대한 동물 형상이 나타나는 모습은 마치 초현실적인 캔버스 위에 그린 예술처럼 신기합니다.",
+    "9. 우리는 아직도 눈에 보이지 않는 과거의 흔적을 발견하고, 그 의미를 추측하며 상상합니다."
+   ],
+   "score": 8,
+   "round": 2
+  }
+ },
+ {
+  "id": 3,
+  "seed": {
+   "country": "핀란드",
+   "subject": "아내를 들고 달리는 “Wife Carrying World Championships”",
+   "wiki_title": "Wife carrying",
+   "ko_title": "아내 들고 달리기",
+   "korean_view": "남자가 아내를 안고 2km를 뛰어야 하는 세계 대회라니 상상도 못했어요.",
+   "interest": 8
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-09T09:25:45+00:00",
+  "log": [
+   "2026-12-09T09:27:36+00:00 research ok",
+   "2026-12-09T09:27:50+00:00 factsheet ok",
+   "2026-12-09T09:28:08+00:00 angle ok",
+   "2026-12-09T09:28:12+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Wife-carrying",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Wife-carrying",
+    "text": "Wife carrying (Finnish: eukonkanto or akankanto, Swedish: kärringkånk or kärringbärning) is a contest in which competitors race while each carrying a partner. While most teams consist of a man carrying a woman, there are generally no rules about gender or marital status. The objective is for the runner to carry their team‑mate through a route in the fastest time. The sport was first introduced in 1992 in Sonkajärvi, Finland.\nSeveral types of carrying may be practiced: a classic piggyback, a fireman's carry (over the shoulder), or the Estonian‑style (the 'wife' upside‑down on the carrier's back, with her legs over their neck and shoulders).\n== History ==\nEukonkanto originated in Finland. Tales have been passed down of a man named Herkko Rosvo‑Ronkainen (also known as Ronkainen the Robber). This man was thought to be a robber in the late 1800s who lived in a forest. He supposedly ran around with his gang of thieves causing harm to villagers. From what has been found, there are three ideas as to why and how this sport was invented. Firstly, that Rosvo‑Ronkainen and his thieves were accused of stealing food and abducting women from villages in the area where he lived, then carrying these women on their backs as they ran away (hence the 'wife' or woman carrying). The second suggestion is that young men would go to neighboring villages and abduct women to forcibly marry, often women who were already married. These wives were also carried on the backs of the young men; this was referred to as 'the practice of wife stealing'. Lastly, there is the idea that Rosvo‑Ronkainen trained his thieves to be \"faster and stronger\" by carrying big, heavy sacks on their backs, from which this sport evolved. Though the sport is often considered a joke, competitors take it very seriously, just like any other sport.\nWife‑carrying contests have taken place in Australia, the United States, Hong Kong, India, Germany, the UK, and other parts of the world besides Finland and nearby Sweden, Estonia, and Latvia, and the sport has a category in the Guinness Book of Records.\n== World champions ==\n*Note: Contains at least one team championship won as part of a mixed-nationality or international squad.\n== Countries ==\n=== Australia ===\nAustralian Wife Carrying Championships have been held annually since 2005.\n=== Finland ===\nThe Finnish Wife Carrying Championships were first held in 1992 in Sonkajärvi, Finland. Following the rapid growth and international interest in the event, the national competition expanded into the official Wife Carrying World Championships in 1996. From 1992 to 1995, the event was run as a national Finnish championship before transitioning into the World Championship era.\n=== United Kingdom ===\nThe United Kingdom Wife Carrying Race was introduced in 2008, though the \"sport\" is claimed to have taken place \"with help from our Scandinavian cousins\" for around 1200 years from 793AD when Viking raiders raided villages and abducted wives. \n=== United States ===\nThe US final takes place on the second weekend of July in Menahga Minnesota (MN-St. Urho Wife Carry for Charity Challenge).  Wife-carrying competitions are also held in Monona, Wisconsin, Minocqua, Wisconsin and Marquette, Michigan.\nThe North American Wife Carrying Championships takes place every year since 1999 on Indigenous People's Day Weekend in October at Sunday River Ski Resort in Newry, Maine.\n== In popular culture ==\nNorth American champions Ehrin and April Armstrong were featured as guests on a first-season episode of GSN's revival of I've Got a Secret.\nBBC Presenters Mike Bushell and Steph McGovern reversed the roles when they took part in the UK annual wife-carrying competition in 2013, she carried him. Bushell said this was a first.\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "팀 구성에 성별·혼인 여부 제한이 없다.",
+    "src": "S1",
+    "quote": "While most teams consist of a man carrying a woman, there are generally no rules about gender or marital status.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "이 스포츠는 1992년 핀란드 Sonkajärvi에서 처음 도입되었다.",
+    "src": "S1",
+    "quote": "The sport was first introduced in 1992 in Sonkajärvi, Finland.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "전통적인 돼지등, 소방관식, 에스토니아식 등 세 가지 운반 방식이 있다.",
+    "src": "S1",
+    "quote": "Several types of carrying may be practiced: a classic piggyback, a fireman's carry (over the shoulder), or the Estonian‑style (the 'wife' upside‑down on the carrier's back, with her legs over their neck and shoulders).",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "Eukonkanto는 핀란드의 도둑 Herkko Rosvo‑Ronkainen 전설에서 유래한다.",
+    "src": "S1",
+    "quote": "Eukonkanto originated in Finland. Tales have been passed down of a man named Herkko Rosvo‑Ronkainen (also known as Ronkainen the Robber).",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "젊은 남성들이 강제로 결혼시키기 위해 이웃 마을에서 아내를 납치해 등에 메었다는 설도 있다.",
+    "src": "S1",
+    "quote": "young men would go to neighboring villages and abduct women to forcibly marry, often women who were already married. These wives were also carried on the backs of the young men; this was referred to as 'the practice of wife stealing'.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "이 스포츠는 기네스 세계 기록부에 카테고리가 있다.",
+    "src": "S1",
+    "quote": "the sport has a category in the Guinness Book of Records.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "호주에서는 2005년부터 매년 Wife Carrying 챔피언십을 개최한다.",
+    "src": "S1",
+    "quote": "Australian Wife Carrying Championships have been held annually since 2005.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "북미 대회는 1999년부터 매년 원주민의 날 주말에 열린다.",
+    "src": "S1",
+    "quote": "The North American Wife Carrying Championships takes place every year since 1999 on Indigenous People's Day Weekend in October at Sunday River Ski Resort in Newry, Maine.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "BBC 진행자들은 2013년 경기에서 역할을 바꿔 여성이 남성을 들어올렸다.",
+    "src": "S1",
+    "quote": "BBC Presenters Mike Bushell and Steph McGovern reversed the roles when they took part in the UK annual wife-carrying competition in 2013, she carried him.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c1: 인용구가 원문에 없음",
+   "c6: 인용구가 원문에 없음",
+   "c9: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "viewer_question": "왜 남자들이 아내를 등에 메고 2km를 달리는 이상한 경기가 생겼을까?",
+   "hook_id": "c2",
+   "turn_id": "c4",
+   "core_ids": [
+    "c2",
+    "c4",
+    "c3",
+    "c6",
+    "c7"
+   ],
+   "payoff": "우리에게는 낯설지만, 이렇게 엉뚱한 전통이 사람들을 하나로 묶어주는 힘이 있다는 점을 생각해 보세요.",
+   "avoid": [
+    "‘전 세계적으로 인기 있다’는 과장된 표현",
+    "‘모든 남성이 아내를 강제로 데리고 온다’는 일반화",
+    "‘위험하고 부상 위험이 크다’는 근거 없는 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "1992년 핀란드 Sonkajärvi에서 처음 시작된 ‘아내 들고 달리기’ 대회는 지금도 매년 열립니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "팀 구성에 성별·혼인 여부 제한이 없어서 남녀, 부부, 친구 누구든 참가할 수 있습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "전통적인 돼지등, 소방관식, 에스토니아식 등 세 가지 운반 방식이 규정돼 있습니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 이 경기는 도둑 Herkko Rosvo‑Ronkainen 전설에서 영감을 받은 ‘Eukonkanto’라는 이름을 가지고 있습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "이 스포츠는 기네스 세계 기록부에도 공식 카테고리로 등재돼 있습니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국에서는 남이 아내를 등에 메고 2km를 달리는 모습을 상상하기 어려워, 그 자체만으로도 큰 웃음과 호기심을 자아냅니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "호주에서도 2005년부터 매년 자체 ‘Wife Carrying’ 챔피언십을 개최하고 있습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "북미에서는 1999년부터 원주민의 날 주말에 맞춰 대회를 열어 지역 전통과 결합했습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "엉뚱한 전통이지만, 사람들을 하나로 묶는 힘을 보여주는 독특한 문화 체험이라 할 수 있습니다."
+   }
+  ],
+  "narration": "1992년 핀란드 Sonkajärvi에서 처음 시작된 ‘아내 들고 달리기’ 대회는 지금도 매년 열립니다. 팀 구성에 성별·혼인 여부 제한이 없어서 남녀, 부부, 친구 누구든 참가할 수 있습니다. 전통적인 돼지등, 소방관식, 에스토니아식 등 세 가지 운반 방식이 규정돼 있습니다. 그런데 이 경기는 도둑 Herkko Rosvo‑Ronkainen 전설에서 영감을 받은 ‘Eukonkanto’라는 이름을 가지고 있습니다. 이 스포츠는 기네스 세계 기록부에도 공식 카테고리로 등재돼 있습니다. 한국에서는 남이 아내를 등에 메고 2km를 달리는 모습을 상상하기 어려워, 그 자체만으로도 큰 웃음과 호기심을 자아냅니다. 호주에서도 2005년부터 매년 자체 ‘Wife Carrying’ 챔피언십을 개최하고 있습니다. 북미에서는 1999년부터 원주민의 날 주말에 맞춰 대회를 열어 지역 전통과 결합했습니다. 엉뚱한 전통이지만, 사람들을 하나로 묶는 힘을 보여주는 독특한 문화 체험이라 할 수 있습니다.",
+  "script_issues": [
+   "길이 390자 (목표 270~380자)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 길이 390자 (목표 270~380자)"
+ },
+ {
+  "id": 4,
+  "seed": {
+   "country": "부탄",
+   "subject": "국가 행복 지표 “Gross National Happiness”",
+   "wiki_title": "Gross national happiness",
+   "ko_title": "국민행복총지수",
+   "korean_view": "GDP 대신 행복을 국가 목표로 삼는다니, 실생활 적용이 신기합니다.",
+   "interest": 8
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-09T09:25:45+00:00",
+  "log": [
+   "2026-12-09T09:28:48+00:00 research ok",
+   "2026-12-09T09:29:06+00:00 factsheet ok",
+   "2026-12-09T09:29:20+00:00 angle ok",
+   "2026-12-09T09:29:25+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Gross National Happiness",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Gross_National_Happiness",
+    "text": "Gross National Happiness, (GNH; Dzongkha: རྒྱལ་ཡོངས་དགའ་སྐྱིད་དཔལ་འཛོམས།) sometimes called Gross Domestic Happiness (GDH), is a philosophy that the government of Bhutan follows. It includes an index for measuring a population's collective happiness and well-being. The Gross National Happiness Index was instituted as the goal of the government of Bhutan in the Constitution of Bhutan, enacted on 18 July 2008.\n== History ==\nThe concept of \"Gross National Happiness\" (GNH) was invented by the 4th King of Bhutan, Jigme Singye Wangchuck, building on \"Gaki Phuensum\" (Peace and Prosperity) and the modernization period of Bhutan during the reign of Druk Gyelpo, the 3rd King of Bhutan, Jigme Dorji Wangchuck.\nThe term \"Gross National Happiness\" as conceptualized by the 4th King of Bhutan, Jigme Singye Wangchuck, in 1972 was declared, \"more important than Gross Domestic Product.\" The concept implies that sustainable development should take a holistic approach towards notions of progress and give equal importance to non-economic aspects of wellbeing. When defining Gross National Happiness (GNH), the king drew inspiration from Bhutan’s long-standing tradition of compassion and non-violence toward all living beings, rooted in its 1,200-year Buddhist heritage.\nIn 2011, the UN General Assembly passed resolution 65/309, \"Happiness: towards a holistic approach to development\", urging member nations to follow the example of Bhutan and measure happiness and well-being and calling happiness a \"fundamental human goal.\"\nIn 2012, Bhutan's Prime Minister Jigme Y Thinley and the Secretary-General Ban Ki-moon of the United Nations convened the High-Level Meeting: Well-being and Happiness: Defining a New Economic Paradigm to encourage the spread of Bhutan's GNH philosophy. At the meeting, the first World Happiness Report was issued. Shortly afterward, 20 March was declared to be the International Day of Happiness by the UN in 2012 with resolution 66/28.\nBhutan's Prime Minister Tshering Tobgay proclaimed a preference for focusing on more concrete goals instead of promoting GNH when he took office in 2013, but subsequently has protected the GNH of his country and promoted the concept internationally. Other Bhutanese officials also promote the spread of GNH at the UN and internationally.\n== Definition ==\nGNH is distinguishable from Gross Domestic Product by attempting to be a more direct measure of collective happiness through emphasizing harmony with nature and select cultural values, as expressed in the 9 domains of happiness and 4 pillars of GNH. According to the Bhutanese government, the four pillars of GNH are:\nsustainable and equitable socio-economic development;\nenvironmental conservation;\npreservation and promotion of culture; and\ngood governance.\nThe nine domains of GNH are:\npsychological well-being\nhealth\ntime use\neducation\ncultural diversity and resilience\ngood governance\ncommunity vitality\necological diversity and resilience\nliving standards\nEach domain is composed of subjective (survey-based) and objective indicators. The domains weigh equally but the indicators within each domain differ by weight.\nIndividuals are then classified by their scores on the indicators, and reported as happy (deeply happy or extensively happy) or not-yet-happy (narrowly happy or unhappy).\nPolitical scientist Kent Schroeder notes that \"the values underlying the individual pillars of GNH are defined as distinctly Buddhist,\" and \"GNH constructs Buddhism as the core of the cultural values of the country (of Bhutan). They provide the foundation upon which the GNH rests.\" GNH is thus seen as part of the Buddhist Middle Way, where \"happiness is accrued from a balanced act rather than from an extreme approach.\"\n== Implementation in Bhutan ==\nThe body charged with implementing GNH in Bhutan is the Gross National Happiness Commission. The GNH Commission is composed of the Prime Minister as the Chairperson, Secretaries of each of the ministries of the government, and the Secretary of the GNH Commission.  The GNH Commission's tasks include conceiving and also implementing the nation's 5-year plan and promulgating policies. The GNH Index is used to measure the happiness and well-being of Bhutan's population. A GNH Policy Screening Tool and a GNH Project Screening Tool is used by the GNH commission to determine whether to pass policies or implement projects.  The GNH Screening tools are used by the Bhutanese GNH Commission for anticipating the impact of policy initiatives upon the levels of GNH in Bhutan.\nIn 2008, the first Bhutanese GNH survey was conducted. It was followed by a second one in 2010.  The third nationwide survey was conducted in 2015. The GNH survey covers all twenty districts (Dzonkhag) and results are reported for varying demographic factors such as gender, age, abode, and occupation.  The first GNH surveys consisted of long questionnaires that polled the citizens about living conditions and religious behavior, including questions about the time",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "부탄 정부는 국민의 집단적 행복과 복지를 측정하는 지표인 Gross National Happiness Index를 헌법에 명시했다.",
+    "src": "S1",
+    "quote": "The Gross National Happiness Index was instituted as the goal of the government of Bhutan in the Constitution of Bhutan, enacted on 18 July 2008.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "‘Gross National Happiness’ 개념은 1972년에 부탄의 4대 왕인 Jigme Singye Wangchuck에 의해 고안되었다.",
+    "src": "S1",
+    "quote": "The term \"Gross National Happiness\" as conceptualized by the 4th King of Bhutan, Jigme Singye Wangchuck, in 1972 was declared, \"more important than Gross Domestic Product.\"",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "부탄의 GNH는 4개의 기둥(지속가능하고 공평한 사회경제 발전, 환경 보전, 문화 보존·촉진, 좋은 거버넌스)으로 구성된다.",
+    "src": "S1",
+    "quote": "According to the Bhutanese government, the four pillars of GNH are: sustainable and equitable socio-economic development; environmental conservation; preservation and promotion of culture; and good governance.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "GNH는 9개의 영역(심리적 웰빙, 건강, 시간 사용, 교육, 문화 다양성·탄력성, 좋은 거버넌스, 공동체 활력, 생태 다양성·탄력성, 생활 수준)으로 정의된다.",
+    "src": "S1",
+    "quote": "The nine domains of GNH are: psychological well-being health time use education cultural diversity and resilience good governance community vitality ecological diversity and resilience living standards.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "부탄의 GNH 위원회는 총리와 각 부처 비서관, 그리고 GNH 위원회 비서관으로 구성된다.",
+    "src": "S1",
+    "quote": "The GNH Commission is composed of the Prime Minister as the Chairperson, Secretaries of each of the ministries of the government, and the Secretary of the GNH Commission.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "첫 번째 부탄 GNH 설문조사는 2008년에 실시되었으며, 이후 2010년, 2015년에 전국 규모로 진행되었다.",
+    "src": "S1",
+    "quote": "In 2008, the first Bhutanese GNH survey was conducted. It was followed by a second one in 2010. The third nationwide survey was conducted in 2015.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "UN 총회는 2011년 결의안 65/309를 통해 부탄의 GNH 사례를 따라 행복과 복지를 측정하도록 회원국에 촉구했다.",
+    "src": "S1",
+    "quote": "In 2011, the UN General Assembly passed resolution 65/309, \"Happiness: towards a holistic approach to development\", urging member nations to follow the example of Bhutan and measure happiness and well-being and calling happiness a \"fundamental human goal.\"",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "2012년 UN은 3월 20일을 국제 행복의 날로 지정했다.",
+    "src": "S1",
+    "quote": "Shortly afterward, 20 March was declared to be the International Day of Happiness by the UN in 2012 with resolution 66/28.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "GNH는 각 영역의 지표를 주관식(설문)과 객관식으로 나누어 동등하게 가중치를 부여한다.",
+    "src": "S1",
+    "quote": "Each domain is composed of subjective (survey-based) and objective indicators. The domains weigh equally but the indicators within each domain differ by weight.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "GNH는 개인을 ‘깊이 행복한’, ‘광범위하게 행복한’ 혹은 ‘좁게 행복한’, ‘불행한’ 네 단계로 분류한다.",
+    "src": "S1",
+    "quote": "Individuals are then classified by their scores on the indicators, and reported as happy (deeply happy or extensively happy) or not-yet-happy (narrowly happy or unhappy).",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "GNH는 부탄의 1,200년 전통 불교 유산과 연민·비폭력 사상을 근본으로 삼는다.",
+    "src": "S1",
+    "quote": "When defining Gross National Happiness (GNH), the king drew inspiration from Bhutan’s long-standing tradition of compassion and non-violence toward all living beings, rooted in its 1,200-year Buddhist heritage.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "GNH는 ‘균형 잡힌 행위에서 행복이 축적된다’는 불교 중도 사상을 반영한다.",
+    "src": "S1",
+    "quote": "GNH is thus seen as part of the Buddhist Middle Way, where \"happiness is accrued from a balanced act rather than from an extreme approach.\"",
+    "wow": true
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "viewer_question": "왜 부탄은 경제 성장보다 국민 행복을 국가 목표로 삼는 걸까?",
+   "hook_id": "c2",
+   "turn_id": "c4",
+   "core_ids": [
+    "c2",
+    "c4",
+    "c3",
+    "c5",
+    "c7",
+    "c12"
+   ],
+   "payoff": "행복을 측정하고 정책에 반영한다는 아이디어가 우리에게는 낯설지만, 삶의 질을 고민하는 우리에게 새로운 시각을 제공한다.",
+   "avoid": [
+    "부탄이 모든 국민을 완전히 행복하게 만든다는 일반화",
+    "GNH가 GDP를 완전히 대체한다는 과장",
+    "부탄의 정책이 다른 나라에 그대로 적용될 수 있다는 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "1972년, 부탄의 4대 왕이 ‘Gross National Happiness’를 고안해 국가 목표를 새롭게 정의했습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "그는 이 행복 지표를 헌법에 명시해, 국민 전체의 복지를 수치화하는 길을 열었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "GNH는 지속가능한 사회경제 발전, 환경 보전, 문화 보존·촉진, 좋은 거버넌스 네 개의 기둥으로 구성됩니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 GNH는 심리적 웰빙, 건강, 시간 사용 등 아홉 개 영역을 모두 균등하게 측정합니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "GNH 위원회는 총리와 각 부처 비서관, 그리고 전담 비서관으로 이루어져 정책에 직접 반영합니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국에서는 경제 성장 수치가 일상적이지만, 행복을 다차원적으로 측정한다는 점이 신선하게 다가옵니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "첫 전국 설문은 2008년에 시작돼 2010년, 2015년에 이어 정기적으로 진행되고 있습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "이 모델이 국제적으로 주목받아 2011년 UN 총회는 회원국에 행복 측정을 촉구했습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c12"
+    ],
+    "note": "균형 잡힌 행위가 쌓여 행복이 된다—그 중도 사상이 우리 삶에도 작은 힌트를 줄 수 있습니다."
+   }
+  ],
+  "narration": "1972년, 부탄의 4대 왕이 ‘Gross National Happiness’를 고안해 국가 목표를 새롭게 정의했습니다.  \n그는 이 행복 지표를 헌법에 명시해 국민 전체의 복지를 수치화하는 길을 열었습니다.  \nGNH는 지속가능한 사회경제 발전, 환경 보전, 문화 보존·촉진, 좋은 거버넌스 네 개의 기둥으로 구성됩니다.  \n하지만 GNH는 심리적 웰빙, 건강, 시간 사용 등 아홉 개 영역을 모두 균등하게 측정합니다.  \nGNH 위원회는 총리와 각 부처 비서관, 그리고 전담 비서관으로 이루어져 정책에 직접 반영합니다.  \n한국에서는 경제 성장 수치가 일상적이지만, 행복을 다차원적으로 측정한다는 점이 신선하게 다가옵니다.  \n첫 전국 설문은 2008년에 시작돼 2010년, 2015년에 이어 정기적으로 진행되고 있습니다.  \n이 모델이 국제적으로 주목받아 2011년 UN 총회는 회원국에 행복 측정을 촉구했습니다.  \n균형 잡힌 행위가 쌓여 행복이 된다—그 중도 사상이 우리 삶에도 작은 힌트를 줄 수 있습니다.",
+  "script_issues": [
+   "길이 385자 (목표 270~380자)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 길이 385자 (목표 270~380자)"
+ },
+ {
+  "id": 5,
+  "seed": {
+   "country": "케냐",
+   "subject": "마사이 전통 전사 “Moran (Maasai)”",
+   "wiki_title": "Moran (Maasai)",
+   "ko_title": "",
+   "korean_view": "전통 무장과 독특한 사회 구조를 가진 전사 집단, 실제 생활이 신비롭습니다.",
+   "interest": 8
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-09T09:25:45+00:00",
+  "log": [
+   "2026-12-09T09:30:09+00:00 research ok",
+   "2026-12-09T09:30:25+00:00 factsheet ok",
+   "2026-12-09T09:30:39+00:00 angle ok",
+   "2026-12-09T09:30:48+00:00 scenario ok",
+   "2026-12-09T09:30:56+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Maasai people",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Maasai_people",
+    "text": "The Maasai () are an Eastern Nilotic ethnic group native to northern, central and southern regions of Kenya including northern Tanzania, near the African Great Lakes region. Their native language is Maa, a Nilotic language related to Dinka, Kalenjin and Nuer, a branch within the broader Nilo-Saharan language family. Except for some elders living in rural areas, most Maasai people speak the official languages of Kenya and Tanzania—Swahili and English.\nThe Maasai population has been reported as numbering 1,189,522 in Kenya in the 2019 census compared to 377,089 in the 1989 census.\n== History ==\nThe Maasai inhabit the African Great Lakes region and arrived via South Sudan. The Maasai, the Turkana and the Samburu, are pastoralists and have a reputation as fearsome warriors and cattle rustlers. The Maasai and other groups in East Africa have adopted customs and practices from neighbouring Cushitic-speaking groups, including the age-set system of social organization, circumcision, and vocabulary terms.\nMany ethnic groups that had already formed settlements in the region were forcibly displaced by the incoming Maasai. Other, mainly Southern Cushitic groups, were assimilated into Maasai society. The Nilotic ancestors of the Kalenjin likewise absorbed some early Cushitic populations.\n=== Settlement in East Africa ===\nThe Maasai territory reached its largest size in the mid-19th century and covered almost all of the Great Rift Valley and adjacent lands from Mount Marsabit in the north to Dodoma in the south. At this time the Maasai, as well as the larger Nilotic group they were part of, raised cattle as far east as the Tanga coast in Tanganyika (now mainland Tanzania). Raiders used spears and shields but were most feared for throwing clubs (orinka) which could be accurately thrown from up to 70 paces. In 1852, there was a report of a concentration of 800 Maasai warriors on the move in what is now Kenya. In 1857, after having depopulated the \"Wakuafi wilderness\" in what is now southeastern Kenya, Maasai warriors threatened Mombasa on the Kenyan coast.\nBecause of this migration the Maasai are the southernmost Nilotic speakers. The period of expansion was followed by the Maasai \"Emutai\" of 1883–1902. This period was marked by epidemics of contagious bovine pleuropneumonia, rinderpest (see 1890s African rinderpest epizootic) and smallpox. The estimate first put forward by a German lieutenant in what was then northwest Tanganyika was that 90% of cattle and half of wild animals perished from rinderpest. German doctors in the same area claimed that \"every second\" African had a pock-marked face as the result of smallpox. This period coincided with drought. Rains failed in 1897 and 1898.\nThe Austrian explorer Oscar Baumann travelled in Maasai lands between 1891 and 1893 and described the old Maasai settlement in the Ngorongoro Crater in the 1894 book Durch Massailand zur Nilquelle (Through the lands of the Maasai to the source of the Nile). By one estimate two-thirds of the Maasai died during this period. Maasai in Tanganyika (now mainland Tanzania) were displaced from the fertile lands between Mount Meru and Mount Kilimanjaro and most of the fertile highlands near Ngorongoro in the 1940s. More land was taken to create wildlife reserves and national parks: Amboseli National Park, Nairobi National Park, Maasai Mara, Samburu National Reserve, Lake Nakuru National Park and Tsavo in Kenya; and Lake Manyara, Ngorongoro Conservation Area, Tarangire and Serengeti National Park in what is now Tanzania.\nMaasai are pastoralists and have resisted the urging of the Tanzanian and Kenyan governments to adopt a more sedentary lifestyle. They have demanded grazing rights to many of the national parks in both countries.\nThe Maasai people stood against slavery and never condoned the traffic of human beings, and outsiders looking for people to enslave avoided the Maasai.\nEssentially there are twenty-two geographic sectors or sub-tribes of the Maasai community, each one having its customs, appearance, leadership and dialects. These subdivisions are known as 'nations' or 'iloshon' in the Maa language: the Keekonyokie, Ildamat, Purko, Wuasinkishu, Siria, Laitayiok, Loitai, Ilkisonko, Matapato, Dalalekutuk, Ilooldokilani, Ilkaputiei, Moitanik, Ilkirasha, Samburu, Ilchamus, Laikipiak, Loitokitoki, Larusa, Salei, Sirinket and Parakuyo.\n== Genetics ==\nRecent advances in genetic analyses have helped shed some light on the ethnogenesis of the Maasai people. Genetic genealogy, a tool that uses the genes of modern populations to trace their ethnic and geographic origins, has also helped clarify the possible background of modern Maasai.\n=== Autosomal DNA ===\nThe Maasai's autosomal DNA has been examined in a comprehensive study by Tishkoff et al. (2009) on the genetic affiliations of various populations in Africa. According to the study's authors, the Maasai \"have maintained their culture in the face of extensive genetic introgression\". Tishkoff et al. also",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "마사이 전사들은 창과 방패를 사용했지만, 70보 거리까지 정확히 던질 수 있는 클럽(orinka)으로 가장 두려움을 받았다.",
+    "src": "S1",
+    "quote": "Raiders used spears and shields but were most feared for throwing clubs (orinka) which could be accurately thrown from up to 70 paces.",
+    "wow": true
+   },
+   {
+    "id": "c2",
+    "ko": "1852년에 현재 케냐 지역에서 800명의 마사이 전사 무리가 이동하고 있다는 보고가 있었다.",
+    "src": "S1",
+    "quote": "In 1852, there was a report of a concentration of 800 Maasai warriors on the move in what is now Kenya.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "마사이 사람들은 동부 나일로틱계 민족으로, 케냐 북부·중부·남부와 북탄자니아에 원주민이다.",
+    "src": "S1",
+    "quote": "The Maasai () are an Eastern Nilotic ethnic group native to northern, central and southern regions of Kenya including northern Tanzania.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "마사이의 모국어는 마아(Maa)이며, 이는 딩카, 칼렌진, 누에르와 같은 나일로-사하라어 계통이다.",
+    "src": "S1",
+    "quote": "Their native language is Maa, a Nilotic language related to Dinka, Kalenjin and Nuer, a branch within the broader Nilo-Saharan language family.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "2019년 케냐 인구 조사에서 마사이 인구는 1,189,522명으로 기록되었다.",
+    "src": "S1",
+    "quote": "The Maasai population has been reported as numbering 1,189,522 in Kenya in the 2019 census compared to 377,089 in the 1989 census.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "마사이와 투르카나, 삼부루는 목축민이며, 두려운 전사와 가축 약탈자로 명성을 얻었다.",
+    "src": "S1",
+    "quote": "The Maasai, the Turkana and the Samburu, are pastoralists and have a reputation as fearsome warriors and cattle rustlers.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "19세기 중반 마사이 영토는 마르사빗산에서 도도마까지 거의 전체 대리프 계곡을 포함했다.",
+    "src": "S1",
+    "quote": "The Maasai territory reached its largest size in the mid-19th century and covered almost all of the Great Rift Valley and adjacent lands from Mount Marsabit in the north to Dodoma in the south.",
+    "wow": true
+   },
+   {
+    "id": "c8",
+    "ko": "마사이 전통은 현대에도 유지되며, 정부의 정착 권고에도 불구하고 목축 생활을 고수한다.",
+    "src": "S1",
+    "quote": "Maasai are pastoralists and have resisted the urging of the Tanzanian and Kenyan governments to adopt a more sedentary lifestyle.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "마사이 사람들은 노예 무역에 반대했으며, 외부인들은 마사이를 노예 대상으로 삼지 않았다.",
+    "src": "S1",
+    "quote": "The Maasai people stood against slavery and never condoned the traffic of human beings, and outsiders looking for people to enslave avoided the Maasai.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c8: 인용구가 원문에 없음",
+   "c9: 인용구가 원문에 없음",
+   "c12: 숫자 22 가 인용구에 없음"
+  ],
+  "angle": {
+   "viewer_question": "마사이 전사들은 어떻게 70보 거리까지 정확히 무기를 던질 수 있었을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c4",
+    "c5",
+    "c8"
+   ],
+   "payoff": "전통과 현대가 교차하는 마사이 전사의 삶은, 우리에게도 ‘뿌리’를 지키면서 변화에 적응하는 방법을 생각하게 만든다.",
+   "avoid": [
+    "마사이 전사가 모든 케냐·탄자니아 지역을 지배했다는 일반화",
+    "마사이 전사가 현재도 전쟁과 약탈을 지속한다는 과장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "마사이 전사들은 70보 거리까지 정확히 던지는 클럽으로 적을 제압했다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "그들은 동부 나일로틱계 민족으로 케냐와 북탄자니아에 오래전부터 살아왔다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "2019년 조사에 따르면 마사이 인구는 약 119만 명에 달한다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 마사이의 모국어인 마아는 나일로-사하라어 계통에 속한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "1852년에는 현재 케냐 지역에 800명의 전사 무리가 이동하고 있었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 전통 무기를 이렇게 정확히 다루는 모습이 매우 신기하게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "현대에도 마사이 전통은 유지되며, 정착 권고에도 불구하고 목축 생활을 고수한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "마사이는 목축민이면서 두려운 전사와 가축 약탈자로 명성을 얻었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "그들의 뿌리를 지키는 방식은 우리에게 변화 속에서도 정체성을 지키는 교훈을 남긴다."
+   }
+  ],
+  "narration": "마사이 전사들은 70보 거리까지 정확히 던지는 클럽으로 적을 제압했습니다.  \n그들은 동부 나일로틱계 민족으로 케냐와 북탄자니아에 오래전부터 살아왔습니다.  \n2019년 조사에 따르면 마사이 인구는 약 1,189,522명에 달합니다.  \n그런데 마사이의 모국어인 마아는 나일로‑사하라어 계통에 속합니다.  \n1852년에는 현재 케냐 지역에 800명의 전사 무리가 이동하고 있었습니다.  \n현대에도 마사이 전통은 유지되며, 정착 권고에도 불구하고 목축 생활을 고수합니다.  \n마사이는 목축민이면서 두려운 전사와 가축 약탈자로 명성을 얻었습니다.  \n그들의 뿌리를 지키는 방식은 변화를 겪는 사회에서도 정체성을 유지하는 모습을 보여줍니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 8,
+     "why": "사실표에 해당 내용이 없으며, 뿌리를 지키는 방식과 정체성 유지에 대한 일반화된 서술은 근거가 없음"
+    }
+   ],
+   "weak": [
+    "1번 문장이 ‘70보 거리까지 정확히 던지는 클럽’이라는 구체적 수치를 제시해 시청자를 당황하게 할 수 있음",
+    "7번 문장이 6번과 의미가 중복되어 흐름이 끊김",
+    "전체적으로 문장 사이에 연결어가 부족해 자연스러운 전개가 약함"
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 8번 사실표에 해당 내용이 없으며, 뿌리를 지키는 방식과 정체성 유지에 대한 일반화된 서술은 근거가 없음"
+ },
+ {
+  "id": 6,
+  "seed": {
+   "country": "에티오피아",
+   "subject": "동방 정교회 성찬식 “Timkat”",
+   "wiki_title": "Timkat",
+   "ko_title": "팀캇",
+   "korean_view": "물에 씻으며 예수의 세례를 재현한다니, 색채가 화려한 종교 의식이 궁금해요.",
+   "interest": 7
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-09T09:25:45+00:00",
+  "log": [
+   "2026-12-09T09:31:30+00:00 research ok",
+   "2026-12-09T09:31:40+00:00 factsheet ok",
+   "2026-12-09T09:31:52+00:00 angle ok",
+   "2026-12-09T09:32:07+00:00 scenario ok",
+   "2026-12-09T09:32:23+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Timkat",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Timkat",
+    "text": "Timkat (Ge'ez: ጥምቀት T’əmqät) is an Ethiopian Orthodox Tewahedo Church and Eritrean Orthodox Tewahedo Church celebration of Epiphany. It is celebrated on 19 January (or 20 in a leap year), corresponding to the 11th day of Terr in the Ge'ez calendar.\nTimkat celebrates the baptism of Jesus in the River Jordan. This festival is best known for its ritual reenactment of baptism (similar to such reenactments performed by numerous Christian the Holy Land when they visit the Jordan).\nDuring the ceremonies of Timkat, the Tabot, a model of the Ark of the Covenant, which is present on every Ethiopian altar (somewhat like the Western altar stone), is reverently wrapped in rich cloth and borne in procession on the head of the priest. The Tabot, which is otherwise rarely seen by the laity, represents the manifestation of Jesus as the Messiah when he came to the Jordan for baptism. The Divine Liturgy is celebrated near a stream or pool early in the morning (around 2 a.m.). Then the nearby body of water is blessed towards dawn and sprinkled on the participants, some of whom enter the water and immerse themselves, symbolically renewing their baptismal vows. But the festival does not end there; Donald N. Levine describes a typical celebration of the early 1960s:\nBy noon on Timqat Day a large crowd has assembled at the ritual site, those who went home for a little sleep having returned, and the holy ark is escorted back to its church in colorful procession and festivities. The clergy, bearing robes and umbrellas of many hues, perform hymns and; the elders march solemnly, attended by middle-aged men singing long-drawn, low-pitched songs and hymns in their own manner; and the children run about with activities and may participate in the services. Dressed up in their finest, the women chatter excitedly on their one real day of freedom in the year. The young braves leap up and down in spirited dances, tirelessly repeating rhythmic songs. This celebration is also registered in UNESCO as an intangible heritage. When the holy ark has been safely restored to its dwelling-place, everyone goes home for feasting. This holiday is one of the greatest holidays if not the greatest. UNESCO inscribed Timkat in 2019 on the Representative List of the Intangible Cultural Heritage of Humanity.\n",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "Timkat은 에티오피아 정교회와 에리트레아 정교회의 주현절(Epiphany) 축제이다.",
+    "src": "S1",
+    "quote": "Timkat (Ge'ez: ጥምቀት T’əmqät) is an Ethiopian Orthodox Tewahedo Church and Eritrean Orthodox Tewahedo Church celebration of Epiphany.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "Timkat은 1월 19일(윤년에는 1월 20일)에 거행된다.",
+    "src": "S1",
+    "quote": "It is celebrated on 19 January (or 20 in a leap year), corresponding to the 11th day of Terr in the Ge'ez calendar.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "Timkat은 예수님의 요단강 침례를 기념한다.",
+    "src": "S1",
+    "quote": "Timkat celebrates the baptism of Jesus in the River Jordan.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "타보트는 평소 신도들이 거의 볼 수 없으며, 예수가 요단에서 침례받을 때의 메시아 현현을 상징한다.",
+    "src": "S1",
+    "quote": "The Tabot, which is otherwise rarely seen by the laity, represents the manifestation of Jesus as the Messiah when he came to the Jordan for baptism.",
+    "wow": true
+   },
+   {
+    "id": "c5",
+    "ko": "신성한 전례는 새벽 2시경 근처 물가에서 거행된다.",
+    "src": "S1",
+    "quote": "The Divine Liturgy is celebrated near a stream or pool early in the morning (around 2 a.m.).",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "물은 새벽에 축복받아 참가자들에게 뿌려지고, 일부는 물에 몸을 담가 침례 서약을 새롭게 한다.",
+    "src": "S1",
+    "quote": "Then the nearby body of water is blessed towards dawn and sprinkled on the participants, some of whom enter the water and immerse themselves, symbolically renewing their baptismal vows.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "축제 동안 성직자들은 다양한 색상의 로브와 우산을 착용하고 찬송가를 부른다.",
+    "src": "S1",
+    "quote": "The clergy, bearing robes and umbrellas of many hues, perform hymns...",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "여성들은 ‘한 해 중 유일한 자유의 날’이라며 가장 좋은 옷을 입고 흥분한다.",
+    "src": "S1",
+    "quote": "Dressed up in their finest, the women chatter excitedly on their one real day of freedom in the year.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "UNESCO는 2019년에 Timkat을 무형문화유산 대표목록에 등재했다.",
+    "src": "S1",
+    "quote": "UNESCO inscribed Timkat in 2019 on the Representative List of the Intangible Cultural Heritage of Humanity.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "축제가 끝난 뒤에는 모두 집으로 돌아가 잔치를 즐긴다.",
+    "src": "S1",
+    "quote": "When the holy ark has been safely restored to its dwelling-place, everyone goes home for feasting.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c4: 인용구가 원문에 없음",
+   "c8: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "viewer_question": "왜 에티오피아 사람들은 물에 몸을 담그며 예수님의 세례를 직접 체험하려 할까?",
+   "hook_id": "c2",
+   "turn_id": "c4",
+   "core_ids": [
+    "c2",
+    "c4",
+    "c3",
+    "c6",
+    "c7",
+    "c9"
+   ],
+   "payoff": "우리에게 낯선 이 색채와 물의 의식이, 인간이 신성한 순간을 몸으로 직접 느끼려는 보편적인 욕구와 어떻게 닮아 있는지 생각해 보세요.",
+   "avoid": [
+    "Timkat이 에티오피아 전역에서 매일 같은 방식으로 진행된다고 일반화하기",
+    "모든 여성들이 같은 방식으로 ‘자유의 날’이라고 느낀다고 단정짓기",
+    "UNESCO 등재가 문화적 가치의 절대적 기준이라고 주장하기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "Timkat은 매년 1월 19일(윤년엔 1월 20일)에 열리는 축제다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "이 날은 예수님의 요단강 침례를 기념하는 에티오피아 정교회의 주현절이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "새벽 2시경, 물가에서 신성한 전례가 시작된다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 타보트는 평소에 거의 보이지 않으며, 메시아 현현을 상징한다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "축복받은 물이 참가자들에게 뿌려지고, 일부는 몸을 담가 새롭게 침례 서약을 한다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 화려한 색상의 우산과 로브가 마치 무대 의상처럼 새롭게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "성직자들은 다양한 색상의 로브와 우산을 쓰고 찬송가를 부른다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "여성들은 이 날을 ‘한 해 중 유일한 자유의 날’이라며 최고의 옷을 입고 기뻐한다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "축제가 끝나면 모두 집으로 돌아가 잔치를 즐기며 하루를 마무리한다."
+   }
+  ],
+  "narration": "Timkat은 매년 1월 19일, 윤년엔 1월 20일에 열리는 축제입니다.  \n이 날은 예수님의 요단강 침례를 기념하는 에티오피아 정교회의 주현절입니다.  \n새벽 2시경 물가에서 신성한 전례가 시작됩니다.  \n그런데 타보트는 평소 거의 보이지 않으며 메시아 현현을 상징합니다.  \n축복받은 물이 참가자들에게 뿌려지고, 일부는 몸을 담가 새롭게 침례 서약을 합니다.  \n한국 시청자에게는 화려한 색상의 로브와 우산이 무대 의상처럼 눈에 띕니다.  \n성직자들은 다양한 색상의 로브와 우산을 쓰고 찬송가를 부릅니다.  \n여성들은 이 날을 ‘한 해 중 유일한 자유의 날’이라며 최고의 옷을 입고 기뻐합니다.  \n축제가 끝나면 모두 집으로 돌아가 잔치를 즐기며 하루를 마무리합니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 6,
+     "why": "‘한국 시청자에게는 화려한 색상의 로브와 우산이 무대 의상처럼 눈에 띕니다.’는 사실표에 근거가 없으며, 한국 시청자에 대한 구체적인 언급이 없으므로 사실 확인이 불가능합니다."
+    }
+   ],
+   "weak": [
+    "6",
+    "7"
+   ],
+   "score": 8,
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 6번 ‘한국 시청자에게는 화려한 색상의 로브와 우산이 무대 의상처럼 눈에 띕니다.’는 사실표에 근거가 없으며, 한국 시청자에 대한 구체적인 언급이 없으므로 사실 확인이 불가능합니다."
+ }
+]
