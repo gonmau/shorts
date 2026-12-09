@@ -118,6 +118,8 @@ def propose(llm, n):
 
 목표: 한국 사람이 거의 접해보지 못한 문화·관습·제도·사물·사건을, 한국 시청자 입장에서 "이게 진짜 있다고?"라고 느낄 만한 구체적 한 가지로 풀어 줍니다.
 조건:
+- 나쁜 예(너무 넓음): Maasai people, Gross National Happiness, Nazca Lines, Japanese cuisine. 좋은 예(구체적 한 가지, 결과가 의외임): Cooper's Hill Cheese-Rolling and Wake, Silbo Gomero, Wife-carrying 같은 대회 하나·규칙 하나·물건 하나·직업 하나.
+- '이게 왜 있지?' 또는 '결과가 뜻밖'이라 첫 문장에 숫자+의외의 결과를 던질 수 있어야 합니다.
 - 나라·민족·종교·지역 전체나 'ㅇㅇ 문화' 같은 넓은 주제는 제외하고, '하나의 구체적 대상'(대회 하나, 의식 하나, 법·제도 하나, 물건·음식 하나, 독특한 직업·규칙 하나)만. 문서 한 편이 그 대상 하나만 다루는 것.
 - 영어 위키백과에 '그 소재 하나를 다룬 독립 문서'가 실제로 있는 것만. wiki_title 에는 그 문서의 정확한 영어 제목을 씁니다(예: "Hanami", "Cooper's Hill Cheese-Rolling and Wake", "Eisteddfod"). 확신이 없거나 지어낸 풍습·단체·제도는 제외합니다.
 - 서로 다른 대륙·지역을 섞습니다. 선정적·혐오·민감(자살·성·종교 비하·학살 중심) 소재 제외. 전쟁·영토 분쟁 소재는 이번 목록에서 제외.
@@ -367,11 +369,23 @@ def check_script(it, text):
     return issues
 
 
+def style_examples(n=3):
+    """이 채널에서 조회수가 높았던 일반 쇼츠 대본 n개: 말투·구조 참고용(사실은 베끼지 않는다)"""
+    try:
+        db = common.load_db()
+        top = sorted([d for d in db if d.get("narration") and d.get("yt_views") and d.get("upload_kind") != "rap" and not d.get("rap")], key=lambda d: -(d.get("yt_views") or 0))[:n]
+        return "\n".join(f"예{i}) " + d["narration"].replace("\n", " ")[:420] for i, d in enumerate(top, 1))
+    except Exception:
+        return ""
+
+
 def _script_prompt(it, feedback=None, prev=None):
     beats = "\n".join(f"{i}. [{b.get('role')}] 사실 {','.join(b.get('claim_ids') or []) or '-'} — {b.get('note')}" for i, b in enumerate(it["scenario"], 1))
     fb = ""
     if feedback:
         fb = "\n\n[이전 대본]\n" + prev + "\n\n[고칠 점 — 모두 반영]\n- " + "\n- ".join(feedback)
+    ex = style_examples()
+    exb = f"\n\n[이 채널에서 조회수가 높았던 대본 — 말투와 이야기 구조(결과 먼저 → 그런데 반전 → 구체적 마무리)만 참고하고 내용은 베끼지 않습니다]\n{ex}" if ex else ""
     return f"""소재: {it['seed']['country']} · {it['seed']['subject']}
 
 [사실표 — 이 안의 내용만 사용]
@@ -387,7 +401,7 @@ def _script_prompt(it, feedback=None, prev=None):
 - 마지막 문장은 일반론이 아니라 구체적 사실이나 장면으로 여운을 남깁니다.
 - 첫 문장은 질문이 아닌 단정문, 숫자나 구체적 대상·결과를 담습니다. 인사·"알아보겠습니다" 금지.
 - 'lens' 비트는 "한국 시청자라면 ~이(가) 가장 낯설 겁니다"처럼 짧게 한 곳만 짚고, 한국에 대한 구체적 사실을 주장하지 않습니다.
-- 공백 제외 {LEN_MIN}~{LEN_MAX}자. 구독·좋아요 요청 금지. 번호·따옴표·머리말 없이 대본 문장만 출력.{fb}"""
+- 공백 제외 {LEN_MIN}~{LEN_MAX}자. 구독·좋아요 요청 금지. 번호·따옴표·머리말 없이 대본 문장만 출력.{exb}{fb}"""
 
 
 def stage_script(it, llm):
