@@ -1,0 +1,605 @@
+# -*- coding: utf-8 -*-
+"""품질 우선 소재 제작: 조사 → 사실표 → 시청자 관점 → 시나리오 → 대본 → 검수 → 마무리를 소재 하나씩 단계별로 진행한다.
+
+특징
+- 단계가 끝날 때마다 quality_db.json 에 저장한다. 토큰 한도(429)·시간 제한·오류로 멈춰도 다음 실행이 멈춘 단계부터 이어간다.
+- 근거: 위키백과(영어+한국어) 본문을 가져와 "원문 그대로의 인용구"가 붙은 사실(claim)만 쓴다. 인용구가 원문에 없거나 숫자가 안 맞는 사실은 버린다(프로그램이 직접 대조, AI 말만 믿지 않음).
+- 대본은 사실표의 사실만으로 쓰고, 숫자는 사실표에 있는 값만 허용한다. 별도 AI 검수가 근거 없는 문장을 찾고, 남으면 사람 검수로 넘긴다(review).
+- 마무리되면 facts_db.json 에 '대본 완료(scripted)' 소재로 넣는다 → 기존 영상 제작(stage=render)이 그대로 이어받는다.
+
+사용
+  python quality.py --propose 6        # 시청자가 접해보지 못한 문화 소재 후보 N개를 quality_db.json 에 추가
+  python quality.py --run              # 진행 중인 소재를 단계별로 이어서 진행 (--max-items, --max-minutes)
+  python quality.py --status           # 현재 상태 표
+  python quality.py --retry 3          # 3번 소재의 막힌 단계 시도 횟수 초기화(사람 검수 후 다시 돌릴 때)
+"""
+import argparse
+import difflib
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+import common
+import generate_script as gs
+
+QDB = Path("quality_db.json")
+UA = "culture-shorts-quality/1.0 (https://github.com/gonmau/shorts; personal educational use)"
+MODELS_PREF = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "openai/gpt-oss-20b", "llama-3.1-70b-versatile"]   # 품질 우선(큰 모델부터)
+STAGES = ["research", "factsheet", "angle", "scenario", "script", "critique", "finalize"]
+MIN_CLAIMS = 8
+LEN_MIN, LEN_MAX = int(os.environ.get("Q_LEN_MIN", "270")), int(os.environ.get("Q_LEN_MAX", "380"))   # 공백 제외 글자 수 (약 33~46초)
+MAX_TRIES = 3
+
+
+class Quota(Exception):
+    """모든 모델의 한도가 찼거나 오래 기다려야 함 → 지금까지 저장하고 멈춘다(다음 실행에서 이어감)"""
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+# ---------------------------------------------------------------- 저장소
+def load():
+    try:
+        return json.loads(QDB.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+
+
+def save(q):
+    tmp = QDB.with_suffix(".tmp")
+    tmp.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+    os.replace(tmp, QDB)
+
+
+# ---------------------------------------------------------------- LLM 호출 (한도 감지)
+class LLM:
+    def __init__(self, client, models):
+        self.client, self.models, self.dead = client, models, set()
+
+    def ask(self, system, prompt, tokens, parse, tries=2, temperature=0.4):
+        """parse(text) 가 None 이 아닌 첫 결과. 모델 한도가 차면 다음 모델로, 전부 차면 Quota."""
+        from groq import RateLimitError
+        for model in self.models:
+            if model in self.dead:
+                continue
+            for attempt in range(1, tries + 1):
+                try:
+                    r = self.client.chat.completions.create(
+                        model=model, messages=[{"role": "system", "content": system}, {"role": "user", "content": prompt}],
+                        temperature=temperature, **gs.completion_kwargs(model, tokens))
+                    if not r.choices:
+                        continue
+                    res = parse(r.choices[0].message.content or "")
+                    if res:
+                        return res
+                except RateLimitError as e:
+                    wait = gs.get_retry_seconds(e, attempt)
+                    if wait > 75 or attempt >= tries:           # 분 단위로 풀리는 한도는 기다림, 일/시간 한도는 이 모델 포기
+                        print(f"    [한도] {model} 대기 {wait:.0f}초 → 이 모델 건너뜀")
+                        self.dead.add(model)
+                        break
+                    time.sleep(wait + 1)
+                except Exception as e:
+                    print(f"    [오류] {model}: {type(e).__name__} {str(e)[:100]}")
+                    if attempt >= tries:
+                        break
+                    time.sleep(min(2.0 * attempt, 8.0))
+        if len(self.dead) >= len(self.models):
+            raise Quota("모든 모델 한도 소진")
+        return None
+
+
+def jparse(text, kind=dict):
+    m = re.search(r"\{.*\}" if kind is dict else r"\[.*\]", text or "", re.S)
+    if not m:
+        return None
+    try:
+        o = json.loads(m.group(0))
+        return o if isinstance(o, kind) else None
+    except Exception:
+        return None
+
+
+# ---------------------------------------------------------------- 1) 후보 제안
+def propose(llm, n):
+    db, q = common.load_db(), load()
+    used = {str(x.get("wiki_title") or "").lower() for x in db} | {str(x["seed"].get("wiki_query") or "").lower() for x in q}
+    topics = "; ".join(str(x.get("topic"))[:24] for x in db[-260:])
+    have = "; ".join(f"{x['seed'].get('country')}:{x['seed'].get('subject')}" for x in q)
+    prompt = f"""한국 시청자(20~40대)를 위한 '세계 문화' 쇼츠 소재 후보를 {n + 4}개 제안하세요.
+
+목표: 한국 사람이 거의 접해보지 못한 문화·관습·제도·사물·사건을, 한국 시청자 입장에서 "이게 진짜 있다고?"라고 느낄 만한 구체적 한 가지로 풀어 줍니다.
+조건:
+- 나라 소개·일반 풍습 나열이 아니라 '하나의 구체적 대상'(의식 한 가지, 법·제도 한 가지, 물건 한 가지, 독특한 직업/규칙/사건 한 가지).
+- 위키백과(영어)에 해당 문서가 실제로 있을 만한 것. 지어낸 풍습 금지.
+- 서로 다른 대륙·지역을 섞습니다. 선정적·혐오·민감(자살·성·종교 비하·학살 중심) 소재 제외. 전쟁·영토 분쟁 소재는 이번 목록에서 제외.
+- 이미 다룬 소재와 겹치지 않기: {topics[:1800]}
+- 이번 대기 목록: {have[:600]}
+
+JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한 줄(한국어, 20자 안팎)", "wiki_query": "영어 위키 검색어(고유명사 중심)", "ko_query": "한국어 위키 검색어", "korean_view": "한국 시청자가 왜 낯설고 궁금해할지 한 문장", "interest": 1~10 정수}}]"""
+    res = llm.ask("당신은 한국어 세계문화 채널의 기획자입니다. JSON만 출력합니다.", prompt, 2600, lambda t: jparse(t, list), temperature=0.8)
+    if not res:
+        print("[제안] 응답 없음")
+        return 0
+    res = sorted([r for r in res if isinstance(r, dict) and r.get("wiki_query") and r.get("subject")], key=lambda r: -int(r.get("interest") or 0))
+    added, nid = 0, max([x["id"] for x in q] or [0]) + 1
+    for r in res:
+        if added >= n:
+            break
+        wq = str(r["wiki_query"]).strip()
+        if wq.lower() in used:
+            continue
+        used.add(wq.lower())
+        q.append({"id": nid, "seed": {k: str(r.get(k, ""))[:120] for k in ("country", "subject", "wiki_query", "ko_query", "korean_view")} | {"interest": int(r.get("interest") or 5)},
+                  "stage": "research", "status": "active", "tries": {}, "created": now(), "log": []})
+        print(f"[제안] #{nid} {r.get('country')} · {r.get('subject')} ({wq})")
+        nid += 1
+        added += 1
+    save(q)
+    return added
+
+
+# ---------------------------------------------------------------- 2) 자료 조사 (위키백과 본문)
+_CUT = re.compile(r"\n==\s*(See also|References|External links|Further reading|Notes|Bibliography|Citations|Sources|각주|외부 링크|같이 보기|참고 문헌|참고 자료)\s*==.*", re.S)
+
+
+def _wiki_pages(lang, query, limit, chars):
+    base = f"https://{lang}.wikipedia.org/w/api.php"
+    h = {"User-Agent": UA}
+    r = requests.get(base, params={"action": "query", "list": "search", "srsearch": query, "srlimit": limit, "format": "json"}, headers=h, timeout=20)
+    r.raise_for_status()
+    out = []
+    for hit in r.json().get("query", {}).get("search", []):
+        t = hit["title"]
+        r2 = requests.get(base, params={"action": "query", "prop": "extracts", "explaintext": 1, "titles": t, "format": "json", "redirects": 1}, headers=h, timeout=25)
+        r2.raise_for_status()
+        for p in r2.json().get("query", {}).get("pages", {}).values():
+            txt = _CUT.sub("", (p.get("extract") or "").strip())
+            txt = re.sub(r"\n{2,}", "\n", txt)
+            if len(txt) >= 400:
+                out.append({"title": t, "lang": lang, "url": f"https://{lang}.wikipedia.org/wiki/" + t.replace(" ", "_"), "text": txt[:chars]})
+    return out
+
+
+def stage_research(it, llm):
+    s = it["seed"]
+    pages = _wiki_pages("en", s["wiki_query"], 3, 7000)[:3]
+    if s.get("ko_query"):
+        try:
+            pages += _wiki_pages("ko", s["ko_query"], 2, 4000)[:1]
+        except Exception as e:
+            print(f"    (한국어 위키 건너뜀: {type(e).__name__})")
+    if not pages or sum(len(p["text"]) for p in pages) < 1500:
+        return drop(it, "위키 자료가 부족함(본문 1500자 미만)")
+    for i, p in enumerate(pages, 1):
+        p["id"] = f"S{i}"
+    it["sources"] = pages
+    print(f"    자료 {len(pages)}건 / {sum(len(p['text']) for p in pages)}자: " + ", ".join(p["title"] for p in pages))
+    return True
+
+
+# ---------------------------------------------------------------- 3) 사실표 (인용구를 원문과 프로그램이 대조)
+def _norm(s):
+    return re.sub(r"[\s​]+", " ", re.sub(r"[“”\"'‘’`]", "", s or "")).strip().lower()
+
+
+def _en_vals(text):
+    """원문 속 숫자 값 집합: 1,200 / 2.5 million / 3 billion / 12 thousand / 한국어 만·억"""
+    vals = set()
+    t = (text or "").replace(",", "")
+    for m in re.finditer(r"(\d+(?:\.\d+)?)\s*(million|billion|thousand|trillion)?", t, re.I):
+        n = float(m.group(1)); u = {"thousand": 1e3, "million": 1e6, "billion": 1e9, "trillion": 1e12}.get((m.group(2) or "").lower(), 1)
+        vals.add(round(n * u))
+    vals |= gs._num_values(text)
+    return vals
+
+
+def quote_in_source(quote, src_text):
+    qn, sn = _norm(quote), _norm(src_text)
+    if len(qn) < 12:
+        return False
+    if qn in sn:
+        return True
+    # 번역 부호·하이픈 차이 정도는 허용 (매우 엄격한 유사도)
+    m = difflib.SequenceMatcher(None, sn, qn, autojunk=False).find_longest_match(0, len(sn), 0, len(qn))
+    return m.size >= 0.93 * len(qn)
+
+
+def verify_claim(c, srcs):
+    src = next((p for p in srcs if p["id"] == c.get("src")), None)
+    if not src or not c.get("ko") or not c.get("quote"):
+        return "출처/인용 누락"
+    if not quote_in_source(c["quote"], src["text"]):
+        return "인용구가 원문에 없음"
+    qv = _en_vals(c["quote"])
+    for v in gs._num_values(c["ko"]):
+        if v >= 10 and v not in qv and not (1000 <= v <= 2100 and str(v) in c["quote"]):
+            return f"숫자 {v} 가 인용구에 없음"
+    return None
+
+
+def stage_factsheet(it, llm):
+    srcs = it["sources"]
+    blocks = "\n\n".join(f"[{p['id']}] ({p['lang']}) {p['title']}\n{p['text']}" for p in srcs)
+    prompt = f"""소재: {it['seed']['country']} · {it['seed']['subject']}
+
+아래 자료만 근거로, 쇼츠 대본에 쓸 수 있는 '확인된 사실' 12개를 뽑으세요. 자료에 없는 내용·기억·추측은 절대 넣지 않습니다.
+각 사실에는 자료 본문에서 글자 그대로 복사한 인용구(quote, 25~160자, 번역·요약·말줄임 금지)를 붙이세요. 인용구는 해당 자료(src)에 실제로 있어야 하며, 없으면 그 사실은 버려집니다.
+- ko: 한 문장 한국어 사실. 숫자·연도·이름은 인용구와 정확히 일치. 과장·일반화("모든", "항상") 금지, 자료가 말한 범위로만.
+- 서로 다른 측면(유래·방법·규칙·숫자·반전·현재 모습)을 고르게. 가장 놀랍고 구체적인 것에 "wow": true.
+
+{blocks}
+
+JSON만 출력: {{"claims": [{{"id": "c1", "ko": "...", "src": "S1", "quote": "원문 그대로", "wow": false}}]}}"""
+    ok, notes = [], []
+    for rnd in range(2):
+        res = llm.ask("당신은 꼼꼼한 팩트 정리 담당입니다. JSON만 출력합니다.", prompt, 5000, lambda t: jparse(t), temperature=0.2)
+        if not res:
+            return None
+        for c in res.get("claims") or []:
+            why = verify_claim(c, srcs)
+            if why:
+                notes.append(f"{c.get('id')}: {why}")
+            elif c["ko"] not in [x["ko"] for x in ok]:
+                ok.append(c)
+        if len(ok) >= MIN_CLAIMS:
+            break
+        prompt += f"\n\n(이전 시도에서 검증을 통과한 사실이 {len(ok)}개뿐입니다. 인용구는 자료 본문에서 글자 그대로 복사하세요.)"
+    for i, c in enumerate(ok, 1):
+        c["id"] = f"c{i}"
+    it["claims"], it["claim_notes"] = ok, notes[:20]
+    print(f"    사실 {len(ok)}개 통과 / 탈락 {len(notes)}개")
+    if len(ok) < MIN_CLAIMS:
+        return drop(it, f"검증 통과 사실 {len(ok)}개 (<{MIN_CLAIMS})")
+    return True
+
+
+# ---------------------------------------------------------------- 4) 시청자 관점
+def _claims_text(it):
+    return "\n".join(f"{c['id']}{' ★' if c.get('wow') else ''}: {c['ko']}" for c in it["claims"])
+
+
+def stage_angle(it, llm):
+    prompt = f"""소재: {it['seed']['country']} · {it['seed']['subject']}
+기획 메모(한국 시청자 관점): {it['seed'].get('korean_view')}
+
+[확인된 사실]
+{_claims_text(it)}
+
+한국 시청자가 이 문화를 처음 접한다고 가정하고 영상 방향을 정하세요.
+- viewer_question: 시청자가 가장 먼저 궁금해할 질문 한 개 (대본 첫 문장에서 질문으로 던지지는 않음, 방향용)
+- hook_id: 첫 문장으로 쓸 가장 강한 사실 id (숫자가 있으면 우선)
+- turn_id: 중반 반전·새 정보로 쓸 사실 id
+- core_ids: 본문에 쓸 사실 id 4~6개 (순서대로, hook_id·turn_id 포함)
+- payoff: 마지막 문장의 방향 (한국 시청자에게 남길 생각거리. 한국에 대한 구체적 사실 주장은 금지, "우리에게 낯선/익숙한" 정도의 관점만)
+- avoid: 과장·오해하기 쉬운 점 1~3개 (자료 범위를 넘는 일반화 등)
+JSON만 출력: {{"viewer_question": "", "hook_id": "c1", "turn_id": "c4", "core_ids": ["c1"], "payoff": "", "avoid": [""]}}"""
+    res = llm.ask("당신은 시청자 입장에서 생각하는 쇼츠 기획자입니다. JSON만 출력합니다.", prompt, 1200, lambda t: jparse(t), temperature=0.4)
+    if not res:
+        return None
+    ids = {c["id"] for c in it["claims"]}
+    core = [x for x in (res.get("core_ids") or []) if x in ids]
+    if len(core) < 3 or res.get("hook_id") not in ids:
+        return None
+    res["core_ids"] = core
+    if res.get("turn_id") not in ids:
+        res["turn_id"] = core[len(core) // 2]
+    it["angle"] = res
+    return True
+
+
+# ---------------------------------------------------------------- 5) 시나리오 (장면별 설계)
+def stage_scenario(it, llm):
+    a = it["angle"]
+    prompt = f"""소재: {it['seed']['country']} · {it['seed']['subject']}
+시청자 질문: {a.get('viewer_question')}
+마무리 방향: {a.get('payoff')}
+피할 것: {'; '.join(a.get('avoid') or [])}
+
+[사실]
+{_claims_text(it)}
+
+35~42초 쇼츠의 시나리오(비트 시트)를 짜세요. 8~9개 비트, 각 비트는 문장 하나(한 문장 한 사실).
+- 비트 1(hook): 사실 {a['hook_id']} 로 시작. 질문·인사 금지, 숫자나 구체적 대상·결과를 단정문으로.
+- 중간(전체의 1/3 지점)에 '그런데'로 이어지는 새 정보 비트(role=turn, 사실 {a['turn_id']}).
+- 비트 하나는 한국 시청자 눈에 어떻게 낯선지/무엇이 놀라운지 관점을 넣는 문장(role=lens, 사실 주장 없이 관점만 → claim_ids는 빈 배열).
+- 마지막(role=close)은 여운이 남는 한 문장. 구독·좋아요 요청 금지.
+- 각 비트의 claim_ids 는 위 사실 id 만 사용(lens 제외).
+JSON만 출력: {{"beats": [{{"role": "hook|context|detail|turn|lens|payoff|close", "claim_ids": ["c1"], "note": "이 문장에서 할 말(15자 이상)"}}]}}"""
+    res = llm.ask("당신은 쇼츠 시나리오 작가입니다. JSON만 출력합니다.", prompt, 1800, lambda t: jparse(t), temperature=0.5)
+    if not res:
+        return None
+    ids = {c["id"] for c in it["claims"]}
+    beats = [b for b in (res.get("beats") or []) if isinstance(b, dict)]
+    for b in beats:
+        b["claim_ids"] = [x for x in (b.get("claim_ids") or []) if x in ids]
+    if not (7 <= len(beats) <= 11) or not beats[0].get("claim_ids"):
+        return None
+    it["scenario"] = beats
+    return True
+
+
+# ---------------------------------------------------------------- 6) 대본 + 프로그램 검사
+def _nsp(s):
+    return len(re.sub(r"\s+", "", s))
+
+
+def allowed_numbers(it):
+    vals = set()
+    for c in it["claims"]:
+        vals |= gs._num_values(c["ko"])
+    return vals
+
+
+def check_script(it, text):
+    """프로그램이 직접 확인하는 규칙. 문제 목록 반환(없으면 통과)."""
+    issues = []
+    n = _nsp(text)
+    if not (LEN_MIN <= n <= LEN_MAX):
+        issues.append(f"길이 {n}자 (목표 {LEN_MIN}~{LEN_MAX}자)")
+    sents = gs._split_sents(text)
+    if not (7 <= len(sents) <= 11):
+        issues.append(f"문장 {len(sents)}개 (7~11개)")
+    h, _, first = gs.check_hook(text)
+    issues += h
+    if sents and ("?" in sents[0] or re.search(r"(일까요|할까요|나요|까요)[.?]?$", sents[0])):
+        issues.append("첫 문장이 질문형 (숫자·대상·결과를 담은 단정문으로)")
+    if sents and not re.search(r"\d", sents[0]) and not re.search(r"[한두세네다섯여섯일곱여덟아홉열]\s?(번|명|개|곳|해|달|주|시간|분|년|가지|나라)|단 한|유일|최초", sents[0]):
+        issues.append("첫 문장에 숫자나 규모 표현이 없음 (사실표에 숫자가 있으면 넣기)")
+    ok = allowed_numbers(it)
+    for v in gs._num_values(text):
+        if v >= 10 and v not in ok:
+            issues.append(f"사실표에 없는 숫자 {v}")
+    if re.search(r"모든 |항상 |절대 |누구나 |전 세계 어디서나", text):
+        issues.append("과장·일반화 표현(모든/항상/절대/누구나)")
+    if re.search(r"구독|좋아요|알림", text):
+        issues.append("구독·좋아요 요청")
+    return issues
+
+
+def _script_prompt(it, feedback=None, prev=None):
+    beats = "\n".join(f"{i}. [{b.get('role')}] 사실 {','.join(b.get('claim_ids') or []) or '-'} — {b.get('note')}" for i, b in enumerate(it["scenario"], 1))
+    fb = ""
+    if feedback:
+        fb = "\n\n[이전 대본]\n" + prev + "\n\n[고칠 점 — 모두 반영]\n- " + "\n- ".join(feedback)
+    return f"""소재: {it['seed']['country']} · {it['seed']['subject']}
+
+[사실표 — 이 안의 내용만 사용]
+{_claims_text(it)}
+
+[시나리오]
+{beats}
+
+위 시나리오 순서대로 한국어 쇼츠 내레이션을 쓰세요.
+- 존댓말, 자연스러운 말투, 문장은 짧게(한 문장 한 사실). 비트 하나가 문장 하나.
+- 사실표에 없는 사실·숫자·고유명사를 만들지 않습니다. 숫자·이름은 사실표 그대로.
+- 첫 문장은 질문이 아닌 단정문, 숫자나 구체적 대상·결과를 담습니다. 인사·"알아보겠습니다" 금지.
+- 'lens' 비트는 한국 시청자 눈에 낯선 점을 짚되, 한국에 대한 구체적 사실을 주장하지 않습니다.
+- 공백 제외 {LEN_MIN}~{LEN_MAX}자. 구독·좋아요 요청 금지. 번호·따옴표·머리말 없이 대본 문장만 출력.{fb}"""
+
+
+def stage_script(it, llm):
+    prev, fb, best = None, None, None
+    for rnd in range(3):
+        text = llm.ask("당신은 사실에 충실한 한국어 쇼츠 작가입니다.", _script_prompt(it, fb, prev), 1500, lambda t: gs.clean_narration(t) or None, temperature=0.5)
+        if not text:
+            return None
+        issues = check_script(it, text)
+        print(f"    대본 {rnd + 1}차: {_nsp(text)}자, 문제 {len(issues)}개 {issues[:3] if issues else ''}")
+        if best is None or len(issues) < best[0]:
+            best = (len(issues), text, issues)
+        if not issues:
+            break
+        prev, fb = text, issues
+    it["narration"], it["script_issues"] = best[1], best[2]
+    if best[2]:
+        it["status"], it["review_note"] = "review", "자동 규칙 검사를 통과하지 못함: " + "; ".join(best[2][:4])
+    return True
+
+
+# ---------------------------------------------------------------- 7) 독립 검수 (사실 대조 + 품질)
+def stage_critique(it, llm):
+    for rnd in range(2):
+        sents = gs._split_sents(it["narration"])
+        numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(sents, 1))
+        prompt = f"""[사실표 — 유일한 근거]
+{_claims_text(it)}
+
+[검수할 대본]
+{numbered}
+
+엄격한 편집자로서 검수하세요.
+1) unsupported: 사실표로 뒷받침되지 않거나 사실표보다 과장·일반화한 문장 번호와 이유 (한국에 대한 사실 주장도 포함. 관점·감상만 있는 문장은 제외)
+2) weak: 첫 문장이 시청자를 멈추게 하는지, 흐름이 끊기는 곳, 같은 말 반복, 어색한 말투
+3) score: 전체 완성도 1~10
+JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "weak": ["..."], "score": 8}}"""
+        res = llm.ask("당신은 사실 확인에 엄격한 편집자입니다. JSON만 출력합니다.", prompt, 1500, lambda t: jparse(t), temperature=0.1)
+        if not res:
+            return None
+        uns = [u for u in (res.get("unsupported") or []) if isinstance(u, dict)]
+        score = int(res.get("score") or 0)
+        it["critique"] = {"unsupported": uns, "weak": (res.get("weak") or [])[:5], "score": score, "round": rnd + 1}
+        print(f"    검수 {rnd + 1}차: 근거 없는 문장 {len(uns)}개, 점수 {score}")
+        if not uns and score >= 8:
+            break
+        if rnd == 1:
+            break
+        fb = [f"{u.get('n')}번 문장: {u.get('why')} → 사실표 범위로 고치거나 삭제" for u in uns] + [str(w) for w in (res.get("weak") or [])[:3]]
+        text = llm.ask("당신은 사실에 충실한 한국어 쇼츠 작가입니다.", _script_prompt(it, fb, it["narration"]), 1500, lambda t: gs.clean_narration(t) or None, temperature=0.4)
+        if not text:
+            return None
+        issues = check_script(it, text)
+        if len(issues) <= len(it.get("script_issues") or []) + 1:
+            it["narration"], it["script_issues"] = text, issues
+    c = it.get("critique") or {}
+    if c.get("unsupported") or it.get("script_issues"):
+        it["status"] = "review"
+        it["review_note"] = "근거 없음 의심: " + "; ".join(f"{u.get('n')}번 {u.get('why')}" for u in c.get("unsupported", [])[:3]) + (" / 규칙: " + "; ".join(it["script_issues"][:3]) if it.get("script_issues") else "")
+    return True
+
+
+# ---------------------------------------------------------------- 8) 마무리: 제목·핵심문구·이미지 검색어 → facts_db 에 넣기
+def stage_finalize(it, llm):
+    s, srcs = it["seed"], it["sources"]
+    en = next((p for p in srcs if p["lang"] == "en"), srcs[0])
+    claims = {c["id"]: c for c in it["claims"]}
+    core = it["angle"]["core_ids"]
+    sents = gs._split_sents(it["narration"])
+    fact = {
+        "country": s["country"], "topic": s["subject"], "theme": "문화", "hook": sents[0], "twist": claims[it["angle"]["turn_id"]]["ko"],
+        "body": " ".join(claims[i]["ko"] for i in core if i in claims)[:420], "caveat": "; ".join(it["angle"].get("avoid") or [])[:160],
+        "wiki_title": en["title"], "source_url": en["url"], "source_excerpt": en["text"][:300],
+        "verify_note": f"품질 파이프라인: 위키 인용구 대조 통과 사실 {len(it['claims'])}개 / 자료 {', '.join(p['title'] for p in srcs)}",
+        "confidence": "source", "created_at": now(), "narration": it["narration"], "status": "scripted", "review_ok": True,
+        "curate_top": True, "curate_score": 9, "quality": True, "quality_id": it["id"], "upload_kind": "normal",
+        "hook_check": {"ok": True, "issues": [], "advice": [], "auto_ok": "quality"}, "infographic": {"on": False},
+    }
+    try:
+        gs.ensure_extras(llm.client, llm.models, fact, 3)
+    except Exception as e:
+        print(f"    (제목 보충 중 오류 {type(e).__name__})")
+    if not gs.title_ok(fact):
+        return None                                   # 제목이 아직 없음 → 다음 실행에서 이 단계부터 다시
+    if not fact.get("hashtags"):
+        tags = gs.make_hashtags(llm.client, llm.models, fact)
+        if tags:
+            fact["hashtags"] = tags
+    if not fact.get("image_queries"):
+        return None
+    db = common.load_db()
+    if any(x.get("quality_id") == it["id"] for x in db):
+        return True
+    db.append(fact)
+    common.save_db(db)
+    it["db_index"] = len(db) - 1
+    print(f"    facts_db 에 추가: #{it['db_index']} {fact['title_line1']} / {fact['title_line2']}")
+    for k in ("sources",):
+        it.pop(k, None)                                # 용량 정리 (사실표·인용은 남김)
+    return True
+
+
+FUNCS = {"research": stage_research, "factsheet": stage_factsheet, "angle": stage_angle, "scenario": stage_scenario,
+         "script": stage_script, "critique": stage_critique, "finalize": stage_finalize}
+
+
+def drop(it, why):
+    it["status"], it["review_note"] = "dropped", why
+    print(f"    [제외] {why}")
+    return True
+
+
+# ---------------------------------------------------------------- 실행 루프
+def run(llm, max_items, max_minutes):
+    q = load()
+    t0 = time.time()
+    todo = [it for it in q if it["status"] == "active"]
+    todo.sort(key=lambda x: (-STAGES.index(x["stage"]), -x["seed"].get("interest", 5), x["id"]))     # 더 진행된 소재부터 끝낸다
+    done_items = 0
+    for it in todo:
+        if done_items >= max_items or time.time() - t0 > max_minutes * 60:
+            break
+        print(f"[#{it['id']}] {it['seed']['country']} · {it['seed']['subject']}  (단계: {it['stage']})")
+        while it["status"] == "active" and it["stage"] in STAGES:
+            st = it["stage"]
+            if it["tries"].get(st, 0) >= MAX_TRIES:
+                it["status"], it["review_note"] = "review", f"{st} 단계 {MAX_TRIES}회 실패 — 확인 후 --retry {it['id']}"
+                break
+            if time.time() - t0 > max_minutes * 60:
+                break
+            print(f"  ▶ {st}")
+            it["tries"][st] = it["tries"].get(st, 0) + 1
+            try:
+                r = FUNCS[st](it, llm)
+            except Quota:
+                it["tries"][st] -= 1                           # 한도 때문에 멈춘 건 시도 횟수에 넣지 않는다
+                save(q)
+                print("[멈춤] 모델 한도 소진 → 저장 완료. 한도가 풀린 뒤 같은 명령으로 이어서 진행합니다.")
+                return summary(q)
+            except requests.RequestException as e:
+                print(f"    [네트워크 오류] {type(e).__name__}: {str(e)[:100]}")
+                r = None
+            if it["status"] != "active":
+                save(q)
+                break
+            if not r:                                          # 이 단계 결과가 안 나옴(응답 없음 등) → 저장하고 다음 소재로, 다음 실행에서 이 단계부터 재시도
+                save(q)
+                break
+            it["log"].append(f"{now()} {st} ok")
+            it["stage"] = STAGES[STAGES.index(st) + 1] if st != "finalize" else "done"
+            if it["stage"] == "done":
+                it["status"] = "done"
+                done_items += 1
+            save(q)
+    save(q)
+    return summary(q)
+
+
+def summary(q):
+    from collections import Counter
+    c = Counter(x["status"] for x in q)
+    stages = Counter(x["stage"] for x in q if x["status"] == "active")
+    print("\n[요약] " + ", ".join(f"{k} {v}" for k, v in c.items()) + (" | 진행 중 단계: " + ", ".join(f"{k} {v}" for k, v in stages.items()) if stages else ""))
+    return c
+
+
+def status():
+    q = load()
+    for it in q:
+        s = it["seed"]
+        print(f"#{it['id']:>3} [{it['status']:<7}] {it['stage']:<9} {s['country']} · {s['subject']}" + (f"  ← {it.get('review_note')}" if it.get("review_note") else ""))
+    summary(q)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--propose", type=int, default=0)
+    ap.add_argument("--run", action="store_true")
+    ap.add_argument("--status", action="store_true")
+    ap.add_argument("--retry", type=int, default=None)
+    ap.add_argument("--max-items", type=int, default=3)
+    ap.add_argument("--max-minutes", type=float, default=40)
+    a = ap.parse_args()
+    if a.status:
+        return status()
+    if a.retry is not None:
+        q = load()
+        for it in q:
+            if it["id"] == a.retry:
+                it["tries"], it["status"] = {}, "active"
+                it.pop("review_note", None)
+                if it["stage"] in ("script", "critique", "finalize") and "narration" in it and "--redo" in sys.argv:
+                    it["stage"] = "script"
+        save(q)
+        print(f"#{a.retry} 다시 진행 대기 (단계: {[x for x in q if x['id'] == a.retry][0]['stage']})")
+        return
+    if not (a.propose or a.run):
+        ap.print_help()
+        return
+    from groq import Groq
+    key = os.getenv("GROQ_API_KEY")
+    if not key:
+        sys.exit("[오류] GROQ_API_KEY 없음")
+    client = Groq(api_key=key, timeout=120.0)
+    avail = gs.get_available_models(client)
+    models = [m for m in MODELS_PREF if m in avail] or gs.pick_models(client)
+    print("모델 순서:", models)
+    llm = LLM(client, models)
+    try:
+        if a.propose:
+            propose(llm, a.propose)
+        if a.run:
+            run(llm, a.max_items, a.max_minutes)
+    except Quota:
+        print("[멈춤] 한도 소진 — 저장된 진행 상황은 유지됩니다.")
+
+
+if __name__ == "__main__":
+    main()

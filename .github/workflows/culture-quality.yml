@@ -1,0 +1,86 @@
+name: culture-quality
+
+# 품질 우선 소재 제작 (수동 실행 전용): 조사 → 사실표(원문 인용 대조) → 시청자 관점 → 시나리오 → 대본 → 독립 검수 → 제목·이미지 검색어
+#  - 단계마다 quality_db.json 에 저장. 토큰 한도·시간 제한으로 멈춰도 같은 실행을 다시 누르면 멈춘 단계부터 이어서 진행
+#  - 끝난 소재는 facts_db.json 에 '대본 완료'로 들어감 → culture-shorts-pipeline (stage=render, priority=true, skip_fill=true) 로 영상 제작
+#  - 사람 검수가 필요한 소재(status=review)는 작업 요약에 이유가 표시됨. 고친 뒤 retry 에 번호를 넣고 다시 실행
+on:
+  workflow_dispatch:
+    inputs:
+      propose:
+        description: "새 소재 후보를 몇 개 추가할지 (시청자가 접해보지 못한 문화). 0이면 기존 진행 중인 소재만 이어서"
+        default: "0"
+      max_items:
+        description: "이번 실행에서 끝까지 마칠 소재 최대 개수"
+        default: "3"
+      max_minutes:
+        description: "이번 실행 최대 시간(분). 넘으면 저장하고 멈춤"
+        default: "40"
+      retry:
+        description: "사람 검수 후 다시 진행할 소재 번호 (선택)"
+        default: ""
+      status_only:
+        description: "진행 현황만 보기"
+        type: boolean
+        default: false
+
+concurrency:
+  group: culture-shorts-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      PYTHONUNBUFFERED: "1"
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: 품질 제작
+        run: |
+          if [ "${{ github.event.inputs.status_only }}" = "true" ]; then python quality.py --status; exit 0; fi
+          [ -n "${{ github.event.inputs.retry }}" ] && python quality.py --retry "${{ github.event.inputs.retry }}"
+          P="${{ github.event.inputs.propose || '0' }}"
+          ARGS="--run --max-items ${{ github.event.inputs.max_items || '3' }} --max-minutes ${{ github.event.inputs.max_minutes || '40' }}"
+          [ "$P" != "0" ] && ARGS="$ARGS --propose $P"
+          python quality.py $ARGS
+          echo '### 현황' >> "$GITHUB_STEP_SUMMARY"
+          python quality.py --status | sed 's/^/    /' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 진행 상황 커밋
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add quality_db.json facts_db.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
+          git commit -m "chore: 품질 제작 진행 [skip ci]"
+          B="${GITHUB_REF_NAME:-main}"
+          cp facts_db.json /tmp/mine_db.json
+          cp quality_db.json /tmp/mine_q.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$B" || { sleep 3; continue; }
+            if git merge-base --is-ancestor "origin/$B" HEAD; then git push && exit 0; fi
+            DB_CHANGED=1
+            git diff --quiet "$(git merge-base HEAD "origin/$B")" "origin/$B" -- facts_db.json && DB_CHANGED=0
+            git show "origin/$B:facts_db.json" > /tmp/theirs_db.json 2>/dev/null || DB_CHANGED=0
+            git pull --rebase -X theirs origin "$B" || { git rebase --abort 2>/dev/null || true; sleep 3; continue; }
+            cp /tmp/mine_q.json quality_db.json
+            if [ "$DB_CHANGED" = 1 ]; then
+              python merge_remote_db.py /tmp/theirs_db.json /tmp/mine_db.json || true
+            fi
+            git add quality_db.json facts_db.json
+            git diff --cached --quiet || git commit -q -m "chore: merge 품질 제작 [skip ci]"
+            git push && exit 0
+            sleep 3
+          done
+          echo "push 실패"; exit 1
