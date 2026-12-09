@@ -33,7 +33,7 @@ UA = "culture-shorts-quality/1.0 (https://github.com/gonmau/shorts; personal edu
 MODELS_PREF = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "openai/gpt-oss-20b", "llama-3.1-70b-versatile"]   # 품질 우선(큰 모델부터)
 STAGES = ["research", "factsheet", "angle", "scenario", "script", "critique", "finalize"]
 MIN_CLAIMS = 8
-LEN_MIN, LEN_MAX = int(os.environ.get("Q_LEN_MIN", "270")), int(os.environ.get("Q_LEN_MAX", "380"))   # 공백 제외 글자 수 (약 33~46초)
+LEN_MIN, LEN_MAX = int(os.environ.get("Q_LEN_MIN", "270")), int(os.environ.get("Q_LEN_MAX", "410"))   # 공백 제외 글자 수 (약 33~46초)
 MAX_TRIES = 3
 
 
@@ -118,7 +118,7 @@ def propose(llm, n):
 
 목표: 한국 사람이 거의 접해보지 못한 문화·관습·제도·사물·사건을, 한국 시청자 입장에서 "이게 진짜 있다고?"라고 느낄 만한 구체적 한 가지로 풀어 줍니다.
 조건:
-- 나라 소개·일반 풍습 나열이 아니라 '하나의 구체적 대상'(의식 한 가지, 법·제도 한 가지, 물건 한 가지, 독특한 직업/규칙/사건 한 가지).
+- 나라·민족·종교·지역 전체나 'ㅇㅇ 문화' 같은 넓은 주제는 제외하고, '하나의 구체적 대상'(대회 하나, 의식 하나, 법·제도 하나, 물건·음식 하나, 독특한 직업·규칙 하나)만. 문서 한 편이 그 대상 하나만 다루는 것.
 - 영어 위키백과에 '그 소재 하나를 다룬 독립 문서'가 실제로 있는 것만. wiki_title 에는 그 문서의 정확한 영어 제목을 씁니다(예: "Hanami", "Cooper's Hill Cheese-Rolling and Wake", "Eisteddfod"). 확신이 없거나 지어낸 풍습·단체·제도는 제외합니다.
 - 서로 다른 대륙·지역을 섞습니다. 선정적·혐오·민감(자살·성·종교 비하·학살 중심) 소재 제외. 전쟁·영토 분쟁 소재는 이번 목록에서 제외.
 - 이미 다룬 소재와 겹치지 않기: {topics[:1800]}
@@ -279,8 +279,8 @@ def stage_angle(it, llm):
 - viewer_question: 시청자가 가장 먼저 궁금해할 질문 한 개 (대본 첫 문장에서 질문으로 던지지는 않음, 방향용)
 - hook_id: 첫 문장으로 쓸 가장 강한 사실 id (숫자가 있으면 우선)
 - turn_id: 중반 반전·새 정보로 쓸 사실 id
-- core_ids: 본문에 쓸 사실 id 4~6개 (순서대로, hook_id·turn_id 포함)
-- payoff: 마지막 문장의 방향 (한국 시청자에게 남길 생각거리. 한국에 대한 구체적 사실 주장은 금지, "우리에게 낯선/익숙한" 정도의 관점만)
+- core_ids: 본문에 쓸 사실 id 4~6개 (순서대로, hook_id·turn_id 포함). 인구·면적·연도 나열 같은 건조한 통계는 정말 놀라울 때만 쓰고, '질문 → 의외의 답 → 반전 → 구체적 여운'으로 이어지는 이야기 흐름이 되게 고릅니다
+- payoff: 마지막 문장의 방향. 교훈·일반론("~를 보여줍니다", "~를 생각하게 합니다")이 아니라 구체적 장면이나 사실 하나로 끝낼 것. 한국에 대한 구체적 사실 주장은 금지
 - avoid: 과장·오해하기 쉬운 점 1~3개 (자료 범위를 넘는 일반화 등)
 JSON만 출력: {{"viewer_question": "", "hook_id": "c1", "turn_id": "c4", "core_ids": ["c1"], "payoff": "", "avoid": [""]}}"""
     res = llm.ask("당신은 시청자 입장에서 생각하는 쇼츠 기획자입니다. JSON만 출력합니다.", prompt, 1200, lambda t: jparse(t), temperature=0.4)
@@ -383,8 +383,10 @@ def _script_prompt(it, feedback=None, prev=None):
 위 시나리오 순서대로 한국어 쇼츠 내레이션을 쓰세요.
 - 존댓말, 자연스러운 말투, 문장은 짧게(한 문장 한 사실). 비트 하나가 문장 하나.
 - 사실표에 없는 사실·숫자·고유명사를 만들지 않습니다. 숫자·이름은 사실표 그대로.
+- 사실 나열 금지: 각 문장은 앞 문장이 남긴 궁금증에 답하거나 다음 궁금증을 열어야 합니다(그런데/그래서/알고 보니 같은 연결어를 자연스럽게). 같은 뜻 반복·감탄·미사여구("신기합니다", "놀랍습니다")·교훈 같은 마무리 금지.
+- 마지막 문장은 일반론이 아니라 구체적 사실이나 장면으로 여운을 남깁니다.
 - 첫 문장은 질문이 아닌 단정문, 숫자나 구체적 대상·결과를 담습니다. 인사·"알아보겠습니다" 금지.
-- 'lens' 비트는 한국 시청자 눈에 낯선 점을 짚되, 한국에 대한 구체적 사실을 주장하지 않습니다.
+- 'lens' 비트는 "한국 시청자라면 ~이(가) 가장 낯설 겁니다"처럼 짧게 한 곳만 짚고, 한국에 대한 구체적 사실을 주장하지 않습니다.
 - 공백 제외 {LEN_MIN}~{LEN_MAX}자. 구독·좋아요 요청 금지. 번호·따옴표·머리말 없이 대본 문장만 출력.{fb}"""
 
 
@@ -442,6 +444,16 @@ JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "weak": ["..."], "scor
         if len(issues) <= len(it.get("script_issues") or []) + 1:
             it["narration"], it["script_issues"] = text, issues
     c = it.get("critique") or {}
+    bad = sorted({int(u.get("n")) for u in c.get("unsupported", []) if str(u.get("n", "")).isdigit()})
+    if bad:                                                # 끝내 남은 근거 없는 문장은 삭제하고, 남은 대본이 충분하면 통과시킨다
+        sents = gs._split_sents(it["narration"])
+        kept = [x for i, x in enumerate(sents, 1) if i not in bad]
+        txt = " ".join(kept)
+        if len(kept) >= 6 and _nsp(txt) >= LEN_MIN - 40 and not check_script(it, txt)[:0]:
+            it["narration"], it["removed_sentences"] = txt, [sents[i - 1] for i in bad if i <= len(sents)]
+            it["critique"]["unsupported"], it["script_issues"] = [], [x for x in check_script(it, txt) if not x.startswith("길이") and not x.startswith("문장")]
+            c = it["critique"]
+            print(f"    근거 없는 문장 {len(bad)}개 삭제 → {len(kept)}문장 {_nsp(txt)}자")
     if c.get("unsupported") or it.get("script_issues"):
         it["status"] = "review"
         it["review_note"] = "근거 없음 의심: " + "; ".join(f"{u.get('n')}번 {u.get('why')}" for u in c.get("unsupported", [])[:3]) + (" / 규칙: " + "; ".join(it["script_issues"][:3]) if it.get("script_issues") else "")
