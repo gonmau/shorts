@@ -66,7 +66,7 @@ def make_prompts(item, force=False):
     if cur and len(cur) == len(texts) and not force:
         return cur
     qs = list(item.get("image_queries") or [])
-    fallback = [(qs[i] if i < len(qs) else (item.get("country") or "world")) + ", documentary scene" for i in range(len(texts))]
+    fallback = [(qs[i] if i < len(qs) else (item.get("country") or "world")) + ", documentary scene, wide shot" for i in range(len(texts))]
     prompts = None
     key = os.environ.get("GROQ_API_KEY", "").strip()
     if key:
@@ -78,6 +78,7 @@ def make_prompts(item, force=False):
             msg = (f"Video topic: {topic}\nWrite one English image-generation prompt per numbered voice-over segment below. "
                    "Each prompt must visually depict what that segment says (concrete subject, setting, action, era), "
                    "be a single sentence under 45 words, contain no text/lettering, no real living people's faces, "
+                   "avoid close-ups of hands, feet, fingers and faces (AI draws them deformed): prefer wide shots, landscapes, buildings, objects, costumes, crowds seen from far away, or people from behind, "
                    "and vary the camera angle between scenes. Output JSON only: {\"prompts\": [\"...\", ...]} with exactly "
                    f"{len(texts)} items.\n\n{lines}")
             for m in ("openai/gpt-oss-120b", "llama-3.3-70b-versatile"):
@@ -101,7 +102,17 @@ def make_prompts(item, force=False):
     return item["ai_prompts"]
 
 
+SAFE_SUFFIX = " Wide shot. Any people are small, distant, or seen from behind; no close-up of hands, feet, fingers or faces; anatomically correct."
+
+
+def _safe(prompt):
+    """AI 가 손가락·발가락·얼굴을 기괴하게 그리는 일을 줄이기 위해 모든 프롬프트 뒤에 붙임(이미 있으면 생략)"""
+    p = str(prompt or "").strip()
+    return p if "no close-up of hands" in p else p.rstrip(". ") + "." + SAFE_SUFFIX
+
+
 def _gen_cloudflare(prompt, session):
+    prompt = _safe(prompt)
     acc, tok = os.environ["CF_ACCOUNT_ID"].strip(), os.environ["CF_API_TOKEN"].strip()
     r = session.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{CF_MODEL}",
                      headers={"Authorization": f"Bearer {tok}"}, json={"prompt": prompt, "steps": 4}, timeout=120)

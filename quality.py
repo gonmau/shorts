@@ -388,6 +388,9 @@ def check_script(it, text):
             issues.append(f"사실표에 없는 숫자 {v}")
     if re.search(r"모든 |항상 |절대 |누구나 |전 세계 어디서나", text):
         issues.append("과장·일반화 표현(모든/항상/절대/누구나)")
+    plain = [x for x in sents if not re.search(r"(습니다|입니다|니다|세요|어요|아요|해요|예요|이에요|죠|요)[.!]?[\"')”’]*$", x.strip())]
+    if plain:
+        issues.append(f"존댓말이 아닌 문장 끝(~한다/~했다) {len(plain)}개: '{plain[0][-14:]}' → ~습니다/~입니다로")
     if re.search(r"구독|좋아요|알림", text):
         issues.append("구독·좋아요 요청")
     return issues
