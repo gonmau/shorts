@@ -2382,14 +2382,15 @@
    "korean_view": "말 목에 거는 멍에를 쓰고 가장 못생긴 표정을 짓는 800년 된 대회",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "review",
+  "stage": "finalize",
+  "status": "active",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 1
+   "critique": 1,
+   "finalize": 0
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -2562,7 +2563,7 @@
     "note": "전통과 변신이 공존하는 Gurn 챔피언십은 끝까지 눈을 뗄 수 없는 장면으로 마무리된다."
    }
   ],
-  "review_note": "근거 없음 의심: 1번 claims 19 titles without evidence; 9번 mentions only 1986, 1987, 2024 but not total 19",
+  "review_note": "",
   "narration": "가장 못생긴 표정을 짓는 대회에서 한 남자가 세계 챔피언을 무려 19번이나 차지했습니다. 영국 에그리먼트 크랩 페어에서 매년 열리는 '거닝' 세계 선수권 이야기입니다. 이 축제는 1267년 헨리 3세가 왕실 헌장을 내린 때부터 이어져 왔습니다. 거닝의 기본 동작은 아래턱을 최대한 앞으로, 위로 내밀어 아랫입술로 윗입술을 덮는 것입니다. 그런데 이 대회에서는 이가 없는 사람이 더 성공하는 경우가 많습니다. 턱을 더 높이 올릴 공간이 생기기 때문입니다. 실제로 한 참가자는 2000년에 얼굴을 더 쉽게 움직이려고 이를 뽑은 것으로 유명합니다. 이가 없는 노인 참가자는 아랫입술로 콧구멍까지 완전히 덮는 표정도 지을 수 있습니다. 가장 많이 우승한 토미 매티슨은 1986년과 1987년에 처음 우승했고, 가장 최근 우승은 2024년이었습니다.",
   "script_issues": [],
   "critique": {
@@ -2585,7 +2586,8 @@
    ],
    "score": 7,
    "round": 1
-  }
+  },
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
  },
  {
   "id": 16,
@@ -2597,14 +2599,15 @@
    "korean_view": "하루 20만 개 도시락을 글씨 거의 없이 정확히 배달하는 시스템",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "review",
+  "stage": "finalize",
+  "status": "active",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 1
+   "critique": 1,
+   "finalize": 0
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -2783,7 +2786,7 @@
     "note": "결국 그들은 색깔 코드를 붙여 한 번에 200,000개의 상자를 정리해 배달한다."
    }
   ],
-  "review_note": "근거 없음 의심: 1번 The claim that 1890 saw a group of about a hundred men starting a lunch delivery service in Mumbai is not supported by the fact table, which attributes the start to Mahadeo Havaji Bachche but does not specify the year 1890 or the exact number of men.; 2번 The statement that 'Dabawalla' refers to workers delivering hot lunches in Mumbai and Karachi is partially supported, but the fact table does not mention Karachi and the term 'Dabawalla' is not explicitly defined as such.; 3번 The fact table does not mention the use of trains for delivery; it only states bicycles are used.",
+  "review_note": "",
   "narration": "1890년, 남자 약 백 명이 뭄바이에서 점심 도시락 배달을 시작했습니다. 이들이 바로 '다바왈라'로, 인도 뭄바이와 파키스탄 카라치 같은 도시에서 집과 식당의 따뜻한 점심을 직장인에게 전해 줍니다. 도시락은 늦은 아침에 모아서 주로 자전거와 기차로 나르고, 오후에는 빈 통을 다시 거둬 갑니다. 그런데 수많은 도시락이 주인을 찾아가는 비결은 색깔 코드입니다. 이 색깔 코드가 목적지와 받는 사람을 구분해 줍니다. 요즘은 문자 메시지로도 배달 요청을 받습니다. 대부분 15세에서 20세 사이에 이 일을 시작합니다. 또 다바왈라 대부분은 서로 친척이고, 푸네 근처의 같은 작은 마을 출신입니다. 점심을 나르는 이 조직은 같은 마을의 가족들이 이어 가고 있습니다.",
   "script_issues": [],
   "critique": {
@@ -2838,7 +2841,8 @@
    ],
    "score": 7,
    "round": 1
-  }
+  },
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
  },
  {
   "id": 17,
@@ -2850,14 +2854,15 @@
    "korean_view": "광장에서 안장 없이 달리고 기수 없는 말이 이겨도 우승인 경주",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "review",
+  "stage": "finalize",
+  "status": "active",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 1
+   "critique": 1,
+   "finalize": 0
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -3023,7 +3028,7 @@
     "note": "마지막 순간까지 숨이 막히는 스릴은 여전히 우리를 사로잡는다."
    }
   ],
-  "review_note": "근거 없음 의심: 2번 Latin origin of 'Palio' not supported by fact table; 5번 Statement that the race does not end is not supported by any fact; 9번 Claim that Siena still runs the 90‑second race is not in the fact table",
+  "review_note": "",
   "narration": "기수가 없어도 말이 먼저 결승선을 넘으면 우승하는 경주가 있습니다. 이탈리아 시에나의 '팔리오'로, 이름은 라틴어 '팔리움'에서 왔고 매년 7월 2일과 8월 16일 두 번 열립니다. 경주는 광장을 세 바퀴 도는데, 보통 90초를 넘기지 않습니다. 그런데 광장의 급한 회전 구간이 위험해서 기수 몇 명이 말에서 떨어지는 일이 흔합니다. 그래도 경주는 끝나지 않습니다. 말이 우승하는 데 기수가 꼭 필요하지는 않기 때문입니다. 그래서 빈 말이 결승선을 통과하는 모습도 드물지 않게 볼 수 있습니다. 지금과 같은 형태의 팔리오, 즉 '팔리오 알라 톤다'는 1633년에 처음 열렸습니다. 시에나는 이 90초짜리 경주를 지금도 광장에서 이어 가고 있습니다.",
   "script_issues": [],
   "critique": {
@@ -3052,7 +3057,8 @@
    ],
    "score": 7,
    "round": 1
-  }
+  },
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
  },
  {
   "id": 18,
@@ -3064,14 +3070,15 @@
    "korean_view": "수 킬로 방울을 몸에 달고 악령을 쫓는 불가리아 전통",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "review",
+  "stage": "finalize",
+  "status": "active",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 1
+   "critique": 1,
+   "finalize": 0
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -3252,7 +3259,7 @@
     "note": "큰 종이 울리며 모두가 함께 전통 춤을 추는 장면으로 마무리된다."
    }
   ],
-  "review_note": "근거 없음 의심: 1번 Large bell not mentioned in fact table; 2번 Dancing not mentioned in fact table; 4번 Two-faced mask not mentioned in fact table",
+  "review_note": "",
   "narration": "온몸을 덮는 의상에 큰 종을 차고 마을을 도는 불가리아 남자들이 있습니다. '쿠케리'라고 불리는 이들은 새해 전후와 사순절 전에 마을을 걸으며 춤을 춥니다. 목적은 의상과 종소리로 악령을 쫓는 것입니다. 의상은 몸 대부분을 덮고, 동물 모양으로 장식한 나무 가면에는 얼굴이 둘 달린 것도 있습니다. 허리띠에는 큰 종을 답니다. 그런데 이들은 전통적으로 밤에 사람들 집을 찾아갔습니다. 태양이 길에서 그들을 붙잡지 못하게 하려는 것이었습니다. 쿠케리는 다가오는 한 해 동안 마을에 풍년과 건강, 행복을 가져온다고 믿어졌습니다. 이름도 슬라브어로 악령을 뜻하는 옛말에서 왔을 가능성이 있습니다. 풀이하면 '악령을 쫓는 사람'이라는 뜻이 됩니다.",
   "script_issues": [],
   "critique": {
@@ -3284,7 +3291,8 @@
    ],
    "score": 6,
    "round": 1
-  }
+  },
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
  },
  {
   "id": 19,
@@ -3296,14 +3304,15 @@
    "korean_view": "남자가 바닥의 아기들 위를 뛰어넘는 스페인 마을 축제",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "review",
+  "stage": "finalize",
+  "status": "active",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 1
+   "critique": 1,
+   "finalize": 0
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -3470,7 +3479,7 @@
     "note": "이 전통은 마을 사람들의 신앙과 연합을 상징합니다."
    }
   ],
-  "review_note": "근거 없음 의심: 3번 No evidence of red/yellow clothing or whips in the facts.; 5번 Facts do not mention mattresses or that babies are born within the last year.; 10번 The protective interpretation is not directly supported by the provided facts.",
+  "review_note": "",
   "narration": "1620년부터 이어졌다는 스페인 축제에서는 악마 분장을 한 남자들이 아기 위를 뛰어넘습니다. 이름은 '엘 콜라초', 말 그대로 '악마의 점프'입니다. 붉은색과 노란색 옷을 입은 악마들은 채찍과 커다란 캐스터네츠를 들고 있습니다. 점프 전에는 구경꾼들을 놀리다가, 북 치는 사람이 도착하면 점프가 시작됩니다. 뛰어넘는 대상은 지난 한 해 안에 태어난 아기들로, 바닥의 매트리스 위에 누워 있습니다. 그런데 이 점프에는 의미가 있습니다. 악마가 아기의 죄를 흡수해서 가져간다는 상징입니다. 이 전통의 정확한 기원은 알려져 있지 않습니다. 다만 아기의 원죄를 없애고 평생 병과 악령을 막아 준다는 설이 있습니다. 그래서 악마가 아기를 뛰어넘는 장면이 오히려 보호 의식이 됩니다.",
   "script_issues": [],
   "critique": {
@@ -3496,7 +3505,8 @@
    ],
    "score": 7,
    "round": 1
-  }
+  },
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
  },
  {
   "id": 20,
@@ -3699,14 +3709,15 @@
    "korean_view": "실제로 주먹을 주고받는 안데스 풍년 의례",
    "interest": 8
   },
-  "stage": "critique",
-  "status": "review",
+  "stage": "finalize",
+  "status": "active",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "critique": 1
+   "critique": 1,
+   "finalize": 0
   },
   "created": "2026-12-10T07:48:29",
   "log": [
@@ -3886,7 +3897,7 @@
     "note": "마지막 장면은 화려한 모자와 드럼 비트에 맞춰 주먹을 던지는 무용수들의 춤으로 마무리된다."
    }
   ],
-  "review_note": "근거 없음 의심: 1번 ‘케추아어로 '만남'이라는 뜻의 의례가 안데스에서는 주먹다짐으로 이어집니다.'는 c1에서 'Tinku는 만남-조우'라고만 명시하고 주먹다짐과 연결된 근거가 없음.; 5번 ‘결국 여성들도 싸움에 함께 뛰어듭니다.’는 사실표에 없으며 여성들이 싸움에 참여한다는 근거가 없음.; 7번 ‘푸투투라는 나팔을 불어 띤쿠 모임을 알리고 농부들을 불러 모았습니다.’는 c5에서 Pututu 트럼펫이 사용된다고만 언급하고 ‘농부들을 소집’이라는 표현은 근거가 없음.",
+  "review_note": "",
   "narration": "케추아어로 '만남'이라는 뜻의 의례가 안데스에서는 주먹다짐으로 이어집니다. 볼리비아의 '띤쿠'입니다. 서로 다른 공동체의 남녀가 만나 먼저 춤을 추며 축제를 시작합니다. 그런데 여성들이 원을 만들어 노래하는 동안, 남성들이 서로 싸우기 시작합니다. 결국 여성들도 싸움에 함께 뛰어듭니다. 이런 큰 띤쿠는 포토시에서 5월 첫 몇 주 동안 열립니다. 옛날에는 푸투투라는 나팔을 불어 띤쿠 모임을 알리고 농부들을 불러 모았습니다. 띤쿠 춤을 출 때 남성들은 무릎을 굽힌 채 원을 돌며 주먹을 내던집니다. 반면 이 의례를 본뜬 축제용 춤 띤쿠는 실제로 싸우지 않습니다. 대신 점프할 때마다 발을 쾅 구르고 주먹을 내질러 의례의 폭력을 표현합니다.",
   "script_issues": [],
   "critique": {
@@ -3919,7 +3930,8 @@
    ],
    "score": 7,
    "round": 1
-  }
+  },
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
  },
  {
   "id": 22,
