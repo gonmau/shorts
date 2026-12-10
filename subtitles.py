@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 import textfix  # noqa: F401  (글꼴에 없는 하이픈 등을 네모칸 대신 안전한 글자로)
 
 BOX_W = 1000            # 이미지 박스 폭
-FONT_SIZE = 58
+FONT_SIZE = int(os.environ.get("SUB_FONT_SIZE") or 68)      # 핸드폰·중장년 시청층을 위해 58 → 68 (환경변수 SUB_FONT_SIZE 로 조절)
 MAX_LINES = 2
 CHUNK_LINES = max(1, min(2, int(os.environ.get("SUB_LINES") or 1)))   # 한 번에 보이는 자막은 기본 1줄(읽는 부담↓). SUB_LINES=2 로 예전 방식
 PAD_X, PAD_Y = 38, 22   # 패널 안쪽 여백
