@@ -159,7 +159,7 @@ def rap_covered(db):
     return {f.get("rap_of") for f in db if f.get("rap") and f.get("youtube_id") and f.get("rap_of") is not None}
 
 
-def pending_render(db, start=0):
+def pending_render(db, start=0, include_wait=False):
     """영상이 아직 안 만들어진, 대본이 끝난 소재의 (index, item) 목록 (DB 순서)."""
     out = []
     _cov = rap_covered(db)
@@ -169,6 +169,8 @@ def pending_render(db, start=0):
             continue
         if f.get("video_path_v6") or f.get("status_v6") == "video_done":
             continue
+        if f.get("image_wait") and not include_wait:
+            continue    # AI 이미지가 아직 다 안 만들어진 소재(한도 초과로 중단): 완성될 때까지 영상으로 만들지 않는다 (대체 카드로 낮은 품질 영상이 나가는 것 방지)
         if f.get("rap"):
             continue    # 랩 복제 소재는 랩 전용 흐름(rap_short.py / 🎤 랩 탭)에서만 만든다. 일반 자동 제작에 섞이면 일반 영상으로 올라간다
         if f.get("status") not in ("scripted", "tts_done"):

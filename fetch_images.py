@@ -258,6 +258,13 @@ def fetch_item(session, key, idx, item, force):
         if _ai.enabled(item):
             _ai.fill(item, folder, force=force)
             force = False
+            if _ai.provider():
+                _miss = _ai.missing_scenes(item, folder)
+                if _miss:       # 한도 초과 등으로 못 만든 장면: 엉뚱한 검색 사진·대체 카드로 채우지 않고, 보관해 두었다가 다음 실행에서 이어서 만든다
+                    item["image_wait"] = _miss
+                    print(f"    [AI이미지] {len(_miss)}장 대기 (장면 {_miss}) → 영상 제작 보류, 다음 실행에서 이어서 만듭니다")
+                    return len(queries) - len(_miss)
+                item.pop("image_wait", None)
     except Exception as e:
         print(f"    [AI이미지] 건너뜀 ({type(e).__name__}: {e})")
     old = {} if force else {c.get("scene"): c for c in (item.get("image_credits") or [])}
@@ -403,12 +410,18 @@ def main():
             raise SystemExit(f"--index {args.index} 범위 오류")
         targets = [(args.index, db[args.index])]
     else:
+        for idx, item in pending_render(db, args.start, include_wait=True):      # 이어서 만들 소재(이미지 대기)는 개수 제한과 상관없이 먼저
+            if item.get("image_wait"):
+                targets.append((idx, item))
+        n_wait = len(targets)
         for idx, item in pending_render(db, args.start):
             ap_ = item.get("audio_path_v2")
             if args.any or (item.get("status_tts_v2") == "done" and ap_ and Path(ap_).exists()):
                 targets.append((idx, item))
-            if len(targets) >= args.limit:
+            if len(targets) - n_wait >= args.limit:
                 break
+        if n_wait:
+            print(f"이미지 대기 중인 소재 {n_wait}개를 먼저 이어서 만듭니다")
 
     if args.scene is not None:
         global IMAGE_TYPE

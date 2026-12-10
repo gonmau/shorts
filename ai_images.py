@@ -167,9 +167,22 @@ def generate_one(prompt, dest, prov=None, session=None):
     raise RuntimeError(f"{type(last).__name__}: {last}")
 
 
+_QUOTA_HIT = False     # 이번 실행에서 Cloudflare 한도(429)에 걸리면 True: 남은 장면은 시도하지 않고 다음 실행으로 미룬다
+
+
+def missing_scenes(item, folder):
+    """AI 프롬프트가 있는데 이미지 파일이 아직 없는 장면 번호 목록(이어서 만들 대상)"""
+    n = len(make_prompts(item))
+    return [k for k in range(1, n + 1) if not (Path(folder) / f"scene_{k:02d}.png").exists()]
+
+
 def fill(item, folder, force=False, scenes=None):
     """장면 이미지를 AI로 만든다. 이미 있는 장면은 force 가 아니면 건드리지 않는다. 성공한 장면 번호 집합을 돌려줌"""
+    global _QUOTA_HIT
     prov = provider()
+    if _QUOTA_HIT:
+        print("    [AI이미지] 이번 실행에서 이미 한도 초과 → 남은 장면은 다음 실행에서 이어서 만듭니다")
+        return set()
     if not prov:
         print(f"    [AI이미지] Cloudflare 키가 없어 건너뜁니다. 빠진 환경변수: {', '.join(cf_missing())}")
         return set()
@@ -198,7 +211,11 @@ def fill(item, folder, force=False, scenes=None):
             ok.add(n)
             print(f"    scene_{n:02d}: AI 생성 ({prov})")
         except Exception as e:
-            print(f"    scene_{n:02d}: AI 생성 실패 ({e}) -> 검색 사진으로 대체")
+            print(f"    scene_{n:02d}: AI 생성 실패 ({e})")
+            if "429" in str(e):
+                _QUOTA_HIT = True
+                print("    [AI이미지] 한도 초과(429): 지금까지 만든 장면은 보관하고 멈춥니다. 한도가 풀린 뒤 실행하면 빠진 장면부터 이어서 만듭니다")
+                break
         time.sleep(1.0)
     item["ai_prompts_done"] = done_p
     item["image_credits"] = [credits[k] for k in sorted(k for k in credits if k)]
