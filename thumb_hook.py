@@ -79,7 +79,11 @@ def background(idx, item, fallback):
     return fallback(idx, item)
 
 
-PANEL_H = 0.66      # 사진이 온전히 보이는 위쪽 비율 (아래 32% 는 글자 자리)
+# 핸드폰 쇼츠 목록은 2:3 비율로 위·아래를 약 8% 씩 잘라 보여 주고, 아래쪽에는 영상 제목이 겹쳐 뜸(약 14%), 왼쪽 위에는 '새 동영상' 배지.
+# → 글자는 화면의 78% 높이 위쪽에 모아야 보인다.
+TEXT_BOTTOM = 0.78
+BLOCK_MAX = 620
+PANEL_H = 0.60      # 사진이 온전히 보이는 위쪽 비율 (아래 32% 는 글자 자리)
 
 
 def panel_background(idx, item, fallback, ph=PANEL_H):
@@ -247,10 +251,18 @@ def make(idx, item, channel, handle, avatar, fallback_background):
     tag_fg = _hex(o.get("tag_fg"), (255, 255, 255)) if o.get("tag_fg") else (255, 255, 255)
     tag_h = 100 if tag else 0
     block = tag_h + (30 if tag else 0) + h1 + (gap + h2 if f2 else 0)
+    while panel and block > BLOCK_MAX and f1.size > 60:      # 안전 영역(핸드폰에서 잘리지 않는 곳)에 못 들어가면 글자를 조금 줄임
+        f1 = _font(int(f1.size * 0.95), True, fp)
+        f2 = _font(int(f2.size * 0.95), True, fp) if f2 else None
+        _m1 = max([f1.size] + [int(f1.size * float(v or 1)) for v in z1.values()])
+        _m2 = max([f2.size] + [int(f2.size * float(v or 1)) for v in z2.values()]) if f2 else 0
+        h1 = int(_m1 * 1.18)
+        h2 = int(_m2 * 1.5) if f2 else 0
+        block = tag_h + (30 if tag else 0) + h1 + (gap + h2 if f2 else 0)
     ph = PANEL_H
     if panel:
-        y0 = int(H * 0.955) - block + int(o.get("dy", 0))       # 글자 덩어리의 아래쪽 끝을 화면 아래에 맞춤
-        ph = min(PANEL_H, max(0.50, (y0 + 40) / H))             # 글자가 크면 사진 영역을 줄여 글자 자리를 넓힘 (글자는 줄이지 않음)
+        y0 = int(H * TEXT_BOTTOM) - block + int(o.get("dy", 0))   # 글자 덩어리의 아래쪽 끝을 '안전 영역' 아래 끝에 맞춤
+        ph = min(PANEL_H, max(0.40, (y0 + 40) / H))             # 글자가 크면 사진 영역을 줄여 글자 자리를 넓힘 (글자는 줄이지 않음)
         y0 = max(y0, int(H * ph) - 40)
         im = shade_panel(panel_background(idx, item, fallback_background, ph))
         d = ImageDraw.Draw(im)
