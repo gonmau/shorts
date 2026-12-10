@@ -242,7 +242,7 @@ def make(idx, item, channel, handle, avatar, fallback_background):
     _m2 = max([f2.size] + [int(f2.size * float(v or 1)) for v in z2.values()]) if f2 else 0
     h1 = int(_m1 * 1.18)
     h2 = int(_m2 * 1.5) if f2 else 0
-    tag = (str(o.get("tag_text") or "").strip() or hook_tag(item)) if o.get("tag", True) else ""
+    tag = (str(o.get("tag_text") or "").strip() or hook_tag(item)) if o.get("tag", False) else ""
     tag_bg = _hex(o.get("tag_color"), RED) if o.get("tag_color") else RED
     tag_fg = _hex(o.get("tag_fg"), (255, 255, 255)) if o.get("tag_fg") else (255, 255, 255)
     tag_h = 100 if tag else 0
