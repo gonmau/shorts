@@ -2382,33 +2382,25 @@
    "korean_view": "말 목에 거는 멍에를 쓰고 가장 못생긴 표정을 짓는 800년 된 대회",
    "interest": 8
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "critique": 1,
-   "finalize": 0
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:49:02+00:00 research ok",
    "2026-12-09T22:49:05+00:00 factsheet ok",
    "2026-12-09T22:49:15+00:00 angle ok",
-   "2026-12-09T22:49:16+00:00 scenario ok"
+   "2026-12-09T22:49:16+00:00 scenario ok",
+   "2026-12-10T01:32:10+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Gurn",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Gurn",
-    "text": "A gurn or chuck is a distorted facial expression; the term is also used as a verb to describe the action of making such a face. A typical gurn involves projecting the lower jaw as far forward and upward as possible, covering the upper lip with the lower lip.\nThe English Dialect Dictionary, compiled by Joseph Wright, defines the word gurn as \"to snarl as a dog; to look savage; to distort the countenance,\" while the Oxford English Dictionary suggests that the derivation may originally be Scottish and related to the word grin. In Northern Ireland, the verb to gurn means \"to cry,\" with the act of crying often referred to as \"gurnin'\". Originally, the Scottish dialectal usage referred to a person who is complaining. Additionally, the term gurn can describe involuntary facial contortions experienced as a side effect of MDMA consumption.\n== Gurning contests ==\nGurning contests are a rural English tradition held regularly in certain villages. Contestants traditionally frame their faces through a horse collar—a practice known as \"gurnin' through a braffin\".\nThe World Gurning Championship takes place annually at the Egremont Crab Fair. The fair dates to 1267, when King Henry III granted it a royal charter. The precise origins of the gurning competition are unclear; while it may not date back to the 13th century, the local newspaper The Cumberland Paquet described it as an ancient tradition in 1852.\nThe most successful gurners are often those with no teeth, as this provides greater room to move the jaw further upward. In some cases, elderly or otherwise toothless competitors can perform gurns in which their lower lip completely covers their nostrils. A notable non-competitive example was performed by Jovante Carter, an American from New Orleans, who held such a gurn for 1 minute and 2 seconds to earn a Guinness World Record.\nPeter Jackman became one of England's best-known gurners, winning the world championship four times; his victories began in 1998 with a face he called the \"Bela Lugosi\". He made numerous television appearances, including on the panel show They Think It's All Over. Jackman famously had his teeth removed in 2000 to make his facial features easier to manoeuvre.\nTommy Mattinson holds the record for the most men's world titles, having won the World Gurning Championship 19 times. He took the top prize in 1986 and 1987, and then secured 17 further victories, most recently in 2024.\nAnne Woods holds the corresponding record for women, having won the women's world title 28 times.\n",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -2587,7 +2579,8 @@
    "score": 7,
    "round": 1
   },
-  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)",
+  "db_index": 1027
  },
  {
   "id": 16,
@@ -2599,33 +2592,25 @@
    "korean_view": "하루 20만 개 도시락을 글씨 거의 없이 정확히 배달하는 시스템",
    "interest": 8
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "critique": 1,
-   "finalize": 0
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:49:16+00:00 research ok",
    "2026-12-09T22:49:17+00:00 factsheet ok",
    "2026-12-09T22:49:18+00:00 angle ok",
-   "2026-12-09T22:49:19+00:00 scenario ok"
+   "2026-12-09T22:49:19+00:00 scenario ok",
+   "2026-12-10T01:32:15+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Dabbawala",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Dabbawala",
-    "text": "A dabbawala (also spelled dabbawalla or dabbawallah, called tiffin wallah in older sources) is a worker who delivers hot lunches from homes and restaurants to people at work in India and Pakistan, especially in Mumbai and Karachi. The dabbawalas constitute a lunchbox delivery and return system for workers in Mumbai and Karachi. The lunchboxes are picked up in the late morning, delivered predominantly using bicycles and railway trains, and returned empty in the afternoon.\n== Origins ==\nIn the late 1800s, an increasing number of migrants were moving to Bombay from different parts of the country, and fast food and canteens were not prevalent. All these people left early in the morning for offices, and often had to go hungry for lunch. They belonged to different communities, and therefore had different preferences, which could only be satisfied by their own home-cooked meals. So, in 1890, Mahadeo Havaji Bachche started a lunch delivery service in Bombay with about a hundred men. This model proved to be successful and the service grew. In 1930, he informally attempted to unionize the dabbawalas. Later, a charitable trust was registered in 1956 under the name of Nutan Mumbai Tiffin Box Suppliers Trust. The commercial arm of this trust was registered in 1968 as Mumbai Tiffin Box Suppliers Association.\n== Etymology ==\nWhen literally translated, the word \"dabbawala\" means \"one who carries a box\". \"Dabba\" means a box (usually a cylindrical tin or aluminium container) from Persian: دَبّه, while \"wala\" is an agentive suffix, denoting a doer or holder of the preceding word. An English translation would be \"tiffin box delivery person\".\n== Colour-coding system ==\nLunch boxes are marked in several ways:\nAbbreviations for collection points\nColour code for starting station\nNumber for destination station\nMarkings for handling dabbawala at destination, building and floor\nA colour-coding system identifies the destination and recipient. Each dabbawala is required to contribute a minimum capital in kind, in the form of two bicycles, a wooden crate for the tiffins, white cotton kurta-pyjamas, and the white Gandhi cap (topi). Each month there is a division of the earnings of each unit. Fines are imposed for alcohol and tobacco use, being out of uniform, and absenteeism.\nA collecting dabbawala, usually on bicycle, collects dabbas either from a worker's home or from the dabba makers. Because the average literacy of dabbawallahs is that of 8th grade, the dabbas (boxes) have some sort of distinguishing mark on them, such as a colour or group of symbols.\nThe dabbawala then takes them to a sorting place, where they and other collecting dabbawalas sort the lunch boxes into groups. The grouped boxes are put in the coaches of trains, with markings to identify the destination of the box (usually there is a designated car for the boxes). The markings include the railway station to unload the boxes and the destination building delivery address. Some modern infrastructure improvements such as the Navi Mumbai Metro are not used in the supply chain, as cabins do not have the capacity for hundreds of tiffins.\nAt each station, boxes are handed over to a local dabbawala, who delivers them. The empty boxes are collected after lunch or the next day and sent back to the respective houses. The dabbawalas also allow for delivery requests through SMS.\n== Ethnicity ==\nMost dabbawalas are related to each other, belong to the Varkari sect of Maharashtra, and come from the same small village near Pune. Tiffin distribution is suspended for five days each March as the dabbawalas go home for the annual village festival.\nDabbawalas have traditionally been male, but in recent years a few women have joined the profession. A dabbawala can be either a foreman, mukadam, or a simple delivery man, gaddi. Typically, they begin between the ages of 15 and 20. While they take pride in their freedom and the fact that they work in a network of their relatives, the relatively low compensation provided for their physical exertion makes them discourage their own children from joining the profession.\nIn a typical day, a dabbawala picks up tiffins every morning and then sorts them once before they are loaded onto the morning train (at approximately 10 a.m.). The tiffins are sorted another time in the luggage compartment of the train. At the destination station, the tiffins are loaded into carts and deposited in stacks at the entrances of the various workplaces. Following lunch, the same procedure is carried out in the reverse order with the empty tiffins.\n== Association ==\nThe earliest meetings of the Mumbai Tiffin Box Suppliers Association were held in the open air. They took up premises in 1943 and settled the headquarters at Dadar in 1962. Located on the first floor of a building, the premises consist of a large, simply furnished room.\nThe association was reportedly started after a dabbawalla was ill-treated by a customer, resulting in the dabbawallas deciding to form a \"united",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -2842,7 +2827,8 @@
    "score": 7,
    "round": 1
   },
-  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)",
+  "db_index": 1028
  },
  {
   "id": 17,
@@ -2854,33 +2840,25 @@
    "korean_view": "광장에서 안장 없이 달리고 기수 없는 말이 이겨도 우승인 경주",
    "interest": 8
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "critique": 1,
-   "finalize": 0
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:49:19+00:00 research ok",
    "2026-12-09T22:49:23+00:00 factsheet ok",
    "2026-12-09T22:49:34+00:00 angle ok",
-   "2026-12-09T22:49:45+00:00 scenario ok"
+   "2026-12-09T22:49:45+00:00 scenario ok",
+   "2026-12-10T01:32:50+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Palio di Siena",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Palio_di_Siena",
-    "text": "The Palio di Siena (pronounced [ˈpaːljo di ˈsjɛːna]; known locally simply as Il Palio; from Latin pallium) is a horse race held twice each year, on 2 July and 16 August, in Siena, Italy. Ten horses and riders, bareback and dressed in the appropriate colours, represent ten of the seventeen contrade, or city wards, in a tradition dating back to the 17th century. The Palio held on 2 July is named Palio di Provenzano, in honour of the Madonna of Provenzano, a Marian devotion particular to Siena which developed around an icon from the Terzo Camollia area of the city. The Palio held on 16 August is named Palio dell'Assunta, in honour of the Assumption of Mary.\nOf seventeen wards, or contrade, in the comune of Siena, only ten compete in each Palio. The seven contrade that did not take part in that month of the previous year are automatically included; three more are chosen by draw. The Corteo Storico, a pageant to the sound of the March of the Palio, precedes the race, which attracts visitors and spectators from around the world.\nThe race itself, in which the jockeys ride bareback, circles the Piazza del Campo, on which a thick layer of earth has been laid. The race is run for three laps of the piazza and usually lasts no more than 90 seconds. It is common for a few of the jockeys to be thrown off their horses while making the treacherous turns in the piazza, and indeed, it is not unusual to see riderless horses finishing the race. A horse is not required to have a rider to win the race.\nThe most recent winner of the Palio was Nicchio, the seashell, on August 18, 2026, with the rider Giovanni Atzeni known as Tittia and his horse, Anda e Bola. This was the first win for Nicchio since 1998. \n== History ==\n=== Origins ===\nThe earliest known antecedents of the race are medieval. The town's central piazza was the site of public games, largely combative: pugna, a sort of many-sided boxing match or brawl; jousting; and in the 16th century, bullfights. Public races organized by the contrade were popular from the 14th century onwards; called palio alla lunga, they were run across the whole city.\nThe race continued to develop over centuries. When the Grand Duke of Tuscany outlawed bullfighting in 1590, the contrade took to organizing races in the Piazza del Campo. The first such races were on buffalo-back and called bufalate; asinate, races on donkey-back, later took their place, while horse racing continued elsewhere. The first modern Palio (called palio alla tonda to distinguish it from the earlier palio alla lunga) took place in 1633. In 1729, the city's Munich-born governor, Violante of Bavaria, defined formal boundaries for the contrade, at the same time imposing several mergers so that the number of Sienese contrade was reduced to seventeen. This was also the year of the decree restricting the number of contrade that could participate in a Palio to ten; the restriction, which remains in force, resulted from the number and extent of accidents experienced in the preceding races.\n=== Introduction of second annual race ===\nAt first, one race was held each year, on 2 July but a second race was added in 1701 on 16 August. Initially, the August race was run intermittently rather than every year. The August race, il palio dell'Assunta, coincided with the Feast of the Assumption, and was probably introduced spontaneously as part of the feasting and celebration associated with this important festival.  The date 16 August was presumably chosen because the other days of the mid-August canonical festival, the 14th and 15th of the month, were already taken up respectively by the Procession of the Cross, Corteo dei Ceri, and by the census.\nThe August Palio started out as an extension of the celebrations of the July Palio and was organized and funded by July's winning contrada, though only if the contrada in question could afford it. After 1802, however, organisation and funding the August race became a central responsibility of the city, which removed annual uncertainty over whether or not an August Palio would run. It has been held at least since 15 August 1581 when 15 year old jockey Virginia Tacci was the first female to ride a steed in the race.\n== Modern day race ==\nThe first race, Palio di Provenzano is held on 2 July, which is both the Feast of the Visitation and the date of a local festival in honour of the Madonna of Provenzano, a sculpture of the Virgin Mary once owned by the Sienese leader Provenzano Salvani, which was supposed to have miraculous curative power. The second race, Palio dell'Assunta, is held on 16 August, the day after the Feast of the Assumption. After exceptional events (e.g., the Apollo 11 Moon landing) and on important anniversaries (e.g., the centennial of the Unification of Italy), the Sienese community may decide to hold a third Palio between May and September. The most recent was in 2018 to celebrate the anniversary of the end of WWI.\n=== Horse selection ===\nPrivate owners, some jockeys, offer the p",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -3058,7 +3036,8 @@
    "score": 7,
    "round": 1
   },
-  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)",
+  "db_index": 1029
  },
  {
   "id": 18,
@@ -3070,33 +3049,25 @@
    "korean_view": "수 킬로 방울을 몸에 달고 악령을 쫓는 불가리아 전통",
    "interest": 8
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "critique": 1,
-   "finalize": 0
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:49:46+00:00 research ok",
    "2026-12-09T22:49:52+00:00 factsheet ok",
    "2026-12-09T22:50:02+00:00 angle ok",
-   "2026-12-09T22:50:14+00:00 scenario ok"
+   "2026-12-09T22:50:14+00:00 scenario ok",
+   "2026-12-10T01:33:22+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Kukeri",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Kukeri",
-    "text": "Kukeri (Bulgarian: кукери; singular: kuker, кукер) are elaborately costumed Bulgarian men who perform traditional rituals intended to scare away evil spirits.\nClosely related traditions are found in other Balkan countries. The costumes cover most of the body and include decorated wooden masks of animals (sometimes double-faced) and large bells attached to the belt. Around New Year and before Lent, the Kukeri walk and dance through villages to scare away evil spirits with their costumes and the sound of their bells. They are also believed to provide a good harvest, health, and happiness to the village for the year ahead. The Kukeri traditionally visit people's houses at night so that \"the sun would not catch them on the road.\" After parading around the village, they usually gather at the square to dance wildly and amuse people. Kukeri rituals vary by region but remain largely the same in essence.\n19th-century scholars considered the Kukeri to have a pre-Christian Thracian origin and theorised that they were a remnant of a Thracian cult of the god Dionysus, a view that was encouraged by Bulgarian nationalists and folklorists who wished to lend Bulgarian cultural practices a sense of prestige via association with the classical world. However, modern scholarship generally rejects that view, and Kukeri are now considered to be part of a general Balkan mumming tradition that emerged sometime in the early modern period, influenced by Greek, Slavic, Albanian, and Turkish practices.\n== Distribution and etymology ==\nThe precise origin of the word \"Kukeri\" is unclear. The term could be derived from Proto-Slavic *kuka (\"evil spirit\"), with the agentive suffix *-ařь (literally meaning a \"chaser of evil spirits\"), or from a pre-Slavic divinity named Kuk.\nAnother theory suggests the name kuker derived from the Latin cuculla,, meaning \"hood, cowl\" or cucurum, \"quiver\" (in the sense of a container; an abbreviation of koukouros geros), though the practice pre-dates Roman rule by several centuries.\nThe corresponding figure in Greek-speaking Thrace is known as Kalogeros (\"monk\" or literally the \"good-old\" one), also shortened to cuci, in former Yugoslavia known as didi, didici, in Bulgaria as kuker or babushar, as momogeros in Pontic Anatolia, and in North Macedonia as babari or mechkari (\"bear-man\"). In Romania, this figure mostly appears together with a goat, known as capra, turca, or brezaia.\n== Kukeri ==\nKuker is a divinity personifying fecundity. It is sometimes in Bulgaria and Serbia a plural divinity. In Bulgaria, a ritual spectacle of spring (a sort of Carnival) takes place after a folk theatre play, in which Kuker's role is interpreted by a man attired in a sheep- or goat-pelt, wearing a horned mask and girded with a large wooden phallus. During the ritual, various physical acts are performed, including the sexual act, as a symbol of the god's sacred marriage, while the symbolic wife, appearing pregnant, mimes the pains of giving birth. This ritual inaugurates the labors of the fields (ploughing, sowing) and is carried out with the participation of numerous allegorical personages, among whom is the emperor and his entourage.\n== Gallery ==\n",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -3292,7 +3263,8 @@
    "score": 6,
    "round": 1
   },
-  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)",
+  "db_index": 1030
  },
  {
   "id": 19,
@@ -3304,33 +3276,25 @@
    "korean_view": "남자가 바닥의 아기들 위를 뛰어넘는 스페인 마을 축제",
    "interest": 8
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "critique": 1,
-   "finalize": 0
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:50:14+00:00 research ok",
    "2026-12-09T22:50:20+00:00 factsheet ok",
    "2026-12-09T22:50:34+00:00 angle ok",
-   "2026-12-09T22:50:39+00:00 scenario ok"
+   "2026-12-09T22:50:39+00:00 scenario ok",
+   "2026-12-10T01:34:00+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Baby jumping",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Baby_jumping",
-    "text": "Baby jumping (Spanish: El Colacho) is a traditional Spanish festival dating back to 1620. It takes place annually to celebrate the Catholic feast of Corpus Christi in Castrillo de Murcia, a village in the municipality of Sasamón in the province of Burgos.\n== Description ==\nDuring the act, known as El Salto del Colacho (the devil jump) or simply El Colacho, men dressed as the Devil (known as the Colacho) in red and yellow suits jump over babies born during the previous twelve months who lie on mattresses in the street. The \"devils\" hold whips and oversized castanets as they jump over the infant children.  Before the jump begins, the devils taunt onlookers until \"atabalero\" drummers arrive.  These pious men signal the beginning of the jump, which represents the devils being driven out and on their way. They jump over the babies, absorbing their sins, taking such sins with them.\nThe Brotherhood of the Blessed Sacrament of Minerva organizes the week-long festivities, which culminate on Sunday when the Colacho jumps over the babies on the mattresses placed on the procession route traversing the town.\nThe tradition's origins are unknown, but it is said to eliminate the babies' original sin, ensuring them safe passage through life and guarding against illness and evil spirits. Pope Benedict XVI asked Spanish priests to distance themselves from El Colacho, as the Church teaches that the original sin is cleansed by baptism.\n== Colacho in Costa Rica ==\nAs an unrelated Christmas tradition, El Colacho (short for Nicolacho or Saint Nicholas) is Costa Rican's version of Santa Claus.\n",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -3506,7 +3470,8 @@
    "score": 7,
    "round": 1
   },
-  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)",
+  "db_index": 1031
  },
  {
   "id": 20,
@@ -3709,33 +3674,25 @@
    "korean_view": "실제로 주먹을 주고받는 안데스 풍년 의례",
    "interest": 8
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "critique": 1,
-   "finalize": 0
+   "finalize": 1
   },
   "created": "2026-12-10T07:48:29",
   "log": [
    "2026-12-09T22:51:06+00:00 research ok",
    "2026-12-09T22:51:22+00:00 factsheet ok",
    "2026-12-09T22:51:36+00:00 angle ok",
-   "2026-12-09T22:51:44+00:00 scenario ok"
+   "2026-12-09T22:51:44+00:00 scenario ok",
+   "2026-12-10T01:35:22+00:00 finalize ok"
   ],
   "manual": true,
-  "sources": [
-   {
-    "title": "Tinku",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Tinku",
-    "text": "Tinku is a Bolivian Quechua tradition from Norte Potosí which began as a form of ritualistic combat. In the Quechua language, it means \"meeting-encounter\". During this ritual, men and women from different communities will meet and begin the festivities by dancing. The women will then form circles and begin chanting while the men proceed to fight each other; eventually the women will join in the fighting as well. Large tinkus are held in Potosí during the first few weeks of May.\nPututu trumpets were used by the people in order to call for a Tinku encounter, as well as to assemble the peasants when the hacendado required of their presence. Tinku dance costumes are colorful and decorative. Women wear a dress, abarcas, and a hat and men wear an undershirt, pants, jacket, sandals (abarcas), and hard helmet like hats. \nBecause of the rhythmic way the men throw their fists at each other, and because they stand in a crouched stance going in circles around each other, a dance was formed. This dance, the Festive Tinku, simulates the traditional combat, bearing a warlike rhythm. The differences between the Andean tradition and the dance are the costumes, the role of women, and the fact that the dancers do not actually fight each other. The Festive Tinku has become a cultural dance for all of Bolivia, although it originated in Potosí.\n== Tinku combat ==\n=== History ===\nThe Bolivian tradition began with the indigenous belief in Pachamama, or Mother Nature. The combat is in praise of Pachamama, and any blood shed throughout the fighting is considered a sacrifice, in hopes of a fruitful harvest and fertility. Because of the violent nature of the tradition there have been fatalities, but each death is considered a sacrifice which brings forth life, and a donation to the land that fertilizes it. The brawls are also considered a mean of release of frustration and anger between the separate communities. Tinkus usually last two to three days. During this time, participants will stop every now and then to eat, sleep, or drink.\n=== Methods of combat ===\nDuring the brawl itself, men will often carry rocks in their hands to have greater force in their punches, or they will just throw them at opponents. Sometimes, especially in the town of Macha in Potosí, where the brawl gets the most violent, men will wrap strips of cloth with shards of glass stuck to them around their fists to cause greater damage. Slingshots and whips are also used, though not as much as hand-to-hand combat. The last day of the fight is considered the most violent and police almost always have to separate the mass of bloody men and women.\n=== Attire ===\nMen attend tinkus wearing traditional monteras, or thick helmet-like hats made of thick leather, resembling helmets from the Conquistadors. These helmets are often painted and decorated with feathers. Their pants are usually simple black or white with traditional embroidering near their feet. Often the men wear wide thick belts tied around their waist and stomach for more protection.\n== Festive Tinku dance ==\nThe Festive Tinku, a much more pleasant experience than a ceremonial tinku, has many differences. It has been accepted as a cultural dance in the whole nation of Bolivia. Tinku music has a loud constant drum beat to give it a native warlike feel, while charangos, guitars, and zampoñas (panpipes) play melodies. The dancers perform with combat like movements, following the heavy beat of the drum.\n=== Costumes ===\nFor men, the costumes are more colorful. Their monteras are usually decorated with long colorful feathers. Tinku Suits, or the outfits men wear during Festive Tinku performances, are usually made with bold colors to symbolize power and strength, instead of the neutral colors worn in ceremonial tinkus that help participants blend in. Women wear long embroidered skirts and colorful tops. Their costumes are completed by extravagant hats, painted and decorated with various long and colorful feathers and ribbons. Men and women wear walking sandals so they can move and jump easily.\n=== Dance ===\nThe dance is performed in a crouching stance, bending at the waist. Arms are thrown out and there are various kicks, while the performers move in circles following the beat of the drum. Every jump from one foot to the next is followed by a hard stomp and a thrown fist to signify the violence from the ceremonial tinku. Many times the dancers will hold basic and traditional instruments in their hands that they will use as they stomp, just to add more noise for a greater effect.\n",
-    "id": "S1"
-   }
-  ],
   "claims": [
    {
     "id": "c1",
@@ -3931,7 +3888,8 @@
    "score": 7,
    "round": 1
   },
-  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)"
+  "manual_verified": "Claude가 위키 원문 인용구와 문장별 직접 대조(자동 검수는 번역된 사실표만 보아 오탐)",
+  "db_index": 1032
  },
  {
   "id": 22,
