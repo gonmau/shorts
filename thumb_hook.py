@@ -7,7 +7,7 @@
 import re
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageOps, ImageStat
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
 import textfix  # noqa: F401
 
 import os
@@ -77,6 +77,43 @@ def background(idx, item, fallback):
         except Exception:
             pass
     return fallback(idx, item)
+
+
+PANEL_H = 0.66      # 사진이 온전히 보이는 위쪽 비율 (아래 32% 는 글자 자리)
+
+
+def panel_background(idx, item, fallback):
+    """위쪽 68%: 사진을 잘리지 않게 그대로 / 아래: 같은 사진을 크게 흐리고 어둡게 늘인 '글자 자리'.
+    둘 사이는 부드럽게 이어 붙여 경계가 티 나지 않게 한다. (item['thumb_opts']['layout']=='center' 이면 예전 방식)"""
+    p = pick_scene(idx, item)
+    try:
+        src = Image.open(p).convert("RGB") if p is not None else fallback(idx, item).convert("RGB")
+    except Exception:
+        src = fallback(idx, item).convert("RGB")
+    mh = int(H * PANEL_H)
+    main = ImageOps.fit(src, (W, mh), Image.LANCZOS, centering=(0.5, 0.40))
+    base = ImageOps.fit(src, (W, H), Image.LANCZOS, centering=(0.5, 0.5)).filter(ImageFilter.GaussianBlur(46))
+    base = ImageEnhance.Brightness(base).enhance(0.42)
+    im = base.copy()
+    fade = int(H * 0.10)                       # 사진 아래쪽 10% 는 서서히 글자 자리로 녹아듦
+    mask = Image.new("L", (W, mh), 255)
+    md = ImageDraw.Draw(mask)
+    for y in range(fade):
+        md.line([(0, mh - fade + y), (W, mh - fade + y)], fill=int(255 * (1 - (y + 1) / fade) ** 1.4))
+    im.paste(main, (0, 0), mask)
+    return im
+
+
+def shade_panel(im):
+    """위쪽 채널 표시 자리만 살짝 어둡게. 글자 자리는 이미 어두움."""
+    over = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(over)
+    for y in range(int(H * 0.13)):
+        d.line([(0, y), (W, y)], fill=(0, 0, 0, int(110 * (1 - y / (H * 0.13)))))
+    for y in range(int(H * 0.60), H):       # 글자 자리 아래쪽을 조금 더 눌러 글자 대비 확보
+        t = (y - H * 0.60) / (H * 0.40)
+        d.line([(0, y), (W, y)], fill=(0, 0, 0, int(70 * t)))
+    return Image.alpha_composite(im.convert("RGBA"), over)
 
 
 def shade(im):
@@ -176,7 +213,8 @@ def make(idx, item, channel, handle, avatar, fallback_background):
     """item['thumb_opts'] = {scale1, scale2 (글씨 크기 배율), angle (기울기°), dy (세로 이동 px),
     colors1, colors2 ({단어 순번: 색}), tag (후크 태그 on/off)}"""
     o = item.get("thumb_opts") or {}
-    im = shade(background(idx, item, fallback_background))
+    panel = (o.get("layout") or "panel") != "center"      # 기본: 사진 위 / 글자 아래 분리 (사진 속 주요 대상을 글자가 가리지 않게)
+    im = shade_panel(panel_background(idx, item, fallback_background)) if panel else shade(background(idx, item, fallback_background))
     d = ImageDraw.Draw(im)
 
     # 상단 채널 표시 (작게)
@@ -215,7 +253,11 @@ def make(idx, item, channel, handle, avatar, fallback_background):
     tag_fg = _hex(o.get("tag_fg"), (255, 255, 255)) if o.get("tag_fg") else (255, 255, 255)
     tag_h = 100 if tag else 0
     block = tag_h + (30 if tag else 0) + h1 + (gap + h2 if f2 else 0)
-    y0 = int(H * 0.60) - block // 2 + 120 + int(o.get("dy", 0))
+    if panel:
+        y0 = int(H * 0.955) - block + int(o.get("dy", 0))       # 글자 덩어리의 아래쪽 끝을 화면 아래에 맞춤
+        y0 = max(y0, int(H * PANEL_H) - 40)                      # 사진 영역을 침범하지 않게 (많이 길면 글씨를 줄여야 함)
+    else:
+        y0 = int(H * 0.60) - block // 2 + 120 + int(o.get("dy", 0))
 
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))     # 글자 덩어리를 따로 그려 한꺼번에 기울임
     ld = ImageDraw.Draw(lay)
