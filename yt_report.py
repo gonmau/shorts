@@ -78,7 +78,43 @@ def fetch(an, yt, days, top):
         except Exception as e:
             v["ret"] = []
             print(f"  유지율 조회 실패 {v['id']}: {type(e).__name__}", flush=True)
-    return {"start": start.isoformat(), "end": end.isoformat(), "videos": out, "traffic": traffic}
+    demo = _demo(an, q)
+    for v in out[:top] + out[-top:]:       # 영상별 연령·성별 (상위/하위 영상만)
+        d = _demo(an, {**q, "filters": f"video=={v['id']}"})
+        if d:
+            v["demo"] = d
+    return {"start": start.isoformat(), "end": end.isoformat(), "videos": out, "traffic": traffic, "demo": demo}
+
+
+def _demo(an, q):
+    """연령대·성별 시청 비율. 표본이 적으면 비어 있을 수 있음 -> {}"""
+    try:
+        r = _rows(an.reports().query(**q, dimensions="ageGroup,gender", metrics="viewerPercentage").execute())
+    except Exception as e:
+        print(f"  연령·성별 조회 실패: {type(e).__name__}: {str(e)[:100]}", flush=True)
+        return {}
+    age, male, tot = {}, 0.0, 0.0
+    for x in r:
+        pc = float(x.get("viewerPercentage") or 0)
+        g = str(x.get("ageGroup", "")).replace("age", "")
+        age[g] = round(age.get(g, 0) + pc, 1)
+        tot += pc
+        if str(x.get("gender")) == "male":
+            male += pc
+    return {"male": round(male, 1), "age": age} if tot else {}
+
+
+def demo_section(data):
+    L = ["## 시청자 연령·성별 (최근 기간, 유튜브 분석)"]
+    d = data.get("demo") or {}
+    if not d:
+        return L + ["- 데이터 없음(표본 부족이거나 권한 문제)"]
+    L.append(f"- 채널 전체: 남성 {d['male']}% · 연령 " + " · ".join(f"{k} {v}%" for k, v in sorted(d["age"].items())))
+    for v in data["videos"]:
+        if v.get("demo"):
+            x = v["demo"]
+            L.append(f"- {str(v.get('title', ''))[:26]} (조회 {int(float(v.get('views', 0))):,}): 남성 {x['male']}% · 35~54세 {round(sum(x['age'].get(k, 0) for k in ('35-44', '45-54')), 1)}%")
+    return L
 
 
 def load_db():
@@ -268,6 +304,7 @@ def main():
             raise SystemExit("분석 데이터 접근 거부: 토큰에 yt-analytics.readonly 권한이 없거나 YouTube Analytics API가 꺼져 있습니다. get_refresh_token.py 로 다시 발급하세요.")
         raise
     rep = build_report(data, load_db(), load_lf(), a.days, a.top)
+    rep += "\n\n" + "\n".join(demo_section(data))
     (BASE / "yt_report.md").write_text(rep + "\n", encoding="utf-8")
     hist_p = BASE / "yt_stats.json"
     try:
@@ -275,7 +312,7 @@ def main():
     except Exception:
         hist = []
     hist.append({"date": date.today().isoformat(), "days": a.days, "start": data["start"], "end": data["end"],
-                 "videos": [{k: v for k, v in x.items() if k != "ret"} | ({"ret": x["ret"][::5]} if x.get("ret") else {}) for x in data["videos"]]})
+                 "demo": data.get("demo") or {}, "videos": [{k: v for k, v in x.items() if k != "ret"} | ({"ret": x["ret"][::5]} if x.get("ret") else {}) for x in data["videos"]]})
     hist_p.write_text(json.dumps(hist[-26:], ensure_ascii=False), encoding="utf-8")
     print(rep)
     url = os.environ.get("DISCORD_WEBHOOK_URL")
