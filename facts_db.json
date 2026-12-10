@@ -116130,7 +116130,7 @@
     "confidence": "source",
     "created_at": "2026-12-10T01:32:15+00:00",
     "narration": "기수가 없어도 말이 먼저 결승선을 넘으면 우승하는 경주가 있습니다. 이탈리아 시에나의 '팔리오'로, 이름은 라틴어 '팔리움'에서 왔고 매년 7월 2일과 8월 16일 두 번 열립니다. 경주는 광장을 세 바퀴 도는데, 보통 90초를 넘기지 않습니다. 그런데 광장의 급한 회전 구간이 위험해서 기수 몇 명이 말에서 떨어지는 일이 흔합니다. 그래도 경주는 끝나지 않습니다. 말이 우승하는 데 기수가 꼭 필요하지는 않기 때문입니다. 그래서 빈 말이 결승선을 통과하는 모습도 드물지 않게 볼 수 있습니다. 지금과 같은 형태의 팔리오, 즉 '팔리오 알라 톤다'는 1633년에 처음 열렸습니다. 시에나는 이 90초짜리 경주를 지금도 광장에서 이어 가고 있습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -116179,7 +116179,8 @@
       "Palio di Siena riderless horse",
       "Siena contrade flag",
       "Palio di Siena crowd",
-      "Palio di Siena procession"
+      "Palio di Siena procession",
+      "품질 파이프라인: 위키 인용구"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -116188,7 +116189,116 @@
       "팔리움",
       "광장"
     ],
-    "redo_ts": 1796868054.947387
+    "redo_ts": 1796868054.947387,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1031_이탈리아_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1031_이탈리아_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of a historic Italian piazza filled with a herd of galloping horses racing around the perimeter, the leading horse crossing an imagined finish line first, early morning light casting long shadows.",
+      "A panoramic scene of the same bustling Siena square during a horse race, the lead horse ahead of the pack as it rounds the final bend, spectators seen from behind in period costumes.",
+      "An expansive view of Siena's medieval square on a bright July day, colorful banners fluttering, crowds gathered for the Palio di Siena, with a banner displaying the Latin word \"Palium\" subtly integrated into the architecture.",
+      "A dynamic overhead shot of three laps of horses thundering around the square, the race lasting less than ninety seconds, with dust clouds trailing behind the swift animals.",
+      "A dramatic low-angle view of the tight, steep turn in the piazza where horses and riders navigate a hazardous curve, a few riders slipping from their mounts amid swirling dust.",
+      "A wide-angle scene of the same perilous curve, riders tumbling yet the race continues unabated, the crowd watching from the edges, the historic buildings framing the action.",
+      "A distant perspective of the finish line where a lone horse, riderless, crosses first while the crowd erupts, emphasizing that a jockey is not required for victory.",
+      "A sweeping view of an empty saddleless horse sprinting across the finish line, its mane flowing, with the historic square's stone arches in the background.",
+      "A historic illustration-style scene of the 1633 inaugural Palio alla Tonda, showing the square filled with participants in 17th‑century attire, horses poised for the first race.",
+      "A contemporary wide shot of Siena's square at sunset, the ninety‑second race unfolding as it has for centuries, with modern spectators watching the timeless tradition."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of a historic Italian piazza filled with a herd of galloping horses racing around the perimeter, the leading horse crossing an imagined finish line first, early morning light casting long shadows.",
+      "A panoramic scene of the same bustling Siena square during a horse race, the lead horse ahead of the pack as it rounds the final bend, spectators seen from behind in period costumes.",
+      "An expansive view of Siena's medieval square on a bright July day, colorful banners fluttering, crowds gathered for the Palio di Siena, with a banner displaying the Latin word \"Palium\" subtly integrated into the architecture.",
+      "A dynamic overhead shot of three laps of horses thundering around the square, the race lasting less than ninety seconds, with dust clouds trailing behind the swift animals.",
+      "A dramatic low-angle view of the tight, steep turn in the piazza where horses and riders navigate a hazardous curve, a few riders slipping from their mounts amid swirling dust.",
+      "A wide-angle scene of the same perilous curve, riders tumbling yet the race continues unabated, the crowd watching from the edges, the historic buildings framing the action.",
+      "A distant perspective of the finish line where a lone horse, riderless, crosses first while the crowd erupts, emphasizing that a jockey is not required for victory.",
+      "A sweeping view of an empty saddleless horse sprinting across the finish line, its mane flowing, with the historic square's stone arches in the background.",
+      "A historic illustration-style scene of the 1633 inaugural Palio alla Tonda, showing the square filled with participants in 17th‑century attire, horses poised for the first race.",
+      "A contemporary wide shot of Siena's square at sunset, the ninety‑second race unfolding as it has for centuries, with modern spectators watching the timeless tradition."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of a historic Italian piazza filled with a herd of galloping "
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic scene of the same bustling Siena square during a horse race, the lea"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An expansive view of Siena's medieval square on a bright July day, colorful bann"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dynamic overhead shot of three laps of horses thundering around the square, th"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic low-angle view of the tight, steep turn in the piazza where horses an"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle scene of the same perilous curve, riders tumbling yet the race cont"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective of the finish line where a lone horse, riderless, crosses "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping view of an empty saddleless horse sprinting across the finish line, i"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A historic illustration-style scene of the 1633 inaugural Palio alla Tonda, show"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A contemporary wide shot of Siena's square at sunset, the ninety‑second race unf"
+      }
+    ],
+    "image_queries_done": [
+      "Palio di Siena",
+      "Palio di Siena race",
+      "Piazza del Campo Siena",
+      "Palio di Siena horse",
+      "Palio di Siena jockey",
+      "Palio di Siena riderless horse",
+      "Siena contrade flag",
+      "Palio di Siena crowd",
+      "Palio di Siena procession",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1031_이탈리아.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1031_이탈리아.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "JxsrQJcgzYM",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-10T11:42:24.309793+09:00"
   },
   {
     "country": "불가리아",
@@ -116205,7 +116315,7 @@
     "confidence": "source",
     "created_at": "2026-12-10T01:32:50+00:00",
     "narration": "온몸을 덮는 의상에 큰 종을 차고 마을을 도는 불가리아 남자들이 있습니다. '쿠케리'라고 불리는 이들은 새해 전후와 사순절 전에 마을을 걸으며 춤을 춥니다. 목적은 의상과 종소리로 악령을 쫓는 것입니다. 의상은 몸 대부분을 덮고, 동물 모양으로 장식한 나무 가면에는 얼굴이 둘 달린 것도 있습니다. 허리띠에는 큰 종을 답니다. 그런데 이들은 전통적으로 밤에 사람들 집을 찾아갔습니다. 태양이 길에서 그들을 붙잡지 못하게 하려는 것이었습니다. 쿠케리는 다가오는 한 해 동안 마을에 풍년과 건강, 행복을 가져온다고 믿어졌습니다. 이름도 슬라브어로 악령을 뜻하는 옛말에서 왔을 가능성이 있습니다. 풀이하면 '악령을 쫓는 사람'이라는 뜻이 됩니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -116250,7 +116360,8 @@
       "Kukeri Surva",
       "Kukeri parade",
       "Kukeri wooden mask",
-      "Bulgarian mummers"
+      "Bulgarian mummers",
+      "품질 파이프라인: 위키 인용구"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -116259,7 +116370,116 @@
       "악령퇴치",
       "마을행렬"
     ],
-    "redo_ts": 1796868054.947421
+    "redo_ts": 1796868054.947421,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1032_불가리아_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1032_불가리아_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A bustling Bulgarian village street at dusk, men in full-body embroidered costumes with massive metal bells strapped to their waists, marching in a wide procession seen from a low angle.",
+      "A twilight scene of villagers watching the 'Kukeri' troupe wander through the town square, their colorful outfits swirling as they perform rhythmic dances before the New Year and Lent, captured from a high aerial view.",
+      "An expansive village courtyard illuminated by the glow of lanterns, the resonant sound of large bells echoing as the costumed figures move, symbolically driving away unseen evil spirits, viewed from a distant side perspective.",
+      "A row of towering wooden masks on display in an open market, each mask covering most of the body, animal‑shaped decorations and some with two faces, photographed from a wide frontal angle without close‑ups.",
+      "A close‑up of a wide belt worn by a Kukeri, heavy brass bells hanging prominently, set against the backdrop of a cobblestone lane, captured from a side view that emphasizes the belt rather than faces.",
+      "A moonlit night scene of the Kukeri entering a traditional Bulgarian home, shadows lengthening across the stone walls, the troupe moving silently through narrow alleys, seen from a distant rear angle.",
+      "A sunrise over a rural road where the Kukeri are halted by the early light, the sun's rays unable to reach them, the scene framed from a high viewpoint showing the long road and distant hills.",
+      "A panoramic view of a festive village square filled with smiling villagers, the Kukeri dancing in the center, believed to bring abundant harvest, health, and happiness for the coming year, captured from an elevated angle.",
+      "An ancient manuscript illustration style depiction of the word 'Kukeri' rooted in Slavic language, represented by symbolic glyphs and rustic textures, shown as a wide table spread, without any modern lettering.",
+      "A serene countryside landscape with a lone figure in Kukeri costume walking toward a distant village, the silhouette embodying 'the one who drives away evil spirits', viewed from a low, sweeping perspective."
+    ],
+    "ai_prompts_done": [
+      "A bustling Bulgarian village street at dusk, men in full-body embroidered costumes with massive metal bells strapped to their waists, marching in a wide procession seen from a low angle.",
+      "A twilight scene of villagers watching the 'Kukeri' troupe wander through the town square, their colorful outfits swirling as they perform rhythmic dances before the New Year and Lent, captured from a high aerial view.",
+      "An expansive village courtyard illuminated by the glow of lanterns, the resonant sound of large bells echoing as the costumed figures move, symbolically driving away unseen evil spirits, viewed from a distant side perspective.",
+      "A row of towering wooden masks on display in an open market, each mask covering most of the body, animal‑shaped decorations and some with two faces, photographed from a wide frontal angle without close‑ups.",
+      "A close‑up of a wide belt worn by a Kukeri, heavy brass bells hanging prominently, set against the backdrop of a cobblestone lane, captured from a side view that emphasizes the belt rather than faces.",
+      "A moonlit night scene of the Kukeri entering a traditional Bulgarian home, shadows lengthening across the stone walls, the troupe moving silently through narrow alleys, seen from a distant rear angle.",
+      "A sunrise over a rural road where the Kukeri are halted by the early light, the sun's rays unable to reach them, the scene framed from a high viewpoint showing the long road and distant hills.",
+      "A panoramic view of a festive village square filled with smiling villagers, the Kukeri dancing in the center, believed to bring abundant harvest, health, and happiness for the coming year, captured from an elevated angle.",
+      "An ancient manuscript illustration style depiction of the word 'Kukeri' rooted in Slavic language, represented by symbolic glyphs and rustic textures, shown as a wide table spread, without any modern lettering.",
+      "A serene countryside landscape with a lone figure in Kukeri costume walking toward a distant village, the silhouette embodying 'the one who drives away evil spirits', viewed from a low, sweeping perspective."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling Bulgarian village street at dusk, men in full-body embroidered costum"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A twilight scene of villagers watching the 'Kukeri' troupe wander through the to"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An expansive village courtyard illuminated by the glow of lanterns, the resonant"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A row of towering wooden masks on display in an open market, each mask covering "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of a wide belt worn by a Kukeri, heavy brass bells hanging prominentl"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A moonlit night scene of the Kukeri entering a traditional Bulgarian home, shado"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sunrise over a rural road where the Kukeri are halted by the early light, the "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a festive village square filled with smiling villagers, the "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An ancient manuscript illustration style depiction of the word 'Kukeri' rooted i"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A serene countryside landscape with a lone figure in Kukeri costume walking towa"
+      }
+    ],
+    "image_queries_done": [
+      "Kukeri Bulgaria",
+      "Kukeri costume bells",
+      "Kukeri festival Pernik",
+      "Kukeri mask",
+      "Kukeri dancers village",
+      "Kukeri Surva",
+      "Kukeri parade",
+      "Kukeri wooden mask",
+      "Bulgarian mummers",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1032_불가리아.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1032_불가리아.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "XqeEdAw8Kxc",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-10T11:44:04.432524+09:00"
   },
   {
     "country": "스페인",
