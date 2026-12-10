@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09 08:46",
- "channel_videos": 259,
- "normal": 201,
+ "updated": "2026-12-10 12:37",
+ "channel_videos": 262,
+ "normal": 206,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 225,
+  "public": 228,
   "private": 2,
-  "?": 2
+  "?": 4
  },
  "rows": [
   {
@@ -547,7 +547,7 @@
     "privacy": "public",
     "date": "2026-10-13",
     "views": 1,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1071,7 +1071,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 6,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1083,7 +1083,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 1,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1095,7 +1095,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 2,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2653,14 +2653,78 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1022,
+   "title": "부탄 행복지표 도입 2008년 첫 설문",
+   "normal": {
+    "idx": 1022,
+    "id": "zNf-6K0xPEg",
+    "privacy": "",
+    "date": "2026-12-10",
+    "views": null,
+    "missing": true
+   }
+  },
+  {
+   "idx": 1026,
+   "title": "월드컵에 삐친 술꾼들이 만든 발가락 씨름",
+   "normal": {
+    "idx": 1026,
+    "id": "CmaoUoB0yLQ",
+    "privacy": "",
+    "date": "2026-12-10",
+    "views": null,
+    "missing": true
+   }
+  },
+  {
+   "idx": 1027,
+   "title": "하카는 전쟁 춤이 아니라는 마오리 학자들",
+   "normal": {
+    "idx": 1027,
+    "id": "4Ist0TLNbCk",
+    "privacy": "public",
+    "date": "2026-12-10",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1031,
+   "title": "기수 없는 말도 우승 시에나 90초 경주",
+   "normal": {
+    "idx": 1031,
+    "id": "JxsrQJcgzYM",
+    "privacy": "public",
+    "date": "2026-12-10",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1032,
+   "title": "큰 종을 찬 남자들 불가리아 쿠케리",
+   "normal": {
+    "idx": 1032,
+    "id": "XqeEdAw8Kxc",
+    "privacy": "public",
+    "date": "2026-12-10",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   101,
+   325,
+   326,
+   327,
    328,
    550,
-   919
+   919,
+   1022,
+   1026
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
@@ -2825,7 +2889,7 @@
     "privacy": "private"
    }
   ],
-  "완성됐지만 업로드 기록 없음(일반)": 213,
+  "완성됐지만 업로드 기록 없음(일반)": 215,
   "완성됐지만 업로드 기록 없음(랩)": [
    735,
    736,
