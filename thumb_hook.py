@@ -82,7 +82,7 @@ def background(idx, item, fallback):
 PANEL_H = 0.66      # 사진이 온전히 보이는 위쪽 비율 (아래 32% 는 글자 자리)
 
 
-def panel_background(idx, item, fallback):
+def panel_background(idx, item, fallback, ph=PANEL_H):
     """위쪽 68%: 사진을 잘리지 않게 그대로 / 아래: 같은 사진을 크게 흐리고 어둡게 늘인 '글자 자리'.
     둘 사이는 부드럽게 이어 붙여 경계가 티 나지 않게 한다. (item['thumb_opts']['layout']=='center' 이면 예전 방식)"""
     p = pick_scene(idx, item)
@@ -90,7 +90,7 @@ def panel_background(idx, item, fallback):
         src = Image.open(p).convert("RGB") if p is not None else fallback(idx, item).convert("RGB")
     except Exception:
         src = fallback(idx, item).convert("RGB")
-    mh = int(H * PANEL_H)
+    mh = int(H * ph)
     main = ImageOps.fit(src, (W, mh), Image.LANCZOS, centering=(0.5, 0.40))
     base = ImageOps.fit(src, (W, H), Image.LANCZOS, centering=(0.5, 0.5)).filter(ImageFilter.GaussianBlur(46))
     base = ImageEnhance.Brightness(base).enhance(0.42)
@@ -214,14 +214,8 @@ def make(idx, item, channel, handle, avatar, fallback_background):
     colors1, colors2 ({단어 순번: 색}), tag (후크 태그 on/off)}"""
     o = item.get("thumb_opts") or {}
     panel = (o.get("layout") or "panel") != "center"      # 기본: 사진 위 / 글자 아래 분리 (사진 속 주요 대상을 글자가 가리지 않게)
-    im = shade_panel(panel_background(idx, item, fallback_background)) if panel else shade(background(idx, item, fallback_background))
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 255))      # 글자 크기를 정하는 동안 쓸 임시 판 (진짜 배경은 아래에서 글자 높이에 맞춰 만듦)
     d = ImageDraw.Draw(im)
-
-    # 상단 채널 표시 (작게)
-    av = _circle_avatar(96, avatar if Path(avatar).exists() else None, channel[:1])
-    im.alpha_composite(av, (46, 54))
-    d.text((165, 62), channel, font=_font(42), fill=(255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0))
-    d.text((165, 114), handle, font=_font(32, bold=False), fill=(230, 230, 230), stroke_width=3, stroke_fill=(0, 0, 0))
 
     t1 = str(o.get("text1") or item.get("title_line1") or item.get("topic") or "").strip()    # 썸네일 전용 문구 (영상 제목과 따로)
     t2 = str(o.get("text2") if o.get("text2") is not None and str(o.get("text2")).strip() else (item.get("title_line2") or "")).strip()
@@ -236,8 +230,8 @@ def make(idx, item, channel, handle, avatar, fallback_background):
     else:
         fp = _F.path(o.get("font")) or _F.role_path("thumb") or _F.path("dokdo")
     s1, s2 = float(o.get("scale1", 1.0) or 1.0), float(o.get("scale2", 1.0) or 1.0)
-    f1 = _font(max(20, int(_fit_font(d, t1, W - 60, 240, 80, font_path=fp).size * s1)), True, fp)
-    f2 = _font(max(20, int(_fit_font(d, t2, W - 110, 220, 76, font_path=fp).size * s2)), True, fp) if t2 else None
+    f1 = _font(max(20, int(_fit_font(d, t1, W - 60, 330, 80, font_path=fp).size * s1)), True, fp)
+    f2 = _font(max(20, int(_fit_font(d, t2, W - 110, 300, 76, font_path=fp).size * s2)), True, fp) if t2 else None
     gap = 26
     _tmp = ImageDraw.Draw(Image.new("RGB", (4, 4)))
     while f1.size > 30 and line_width(_tmp, _word_fonts(t1, f1, z1, fp))[0] > W - 50:    # 큰 단어가 들어가 화면을 넘으면 줄 전체를 줄임
@@ -253,11 +247,21 @@ def make(idx, item, channel, handle, avatar, fallback_background):
     tag_fg = _hex(o.get("tag_fg"), (255, 255, 255)) if o.get("tag_fg") else (255, 255, 255)
     tag_h = 100 if tag else 0
     block = tag_h + (30 if tag else 0) + h1 + (gap + h2 if f2 else 0)
+    ph = PANEL_H
     if panel:
         y0 = int(H * 0.955) - block + int(o.get("dy", 0))       # 글자 덩어리의 아래쪽 끝을 화면 아래에 맞춤
-        y0 = max(y0, int(H * PANEL_H) - 40)                      # 사진 영역을 침범하지 않게 (많이 길면 글씨를 줄여야 함)
+        ph = min(PANEL_H, max(0.50, (y0 + 40) / H))             # 글자가 크면 사진 영역을 줄여 글자 자리를 넓힘 (글자는 줄이지 않음)
+        y0 = max(y0, int(H * ph) - 40)
+        im = shade_panel(panel_background(idx, item, fallback_background, ph))
+        d = ImageDraw.Draw(im)
     else:
         y0 = int(H * 0.60) - block // 2 + 120 + int(o.get("dy", 0))
+        im = shade(background(idx, item, fallback_background))
+        d = ImageDraw.Draw(im)
+    av = _circle_avatar(96, avatar if Path(avatar).exists() else None, channel[:1])      # 상단 채널 표시 (작게)
+    im.alpha_composite(av, (46, 54))
+    d.text((165, 62), channel, font=_font(42), fill=(255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0))
+    d.text((165, 114), handle, font=_font(32, bold=False), fill=(230, 230, 230), stroke_width=3, stroke_fill=(0, 0, 0))
 
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))     # 글자 덩어리를 따로 그려 한꺼번에 기울임
     ld = ImageDraw.Draw(lay)
