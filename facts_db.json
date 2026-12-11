@@ -116656,7 +116656,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T03:19:58+00:00",
     "narration": "1964년에 만든 25% 관세, 이른바 '치킨세'가 지금도 미국 픽업트럭 시장을 지키고 있습니다. 발단은 닭이었습니다. 프랑스와 서독이 미국산 닭고기에 관세를 매기자, 존슨 대통령이 맞대응으로 이 관세를 도입했습니다. 1961년부터 1964년까지의 이 무역 갈등을 '치킨 전쟁'이라고 불렀습니다. 그런데 이상하게도 감자 전분, 덱스트린, 브랜디에 매긴 관세는 모두 폐지됐지만, 트럭 관세만 그대로 남았습니다. 그러자 포드는 터키에서 승용차 형태로 밴을 만들어 들여왔습니다. 메르세데스벤츠는 완성된 밴을 분해해 사우스캐롤라이나로 보낸 뒤 작은 조립 공장에서 다시 조립했습니다. 하지만 미국 세관이 이런 틈새를 하나씩 막았습니다. 반면 멕시코와 캐나다산 트럭은 협정 덕분에 이 관세를 내지 않습니다. 2003년 카토 연구소는 이 관세를 근거를 찾는 정책이라고 평가했습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -116707,7 +116707,116 @@
       "관세전쟁",
       "존슨대통령",
       "카토연구소"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1035_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1035_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A 1960s American highway scene showing rows of pickup trucks driving past a large billboard displaying a 25% tariff sign, with a distant desert landscape and a sunrise, shot from a low angle.",
+      "A bustling 1960s farmer's market stall with live chickens clucking, surrounded by crates of poultry, viewed from a wide angle with the market crowd in the background.",
+      "A diplomatic meeting room in the early 1960s with silhouetted figures of French and West German officials on one side and a shadowy US president figure on the other, a large world map on the wall, seen from behind the table.",
+      "A newspaper stand in 1964 displaying headlines about the \"Chicken War\" with vintage newspapers fanned out, pedestrians walking by, captured from a street-level wide shot.",
+      "A warehouse interior showing pallets of potato starch, dextrin, and brandy crates with faded tariff stickers removed, while a lone truck remains with a prominent tariff label, filmed from a high angle.",
+      "A Turkish factory floor in the late 1960s assembling a van that resembles a passenger car, with workers in overalls and conveyor belts, viewed from a wide overhead perspective.",
+      "A South Carolina industrial complex where a Mercedes-Benz van is being disassembled, parts scattered on the ground, with a small assembly shop in the background, captured from a distant crane shot.",
+      "A US Customs checkpoint in the 1970s with a line of trucks halted, customs officers inspecting cargo, a large fence and signage visible, shot from a side view showing the barrier.",
+      "A panoramic view of a modern Mexican-Canadian border crossing with trucks from both countries passing freely, open road stretching to the horizon, captured from an aerial drone perspective.",
+      "A 2003 research conference hall with a large projection screen showing charts about the tariff policy, rows of empty chairs, and a lone presenter silhouette, filmed from a wide rear angle."
+    ],
+    "ai_prompts_done": [
+      "A 1960s American highway scene showing rows of pickup trucks driving past a large billboard displaying a 25% tariff sign, with a distant desert landscape and a sunrise, shot from a low angle.",
+      "A bustling 1960s farmer's market stall with live chickens clucking, surrounded by crates of poultry, viewed from a wide angle with the market crowd in the background.",
+      "A diplomatic meeting room in the early 1960s with silhouetted figures of French and West German officials on one side and a shadowy US president figure on the other, a large world map on the wall, seen from behind the table.",
+      "A newspaper stand in 1964 displaying headlines about the \"Chicken War\" with vintage newspapers fanned out, pedestrians walking by, captured from a street-level wide shot.",
+      "A warehouse interior showing pallets of potato starch, dextrin, and brandy crates with faded tariff stickers removed, while a lone truck remains with a prominent tariff label, filmed from a high angle.",
+      "A Turkish factory floor in the late 1960s assembling a van that resembles a passenger car, with workers in overalls and conveyor belts, viewed from a wide overhead perspective.",
+      "A South Carolina industrial complex where a Mercedes-Benz van is being disassembled, parts scattered on the ground, with a small assembly shop in the background, captured from a distant crane shot.",
+      "A US Customs checkpoint in the 1970s with a line of trucks halted, customs officers inspecting cargo, a large fence and signage visible, shot from a side view showing the barrier.",
+      "A panoramic view of a modern Mexican-Canadian border crossing with trucks from both countries passing freely, open road stretching to the horizon, captured from an aerial drone perspective.",
+      "A 2003 research conference hall with a large projection screen showing charts about the tariff policy, rows of empty chairs, and a lone presenter silhouette, filmed from a wide rear angle."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1960s American highway scene showing rows of pickup trucks driving past a larg"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling 1960s farmer's market stall with live chickens clucking, surrounded b"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A diplomatic meeting room in the early 1960s with silhouetted figures of French "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A newspaper stand in 1964 displaying headlines about the \"Chicken War\" with vint"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A warehouse interior showing pallets of potato starch, dextrin, and brandy crate"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A Turkish factory floor in the late 1960s assembling a van that resembles a pass"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A South Carolina industrial complex where a Mercedes-Benz van is being disassemb"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A US Customs checkpoint in the 1970s with a line of trucks halted, customs offic"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a modern Mexican-Canadian border crossing with trucks from b"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 2003 research conference hall with a large projection screen showing charts ab"
+      }
+    ],
+    "image_queries_done": [
+      "Ford F-150 pickup truck",
+      "chicken farm poultry",
+      "Lyndon B. Johnson president",
+      "Ford Transit Connect van",
+      "Mercedes-Benz Sprinter van",
+      "van assembly plant",
+      "US customs port of entry",
+      "Ram pickup truck assembly",
+      "truck import port container",
+      "tariff documents"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1035_미국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1035_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "6P7P6RZ1fNw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-11T12:34:48.254836+09:00"
   },
   {
     "country": "스웨덴",
@@ -116724,7 +116833,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T03:20:03+00:00",
     "narration": "스웨덴이 만든 전함 바사호는 1628년 첫 항해에서 약 1,300m만 가고 침몰했습니다. 바사는 구스타브 2세 아돌프가 폴란드와의 전쟁 중 군비를 늘리려고 1626년부터 1628년까지 지은 배입니다. 문제는 선체 위쪽에 너무 많은 무게가 실려 불안정했다는 점입니다. 그런데도 항해는 강행됐습니다. 왕은 바사의 출항을 빨리 보고 싶어 했고, 신하들 중에는 문제를 꺼낼 정치적 용기를 가진 사람이 없었습니다. 결국 배는 출항한 지 몇 분 만에 가라앉았습니다. 침몰 뒤 추밀원 청문이 열렸지만 처벌받은 사람은 없었습니다. 바사는 1961년에 선체 대부분이 온전한 상태로 인양됐습니다. 이때 15명 이상의 유해와 수천 점의 유물이 발견됐고, 10개의 돛 중 6개도 나왔습니다. 지금 바사는 세계에서 가장 잘 보존된 17세기 선박으로 평가받습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -116740,8 +116849,8 @@
     "infographic": {
       "on": false
     },
-    "title_line1": "바사호 첫 항해",
-    "title_line2": "1,300미터 만에 침몰",
+    "title_line1": "스웨덴 바사호",
+    "title_line2": "몇분 가라앉음",
     "highlights": [
       {
         "s": 1,
@@ -116773,7 +116882,8 @@
       "Vasa museum hull",
       "Stockholm harbor old painting",
       "Vasa ship model",
-      "Vasa ship masts"
+      "Vasa ship masts",
+      "품질 파이프라인: 위키 인용구"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -116782,7 +116892,116 @@
       "폴란드전쟁",
       "인양작업",
       "17세기선박"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1036_스웨덴_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1036_스웨덴_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A 17th‑century Swedish warship anchored in a misty Baltic Sea at sunrise, its towering masts and wooden hull looming over a calm horizon, seen from a distant shoreline perspective.",
+      "Construction site of a massive wooden warship on a 1620s Swedish shipyard, workers in period clothing hauling timber and cannon barrels onto the deck, viewed from an elevated angle over the bustling dock.",
+      "The completed vessel overloaded with heavy cannon and supplies, its upper decks sagging under weight, captured from a side‑view distance showing the ship’s imbalance against a cloudy sky.",
+      "The warship setting sail from a stone harbor, sails billowing despite the heavy load, with a fleet of small boats following, portrayed from a low, wide angle emphasizing the daring departure.",
+      "A royal court chamber in a stone palace, king Gustav II Adolf seated on a throne while advisors stand silently, the scene viewed from behind the throne to avoid faces, highlighting tense political atmosphere.",
+      "The overloaded ship capsizing shortly after leaving the harbor, water rushing over the deck as it tilts, captured from a distant shoreline with waves crashing around the sinking hull.",
+      "A solemn 17th‑century Swedish council chamber after the disaster, empty benches and a raised wooden podium, illuminated by candlelight, shown from a wide angle with no individuals visible.",
+      "Divers in period‑style gear lifting the nearly intact wooden hull of the Vasa from the seabed in 1961, the massive structure rising amid clear water, seen from a side underwater perspective.",
+      "Recovered artifacts scattered on a museum table: dozens of skeletal remains, thousands of small objects, and six of the original ten sails unfolded, displayed in a bright exhibition hall, viewed from a high angle.",
+      "The restored Vasa ship displayed in a grand indoor museum, its polished wooden hull and towering masts gleaming under soft lighting, surrounded by visitors seen from behind, emphasizing its status as a preserved 17th‑century masterpiece."
+    ],
+    "ai_prompts_done": [
+      "A 17th‑century Swedish warship anchored in a misty Baltic Sea at sunrise, its towering masts and wooden hull looming over a calm horizon, seen from a distant shoreline perspective.",
+      "Construction site of a massive wooden warship on a 1620s Swedish shipyard, workers in period clothing hauling timber and cannon barrels onto the deck, viewed from an elevated angle over the bustling dock.",
+      "The completed vessel overloaded with heavy cannon and supplies, its upper decks sagging under weight, captured from a side‑view distance showing the ship’s imbalance against a cloudy sky.",
+      "The warship setting sail from a stone harbor, sails billowing despite the heavy load, with a fleet of small boats following, portrayed from a low, wide angle emphasizing the daring departure.",
+      "A royal court chamber in a stone palace, king Gustav II Adolf seated on a throne while advisors stand silently, the scene viewed from behind the throne to avoid faces, highlighting tense political atmosphere.",
+      "The overloaded ship capsizing shortly after leaving the harbor, water rushing over the deck as it tilts, captured from a distant shoreline with waves crashing around the sinking hull.",
+      "A solemn 17th‑century Swedish council chamber after the disaster, empty benches and a raised wooden podium, illuminated by candlelight, shown from a wide angle with no individuals visible.",
+      "Divers in period‑style gear lifting the nearly intact wooden hull of the Vasa from the seabed in 1961, the massive structure rising amid clear water, seen from a side underwater perspective.",
+      "Recovered artifacts scattered on a museum table: dozens of skeletal remains, thousands of small objects, and six of the original ten sails unfolded, displayed in a bright exhibition hall, viewed from a high angle.",
+      "The restored Vasa ship displayed in a grand indoor museum, its polished wooden hull and towering masts gleaming under soft lighting, surrounded by visitors seen from behind, emphasizing its status as a preserved 17th‑century masterpiece."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 17th‑century Swedish warship anchored in a misty Baltic Sea at sunrise, its to"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Construction site of a massive wooden warship on a 1620s Swedish shipyard, worke"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The completed vessel overloaded with heavy cannon and supplies, its upper decks "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The warship setting sail from a stone harbor, sails billowing despite the heavy "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A royal court chamber in a stone palace, king Gustav II Adolf seated on a throne"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The overloaded ship capsizing shortly after leaving the harbor, water rushing ov"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn 17th‑century Swedish council chamber after the disaster, empty benches "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Divers in period‑style gear lifting the nearly intact wooden hull of the Vasa fr"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Recovered artifacts scattered on a museum table: dozens of skeletal remains, tho"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The restored Vasa ship displayed in a grand indoor museum, its polished wooden h"
+      }
+    ],
+    "image_queries_done": [
+      "Vasa ship museum Stockholm",
+      "Vasa warship stern carvings",
+      "Gustavus Adolphus of Sweden portrait",
+      "17th century warship cannons",
+      "Vasa ship 1961 salvage",
+      "Vasa museum hull",
+      "Stockholm harbor old painting",
+      "Vasa ship model",
+      "Vasa ship masts",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1036_스웨덴.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1036_스웨덴.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "Y9GJCWcbgqc",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-11T12:36:28.187563+09:00"
   },
   {
     "country": "캐나다",
@@ -116799,7 +117018,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T03:22:40+00:00",
     "narration": "연료가 바닥난 보잉 767이 12,500m 상공에서 글라이더처럼 활공해 무사히 착륙했습니다. 1983년에 제조된 이 여객기에는 훗날 '김리 글라이더'라는 별명이 붙었습니다. 비행 중에 연료 압력 경보가 왼쪽 엔진과 오른쪽 엔진에서 차례로 울렸습니다. 원인은 단위 실수였습니다. 연료량을 킬로그램으로 입력해야 했는데 부피를 무게로 바꾸는 계산이 잘못돼서, 필요한 양의 45%만 채워졌습니다. 게다가 연료량 표시 센서까지 고장 나 있었습니다. 정비팀이 백업 센서를 끄면서 연료를 막대로 직접 재야 했던 것입니다. 조종사들은 12,500m에서 마니토바 김리의 옛 공군 기지까지 활공해 비상 착륙했습니다. 승객과 지상의 사람들은 중상을 입지 않았고 비행기 손상도 경미했습니다. 이 비행기는 수리를 거쳐 2008년 퇴역할 때까지 계속 운항했습니다.",
-    "status": "scripted",
+    "status": "rejected",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -116848,6 +117067,7 @@
       "김리글라이더",
       "연료실수",
       "비상활공"
-    ]
+    ],
+    "reject_reason": "나라와 주제 불일치(캐나다 / PH)"
   }
 ]
