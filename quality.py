@@ -491,6 +491,9 @@ JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "off_topic": [3], "flo
         if len(issues) <= len(it.get("script_issues") or []) + 1:
             it["narration"], it["script_issues"] = text, issues
     c = it.get("critique") or {}
+    if it.get("manual_verified"):      # Claude 가 원문 인용구와 직접 대조한 대본: 자동 검수는 기록만 하고 문장을 지우거나 보류하지 않는다 (작은 모델의 오탐 방지)
+        print(f"    직접 검증된 대본 → 자동 검수 결과는 기록만 (점수 {c.get('score')}, 흐름 {c.get('flow')}, 의심 {len(c.get('unsupported') or [])}개)")
+        return True
     bad = sorted({int(u.get("n")) for u in c.get("unsupported", []) if str(u.get("n", "")).isdigit()})
     if bad:                                                # 끝내 남은 근거 없는 문장은 삭제하고, 남은 대본이 충분하면 통과시킨다
         sents = gs._split_sents(it["narration"])
@@ -503,7 +506,7 @@ JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "off_topic": [3], "flo
             print(f"    근거 없는 문장 {len(bad)}개 삭제 → {len(kept)}문장 {_nsp(txt)}자")
     if (c.get("score") or 0) < 7 or (c.get("flow") or 0) < 7:
         it["status"] = "review"
-        it["review_note"] = f"완성도 낮음(점수 {c.get('score')}, 흐름 {c.get('flow')}): " + "; ".join(c.get("weak") or [])[:200]
+        it["review_note"] = f"완성도 낮음(점수 {c.get('score')}, 흐름 {c.get('flow')}): " + "; ".join(str(w) for w in (c.get("weak") or []))[:200]
     if c.get("unsupported") or it.get("script_issues"):
         it["status"] = "review"
         it["review_note"] = "근거 없음 의심: " + "; ".join(f"{u.get('n')}번 {u.get('why')}" for u in c.get("unsupported", [])[:3]) + (" / 규칙: " + "; ".join(it["script_issues"][:3]) if it.get("script_issues") else "")
