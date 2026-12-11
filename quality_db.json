@@ -4520,7 +4520,7 @@
    "interest": 8
   },
   "stage": "script",
-  "status": "wait_script",
+  "status": "dropped",
   "tries": {
    "research": 1,
    "factsheet": 1,
@@ -4707,7 +4707,7 @@
     "note": "결국 군인들은 에뮤와의 전쟁에서 큰 교훈만을 남기고 물러났습니다."
    }
   ],
-  "review_note": "시나리오까지 완료 — Claude 가 직접 대본을 쓸 차례"
+  "review_note": "이미 960번으로 제작됨(중복)"
  },
  {
   "id": 26,
