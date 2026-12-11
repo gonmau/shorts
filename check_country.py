@@ -91,7 +91,7 @@ def main():
     db = json.loads(DB.read_text(encoding="utf-8"))
     n_fix = n_rej = 0
     for i, f in enumerate(db):
-        if f.get("status") == "rejected":
+        if f.get("status") == "rejected" or f.get("narration_user_edited") or f.get("manual_verified"):
             continue
         st, code, ms = analyze(f)
         if st == "ok":
