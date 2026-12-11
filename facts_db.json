@@ -117206,7 +117206,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T09:31:57+00:00",
     "narration": "독일은 가짜 문서 한 장을 믿고 시칠리아에 병력을 전혀 배치하지 않았습니다. 그 뒤에는 1943년 연합군의 시칠리아 침공을 숨기려던 영국의 기만 작전이 있었습니다. 영국 정보 요원 두 명은 쥐약을 먹고 숨진 한 방랑자의 시신을 구했습니다. 그리고 그에게 해병대 장교 군복을 입혔습니다. 존재하지 않는 윌리엄 마틴 대위라는 신분을 증명하는 개인 물품도 함께 넣었습니다. 품속에는 영국 장군 두 명이 주고받은 편지가 있었습니다. 연합군이 그리스와 사르디니아를 칠 계획이고, 시칠리아는 양동 작전일 뿐이라는 내용이었습니다. 처칠과 아이젠하워의 승인을 받아 시신은 잠수함에서 스페인 남쪽 해안에 던져졌습니다. 이튿날 아침 스페인 어부가 시신을 건졌고, 문서 사본은 독일 군사 정보부에 넘어갔습니다. 독일은 병력을 그리스와 사르디니아로 옮겼고, 시칠리아는 예상보다 빨리 해방되었습니다.",
-    "status": "scripted",
+    "status": "rejected",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117261,7 +117261,8 @@
       "윌리엄마틴",
       "영국정보원",
       "독일군사정보"
-    ]
+    ],
+    "reject_reason": "성/민감 소재 자동 제외(시신)"
   },
   {
     "country": "네덜란드",
@@ -117278,7 +117279,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T09:32:02+00:00",
     "narration": "1637년 2월, 튤립 구근 하나가 숙련된 장인 연봉의 10배가 넘는 값에 팔렸습니다. 땅에 심는 꽃의 뿌리일 뿐인데 말입니다. 네덜란드 황금시대에 새로 들어온 튤립은 유행의 상징이었습니다. 레이덴 대학 식물원에서 1593년 재배에 성공한 뒤 인기가 퍼졌고, 구근 가격은 가파르게 올랐습니다. 가장 비쌌던 품종 셈페르 아우구스투스는 절정기에 10,000 길더에 팔렸습니다. 그런데 1637년 2월, 가격은 한순간에 무너졌습니다. 이 사건은 역사상 최초로 기록된 투기 거품으로 여겨집니다. 네덜란드가 영국에 경제 대국 자리를 넘겨준 요인 중 하나로 평가되기도 합니다. 이 이야기는 1841년에 나온 책을 통해 널리 알려졌습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117323,7 +117324,14 @@
       "tulip market collapse",
       "historic tulip bubble",
       "Dutch economy decline",
-      "1840s illustrated book"
+      "1840s illustrated book",
+      "품질 파이프라인: 위키 인용구",
+      "Netherlands landmark",
+      "Netherlands culture",
+      "Netherlands street",
+      "Netherlands people",
+      "Netherlands skyline",
+      "Netherlands nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -117332,7 +117340,170 @@
       "셈페르아우구스투스",
       "투기거품",
       "황금시대"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1039_네덜란드_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1039_네덜란드_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A bustling 1630s Dutch market square viewed from above, a single ornate tulip bulb displayed on a wooden stand with a price tag, surrounded by curious townsfolk in period clothing.",
+      "A narrow canal-side shopfront in Haarlem, 1637, showing a velvet-covered table with an extravagant tulip bulb glinting under candlelight, merchants gesturing animatedly.",
+      "An interior of a wealthy Amsterdam merchant's home, long view down a hallway lined with tapestries, a solitary tulip bulb placed on a pedestal illuminated by a window shaft.",
+      "A quiet garden plot in early spring, soil turned over, a lone tulip bulb half-buried among roots, with a distant farmhouse under a cloudy sky.",
+      "A grand Dutch Golden Age ballroom, chandeliers casting light on a crowd of elegantly dressed nobles admiring a display of vibrant tulip bouquets as fashion symbols.",
+      "The Leiden University botanical garden in 1593, wide shot of scholars walking among newly planted tulip beds, a stone plaque commemorating the successful cultivation.",
+      "A close-up aerial view of the Leiden garden's orderly rows of tulip bulbs, with a small group of students measuring soil, indicating rapid popularity spread.",
+      "Sunset over the Leiden garden, silhouettes of gardeners harvesting tulip bulbs, the sky painted orange as prices begin to rise dramatically.",
+      "A lavish 17th‑century auction hall, a massive wooden platform holding a single rare Semper Augustus tulip bulb, bidders in period attire raising paddles, gold coins spilling.",
+      "An opulent Dutch manor's grand staircase, a velvet-draped case displaying the Semper Augustus bulb, servants arranging candles, emphasizing its extreme value.",
+      "A chaotic street scene in February 1637, market stalls empty, tulip bulbs scattered on the cobblestones, townspeople fleeing as panic spreads.",
+      "A dimly lit tavern interior, patrons staring at a broken ledger, the once‑prized tulip bulbs now piled in a corner, atmosphere of sudden ruin.",
+      "An old parchment map of the Netherlands, inked with swirling lines representing the tulip bubble, a quill hovering over the caption \"first recorded speculative bubble\".",
+      "A panoramic view of a 17th‑century Dutch port city transitioning to an 18th‑century British harbor, ships bearing flags indicating the shift of economic power.",
+      "A wide shot of an English trading floor in the 1700s, bustling with merchants, contrasted with a distant Dutch skyline fading into the background.",
+      "A 19th‑century library interior, a leather‑bound volume opened on a wooden table, pages illuminated by a lamp, hinting at the 1841 book that spread the tulip story."
+    ],
+    "ai_prompts_done": [
+      "A bustling 1630s Dutch market square viewed from above, a single ornate tulip bulb displayed on a wooden stand with a price tag, surrounded by curious townsfolk in period clothing.",
+      "A narrow canal-side shopfront in Haarlem, 1637, showing a velvet-covered table with an extravagant tulip bulb glinting under candlelight, merchants gesturing animatedly.",
+      "An interior of a wealthy Amsterdam merchant's home, long view down a hallway lined with tapestries, a solitary tulip bulb placed on a pedestal illuminated by a window shaft.",
+      "A quiet garden plot in early spring, soil turned over, a lone tulip bulb half-buried among roots, with a distant farmhouse under a cloudy sky.",
+      "A grand Dutch Golden Age ballroom, chandeliers casting light on a crowd of elegantly dressed nobles admiring a display of vibrant tulip bouquets as fashion symbols.",
+      "The Leiden University botanical garden in 1593, wide shot of scholars walking among newly planted tulip beds, a stone plaque commemorating the successful cultivation.",
+      "A close-up aerial view of the Leiden garden's orderly rows of tulip bulbs, with a small group of students measuring soil, indicating rapid popularity spread.",
+      "Sunset over the Leiden garden, silhouettes of gardeners harvesting tulip bulbs, the sky painted orange as prices begin to rise dramatically.",
+      "A lavish 17th‑century auction hall, a massive wooden platform holding a single rare Semper Augustus tulip bulb, bidders in period attire raising paddles, gold coins spilling.",
+      "An opulent Dutch manor's grand staircase, a velvet-draped case displaying the Semper Augustus bulb, servants arranging candles, emphasizing its extreme value.",
+      "A chaotic street scene in February 1637, market stalls empty, tulip bulbs scattered on the cobblestones, townspeople fleeing as panic spreads.",
+      "A dimly lit tavern interior, patrons staring at a broken ledger, the once‑prized tulip bulbs now piled in a corner, atmosphere of sudden ruin.",
+      "An old parchment map of the Netherlands, inked with swirling lines representing the tulip bubble, a quill hovering over the caption \"first recorded speculative bubble\".",
+      "A panoramic view of a 17th‑century Dutch port city transitioning to an 18th‑century British harbor, ships bearing flags indicating the shift of economic power.",
+      "A wide shot of an English trading floor in the 1700s, bustling with merchants, contrasted with a distant Dutch skyline fading into the background.",
+      "A 19th‑century library interior, a leather‑bound volume opened on a wooden table, pages illuminated by a lamp, hinting at the 1841 book that spread the tulip story."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling 1630s Dutch market square viewed from above, a single ornate tulip bu"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A narrow canal-side shopfront in Haarlem, 1637, showing a velvet-covered table w"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An interior of a wealthy Amsterdam merchant's home, long view down a hallway lin"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A quiet garden plot in early spring, soil turned over, a lone tulip bulb half-bu"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A grand Dutch Golden Age ballroom, chandeliers casting light on a crowd of elega"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The Leiden University botanical garden in 1593, wide shot of scholars walking am"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up aerial view of the Leiden garden's orderly rows of tulip bulbs, with "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sunset over the Leiden garden, silhouettes of gardeners harvesting tulip bulbs, "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lavish 17th‑century auction hall, a massive wooden platform holding a single r"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An opulent Dutch manor's grand staircase, a velvet-draped case displaying the Se"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A chaotic street scene in February 1637, market stalls empty, tulip bulbs scatte"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit tavern interior, patrons staring at a broken ledger, the once‑prized"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An old parchment map of the Netherlands, inked with swirling lines representing "
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a 17th‑century Dutch port city transitioning to an 18th‑cent"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of an English trading floor in the 1700s, bustling with merchants, c"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 19th‑century library interior, a leather‑bound volume opened on a wooden table"
+      }
+    ],
+    "image_queries_done": [
+      "tulip bulb price tag",
+      "tulip bulb root",
+      "new tulip variety",
+      "Leiden university botanical garden",
+      "rare tulip bulb",
+      "tulip market collapse",
+      "historic tulip bubble",
+      "Dutch economy decline",
+      "1840s illustrated book",
+      "품질 파이프라인: 위키 인용구",
+      "Netherlands landmark",
+      "Netherlands culture",
+      "Netherlands street",
+      "Netherlands people",
+      "Netherlands skyline",
+      "Netherlands nature"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1039_네덜란드.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1039_네덜란드.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "zfGnDzxMqxw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-11T18:44:31.038234+09:00"
   },
   {
     "country": "미국",
