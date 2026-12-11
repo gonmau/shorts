@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10 12:37",
- "channel_videos": 262,
- "normal": 206,
+ "updated": "2026-12-11 15:09",
+ "channel_videos": 265,
+ "normal": 209,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 228,
+  "public": 231,
   "private": 2,
   "?": 4
  },
@@ -1071,7 +1071,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 6,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1083,7 +1083,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 1,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1095,7 +1095,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 2,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2043,7 +2043,7 @@
     "privacy": "public",
     "date": "2026-12-03",
     "views": 345,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2713,15 +2713,49 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1035,
+   "title": "닭 분쟁이 만든 관세 픽업트럭 25%",
+   "normal": {
+    "idx": 1035,
+    "id": "6P7P6RZ1fNw",
+    "privacy": "public",
+    "date": "2026-12-11",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1036,
+   "title": "바사호 첫 항해 1,300미터 만에 침몰",
+   "normal": {
+    "idx": 1036,
+    "id": "Y9GJCWcbgqc",
+    "privacy": "public",
+    "date": "2026-12-11",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1037,
+   "title": "연료 없이 활공한 여객기 김리 글라이더",
+   "normal": {
+    "idx": 1037,
+    "id": "SDap6khfdic",
+    "privacy": "public",
+    "date": "2026-12-11",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   325,
-   326,
-   327,
    328,
    550,
+   628,
    919,
    1022,
    1026

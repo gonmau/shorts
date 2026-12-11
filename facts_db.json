@@ -30771,9 +30771,9 @@
     "rap_score": 1,
     "yt_sec": 69,
     "upload_kind": "normal",
-    "youtube_publish_at": null,
+    "youtube_publish_at": "",
     "yt_title": "필리핀 절벽 장례 왜 하늘에 두나요?",
-    "yt_missing": true
+    "yt_missing": false
   },
   {
     "topic": "선례가 법정 판결을 좌우한다? 하지만…",
@@ -31077,9 +31077,9 @@
     "rap_score": 3,
     "yt_sec": 52,
     "upload_kind": "normal",
-    "youtube_publish_at": null,
+    "youtube_publish_at": "",
     "yt_title": "케냐 법원, 선례는? 그럼에도 바뀔까",
-    "yt_missing": true
+    "yt_missing": false
   },
   {
     "topic": "다사라(Vijayadashami)의 10번째 날",
@@ -31334,9 +31334,9 @@
     "rap_score": 4,
     "yt_sec": 51,
     "upload_kind": "normal",
-    "youtube_publish_at": null,
+    "youtube_publish_at": "",
     "yt_title": "인도 다사라 10일 무기 내려놓는 이유",
-    "yt_missing": true
+    "yt_missing": false
   },
   {
     "topic": "퀸세아네라(Quinceañera)의 15번째 생일",
@@ -79921,7 +79921,7 @@
     "youtube_privacy": "public",
     "youtube_publish_at": "",
     "yt_title": "포르투갈왕·브라질황제 독립했는데도명목황제?",
-    "yt_missing": false,
+    "yt_missing": true,
     "yt_views": 345,
     "yt_pct": 37,
     "yt_sec": 55
@@ -116816,7 +116816,11 @@
     "status_v6": "video_done",
     "youtube_id": "6P7P6RZ1fNw",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-11T12:34:48.254836+09:00"
+    "uploaded_at": "2026-12-11",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 닭 분쟁이 만든 관세 픽업트럭 25%",
+    "yt_missing": false
   },
   {
     "country": "스웨덴",
@@ -117000,7 +117004,11 @@
     "status_v6": "video_done",
     "youtube_id": "Y9GJCWcbgqc",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-11T12:36:28.187563+09:00"
+    "uploaded_at": "2026-12-11",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스웨덴 바사호 몇분 가라앉음",
+    "yt_missing": false
   },
   {
     "country": "캐나다",
@@ -117177,6 +117185,10 @@
     "status_v6": "video_done",
     "youtube_id": "SDap6khfdic",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-11T12:52:43.144572+09:00"
+    "uploaded_at": "2026-12-11",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "캐나다 연료 없이 활공한 여객기 김리 글라이더",
+    "yt_missing": false
   }
 ]
