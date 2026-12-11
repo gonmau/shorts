@@ -384,7 +384,7 @@ def check_script(it, text):
         issues.append("첫 문장에 숫자나 규모 표현이 없음 (사실표에 숫자가 있으면 넣기)")
     if sents:
         f0 = sents[0].strip()
-        if re.match(r"^(\d{3,4}년|[가-힣]{1,3}세기|\d{1,2}월 \d{1,2}일)(에|,|\s)", f0) and not re.search(r"(했|았|었|겼|졌|냈|됐|랐)(습니다|다)", f0):
+        if re.match(r"^(\d{3,4}년|[가-힣]{1,3}세기|\d{1,2}월 \d{1,2}일)(에|,|\s)", f0) and not any(0xAC00 <= ord(ch) <= 0xD7A3 and (ord(ch) - 0xAC00) % 28 == 20 for ch in f0):   # 받침 ㅆ = 과거형(사건)
             issues.append("첫 문장이 연도·날짜 소개로 시작 (사건과 결과를 먼저: '~한 뒤 ~했습니다' 식)")
         if re.match(r"^[가-힣A-Za-z· ]{1,12}(는|은) [가-힣 ]{0,14}(출신|태생|인물|사람|사령관|왕|선장|장군|감독)(입니다|이었습니다)", f0):
             issues.append("첫 문장이 인물 소개 (사건·결과 먼저)")
