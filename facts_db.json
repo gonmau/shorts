@@ -117017,7 +117017,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T03:22:40+00:00",
     "narration": "연료가 바닥난 보잉 767이 12,500m 상공에서 글라이더처럼 활공해 무사히 착륙했습니다. 1983년에 제조된 이 여객기에는 훗날 '김리 글라이더'라는 별명이 붙었습니다. 비행 중에 연료 압력 경보가 왼쪽 엔진과 오른쪽 엔진에서 차례로 울렸습니다. 원인은 단위 실수였습니다. 연료량을 킬로그램으로 입력해야 했는데 부피를 무게로 바꾸는 계산이 잘못돼서, 필요한 양의 45%만 채워졌습니다. 게다가 연료량 표시 센서까지 고장 나 있었습니다. 정비팀이 백업 센서를 끄면서 연료를 막대로 직접 재야 했던 것입니다. 조종사들은 12,500m에서 마니토바 김리의 옛 공군 기지까지 활공해 비상 착륙했습니다. 승객과 지상의 사람들은 중상을 입지 않았고 비행기 손상도 경미했습니다. 이 비행기는 수리를 거쳐 2008년 퇴역할 때까지 계속 운항했습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117058,7 +117058,8 @@
       "Gimli Manitoba airfield",
       "airliner gliding sky",
       "Air Canada Boeing 767 on runway",
-      "Boeing 767 engines"
+      "Boeing 767 engines",
+      "품질 파이프라인: 위키 인용구"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -117067,6 +117068,115 @@
       "연료실수",
       "비상활공"
     ],
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1037_캐나다_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1037_캐나다_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A Boeing 767 soaring like a glider high above snowy Canadian Rockies at 12,500 meters, wings level, distant horizon, early morning light, wide aerial view.",
+      "A 1983‑era commercial airliner parked on a tarmac beside a vintage fuel truck, with a subtle plaque hinting at the nickname “Gimli Glider,” early 1980s airport setting.",
+      "Cockpit view from behind the pilots showing dual fuel pressure warning lights flashing, instrument panel illuminated, clouds outside, no faces visible.",
+      "A close‑up of a handwritten maintenance log on a metal desk, highlighting a simple unit conversion error in black ink, office lighting.",
+      "An illustration of a fuel gauge needle stuck at 45% beside a chalkboard equation converting volume to mass, with fuel drums in the background.",
+      "A damaged fuel quantity sensor on the aircraft wing, rusted and cracked, with a mechanic’s toolkit nearby, overcast sky.",
+      "Ground crew in orange safety vests pulling a long metal rod to measure fuel in a tank, standing far enough that only backs are visible.",
+      "The gliding Boeing 767 descending over the flat prairie landscape toward the former RCAF base at Gimli, runway lights faintly visible, wide angle.",
+      "Passengers seated upright in the cabin, calm expressions, looking out windows at clouds, while ground personnel stand nearby, all shown from a distance with no injuries.",
+      "The same Boeing 767 after refurbishment, painted with fresh livery, parked at a hangar in 2008, sunrise behind, indicating its continued service."
+    ],
+    "ai_prompts_done": [
+      "A Boeing 767 soaring like a glider high above snowy Canadian Rockies at 12,500 meters, wings level, distant horizon, early morning light, wide aerial view.",
+      "A 1983‑era commercial airliner parked on a tarmac beside a vintage fuel truck, with a subtle plaque hinting at the nickname “Gimli Glider,” early 1980s airport setting.",
+      "Cockpit view from behind the pilots showing dual fuel pressure warning lights flashing, instrument panel illuminated, clouds outside, no faces visible.",
+      "A close‑up of a handwritten maintenance log on a metal desk, highlighting a simple unit conversion error in black ink, office lighting.",
+      "An illustration of a fuel gauge needle stuck at 45% beside a chalkboard equation converting volume to mass, with fuel drums in the background.",
+      "A damaged fuel quantity sensor on the aircraft wing, rusted and cracked, with a mechanic’s toolkit nearby, overcast sky.",
+      "Ground crew in orange safety vests pulling a long metal rod to measure fuel in a tank, standing far enough that only backs are visible.",
+      "The gliding Boeing 767 descending over the flat prairie landscape toward the former RCAF base at Gimli, runway lights faintly visible, wide angle.",
+      "Passengers seated upright in the cabin, calm expressions, looking out windows at clouds, while ground personnel stand nearby, all shown from a distance with no injuries.",
+      "The same Boeing 767 after refurbishment, painted with fresh livery, parked at a hangar in 2008, sunrise behind, indicating its continued service."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A Boeing 767 soaring like a glider high above snowy Canadian Rockies at 12,500 m"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1983‑era commercial airliner parked on a tarmac beside a vintage fuel truck, w"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Cockpit view from behind the pilots showing dual fuel pressure warning lights fl"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of a handwritten maintenance log on a metal desk, highlighting a simp"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An illustration of a fuel gauge needle stuck at 45% beside a chalkboard equation"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A damaged fuel quantity sensor on the aircraft wing, rusted and cracked, with a "
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Ground crew in orange safety vests pulling a long metal rod to measure fuel in a"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The gliding Boeing 767 descending over the flat prairie landscape toward the for"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Passengers seated upright in the cabin, calm expressions, looking out windows at"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same Boeing 767 after refurbishment, painted with fresh livery, parked at a "
+      }
+    ],
+    "image_queries_done": [
+      "Gimli Glider Boeing 767",
+      "Air Canada Boeing 767 landing",
+      "Boeing 767 cockpit",
+      "airplane fuel gauge",
+      "aircraft refueling truck",
+      "Gimli Manitoba airfield",
+      "airliner gliding sky",
+      "Air Canada Boeing 767 on runway",
+      "Boeing 767 engines",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1037_캐나다.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1037_캐나다.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "SDap6khfdic",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-11T12:52:43.144572+09:00"
   }
 ]
