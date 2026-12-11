@@ -382,6 +382,12 @@ def check_script(it, text):
     hook_has_num = any(v >= 10 for v in gs._num_values((next((c for c in it["claims"] if c["id"] == (it.get("angle") or {}).get("hook_id")), {}) or {}).get("ko", "")))
     if sents and hook_has_num and not re.search(r"\d", sents[0]) and not re.search(r"[한두세네다섯여섯일곱여덟아홉열]\s?(번|명|개|곳|해|달|주|시간|분|년|가지|나라)|단 한|유일|최초", sents[0]):
         issues.append("첫 문장에 숫자나 규모 표현이 없음 (사실표에 숫자가 있으면 넣기)")
+    if sents:
+        f0 = sents[0].strip()
+        if re.match(r"^(\d{3,4}년|[가-힣]{1,3}세기|\d{1,2}월 \d{1,2}일)(에|,|\s)", f0) and not re.search(r"(했|았|었|겼|졌|냈|됐|랐)(습니다|다)", f0):
+            issues.append("첫 문장이 연도·날짜 소개로 시작 (사건과 결과를 먼저: '~한 뒤 ~했습니다' 식)")
+        if re.match(r"^[가-힣A-Za-z· ]{1,12}(는|은) [가-힣 ]{0,14}(출신|태생|인물|사람|사령관|왕|선장|장군|감독)(입니다|이었습니다)", f0):
+            issues.append("첫 문장이 인물 소개 (사건·결과 먼저)")
     ok = allowed_numbers(it)
     for v in gs._num_values(text):
         if v >= 10 and v not in ok:
@@ -541,6 +547,8 @@ def stage_finalize(it, llm):
             fact["hashtags"] = tags
     if not fact.get("image_queries"):
         return None
+    from scenes import default_scene_count
+    fact["scene_count"] = default_scene_count()       # 컷 수 늘림(기본 16): 이미지가 모자라면 image_wait 로 이어받기
     db = common.load_db()
     if any(x.get("quality_id") == it["id"] for x in db):
         return True

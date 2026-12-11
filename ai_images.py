@@ -79,7 +79,7 @@ def make_prompts(item, force=False):
                    "Each prompt must visually depict what that segment says (concrete subject, setting, action, era), "
                    "be a single sentence under 45 words, contain no text/lettering, no real living people's faces, "
                    "avoid close-ups of hands, feet, fingers and faces (AI draws them deformed): prefer wide shots, landscapes, buildings, objects, costumes, crowds seen from far away, or people from behind, "
-                   "and vary the camera angle between scenes. Output JSON only: {\"prompts\": [\"...\", ...]} with exactly "
+                   "and vary the camera angle between scenes (if consecutive segments repeat the same sentence, show a DIFFERENT detail, angle or moment of it, never the same picture twice). Output JSON only: {\"prompts\": [\"...\", ...]} with exactly "
                    f"{len(texts)} items.\n\n{lines}")
             for m in ("openai/gpt-oss-120b", "llama-3.3-70b-versatile"):
                 try:

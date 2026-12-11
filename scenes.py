@@ -54,9 +54,9 @@ def used_scene_count(item):
 def default_scene_count():
     """새로 만드는 소재의 장면(이미지) 수. 환경변수 SCENE_COUNT, 기본 10, 6~20의 짝수로 맞춤."""
     try:
-        n = int(float(os.environ.get("SCENE_COUNT", "10")))
+        n = int(float(os.environ.get("SCENE_COUNT", "16")))
     except ValueError:
-        n = 10
+        n = 16
     n = max(6, min(20, n))
     return n + (n % 2)
 
