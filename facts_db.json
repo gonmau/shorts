@@ -116784,5 +116784,72 @@
       "인양작업",
       "17세기선박"
     ]
+  },
+  {
+    "country": "캐나다",
+    "topic": "김리 글라이더 — 연료 없이 날아간 여객기",
+    "theme": "문화",
+    "hook": "연료가 바닥난 보잉 767이 12,500m 상공에서 글라이더처럼 활공해 무사히 착륙했습니다.",
+    "twist": "사고 원인에는 연료량 표시 센서 고장과 파운드‑킬로그램 혼동이 포함되었다.",
+    "body": "조종사는 41,000피트(12,500 m) 고도에서 글라이더처럼 활공해 마닐라 주 김리의 전공군 기지를 비상 착륙시켰다. 사고 원인에는 연료량 표시 센서 고장과 파운드‑킬로그램 혼동이 포함되었다. 조종사는 연료량을 킬로그램으로 입력해야 했지만, 부피‑질량 변환을 잘못해 실제 필요량의 45%만 채워졌다. 조사위원회는 에어캐나다의 절차·훈련·매뉴얼에 결함을 지적하고, 연료 절차와 SI 단위 전환을 권고했다. 비행 중 8시경 연료 압력 경보가 좌·우 엔진에서 차례로 울렸으며, 조종사는 엔진이 중력 공급으로 작동할 수 있다고 판단했다.",
+    "caveat": "단위 실수만으로 모든 항공 사고가 발생한다는 일반화; 에어캐나다 전체가 안전하지 않다고 결론짓는 표현; 연료 부족 비행이 흔한 일이라는 인상",
+    "wiki_title": "Gimli Glider",
+    "source_url": "https://en.wikipedia.org/wiki/Gimli_Glider",
+    "source_excerpt": "Air Canada Flight 143 was a scheduled domestic passenger flight between Montreal and Edmonton. On July 23, 1983,  the Boeing 767 servicing the route ran out of fuel midway through the flight. The fuel gauge was not operating, and the plane's tanks had been underfilled because of an incorrect calcula",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 11개 / 자료 Gimli Glider",
+    "confidence": "source",
+    "created_at": "2026-12-11T03:22:40+00:00",
+    "narration": "연료가 바닥난 보잉 767이 12,500m 상공에서 글라이더처럼 활공해 무사히 착륙했습니다. 1983년에 제조된 이 여객기에는 훗날 '김리 글라이더'라는 별명이 붙었습니다. 비행 중에 연료 압력 경보가 왼쪽 엔진과 오른쪽 엔진에서 차례로 울렸습니다. 원인은 단위 실수였습니다. 연료량을 킬로그램으로 입력해야 했는데 부피를 무게로 바꾸는 계산이 잘못돼서, 필요한 양의 45%만 채워졌습니다. 게다가 연료량 표시 센서까지 고장 나 있었습니다. 정비팀이 백업 센서를 끄면서 연료를 막대로 직접 재야 했던 것입니다. 조종사들은 12,500m에서 마니토바 김리의 옛 공군 기지까지 활공해 비상 착륙했습니다. 승객과 지상의 사람들은 중상을 입지 않았고 비행기 손상도 경미했습니다. 이 비행기는 수리를 거쳐 2008년 퇴역할 때까지 계속 운항했습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 27,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "김리 보잉 767",
+    "title_line2": "연료 바닥 글라이더",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "보잉 *활공*"
+      },
+      {
+        "s": 5,
+        "text": "*45%* 연료 부족"
+      },
+      {
+        "s": 8,
+        "text": "*활공* 비상 착륙"
+      }
+    ],
+    "image_queries": [
+      "Boeing 767 gliding",
+      "Gimli Glider Canada 1983 plane",
+      "airplane engine fuel alarm",
+      "fuel calculation mistake",
+      "45 percent fuel shortage",
+      "faulty fuel sensor",
+      "mechanics measuring fuel manually",
+      "glide emergency landing",
+      "intact aircraft cabin",
+      "aircraft in hangar after repair"
+    ],
+    "scene_count": 10,
+    "hashtags": [
+      "보잉767",
+      "김리글라이더",
+      "연료실수",
+      "비상활공"
+    ]
   }
 ]
