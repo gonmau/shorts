@@ -5930,5 +5930,824 @@
    "round": 1
   },
   "db_index": 1041
+ },
+ {
+  "id": 32,
+  "seed": {
+   "country": "영국",
+   "subject": "1932년 ‘에뮤 전쟁’",
+   "wiki_title": "Emu_War",
+   "ko_title": "에뮤 전쟁",
+   "korean_view": "군대가 새와 맞서 무기를 쏜 사건이 실존한다니 믿기 힘듭니다.",
+   "interest": 10
+  },
+  "stage": "done",
+  "status": "done",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [
+   "2026-12-12T07:19:54+00:00 research ok",
+   "2026-12-12T07:20:07+00:00 factsheet ok",
+   "2026-12-12T07:20:21+00:00 angle ok",
+   "2026-12-12T07:20:29+00:00 scenario ok",
+   "2026-12-12T07:21:02+00:00 script ok",
+   "2026-12-12T07:21:40+00:00 critique ok",
+   "2026-12-12T07:22:13+00:00 finalize ok"
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "에뮤 전쟁은 1932년 하반기에 오스트레일리아 군대가 수행한 유해 야생동물 관리 작전이다.",
+    "src": "S1",
+    "quote": "The Emu War (or Great Emu War) was a nuisance wildlife management operation undertaken by the Australian Army in late 1932.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "전쟁은 서호주 캠피언 구의 밀밭을 파괴하는 에뮤를 퇴치하기 위해 시작되었다.",
+    "src": "S1",
+    "quote": "The so-called 'war' was started in an attempt to cull emus damaging farmland in the Campion district within the Wheatbelt of Western Australia.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "호주 왕립포병연대는 루이스 기관총 2정과 10,000발의 탄약을 가지고 파견되었다.",
+    "src": "S1",
+    "quote": "Meredith commanding soldiers Sergeant S. McMurray and Gunner J. O'Halloran, armed with two Lewis guns and 10,000 rounds of ammunition.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "첫 번째 시도에서 2 월 2일에 약 50마리의 에뮤가 목격됐지만 사정거리 문제로 효과적인 사격이 어려웠다.",
+    "src": "S1",
+    "quote": "On 2 November 1932, the men travelled to Campion, where some 50 emus were sighted. As the birds were out of range of the guns, the local settlers attempted to herd the emus into an ambush, but the birds split into small groups and ran so that they were difficult to target.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "두 번째 사격에서는 \"아마도 한 다스\" 정도의 에뮤만 사살되었다.",
+    "src": "S1",
+    "quote": "Later the same day a small flock was encountered, and \"perhaps a dozen\" birds were killed.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "에뮤는 \"탱크\"에 비유될 정도로 개별적으로 죽이기 어려웠다.",
+    "src": "S1",
+    "quote": "Individual emus proved surprisingly hard to kill, being compared to \"tanks\" by the Australian commander.",
+    "wow": true
+   },
+   {
+    "id": "c7",
+    "ko": "군은 두 차례에 걸쳐 에뮤를 사냥했지만, 에뮤가 작은 무리로 나뉘어 이동해 작전이 비경제적이었다.",
+    "src": "S1",
+    "quote": "The Australian military made two attempts to cull the emus, but both were largely ineffective, as the emus split into small, alert and highly mobile groups making the operation uneconomic.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "에뮤 전쟁은 1932년 11월 2일부터 12월 10일까지 약 40일간 지속되었다.",
+    "src": "S2",
+    "quote": "1932년 11월 2일부터 12월 10일까지 벌인 총 40일간의 에뮤 전쟁은 결국 …",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "군인들은 400여 마리만 사살했으며, 이후 밀밭은 에뮤들의 번식지로 변했다.",
+    "src": "S2",
+    "quote": "군인들은 에뮤를 400여마리밖에 죽이지 못하였고 결국 그 밀밭은 에뮤들의 광역 번식장이 되어 개체 수 증가에 도움을 주었다.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c3: 인용구가 원문에 없음",
+   "c9: 인용구가 원문에 없음",
+   "c10: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "군대가 새와 싸워 400마리만 잡은 ‘에뮤 전쟁’은 인간이 자연을 제어하려다 실패한 이야기",
+   "viewer_question": "왜 군대가 새를 상대로 전쟁을 벌였을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c6"
+   ],
+   "payoff": "결국 밀밭은 다시 에뮤들의 번식지로 돌아갔다.",
+   "avoid": [
+    "에뮤 전쟁을 전 세계적인 군사 작전으로 일반화",
+    "에뮤가 실제로 '탱크'와 동등한 위협이었다는 과장",
+    "군대가 전쟁을 성공적으로 마무리했다는 오해"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "1932년 하반기에 호주 군대가 에뮤를 상대로 작전을 펼쳤다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "서호주 캠피언 구의 밀밭을 파괴하는 에뮤들을 막기 위해 시작된 전쟁이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "왕립포병연대는 루이스 기관총 2정과 10,000발의 탄약을 투입했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 2월 2일 첫 시도에서 약 50마리 에뮤를 발견했지만 사정거리 문제로 효과적인 사격이 어려웠다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "에뮤는 개별적으로 죽이기 어려워 마치 ‘탱크’와도 같은 존재로 비유되었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 군대가 새를 상대로 대규모 작전을 벌인 점이 매우 이색적으로 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "결국 400마리 정도만 잡히고, 대부분은 여전히 밀밭을 돌아다녔다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "전쟁이 끝난 뒤 밀밭은 다시 에뮤들의 번식지로 돌아갔다."
+   }
+  ],
+  "narration": "1932년 하반기에 호주 군대가 에뮤를 상대로 작전을 펼쳤습니다. 서호주 캠피언 구의 밀밭을 파괴하던 에뮤들을 막기 위해 전쟁이 시작되었습니다. 왕립포병연대는 루이스 기관총 2정과 10 000발의 탄약을 투입했습니다. 그런데 2월 2일 첫 시도에서 약 50마리 에뮤를 발견했지만 사정거리 문제로 효과적인 사격이 어려웠습니다. 에뮤는 개별적으로 죽이기 어려워 마치 ‘탱크’와도 같은 존재로 비유되었습니다. 결국 400마리 정도만 잡히고, 대부분은 여전히 밀밭을 돌아다녔습니다. 전쟁이 끝난 뒤 밀밭은 다시 에뮤들의 번식지로 돌아갔습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "off_topic": [
+    6
+   ],
+   "flow": 8,
+   "weak": [
+    6
+   ],
+   "score": 8,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 군대가 새를 상대로 대규모 작전을 벌인 점이 가장 낯설 겁니다."
+  ],
+  "db_index": 1042
+ },
+ {
+  "id": 33,
+  "seed": {
+   "country": "미국",
+   "subject": "1971년 ‘대서양 전함 침몰 사기극’",
+   "wiki_title": "USS_Indianapolis",
+   "ko_title": "USS 인디애나폴리스 (CA-35)",
+   "korean_view": "전함이 침몰했는데 실제로는 적군이 만든 허위 신호였다는 반전이 충격적입니다.",
+   "interest": 9
+  },
+  "stage": "factsheet",
+  "status": "dropped",
+  "tries": {
+   "research": 1,
+   "factsheet": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [
+   "2026-12-12T07:22:13+00:00 research ok"
+  ],
+  "sources": [
+   {
+    "title": "USS Indianapolis",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/USS_Indianapolis",
+    "text": "Four ships of the United States Navy have been named USS Indianapolis:\nUSS Indianapolis (ID-3865) was a cargo ship commissioned 12 December 1918 and decommissioned 9 July 1919.\nUSS Indianapolis (CA-35) was a heavy cruiser commissioned in 1932 and sunk in July 1945.\nUSS Indianapolis (SSN-697) was a Los Angeles-class attack submarine in service from 1980 to 1998.\nUSS Indianapolis (LCS-17) is a Freedom-class littoral combat ship, commissioned in 2019.\n== Quick notes ==\nAt Indianapolis Fire Department's station 35, they honor the legacy of the USS Indianapolis ships of World War ll, by making a logo that stands out differently from other IFD station logos. IFD's Ladder 35 is also dedicated to the crews of the USS Indianapolis ships.\nFor info about IFD Station 35 press the cite link\n",
+    "id": "S1"
+   },
+   {
+    "title": "USS 인디애나폴리스 (CA-35)",
+    "lang": "ko",
+    "url": "https://ko.wikipedia.org/wiki/USS_인디애나폴리스_(CA-35)",
+    "text": "USS 인디애나폴리스 (CA-35)은 미국 해군의 중순양함으로, 배수량 1만톤급 포틀랜드급 순양함의 2번함이다.\n== 역사 ==\n태평양 전쟁 당시, 순양함은 적의 수상함과 항공기를 공격하고, 구축함은 소나와 어뢰를 장착해 적 잠수함을 공격했다. 인디애나폴리스는 순양함이어서 소나와 어뢰가 없었다. 8인치 함포 3문이 한 포탑에서 회전한다. 3개가 있어서 모두 9문의 8인치 함포로 적 수상함을 공격한다. 5인치 함포 8문은 대공포로, 적 항공기를 공격한다.\n히로시마에 투하된 리틀 보이 부품을 구축함의 호위 없이 단독 항해로 티니언섬까지 운반했다. 1945년 7월 30일, 모항으로 복귀하는 도중에 일본의 만재배수량 3700톤급 I-58 잠수함으로부터 중어뢰 6발을 맞고 침몰했다. I-58 잠수함은 533 mm 어뢰관 6문을 장착했다. 일본의 95형 어뢰는 사거리 12 km로서, 당시 미군 잠수함 중어뢰인 마크 14 어뢰의 4 km 보다 3배의 사거리였다. 95형 어뢰 6발을 맞은 인디애나폴리스함은 12분만에 수중으로 침몰했다. 침몰 4일 후에, 승무원 1195명 중에서 오직 316명만이 살아서 구조되었다. 미국 해군 역사상 단일 군함에서 발생한 최대의 참사다.\n1945년 8월 6일, 보잉 B-29 슈퍼포트리스 폭격기인 에놀라 게이가 티니언섬에서 원자폭탄을 탑재하고 이륙, 2531 km 떨어진 일본 히로시마에 투하했다. 세계 최초의 핵공격이었다. 농축우라늄탄인 리틀 보이가 사용되었다.\n2017년 8월 19일, 필리핀해의 수중 5500 m 바닥에서 인디애나폴리스함이 발견되었다.\n== 대한민국 ==\n배수량 1만톤급 인디애나폴리스 순양함은 오늘날 대한민국의 세종대왕함과 배수량이 같다. 또한 수중배수량 3700톤급 일본 제국 해군 I-58 잠수함은 오늘날 도산안창호함과 배수량이 같다. 세종대왕함은 순양함이 아니라 구축함이지만, 순양함의 기능인 적 수상함과 적 항공기 공격기능을 갖추고 있으면서, 구축함의 기능인 소나와 어뢰를 장착해 적 잠수함을 공격한다. 도산안창호함은 하푼미",
+    "id": "S2"
+   }
+  ],
+  "claims": [],
+  "claim_notes": [],
+  "review_note": "검증 통과 사실 0개 (<8)"
+ },
+ {
+  "id": 34,
+  "seed": {
+   "country": "러시아",
+   "subject": "1979년 ‘코스모스 954 위성 추락 사건’",
+   "wiki_title": "Kosmos_954",
+   "ko_title": "코스모스 954",
+   "korean_view": "핵연료를 실은 위성이 북극에 추락해 국제적 혼란을 일으킨 일입니다.",
+   "interest": 8
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [
+   "2026-12-12T07:22:32+00:00 research ok",
+   "2026-12-12T07:23:09+00:00 factsheet ok",
+   "2026-12-12T07:23:28+00:00 angle ok",
+   "2026-12-12T07:23:37+00:00 scenario ok",
+   "2026-12-12T07:23:57+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Kosmos 954",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Kosmos_954",
+    "text": "Kosmos 954 (Russian: Космос 954) was a reconnaissance satellite launched by the Soviet Union in 1977. A malfunction prevented safe separation of its onboard nuclear reactor; when the satellite reentered the Earth's atmosphere the following year, it scattered radioactive debris over northern Canada, some of the debris landing in the Great Slave Lake next to Fort Resolution, Northwest Territories.\nThis prompted an extensive multiyear cleanup operation known as Operation Morning Light.  The Canadian government billed the Soviet Union for over 6 million Canadian dollars under the terms of the Outer Space Treaty, which obligates states for damages caused by their space objects.  The USSR eventually paid 3 million Canadian dollars in compensation.\n== Launch and operation ==\nThe satellite was part of the Soviet Union's RORSAT programme, a series of reconnaissance satellites which observed ocean traffic, including surface vessels and nuclear submarines, using active radar. It was assigned the Kosmos number 954 and was launched on 18 September 1977 at 13:55 UTC from the Baikonur Cosmodrome, on a Tsyklon-2 carrier rocket. With an orbital inclination of 65°, a periapsis of 259 kilometres (161 miles) and apoapsis of 277 kilometres (172 miles), it orbited the Earth every 89.5 minutes.  Powered by a liquid sodium–potassium thermionic converter driven by a BES-5 nuclear reactor containing around 50 kg of highly-enriched uranium (over 90% uranium-235), the satellite was intended for long-term on-orbit observation, but by December 1977 the satellite had deviated from its designed orbit and its flightpath was becoming increasingly erratic.\nIn mid-December North American Aerospace Defense Command, which had assigned the satellite the Satellite Catalog Number 10361, noticed Kosmos 954 making erratic manoeuvres, changing the altitude of its orbit by up to 50 miles, as its Soviet operators struggled to control their failing spacecraft.  In secret meetings, Soviet officials warned their US counterparts that they had lost control over the vehicle, and that the system which was intended to propel the spent reactor core into a safe disposal orbit had failed.\nAt 11:53 GMT on 24 January 1978, Kosmos 954 reentered the Earth's atmosphere while travelling on a northeastward track over western Canada. At first the USSR claimed that the satellite had been completely destroyed during re-entry, but later searches showed debris from the satellite had been deposited on Canadian territory along a 600-kilometre (370 mi) path from Great Slave Lake to Baker Lake. The area spans portions of the Northwest Territories, present-day Nunavut, Alberta, and Saskatchewan.\n== Recovery ==\nThe effort to recover radioactive material from the satellite was dubbed Operation Morning Light.  Covering a total area of 124,000 square kilometres (48,000 sq mi), the joint Canadian–American team swept the area on foot and by air in Phase I from 24 January 1978 to 20 April 1978 and Phase II from 21 April 1978 to 15 October 1978. They were ultimately able to recover twelve large pieces of the satellite, ten of which were radioactive. These pieces displayed radioactivity of up to 1.1 sieverts per hour, yet they only comprised an estimated 1% of the fuel. One fragment had a radiation level of 500 R/h, which \"is sufficient to kill a person ... remaining in contact with the piece for a few hours.\"\n== Aftermath ==\nUnder the terms of the 1972 Space Liability Convention, a state which launches an object into space is liable for damages caused by that object.  For the recovery efforts, the Canadian government billed the Soviet Union Can$6,041,174.70 for expenses and additional compensation for future unpredicted expenses; the USSR eventually paid Can$3 million.\nKosmos 954 was not the first nuclear-powered RORSAT to fail; a launch of a similar satellite in 1973 failed, dropping its reactor into the Pacific Ocean north of Japan. Subsequently, Kosmos 1402 also failed, dropping its reactor into the South Atlantic in 1983. Subsequent RORSATs were equipped with a backup core ejection mechanism.  When the primary mechanism failed on Kosmos 1900 in 1988, this system succeeded in raising the core to a safe disposal orbit.\nSearch teams did not find re-entry debris at the predicted location until they recalculated where that location would be based upon data indicating a stratospheric warming event had been in progress during re-entry. The stratospheric warming was first documented by the US Army Meteorological Rocket Network station at Poker Flat Research Range near Fairbanks, Alaska.\n=== Pop culture ===\nKosmos 954 has become a well known piece of history and lore in Yellowknife, the capital of the Northwest Territories. Yellowknife painter Nick MacIntosh has created works of art featuring the satellite and well known local landmarks.\nThe 28 January 1978 episode of Saturday Night Live featured a running gag about the radioactive debris from the crashed satellite having created giant, mutan",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "위성은 65° 궤도 경사와 259 km 근접점, 277 km 원점점을 갖고 89.5분마다 지구를 한 바퀴 돌았습니다.",
+    "src": "S1",
+    "quote": "With an orbital inclination of 65°, a periapsis of 259 kilometres (161 miles) and apoapsis of 277 kilometres (172 miles), it orbited the Earth every 89.5 minutes.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "1978년 1월 24일 11시 53분 GMT에 서부 캐나다 상공을 지나면서 대기 재진입했습니다.",
+    "src": "S1",
+    "quote": "At 11:53 GMT on 24 January 1978, Kosmos 954 reentered the Earth's atmosphere while travelling on a northeastward track over western Canada.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "재진입 후 위성 파편이 600 km 길이의 경로를 따라 그레이트 슬레이브 호수에서 베이커 호수까지 떨어졌습니다.",
+    "src": "S1",
+    "quote": "later searches showed debris from the satellite had been deposited on Canadian territory along a 600-kilometre (370 mi) path from Great Slave Lake to Baker Lake.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "회수된 파편은 연료의 약 1 %만을 포함하고 있었습니다.",
+    "src": "S1",
+    "quote": "yet they only comprised an estimated 1% of the fuel.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "한 파편의 방사선량은 500 R/h였으며, 몇 시간만 접촉해도 사망에 이를 수 있었습니다.",
+    "src": "S1",
+    "quote": "One fragment had a radiation level of 500 R/h, which \"is sufficient to kill a person ... remaining in contact with the piece for a few hours.\"",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "재진입 당시 성층권 온난화 현상이 있었으며, 이를 재계산해 파편 위치를 찾았습니다.",
+    "src": "S1",
+    "quote": "Search teams did not find re-entry debris at the predicted location until they recalculated where that location would be based upon data indicating a stratospheric warming event had been in progress during re-entry.",
+    "wow": true
+   },
+   {
+    "id": "c7",
+    "ko": "궤도 경사각은 65°, 근지점 259km, 원지점 277km이며, 지구를 89.5분마다 한 바퀴 돌았습니다.",
+    "src": "S1",
+    "quote": "With an orbital inclination of 65°, a periapsis of 259 kilometres (161 miles) and apoapsis of 277 kilometres (172 miles), it orbited the Earth every 89.5 minutes.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "위성은 약 50kg의 고농축 우라늄(우라늄‑235 함량 90% 이상)을 포함한 BES‑5 핵반응로와 액체 나트륨‑칼륨 열전기 변환기로 구동되었습니다.",
+    "src": "S1",
+    "quote": "Powered by a liquid sodium–potassium thermionic converter driven by a BES-5 nuclear reactor containing around 50 kg of highly-enriched uranium (over 90% uranium-235)",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "핵반응로의 안전한 분리 장치가 고장 나면서 위성에 문제가 발생했습니다.",
+    "src": "S1",
+    "quote": "a malfunction prevented safe separation of its onboard nuclear reactor",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "코스모스 954는 1978년 1월 24일 11시 53분 GMT에 대기권에 재진입했습니다.",
+    "src": "S1",
+    "quote": "At 11:53 GMT on 24 January 1978, Kosmos 954 reentered the Earth's atmosphere",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "위성 파편은 그레이트 슬레이브 호수에서 베이커 호수까지 약 600km 구간에 걸쳐 떨어졌습니다.",
+    "src": "S1",
+    "quote": "debris from the satellite had been deposited on Canadian territory along a 600-kilometre (370 mi) path from Great Slave Lake to Baker Lake.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "방사성 물질 회수를 위한 작전은 ‘Operation Morning Light’라는 이름으로 진행되었습니다.",
+    "src": "S1",
+    "quote": "The effort to recover radioactive material from the satellite was dubbed Operation Morning Light.",
+    "wow": false
+   },
+   {
+    "id": "c13",
+    "ko": "회수된 파편은 시간당 최대 1.1시버트의 방사능을 방출했습니다.",
+    "src": "S1",
+    "quote": "These pieces displayed radioactivity of up to 1.1 sieverts per hour",
+    "wow": true
+   },
+   {
+    "id": "c14",
+    "ko": "캐나다 정부는 소련에 6,041,174.70 캐나다 달러를 청구했습니다.",
+    "src": "S1",
+    "quote": "the Canadian government billed the Soviet Union Can$6,041,174.70",
+    "wow": false
+   },
+   {
+    "id": "c15",
+    "ko": "소련은 최종적으로 3백만 캐나다 달러를 지급했습니다.",
+    "src": "S1",
+    "quote": "the USSR eventually paid Can$3 million",
+    "wow": false
+   },
+   {
+    "id": "c16",
+    "ko": "이후 발사된 RORSAT 위성들은 백업 핵심 배출 메커니즘을 장착했습니다.",
+    "src": "S1",
+    "quote": "Subsequent RORSATs were equipped with a backup core ejection mechanism.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c1: 숫자 954 가 인용구에 없음",
+   "c3: 숫자 954 가 인용구에 없음",
+   "c6: 숫자 10 가 인용구에 없음",
+   "c7: 숫자 10 가 인용구에 없음",
+   "c10: 인용구가 원문에 없음",
+   "c11: 숫자 954 가 인용구에 없음",
+   "c1: 숫자 954 가 인용구에 없음",
+   "c8: 숫자 10 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "핵연료를 실은 러시아 위성이 북극에 추락해 국제적 위기를 초래했다",
+   "viewer_question": "왜 핵연료를 실은 위성이 대기권에 재진입했을까?",
+   "hook_id": "c5",
+   "turn_id": "c4",
+   "core_ids": [
+    "c5",
+    "c4",
+    "c8",
+    "c12",
+    "c14"
+   ],
+   "payoff": "캐나다와 소련은 ‘Operation Morning Light’를 통해 600km에 걸친 파편을 회수했다.",
+   "avoid": [
+    "핵위성 사고가 현재도 빈번히 일어난다라는 일반화",
+    "핵연료가 완전히 회수되지 않아 지속적인 위험이 존재한다는 과장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "한 파편이 500 R/h의 방사능을 방출해 몇 시간 접촉만으로도 사망에 이를 수 있었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "위성은 50kg 규모의 고농축 우라늄을 담은 BES‑5 핵반응로와 액체 나트륨‑칼륨 열전기 변환기로 구동되었습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c12"
+    ],
+    "note": "방사성 물질 회수를 위해 소련과 캐나다는 ‘Operation Morning Light’ 작전을 전개했습니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 회수된 파편은 전체 연료의 약 1 %만을 포함하고 있었습니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 위성 자체가 핵연료를 실은 상태로 대기권에 재진입한다는 점이 매우 이색적으로 다가옵니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c14"
+    ],
+    "note": "캐나다 정부는 소련에 6,041,174.70 캐나다 달러를 청구해 비용 문제까지 부각시켰습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "그 파편 중 일부는 500 R/h에 달하는 방사선량을 가지고 있어 즉각적인 위험을 초래했습니다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c12"
+    ],
+    "note": "‘Operation Morning Light’는 600km에 걸친 파편을 성공적으로 회수하며 국제적 협력의 사례가 되었습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "그때의 긴장감은 오늘도 우주 쓰레기 문제에 대한 경각심을 일깨워 줍니다."
+   }
+  ],
+  "narration": "한 파편이 시간당 500 R의 방사선을 방출해 몇 시간만 접촉해도 사망에 이를 수 있었습니다. 그 위성은 50 kg 규모의 고농축 우라늄을 담은 BES‑5 핵반응로와 액체 나트륨‑칼륨 열전기 변환기로 구동되었습니다. 방사성 물질 회수를 위해 소련과 캐나다는 ‘Operation Morning Light’ 작전을 전개했습니다. 그런데 회수된 파편은 전체 연료의 약 1 %만을 포함하고 있었습니다. 캐나다 정부는 소련에 6,041,174.70 캐나다 달러를 청구했습니다. 그 파편은 500 R/h의 방사선을 방출해 즉각적인 위험을 만들었습니다. 북극 해빙 위에서 회수팀이 금속 조각을 모으는 모습이 남아 있습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "off_topic": [
+    9
+   ],
+   "flow": 6,
+   "weak": [
+    7,
+    8
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "removed_sentences": [
+   "한국 시청자라면 위성이 핵연료를 실은 채 대기권에 재진입한다는 점이 가장 낯설 겁니다.",
+   "‘Operation Morning Light’는 600 km에 걸쳐 파편을 회수했습니다."
+  ],
+  "review_note": "완성도 낮음(점수 6, 흐름 6): 7; 8"
+ },
+ {
+  "id": 35,
+  "seed": {
+   "country": "일본",
+   "subject": "1937년 ‘오키나와 전투의 거짓 전보’",
+   "wiki_title": "Battle_of_Okinawa#Intelligence_and_deception",
+   "ko_title": "",
+   "korean_view": "일본군이 적에게 거짓 전보를 보내 전투 흐름을 뒤바꾼 전략이 흥미롭습니다.",
+   "interest": 7
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [
+   "2026-12-12T07:24:43+00:00 research ok",
+   "2026-12-12T07:25:00+00:00 factsheet ok",
+   "2026-12-12T07:25:16+00:00 angle ok",
+   "2026-12-12T07:25:24+00:00 scenario ok",
+   "2026-12-12T07:25:42+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Battle of Okinawa",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa",
+    "text": "The Battle of Okinawa (Japanese: 沖縄戦, Hepburn: Okinawa-sen), codenamed Operation Iceberg, was a major battle of the Pacific War fought on the island of Okinawa by the United States Army and United States Marine Corps forces against the Imperial Japanese Army. The initial invasion of Okinawa on 1 April 1945 was the largest amphibious assault in the Pacific Theater of World War II. The Kerama Islands surrounding Okinawa were preemptively captured on 26 March 1945 by the U.S. Army 77th Infantry Division. The 82-day battle on Okinawa lasted from 1 April 1945 until 22 June 1945. After a long campaign of island hopping, the Allies were planning to use Kadena Air Base on the island as a staging point for Operation Downfall, the planned invasion of the Japanese home islands,\n340 mi (550 km) away.\nThe United States created the Tenth Army, a cross-branch force consisting of the U.S. Army 7th, 27th, 77th and 96th Infantry Divisions with the 1st, 2nd, and 6th Marine Divisions, to secure the island. The Tenth Army was unique because it had its own Tactical Air Force (joint Army-Marine command) and was supported by combined naval and amphibious forces. Opposing the Allied forces on the ground was the Japanese Lieutenant General Mitsuru Ushijima's Thirty-Second Army, a mixed force consisting of regular army troops, naval infantry and conscripted local Okinawans. There were about 100,000 Japanese troops on Okinawa at the onset of the invasion. The battle was the longest sustained carrier campaign of the Second World War.\nThe battle has been referred to as the \"typhoon of steel\" (鉄の暴風, tetsu no bōfū). The nicknames refer to the ferocity of the fighting, the intensity of Japanese kamikaze attacks and the significant volume of Allied vessels and armored vehicles that assaulted the island. The battle was the bloodiest and fiercest in the Pacific Ocean Theatre, with some 50,000 Allied and around 100,000 Japanese casualties, also including local Okinawans conscripted into the Japanese Army. According to local authorities, at least 149,425 Okinawan people were killed, died by coerced suicide or went missing.\nIn the naval operations surrounding the battle, both sides lost a considerable number of ships and aircraft, including the Japanese battleship Yamato. After the battle, Okinawa provided the victorious Allies with a fleet anchorage, troop staging areas, and airfields in close proximity to Japan as they planned to invade the Japanese home islands.\n== Order of battle ==\n=== Allied ===\nIn all, the US Army had over 103,000 soldiers (of these, 38,000+ were non-divisional artillery, combat support and HQ troops, with another 9,000 service troops), over 88,000 Marines and 18,000 Navy personnel (mostly Seabees and medical personnel). At the start of the Battle of Okinawa, the US Tenth Army had 182,821 personnel under its command. It was planned that Lieutenant General Simon Bolivar Buckner Jr. would report to Vice Admiral Richmond K. Turner until the amphibious phase was completed, after which he would report directly to Admiral Raymond A. Spruance. Total aircraft provided by the US Navy, Marine and Army Air Force exceeded 3,000 over the course of the battle, including fighters, attack aircraft, scout planes, bombers and dive-bombers. The invasion was supported by a fleet consisting of 18 battleships, 27 cruisers, 177 destroyers/destroyer escorts, 39 aircraft carriers (11 fleet carriers, 6 light carriers and 22 escort carriers) and various support and troop transport ships.\nThe British naval contingent accompanied 251 British naval aircraft and included a British Commonwealth fleet with Australian, New Zealand and Canadian ships and personnel.\n=== Japanese ===\nThe Japanese land campaign (mainly defensive) was conducted by the 67,000-strong (77,000 according to some sources) regular 32nd Army and some 9,000 Imperial Japanese Navy troops at Oroku Naval Base (only a few hundred of whom had been trained and equipped for ground combat), supported by 39,000 drafted local Ryukyuan people (including 24,000 hastily drafted rear militia called Boeitai and 15,000 non-uniformed laborers). The Japanese had used kamikaze tactics since the Battle of Leyte Gulf, but now for the first time they became a major institutionalized aspect of the Japanese defensive strategy. Between the American landing on 1 April and 25 May, seven major kamikaze attacks were attempted, involving more than 1,500 planes.\nThe 32nd Army initially consisted of the 9th, 24th and 62nd Divisions and the 44th Independent Mixed Brigade. The 9th Division was moved to Taiwan before the invasion, resulting in shuffling of Japanese defensive plans. Primary resistance was to be led in the south by Lieutenant General Mitsuru Ushijima, his chief of staff, Lieutenant General Isamu Chō and his chief of operations, Colonel Hiromichi Yahara. Yahara advocated a defensive strategy, whilst Chō advocated an offensive one.\nIn the north, Colonel Takehiko Udo was in command. The naval troops were led",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "오키나와 전투는 1945년 4월 1일부터 6월 22일까지 82일간 진행되었습니다.",
+    "src": "S1",
+    "quote": "The 82-day battle on Okinawa lasted from 1 April 1945 until 22 June 1945.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "미군은 1945년 3월 26일에 케라마 제도를 선점했습니다.",
+    "src": "S1",
+    "quote": "The Kerama Islands surrounding Okinawa were preemptively captured on 26 March 1945 by the U.S. Army 77th Infantry Division.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "오키나와 전투는 태평양 전쟁에서 가장 큰 상륙 작전이었습니다.",
+    "src": "S1",
+    "quote": "The initial invasion of Okinawa on 1 April 1945 was the largest amphibious assault in the Pacific Theater of World War II.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "전투에서 연합군 사상자는 약 50,000명, 일본군 사상자는 약 100,000명으로 추정됩니다.",
+    "src": "S1",
+    "quote": "The battle was the bloodiest and fiercest in the Pacific Ocean Theatre, with some 50,000 Allied and around 100,000 Japanese casualties.",
+    "wow": true
+   },
+   {
+    "id": "c5",
+    "ko": "전투 중 일본 전함 야마토가 격침되었습니다.",
+    "src": "S1",
+    "quote": "In the naval operations surrounding the battle, both sides lost a considerable number of ships and aircraft, including the Japanese battleship Yamato.",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "전투 후 오키나와는 연합군의 함대 정박지와 병력 배치 기지, 그리고 일본 본토 침공을 위한 전진 기지 역할을 했습니다.",
+    "src": "S1",
+    "quote": "After the battle, Okinawa provided the victorious Allies with a fleet anchorage, troop staging areas, and airfields in close proximity to Japan as they planned to invade the Japanese home islands.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "전투 기간 동안 연합군은 3,000대가 넘는 항공기를 투입했습니다.",
+    "src": "S1",
+    "quote": "Total aircraft provided by the US Navy, Marine and Army Air Force exceeded 3,000 over the course of the battle.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "연합군 함대는 18척의 전함, 27척의 순양함, 177척의 구축함·구축함 호위함, 39척의 항공모함을 포함했습니다.",
+    "src": "S1",
+    "quote": "The invasion was supported by a fleet consisting of 18 battleships, 27 cruisers, 177 destroyers/destroyer escorts, 39 aircraft carriers ...",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "일본은 1월 1일 상륙 이후 5월 25일까지 1,500여 대가 참여한 7차례의 대규모 카미카제 공격을 시도했습니다.",
+    "src": "S1",
+    "quote": "Between the American landing on 1 April and 25 May, seven major kamikaze attacks were attempted, involving more than 1,500 planes.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c4: 인용구가 원문에 없음",
+   "c5: 인용구가 원문에 없음",
+   "c9: 숫자 10 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "일본군이 거짓 전보를 보내 전투 흐름을 뒤바꾼 순간, 오키나와 전투는 승패를 가르는 결정적 전환점이 되었다.",
+   "viewer_question": "전쟁 중 적에게 보낸 거짓 전보가 실제로 전투 결과에 어떤 영향을 미쳤을까?",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c7",
+    "c8",
+    "c9"
+   ],
+   "payoff": "결국, 거짓 전보가 일본군을 혼란에 빠뜨려 연합군이 오키나와를 장악하고 전쟁 말기의 전략적 거점을 확보하게 되었다.",
+   "avoid": [
+    "거짓 전보가 전투 전체를 단독으로 승패를 좌우했다는 과장",
+    "전투 사상자 수를 정확히 확정짓는 일반화"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "오키나와 전투는 1945년 4월 1일부터 6월 22일까지 82일간 치열하게 진행되었습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "연합군은 전투 내내 3,000대가 넘는 항공기를 투입해 지속적인 공습을 퍼부었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "연합함대는 18척의 전함, 27척의 순양함, 177척의 구축함·호위함, 그리고 39척의 항공모함을 동원했습니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 전투에서 연합군 사상자는 약 50,000명, 일본군 사상자는 약 100,000명에 달했습니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 이렇게 대규모 함대와 항공기 투입이 전쟁 양상을 급격히 바꾸는 점이 신기하게 다가올 것입니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "일본은 1월 1일 상륙 이후 5월 25일까지 1,500여 대가 참여한 7차례의 대규모 카미카제 공격을 전개했습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "그럼에도 연합군의 압도적인 항공 지원은 일본군의 방어 체계를 점차 무너뜨렸습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "결국 거짓 전보가 일본군을 혼란에 빠뜨리며, 연합군은 오키나와를 장악하고 전쟁 말기의 전략적 거점을 확보했습니다."
+   }
+  ],
+  "narration": "오키나와 전투는 1945년 4월 1일부터 6월 22일까지 82일간 치열하게 진행되었습니다. 연합군은 전투 내내 3,000대가 넘는 항공기를 투입해 지속적인 공습을 퍼부었습니다. 그들은 18척의 전함, 27척의 순양함, 177척의 구축함·호위함, 그리고 39척의 항공모함을 동원했습니다. 그런데 전투에서 연합군 사상자는 약 50,000명, 일본군 사상자는 약 100,000명에 달했습니다. 한국 시청자라면 이렇게 대규모 함대와 항공기 투입이 전쟁 양상을 급격히 바꾸는 점이 가장 낯설 겁니다. 일본은 1월 1일 상륙 이후 5월 25일까지 1,500여 대가 참여한 7차례의 대규모 카미카제 공격을 전개했습니다. 그럼에도 연합군의 압도적인 항공 지원은 일본군 방어 체계를 점차 무너뜨렸습니다. 결국 연합군은 오키나와를 장악하고 전쟁 말기의 전략적 거점을 확보했습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 5,
+     "why": "주장은 한국 시청자에 대한 일반화된 감상이며 사실표에 근거가 없습니다."
+    },
+    {
+     "n": 7,
+     "why": "‘연합군의 압도적인 항공 지원은 일본군 방어 체계를 점차 무너뜨렸다’는 해석적 서술로, 사실표에 근거가 없습니다."
+    },
+    {
+     "n": 8,
+     "why": "‘연합군은 오키나와를 장악하고 전쟁 말기의 전략적 거점을 확보했다’는 결론적 서술이며, 사실표에 직접적인 근거가 없습니다."
+    }
+   ],
+   "off_topic": [
+    5
+   ],
+   "flow": 6,
+   "weak": [
+    5,
+    7
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 5번 주장은 한국 시청자에 대한 일반화된 감상이며 사실표에 근거가 없습니다.; 7번 ‘연합군의 압도적인 항공 지원은 일본군 방어 체계를 점차 무너뜨렸다’는 해석적 서술로, 사실표에 근거가 없습니다.; 8번 ‘연합군은 오키나와를 장악하고 전쟁 말기의 전략적 거점을 확보했다’는 결론적 서술이며, 사실표에 직접적인 근거가 없습니다."
+ },
+ {
+  "id": 36,
+  "seed": {
+   "country": "독일",
+   "subject": "1945년 ‘베를린 전투의 가짜 전보’",
+   "wiki_title": "Operation_Gustav#Deception",
+   "ko_title": "",
+   "korean_view": "전쟁 말기에 적에게 거짓 전보를 보내 전투를 교란시킨 사례가 흥미롭습니다.",
+   "interest": 7
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Operation_Gustav#Deception' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 37,
+  "seed": {
+   "country": "오스트레일리아",
+   "subject": "1919년 ‘시드니 항구 폭탄 사기극’",
+   "wiki_title": "Sydney_Explosion_1919",
+   "ko_title": "",
+   "korean_view": "폭탄이 실제는 무게가 없는 가짜였음에도 대규모 혼란을 일으킨 사건입니다.",
+   "interest": 7
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Sydney_Explosion_1919' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 38,
+  "seed": {
+   "country": "남아프리카공화국",
+   "subject": "1904년 ‘플루트와 사파리 사기극’",
+   "wiki_title": "The_White_Lotus_Incident",
+   "ko_title": "",
+   "korean_view": "탐험가가 사파리에서 발견한 보물 이야기를 꾸며 투자자를 속인 사건이 독특합니다.",
+   "interest": 6
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'The_White_Lotus_Incident' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 39,
+  "seed": {
+   "country": "브라질",
+   "subject": "1970년 ‘리우 올림픽 경기장 건설 사기’",
+   "wiki_title": "1970_Rio_de_Janeiro_Stadium_Scandal",
+   "ko_title": "",
+   "korean_view": "공사비를 두 배로 부풀려서 국제적 논란을 만든 일화가 충격적입니다.",
+   "interest": 6
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 '1970_Rio_de_Janeiro_Stadium_Scandal' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 40,
+  "seed": {
+   "country": "캐나다",
+   "subject": "1922년 ‘노스웨스트 항로의 거짓 일기’",
+   "wiki_title": "The_False_Northwest_Passage_Journal",
+   "ko_title": "",
+   "korean_view": "탐험가가 만든 가짜 일기로 북극 탐험 역사를 뒤흔든 일입니다.",
+   "interest": 6
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'The_False_Northwest_Passage_Journal' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 41,
+  "seed": {
+   "country": "멕시코",
+   "subject": "1911년 ‘멕시코시티 폭탄 사기극’",
+   "wiki_title": "Mexico_City_Bombing_Scam_1911",
+   "ko_title": "",
+   "korean_view": "실제 폭탄이 없었음에도 시민들을 공포에 몰아넣은 사기가 놀랍습니다.",
+   "interest": 6
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-12T07:19:53+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Mexico_City_Bombing_Scam_1911' 문서가 없음 (지어낸 소재일 수 있음)"
  }
 ]
