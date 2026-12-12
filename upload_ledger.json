@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11 15:09",
- "channel_videos": 265,
- "normal": 209,
+ "updated": "2026-12-12 15:08",
+ "channel_videos": 267,
+ "normal": 211,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 231,
+  "public": 233,
   "private": 2,
   "?": 4
  },
@@ -1107,7 +1107,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 9,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1263,7 +1263,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 3,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2043,7 +2043,7 @@
     "privacy": "public",
     "date": "2026-12-03",
     "views": 345,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2749,13 +2749,36 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1038,
+   "title": "시신 하나로 속인 시칠리아 침공",
+   "normal": {
+    "idx": 1038,
+    "id": "4uA1vPztAAw",
+    "privacy": "public",
+    "date": "2026-12-11",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1039,
+   "title": "튤립 구근 하나가 장인 연봉의 10배",
+   "normal": {
+    "idx": 1039,
+    "id": "zfGnDzxMqxw",
+    "privacy": "public",
+    "date": "2026-12-11",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   328,
+   400,
    550,
-   628,
    919,
    1022,
    1026
@@ -2780,11 +2803,6 @@
    {
     "id": "l4UaXwvmgWw",
     "title": "소므 전투, 141일간의 지옥 | 역사 랩",
-    "privacy": "public"
-   },
-   {
-    "id": "e_SAS5pRYi0",
-    "title": "미국 잠수함, 호수 박물관 랩으로 듣는 이야기",
     "privacy": "public"
    },
    {

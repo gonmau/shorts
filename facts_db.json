@@ -31459,9 +31459,9 @@
     "rap_score": 2,
     "yt_sec": 75,
     "upload_kind": "normal",
-    "youtube_publish_at": null,
+    "youtube_publish_at": "",
     "yt_title": "콜롬비아 퀸세아네라 왕관을 써야 한다면?",
-    "yt_missing": true
+    "yt_missing": false
   },
   {
     "topic": "나치 경례(Nazi salute)의 손동작",
@@ -46850,7 +46850,7 @@
     "prev_youtube_id": "P8Ge234rqJY",
     "upload_cleared_ts": 1796383044.5262198,
     "youtube_id": "P8Ge234rqJY",
-    "yt_missing": false,
+    "yt_missing": true,
     "youtube_privacy": "public",
     "uploaded_at": "2026-10-31",
     "uploaded_manually": true,
@@ -79921,7 +79921,7 @@
     "youtube_privacy": "public",
     "youtube_publish_at": "",
     "yt_title": "포르투갈왕·브라질황제 독립했는데도명목황제?",
-    "yt_missing": true,
+    "yt_missing": false,
     "yt_views": 345,
     "yt_pct": 37,
     "yt_sec": 55
@@ -117431,7 +117431,11 @@
     "status_v6": "video_done",
     "youtube_id": "4uA1vPztAAw",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-11T18:54:25.285627+09:00"
+    "uploaded_at": "2026-12-11",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "영국 시신 하나로 속인 시칠리아 침공",
+    "yt_missing": false
   },
   {
     "country": "네덜란드",
@@ -117672,8 +117676,12 @@
     "status_v6": "video_done",
     "youtube_id": "zfGnDzxMqxw",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-11T18:44:31.038234+09:00",
-    "narration_user_edited": true
+    "uploaded_at": "2026-12-11",
+    "narration_user_edited": true,
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "네덜란드 튤립 구근 하나가 장인 연봉의 10배",
+    "yt_missing": false
   },
   {
     "country": "미국",
