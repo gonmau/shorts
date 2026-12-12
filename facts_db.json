@@ -117919,7 +117919,7 @@
     "confidence": "source",
     "created_at": "2026-12-12T07:36:51+00:00",
     "narration": "소련의 핵 위성이 캐나다 북부에 방사성 파편을 흩뿌렸습니다. 1978년 1월 24일 코스모스 954가 서부 캐나다 상공에서 대기권으로 재진입했습니다. 이 위성은 1977년 9월 18일에 발사된 소련의 정찰 위성이었습니다. 핵반응로에는 고농축 우라늄이 약 50킬로그램 들어 있었습니다. 안전 분리 장치가 고장 나면서 재진입 때 방사성 파편이 흩어졌습니다. 파편은 그레이트슬레이브호에서 베이커호까지 약 600킬로미터에 걸쳐 떨어졌습니다. 캐나다와 미국은 오퍼레이션 모닝 라이트라는 이름으로 124,000제곱킬로미터를 수색했습니다. 한 조각은 몇 시간만 닿아도 사람이 숨질 수 있는 방사선을 냈습니다. 가장 방사능이 높은 파편은 시간당 1.1시버트였지만, 전체 연료의 약 1%만 들어 있었습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117964,7 +117964,14 @@
       "radiation debris trail",
       "Canada US search operation",
       "lethal radiation hours",
-      "high radiation fragment"
+      "high radiation fragment",
+      "품질 파이프라인: 위키 인용구",
+      "소련 landmark",
+      "소련 culture",
+      "소련 street",
+      "소련 people",
+      "소련 skyline",
+      "소련 nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -117972,7 +117979,170 @@
       "핵위성",
       "오퍼레이션모닝라이트"
     ],
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1043_소련_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1043_소련_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A cold, snowy Arctic landscape over northern Canada with a faint glowing trail of radioactive debris descending from the sky, seen from a distant hill at sunrise.",
+      "A wide aerial view of the Canadian tundra showing scattered luminous fragments falling over pine forests, with the faint outline of a satellite streaking overhead.",
+      "A 1970s style illustration of a Soviet launch pad at night, rocket lifting off with a plume of fire, under a starry sky, viewed from ground level.",
+      "A side view of a Soviet launch complex with a towering rocket on the pad, illuminated by floodlights, clouds swirling above, captured from a low angle.",
+      "A vintage Soviet control room filled with analog consoles and engineers monitoring a satellite, seen through a large window overlooking a launch site.",
+      "An interior of a Soviet mission control, rows of consoles with blinking lights, silhouetted figures against a backdrop of a large map of the world.",
+      "A close-up of a metallic reactor core component, high‑density uranium rods stacked inside a steel container, displayed in a museum‑style exhibit with soft lighting.",
+      "A dramatic night scene of a re‑entry vehicle breaking apart above a remote forest, bright fireballs scattering, with a malfunctioning separation mechanism visible as sparks.",
+      "An overhead view of a forested area lit by multiple glowing fireballs as a failing satellite disintegrates, leaving trails of orange‑red debris.",
+      "A panoramic view of the Great Slave Lake and Baker Lake region, showing a line of scattered metallic fragments across tundra and water, under a pale winter sky.",
+      "A satellite image‑style illustration of a 600 km stretch from Great Slave Lake to Baker Lake dotted with small glowing debris fields in a snowy landscape.",
+      "A massive joint Canadian‑American search operation with dozens of snow‑covered vehicles and aircraft scanning a vast white wilderness, viewed from a high altitude.",
+      "A wide shot of coordinated ground teams and helicopters moving in formation across a frozen expanse, their search lights cutting through twilight.",
+      "A lone metallic fragment half‑buried in snow, emitting a faint eerie glow, with a distant silhouette of a person walking away, emphasizing danger.",
+      "A scientific illustration of a highly radioactive piece of debris, with a glowing aura and a small scale bar indicating 1.1 Sv/h, set against a neutral background.",
+      "A close‑up schematic of a small satellite fragment showing a tiny amount of fuel inside, highlighted with a faint radiation halo, placed on a cold metal table."
+    ],
+    "ai_prompts_done": [
+      "A cold, snowy Arctic landscape over northern Canada with a faint glowing trail of radioactive debris descending from the sky, seen from a distant hill at sunrise.",
+      "A wide aerial view of the Canadian tundra showing scattered luminous fragments falling over pine forests, with the faint outline of a satellite streaking overhead.",
+      "A 1970s style illustration of a Soviet launch pad at night, rocket lifting off with a plume of fire, under a starry sky, viewed from ground level.",
+      "A side view of a Soviet launch complex with a towering rocket on the pad, illuminated by floodlights, clouds swirling above, captured from a low angle.",
+      "A vintage Soviet control room filled with analog consoles and engineers monitoring a satellite, seen through a large window overlooking a launch site.",
+      "An interior of a Soviet mission control, rows of consoles with blinking lights, silhouetted figures against a backdrop of a large map of the world.",
+      "A close-up of a metallic reactor core component, high‑density uranium rods stacked inside a steel container, displayed in a museum‑style exhibit with soft lighting.",
+      "A dramatic night scene of a re‑entry vehicle breaking apart above a remote forest, bright fireballs scattering, with a malfunctioning separation mechanism visible as sparks.",
+      "An overhead view of a forested area lit by multiple glowing fireballs as a failing satellite disintegrates, leaving trails of orange‑red debris.",
+      "A panoramic view of the Great Slave Lake and Baker Lake region, showing a line of scattered metallic fragments across tundra and water, under a pale winter sky.",
+      "A satellite image‑style illustration of a 600 km stretch from Great Slave Lake to Baker Lake dotted with small glowing debris fields in a snowy landscape.",
+      "A massive joint Canadian‑American search operation with dozens of snow‑covered vehicles and aircraft scanning a vast white wilderness, viewed from a high altitude.",
+      "A wide shot of coordinated ground teams and helicopters moving in formation across a frozen expanse, their search lights cutting through twilight.",
+      "A lone metallic fragment half‑buried in snow, emitting a faint eerie glow, with a distant silhouette of a person walking away, emphasizing danger.",
+      "A scientific illustration of a highly radioactive piece of debris, with a glowing aura and a small scale bar indicating 1.1 Sv/h, set against a neutral background.",
+      "A close‑up schematic of a small satellite fragment showing a tiny amount of fuel inside, highlighted with a faint radiation halo, placed on a cold metal table."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A cold, snowy Arctic landscape over northern Canada with a faint glowing trail o"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the Canadian tundra showing scattered luminous fragments f"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1970s style illustration of a Soviet launch pad at night, rocket lifting off w"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of a Soviet launch complex with a towering rocket on the pad, illumi"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A vintage Soviet control room filled with analog consoles and engineers monitori"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An interior of a Soviet mission control, rows of consoles with blinking lights, "
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of a metallic reactor core component, high‑density uranium rods stack"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic night scene of a re‑entry vehicle breaking apart above a remote fores"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead view of a forested area lit by multiple glowing fireballs as a faili"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of the Great Slave Lake and Baker Lake region, showing a line o"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A satellite image‑style illustration of a 600 km stretch from Great Slave Lake t"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A massive joint Canadian‑American search operation with dozens of snow‑covered v"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of coordinated ground teams and helicopters moving in formation acro"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lone metallic fragment half‑buried in snow, emitting a faint eerie glow, with "
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scientific illustration of a highly radioactive piece of debris, with a glowin"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up schematic of a small satellite fragment showing a tiny amount of fuel"
+      }
+    ],
+    "image_queries_done": [
+      "Soviet nuclear satellite crash",
+      "Canada sky reentry",
+      "1977 Soviet spy satellite launch",
+      "highly enriched uranium core",
+      "failed safety device",
+      "radiation debris trail",
+      "Canada US search operation",
+      "lethal radiation hours",
+      "high radiation fragment",
+      "품질 파이프라인: 위키 인용구",
+      "소련 landmark",
+      "소련 culture",
+      "소련 street",
+      "소련 people",
+      "소련 skyline",
+      "소련 nature"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1043_소련.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1043_소련.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "eoEnrgRdQ8M",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-12T16:59:45.358500+09:00"
   },
   {
     "country": "미국",
@@ -117989,7 +118159,7 @@
     "confidence": "source",
     "created_at": "2026-12-12T07:37:24+00:00",
     "narration": "미국은 박쥐에 소이탄을 달아 일본 도시를 태우려고 했습니다. 제2차 세계대전 때 미국이 개발한 실험 무기, 이른바 박쥐 폭탄입니다. 발상자는 펜실베이니아주 어윈의 치과 외과의사 릿틀 아담스였습니다. 그는 1942년 1월 백악관에 편지를 보내 박쥐에 소이탄을 붙이자고 제안했습니다. 목재와 종이로 지은 일본 도시를 건물 안에서 태우겠다는 계산이었습니다. 폭탄은 새벽에 폭격기에서 투하되면 낙하산을 펼치고, 열리면서 박쥐를 흩뿌리는 방식이었습니다. 사용할 박쥐로는 멕시코 자유꼬리박쥐가 최종 선정되었습니다. 박쥐 한 마리가 나를 수 있는 물질은 15~18그램이었고, 셀룰로오스 용기에 담았습니다. 미 해군은 1943년 8월 이 계획을 프로젝트 엑스레이라는 이름으로 넘겨받았습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -118030,7 +118200,14 @@
       "bomb with open parachute",
       "Mexican free-tailed bat",
       "bat carrying small container",
-      "US Navy Project X-Ray"
+      "US Navy Project X-Ray",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -118040,7 +118217,170 @@
       "제2차세계대전",
       "미국군"
     ],
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1044_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1044_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A World War II era US bomber flying over a night‑lit Japanese city skyline, silhouetted bats hanging from its undercarriage, viewed from a high angle.",
+      "A distant view of a US airfield runway at dusk, rows of experimental bomb crates labeled with bat silhouettes, seen from a low ground perspective.",
+      "An 1940s laboratory filled with wooden crates and glass tanks, scientists in period coats examining a cage of Mexican free‑tailed bats, shot from a side aisle.",
+      "A close‑up (wide shot) of a large wooden table cluttered with schematics of a bat‑bomb, ink drawings and a scale model of a Japanese street, captured from above.",
+      "A modest 1940s Pennsylvania town street with a small clinic sign reading \"Dr. Rittle Adams\" and a vintage car parked outside, viewed from across the street.",
+      "An interior of the White House Roosevelt Room, 1942, with a handwritten letter on a desk and a framed portrait of President Roosevelt in the background, seen from the doorway.",
+      "A wide shot of the White House exterior in winter 1942, snow covering the steps, with a courier delivering a sealed envelope to the entrance.",
+      "A stylized aerial illustration of a Japanese wooden town with paper roofs, arrows indicating fire spread inside buildings, viewed from a bird's‑eye perspective.",
+      "A detailed map table showing a miniature model of a Japanese city made of wood and paper, with tiny flames marked on several structures.",
+      "A WWII bomber releasing a large parachute‑deployed bomb over a misty pre‑dawn sky, bats scattering mid‑air, captured from a side view of the aircraft.",
+      "A ground perspective of a bomb opening mid‑descent, dozens of bats spilling out against a sunrise horizon, with parachute cords visible.",
+      "A close‑up of a single Mexican free‑tailed bat perched on a wooden perch inside a dimly lit barn, wings folded, captured from behind the bat.",
+      "A wooden crate labeled with a bat silhouette, open to reveal rows of cellulose containers each holding a small pile of powdered material, viewed from a side angle.",
+      "A laboratory bench with a scale measuring 16 grams of white powder next to a tiny cellulose vial, bat silhouettes painted on the wall, shot from a top‑down angle.",
+      "An overhead view of a storage room filled with stacked cellulose vials and bat cages, soft light filtering through a high window.",
+      "A 1943 naval office with a large map of the Pacific pinned on the wall, officers in navy uniforms discussing a document titled \"Project X‑Ray,\" seen from a corner of the room."
+    ],
+    "ai_prompts_done": [
+      "A World War II era US bomber flying over a night‑lit Japanese city skyline, silhouetted bats hanging from its undercarriage, viewed from a high angle.",
+      "A distant view of a US airfield runway at dusk, rows of experimental bomb crates labeled with bat silhouettes, seen from a low ground perspective.",
+      "An 1940s laboratory filled with wooden crates and glass tanks, scientists in period coats examining a cage of Mexican free‑tailed bats, shot from a side aisle.",
+      "A close‑up (wide shot) of a large wooden table cluttered with schematics of a bat‑bomb, ink drawings and a scale model of a Japanese street, captured from above.",
+      "A modest 1940s Pennsylvania town street with a small clinic sign reading \"Dr. Rittle Adams\" and a vintage car parked outside, viewed from across the street.",
+      "An interior of the White House Roosevelt Room, 1942, with a handwritten letter on a desk and a framed portrait of President Roosevelt in the background, seen from the doorway.",
+      "A wide shot of the White House exterior in winter 1942, snow covering the steps, with a courier delivering a sealed envelope to the entrance.",
+      "A stylized aerial illustration of a Japanese wooden town with paper roofs, arrows indicating fire spread inside buildings, viewed from a bird's‑eye perspective.",
+      "A detailed map table showing a miniature model of a Japanese city made of wood and paper, with tiny flames marked on several structures.",
+      "A WWII bomber releasing a large parachute‑deployed bomb over a misty pre‑dawn sky, bats scattering mid‑air, captured from a side view of the aircraft.",
+      "A ground perspective of a bomb opening mid‑descent, dozens of bats spilling out against a sunrise horizon, with parachute cords visible.",
+      "A close‑up of a single Mexican free‑tailed bat perched on a wooden perch inside a dimly lit barn, wings folded, captured from behind the bat.",
+      "A wooden crate labeled with a bat silhouette, open to reveal rows of cellulose containers each holding a small pile of powdered material, viewed from a side angle.",
+      "A laboratory bench with a scale measuring 16 grams of white powder next to a tiny cellulose vial, bat silhouettes painted on the wall, shot from a top‑down angle.",
+      "An overhead view of a storage room filled with stacked cellulose vials and bat cages, soft light filtering through a high window.",
+      "A 1943 naval office with a large map of the Pacific pinned on the wall, officers in navy uniforms discussing a document titled \"Project X‑Ray,\" seen from a corner of the room."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A World War II era US bomber flying over a night‑lit Japanese city skyline, silh"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of a US airfield runway at dusk, rows of experimental bomb crates"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An 1940s laboratory filled with wooden crates and glass tanks, scientists in per"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up (wide shot) of a large wooden table cluttered with schematics of a ba"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modest 1940s Pennsylvania town street with a small clinic sign reading \"Dr. Ri"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An interior of the White House Roosevelt Room, 1942, with a handwritten letter o"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of the White House exterior in winter 1942, snow covering the steps,"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized aerial illustration of a Japanese wooden town with paper roofs, arrow"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A detailed map table showing a miniature model of a Japanese city made of wood a"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A WWII bomber releasing a large parachute‑deployed bomb over a misty pre‑dawn sk"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A ground perspective of a bomb opening mid‑descent, dozens of bats spilling out "
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of a single Mexican free‑tailed bat perched on a wooden perch inside "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wooden crate labeled with a bat silhouette, open to reveal rows of cellulose c"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A laboratory bench with a scale measuring 16 grams of white powder next to a tin"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead view of a storage room filled with stacked cellulose vials and bat c"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1943 naval office with a large map of the Pacific pinned on the wall, officers"
+      }
+    ],
+    "image_queries_done": [
+      "bat carrying bomb",
+      "World War II bat bomb",
+      "inventor in laboratory",
+      "1940s White House letter",
+      "Japanese wooden city fire",
+      "bomb with open parachute",
+      "Mexican free-tailed bat",
+      "bat carrying small container",
+      "US Navy Project X-Ray",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1044_미국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1044_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "Cvy0kSgTiHE",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-12T17:01:30.507724+09:00"
   },
   {
     "country": "미국",
@@ -118057,7 +118397,7 @@
     "confidence": "source",
     "created_at": "2026-12-12T07:38:13+00:00",
     "narration": "1999년 9월 23일, 화성 궤도에 들어가던 탐사선이 교신이 끊긴 채 영영 사라졌습니다. NASA의 화성 기후 궤도선이었습니다. 실패의 원인은 단위였습니다. NASA는 미터법 기준의 SI 단위를 썼고, 록히드 마틴은 미국 관습 단위를 썼습니다. 두 쪽의 측정값이 맞지 않은 채로 궤도 삽입에 들어간 것입니다. 우주선의 무게는 638kg, 1,407파운드였습니다. 궤도 삽입에는 640뉴턴 추력의 주 엔진을 썼고, 전력은 태양 전지로 평균 500와트를 공급했습니다. 주요 과학 목표 중 하나는 화성의 물 분포를 파악하는 것이었습니다. 하지만 이 임무는 궤도 삽입 중 통신이 영구적으로 끊기면서 실패했습니다. 측정 단위의 불일치가 실패의 원인이었습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -118099,7 +118439,13 @@
       "rocket engine thrust 640 newtons",
       "Mars water distribution map",
       "communication blackout space",
-      "failure cause unit"
+      "failure cause unit",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -118109,7 +118455,170 @@
       "단위불일치",
       "1999년9월23일"
     ],
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1045_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1045_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A distant view of the dark Martian horizon at dusk with a faint, ghostly spacecraft silhouette fading into the sky, emphasizing loss of contact.",
+      "An overhead perspective of the empty Martian orbit showing a lone probe drifting away from the planet, its antenna trailing into darkness.",
+      "A wide-angle shot of the Martian surface below a silent, motionless spacecraft, the planet's thin atmosphere swirling around it.",
+      "A futuristic NASA control room filled with large screens displaying a red error symbol, while engineers stare at empty data graphs.",
+      "A split-scene showing NASA engineers in metric-calibrated labs on one side and Lockheed Martin technicians with imperial measuring tapes on the other.",
+      "A close-up of a metric ruler beside a foot-long tape measure on a workbench, highlighting the contrast between SI and US customary units.",
+      "A panoramic view of a conference table where NASA and Lockheed Martin teams sit opposite each other, their laptops displaying mismatched unit tables.",
+      "An illustration of two orbital trajectory charts overlapping, one in kilometers and one in miles, misaligned as they converge on Mars.",
+      "A scale model of the Mars Climate Orbiter on a table, with a weight label showing both 638 kg and 1,407 lb, illuminated by soft studio lighting.",
+      "A side view of the orbiter suspended in a mock‑up chamber, a digital readout displaying its mass in both metric and imperial units.",
+      "A dramatic scene of the orbiter's main engine igniting, thrusting 640 N, while solar panels glint under a simulated sun, casting long shadows.",
+      "A wide shot of the spacecraft in deep space with bright solar arrays unfurled, a faint 500 W power indicator hovering nearby.",
+      "A scientific illustration of the orbiter's instruments scanning the Martian surface, highlighting water vapor signatures in blue tones.",
+      "A panoramic vista of the orbiter's radar mapping the polar ice caps, with translucent water distribution maps overlaying the terrain.",
+      "A somber view of the empty mission control room at night, red warning lights flashing as the communication link is permanently lost.",
+      "An artistic rendering of mismatched unit symbols (meters vs. feet) colliding and shattering, symbolizing the fatal measurement error."
+    ],
+    "ai_prompts_done": [
+      "A distant view of the dark Martian horizon at dusk with a faint, ghostly spacecraft silhouette fading into the sky, emphasizing loss of contact.",
+      "An overhead perspective of the empty Martian orbit showing a lone probe drifting away from the planet, its antenna trailing into darkness.",
+      "A wide-angle shot of the Martian surface below a silent, motionless spacecraft, the planet's thin atmosphere swirling around it.",
+      "A futuristic NASA control room filled with large screens displaying a red error symbol, while engineers stare at empty data graphs.",
+      "A split-scene showing NASA engineers in metric-calibrated labs on one side and Lockheed Martin technicians with imperial measuring tapes on the other.",
+      "A close-up of a metric ruler beside a foot-long tape measure on a workbench, highlighting the contrast between SI and US customary units.",
+      "A panoramic view of a conference table where NASA and Lockheed Martin teams sit opposite each other, their laptops displaying mismatched unit tables.",
+      "An illustration of two orbital trajectory charts overlapping, one in kilometers and one in miles, misaligned as they converge on Mars.",
+      "A scale model of the Mars Climate Orbiter on a table, with a weight label showing both 638 kg and 1,407 lb, illuminated by soft studio lighting.",
+      "A side view of the orbiter suspended in a mock‑up chamber, a digital readout displaying its mass in both metric and imperial units.",
+      "A dramatic scene of the orbiter's main engine igniting, thrusting 640 N, while solar panels glint under a simulated sun, casting long shadows.",
+      "A wide shot of the spacecraft in deep space with bright solar arrays unfurled, a faint 500 W power indicator hovering nearby.",
+      "A scientific illustration of the orbiter's instruments scanning the Martian surface, highlighting water vapor signatures in blue tones.",
+      "A panoramic vista of the orbiter's radar mapping the polar ice caps, with translucent water distribution maps overlaying the terrain.",
+      "A somber view of the empty mission control room at night, red warning lights flashing as the communication link is permanently lost.",
+      "An artistic rendering of mismatched unit symbols (meters vs. feet) colliding and shattering, symbolizing the fatal measurement error."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of the dark Martian horizon at dusk with a faint, ghostly spacecr"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead perspective of the empty Martian orbit showing a lone probe drifting"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle shot of the Martian surface below a silent, motionless spacecraft, "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A futuristic NASA control room filled with large screens displaying a red error "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A split-scene showing NASA engineers in metric-calibrated labs on one side and L"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of a metric ruler beside a foot-long tape measure on a workbench, hig"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a conference table where NASA and Lockheed Martin teams sit "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An illustration of two orbital trajectory charts overlapping, one in kilometers "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scale model of the Mars Climate Orbiter on a table, with a weight label showin"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of the orbiter suspended in a mock‑up chamber, a digital readout dis"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic scene of the orbiter's main engine igniting, thrusting 640 N, while s"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of the spacecraft in deep space with bright solar arrays unfurled, a"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scientific illustration of the orbiter's instruments scanning the Martian surf"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic vista of the orbiter's radar mapping the polar ice caps, with transl"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber view of the empty mission control room at night, red warning lights fla"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An artistic rendering of mismatched unit symbols (meters vs. feet) colliding and"
+      }
+    ],
+    "image_queries_done": [
+      "lost Mars probe",
+      "Mars climate orbiter spacecraft",
+      "engineering unit error",
+      "unit mismatch",
+      "orbit insertion measurement",
+      "spacecraft weight 638 kg",
+      "rocket engine thrust 640 newtons",
+      "Mars water distribution map",
+      "communication blackout space",
+      "failure cause unit",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1045_미국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1045_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "lD42HBhziFk",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-12T17:03:17.118519+09:00"
   },
   {
     "country": "미국",
@@ -118126,7 +118635,7 @@
     "confidence": "source",
     "created_at": "2026-12-12T07:38:56+00:00",
     "narration": "조종사 두 명이 여객기를 허드슨강에 내려앉혀 155명 전원이 구조되었습니다. 뉴욕 주지사는 이 사건을 허드슨강의 기적이라고 불렀습니다. 미국 교통안전위원회는 항공 역사상 가장 성공적인 수상 착수라고 평가했습니다. 기장 설렌버거는 비행 경력이 19,663시간이었고, 그중 4,765시간이 A320 기종이었습니다. 부기장 스킬스는 A320 비행이 37시간뿐이었고, 이번이 A320에서 맡은 첫 임무였습니다. 기체는 1999년 6월 15일 첫 비행을 한 에어버스 A320이었습니다. 조종사들은 조지 워싱턴 다리 위를 900피트, 약 270미터 이하로 지나갔습니다. 이후 시뮬레이션에서는 곧장 라과디아 공항으로 돌아갔다면 착륙이 가능했다는 결과도 나왔지만, 현실적인 고려는 부족했습니다. 조종사와 승무원은 항공 조종사 길드의 마스터 메달을 받았습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -118175,7 +118684,14 @@
       "Airbus A320 1999 model",
       "airplane low flight over George Washington Bridge",
       "flight simulation computer screen",
-      "pilots receiving master medal"
+      "pilots receiving master medal",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -118185,6 +118701,169 @@
       "뉴욕주지사",
       "기적"
     ],
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1046_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1046_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide view of an Airbus A320 gliding low over the Hudson River at sunset, with the water reflecting the aircraft and the Manhattan skyline in the background, seen from a distant riverbank perspective.",
+      "The same Airbus A320 descending just above the river surface, passengers' silhouettes visible through windows, with rescue boats approaching from the sides, captured from a low angle near the water.",
+      "A panoramic shot of the New York State Governor standing on a podium near the Hudson River, gesturing toward the sky as journalists and emergency responders gather, early morning light casting long shadows.",
+      "A formal press conference setting with the NTSB chairman at a podium, large American flags behind, and a large screen displaying a diagram of the aircraft's water landing, all captured from a side view.",
+      "The same press conference room, now focusing on a wall-mounted timeline of aviation safety milestones, with the A320 water landing highlighted, viewed from a slightly elevated angle.",
+      "A cockpit interior showing the instrument panel of an Airbus A320, with the flight hours display illuminated, and a silhouette of the captain's hand on the throttle, viewed from the back seat perspective.",
+      "A close-up of the captain's flight logbook opened to a page listing 19,663 total hours and 4,765 hours on the A320, placed on a wooden desk with a coffee mug, captured from above.",
+      "The first officer's seat in the A320 cockpit, showing a small flight bag with a single A320 manual, and a digital clock indicating 37 flight hours logged, viewed from the side of the seat.",
+      "A rear view of the first officer standing in the cabin aisle, looking out a window at the river, with a badge indicating his limited A320 experience, captured from behind his shoulders.",
+      "An exterior shot of a 1999 Airbus A320 parked on a tarmac at an airport, with its registration numbers visible, under a clear blue sky, photographed from a low ground angle.",
+      "The same A320 viewed from the opposite side of the runway, with sunlight glinting off its fuselage and a maintenance crew walking nearby, captured from a high angle.",
+      "Aerial perspective of the Airbus A320 flying just below the George Washington Bridge, the bridge's steel arches looming overhead, with the river below and cityscape in the distance.",
+      "Side view of the aircraft skimming just above the water as it passes under the George Washington Bridge, with the bridge's cables forming a dramatic backdrop, captured from a distant riverbank.",
+      "A computer simulation screen showing a flight path rerouting to LaGuardia Airport, with green lines indicating a possible safe landing, viewed from a desk with coffee cups and notes.",
+      "A side view of a flight simulation room with multiple monitors displaying the same scenario, a pilot gesturing toward the screen, and a whiteboard with calculations, captured from a corner of the room.",
+      "A ceremony hall with a large wooden plaque reading 'Master Medal' on a pedestal, surrounded by airline crew in uniform standing respectfully, viewed from the back of the audience."
+    ],
+    "ai_prompts_done": [
+      "A wide view of an Airbus A320 gliding low over the Hudson River at sunset, with the water reflecting the aircraft and the Manhattan skyline in the background, seen from a distant riverbank perspective.",
+      "The same Airbus A320 descending just above the river surface, passengers' silhouettes visible through windows, with rescue boats approaching from the sides, captured from a low angle near the water.",
+      "A panoramic shot of the New York State Governor standing on a podium near the Hudson River, gesturing toward the sky as journalists and emergency responders gather, early morning light casting long shadows.",
+      "A formal press conference setting with the NTSB chairman at a podium, large American flags behind, and a large screen displaying a diagram of the aircraft's water landing, all captured from a side view.",
+      "The same press conference room, now focusing on a wall-mounted timeline of aviation safety milestones, with the A320 water landing highlighted, viewed from a slightly elevated angle.",
+      "A cockpit interior showing the instrument panel of an Airbus A320, with the flight hours display illuminated, and a silhouette of the captain's hand on the throttle, viewed from the back seat perspective.",
+      "A close-up of the captain's flight logbook opened to a page listing 19,663 total hours and 4,765 hours on the A320, placed on a wooden desk with a coffee mug, captured from above.",
+      "The first officer's seat in the A320 cockpit, showing a small flight bag with a single A320 manual, and a digital clock indicating 37 flight hours logged, viewed from the side of the seat.",
+      "A rear view of the first officer standing in the cabin aisle, looking out a window at the river, with a badge indicating his limited A320 experience, captured from behind his shoulders.",
+      "An exterior shot of a 1999 Airbus A320 parked on a tarmac at an airport, with its registration numbers visible, under a clear blue sky, photographed from a low ground angle.",
+      "The same A320 viewed from the opposite side of the runway, with sunlight glinting off its fuselage and a maintenance crew walking nearby, captured from a high angle.",
+      "Aerial perspective of the Airbus A320 flying just below the George Washington Bridge, the bridge's steel arches looming overhead, with the river below and cityscape in the distance.",
+      "Side view of the aircraft skimming just above the water as it passes under the George Washington Bridge, with the bridge's cables forming a dramatic backdrop, captured from a distant riverbank.",
+      "A computer simulation screen showing a flight path rerouting to LaGuardia Airport, with green lines indicating a possible safe landing, viewed from a desk with coffee cups and notes.",
+      "A side view of a flight simulation room with multiple monitors displaying the same scenario, a pilot gesturing toward the screen, and a whiteboard with calculations, captured from a corner of the room.",
+      "A ceremony hall with a large wooden plaque reading 'Master Medal' on a pedestal, surrounded by airline crew in uniform standing respectfully, viewed from the back of the audience."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of an Airbus A320 gliding low over the Hudson River at sunset, with "
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same Airbus A320 descending just above the river surface, passengers' silhou"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic shot of the New York State Governor standing on a podium near the Hu"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A formal press conference setting with the NTSB chairman at a podium, large Amer"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same press conference room, now focusing on a wall-mounted timeline of aviat"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A cockpit interior showing the instrument panel of an Airbus A320, with the flig"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of the captain's flight logbook opened to a page listing 19,663 total"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The first officer's seat in the A320 cockpit, showing a small flight bag with a "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rear view of the first officer standing in the cabin aisle, looking out a wind"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An exterior shot of a 1999 Airbus A320 parked on a tarmac at an airport, with it"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same A320 viewed from the opposite side of the runway, with sunlight glintin"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aerial perspective of the Airbus A320 flying just below the George Washington Br"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Side view of the aircraft skimming just above the water as it passes under the G"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A computer simulation screen showing a flight path rerouting to LaGuardia Airpor"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of a flight simulation room with multiple monitors displaying the sa"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A ceremony hall with a large wooden plaque reading 'Master Medal' on a pedestal,"
+      }
+    ],
+    "image_queries_done": [
+      "airplane water landing Hudson River",
+      "New York governor podium",
+      "NTSB investigators water landing",
+      "pilot cockpit flight hours display",
+      "co-pilot first A320 mission",
+      "Airbus A320 1999 model",
+      "airplane low flight over George Washington Bridge",
+      "flight simulation computer screen",
+      "pilots receiving master medal",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1046_미국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1046_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "HExqzpK3IaY",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-12T17:05:06.276323+09:00"
   }
 ]
