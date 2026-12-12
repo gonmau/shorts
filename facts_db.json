@@ -117980,10 +117980,6 @@
       "오퍼레이션모닝라이트"
     ],
     "narration_user_edited": true,
-    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1043_소련_v2.mp3",
-    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1043_소련_v2_timing.json",
-    "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done",
     "ai_prompts": [
       "A cold, snowy Arctic landscape over northern Canada with a faint glowing trail of radioactive debris descending from the sky, seen from a distant hill at sunrise.",
       "A wide aerial view of the Canadian tundra showing scattered luminous fragments falling over pine forests, with the faint outline of a satellite streaking overhead.",
@@ -118138,8 +118134,6 @@
     ],
     "image_source": "commons",
     "srt_path": "/home/runner/work/shorts/shorts/videos/1043_소련.srt",
-    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1043_소련.mp4",
-    "status_v6": "video_done",
     "youtube_id": "eoEnrgRdQ8M",
     "thumb_ok": true,
     "uploaded_at": "2026-12-12T16:59:45.358500+09:00",
@@ -118190,7 +118184,14 @@
           }
         ]
       }
-    ]
+    ],
+    "redo_ts": 1797075650.2324378,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1043_소련_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1043_소련_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1043_소련.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "미국",
