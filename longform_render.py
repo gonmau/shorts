@@ -656,7 +656,7 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
     gap = min(190, int(1500 / max(1, n - 1))) if n > 1 else 0
     x0 = W // 2 - gap * (n - 1) / 2
 
-    def state(k):        # k: 활성 소재 번호(0~n-1), -1 = 소개 전, n = 소개 끝
+    def state(k, dyn=False):        # k: 활성 소재 번호(0~n-1), -1 = 소개 전, n = 소개 끝 / dyn=True 면 사진·테두리는 빼고(따로 움직임)
         lay = new_layer()
         dd = ImageDraw.Draw(lay)
         if n > 1:
@@ -681,15 +681,16 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
             a = agenda[k]
             cw, ch = 880, 495
             cx0, cy0 = (W - cw) // 2, dot_y + 90
-            im = a["img"].convert("RGB")
-            sc = max(cw / im.width, ch / im.height)
-            im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))))
-            l, t = (im.width - cw) // 2, (im.height - ch) // 2
-            thumb = im.crop((l, t, l + cw, t + ch)).convert("RGBA")
-            m = Image.new("L", (cw, ch), 0)
-            ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, ch - 1), 30, fill=255)
-            lay.paste(thumb, (cx0, cy0), m)
-            dd.rounded_rectangle((cx0, cy0, cx0 + cw, cy0 + ch), 30, outline=YELLOW, width=6)
+            if not dyn:
+                im = a["img"].convert("RGB")
+                sc = max(cw / im.width, ch / im.height)
+                im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))))
+                l, t = (im.width - cw) // 2, (im.height - ch) // 2
+                thumb = im.crop((l, t, l + cw, t + ch)).convert("RGBA")
+                m = Image.new("L", (cw, ch), 0)
+                ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, ch - 1), 30, fill=255)
+                lay.paste(thumb, (cx0, cy0), m)
+                dd.rounded_rectangle((cx0, cy0, cx0 + cw, cy0 + ch), 30, outline=YELLOW, width=6)
             f2, ls = fit_lines(dd, str(a["label"]), W - 200, 66, 36, 2)
             asc, desc = f2.getmetrics()
             yy = cy0 + ch + 34
@@ -701,9 +702,35 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
     edges = [0.3] + [m[0] for m in marks] + [marks[-1][1], dur]
     # 소개 전(제목만 + 점)
     clips.append(ImageClip(arr(state(-1))).set_start(0.3).set_duration(max(0.3, marks[0][0] - 0.3 + 0.15)).crossfadein(0.25))
+    from moviepy.editor import VideoClip
+    cw_, ch_ = 880, 495
+    mask_arr = np.zeros((ch_, cw_), np.float32)
+    _m = Image.new("L", (cw_, ch_), 0)
+    ImageDraw.Draw(_m).rounded_rectangle((0, 0, cw_ - 1, ch_ - 1), 30, fill=255)
+    mask_arr = np.asarray(_m, np.float32) / 255.0
+    border_lay = new_layer()
+    ImageDraw.Draw(border_lay).rounded_rectangle(((W - cw_) // 2, dot_y + 90, (W - cw_) // 2 + cw_, dot_y + 90 + ch_), 30, outline=YELLOW, width=6)
     for i, (s_, e_) in enumerate(marks):
         nxt = marks[i + 1][0] if i + 1 < n else e_
-        clips.append(ImageClip(arr(state(i))).set_start(s_).set_duration(max(0.5, min(dur, nxt) - s_ + 0.1)).crossfadein(0.18))
+        sd_ = max(0.5, min(dur, nxt) - s_ + 0.1)
+        clips.append(ImageClip(arr(state(i, dyn=True))).set_start(s_).set_duration(sd_).crossfadein(0.18))
+        big_ = agenda[i]["img"].convert("RGB")
+        sc_ = max(cw_ * 1.2 / big_.width, ch_ * 1.2 / big_.height)
+        big_ = big_.resize((max(1, int(big_.width * sc_)), max(1, int(big_.height * sc_))))
+        sign_ = 1 if i % 2 == 0 else -1                     # 소재마다 확대 / 이동 방향을 바꿔 계속 움직이게
+
+        def _tf(t, big_=big_, sd_=sd_, sign_=sign_):
+            p_ = min(max(t / max(sd_, 0.1), 0.0), 1.0)
+            z = 1.0 + 0.16 * p_
+            ww, hh = cw_ * 1.2 / z, ch_ * 1.2 / z
+            cx_ = big_.width / 2 + sign_ * (p_ - 0.5) * (big_.width - ww) * 0.8
+            cy_ = big_.height / 2
+            box = (cx_ - ww / 2, cy_ - hh / 2, cx_ + ww / 2, cy_ + hh / 2)
+            return np.asarray(big_.crop(tuple(int(v) for v in box)).resize((cw_, ch_), Image.BILINEAR))
+
+        tc_ = VideoClip(_tf, duration=sd_).set_mask(VideoClip(lambda t: mask_arr, ismask=True, duration=sd_)).set_start(s_).set_position(((W - cw_) // 2, dot_y + 90)).crossfadein(0.18)
+        clips.append(tc_)
+        clips.append(ImageClip(arr(border_lay)).set_start(s_).set_duration(sd_).crossfadein(0.18))
     clips.append(ImageClip(arr(state(n))).set_start(marks[-1][1]).set_duration(max(0.3, dur - marks[-1][1])).crossfadein(0.25))
     final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.3)
     final = final.set_audio(padded_audio(audio, dur, 0.3) if audio else silent(dur))
@@ -865,6 +892,25 @@ class Ov:
         frame[ya:yb, xa:xb] = (reg * (1 - a) + rgb * a).astype(np.uint8)
 
 
+_ANIM_BG = None
+
+
+def _anim_canvas(spec, lt, d, fr):
+    """애니메이션 그래픽을 16:9 화면 가운데(880x880)에 올린다. 앞뒤 0.35초는 원래 화면과 섞는다."""
+    global _ANIM_BG
+    import anim_info as AI
+    if _ANIM_BG is None:
+        yy, xx = np.mgrid[0:H, 0:W]
+        v = 1 - 0.35 * (((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+        _ANIM_BG = np.stack([10 * v, 14 * v, 28 * v], -1).clip(0, 255).astype(np.uint8)
+    p = min(lt / max(d * 0.82, 0.01), 1.0)
+    g = AI.frame(spec, p).resize((880, 880), Image.LANCZOS)
+    cv = _ANIM_BG.copy()
+    cv[30:910, (W - 880) // 2:(W + 880) // 2] = np.asarray(g.convert("RGB"))
+    a = min(1.0, lt / 0.35, max(0.0, (d - lt) / 0.35))
+    return (fr.astype(np.float32) * (1 - a) + cv.astype(np.float32) * a).astype(np.uint8) if a < 1.0 else cv
+
+
 def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=True):
     """rec: dict(narration, audio, timing, keywords, compare). -> (길이, 자막 조각 목록, 첫 사진)"""
     import build_video as B
@@ -1012,6 +1058,24 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
     except Exception as e_:
         print(f"    [시각 자료 건너뜀] {type(e_).__name__}: {e_}", flush=True)
 
+    anim_win = []
+    try:   # 움직이는 인포그래픽(숫자·막대·타임라인·지도 이동선): 정한 문장 구간 동안 화면을 채운다(현재 대본과 대조, 안 맞으면 생략)
+        import anim_info as AI
+        for a_ in rec.get("anim") or []:
+            if a_.get("on") is False or not AI.verify(a_, narr):
+                continue
+            s_ = max(1, min(int(a_.get("s") or 1), len(sents)))
+            e_ = max(s_, min(int(a_.get("e") or s_), len(sents)))
+            t0 = sent_time(s_)
+            t1 = min(dur, (sent_time(e_ + 1) if e_ < len(sents) else dur))
+            t1 = min(max(t1, t0 + 3.0), dur)
+            if t1 - t0 >= 2.5:
+                anim_win.append((t0, t1, a_))
+    except Exception as e_:
+        print(f"    [움직이는 그래픽 건너뜀] {type(e_).__name__}: {e_}", flush=True)
+    if anim_win:
+        print(f"    움직이는 그래픽 {len(anim_win)}개: " + ", ".join(f"{a['kind']} {t0:.0f}~{t1:.0f}s" for t0, t1, a in anim_win), flush=True)
+
     kws_ = sorted(rec.get("keywords") or [], key=lambda k: int(k["sentence"]))
     max_kw = max(2, int(round(dur / 35.0)))          # 약 35초에 1개 (110초 챕터면 3개): 필요한 만큼만
     if len(kws_) > max_kw:                           # 많으면 처음·끝을 포함해 고르게 솎아냄
@@ -1031,6 +1095,8 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
             continue
         if any(a - 1.0 < t0 < b + 0.3 for a, b in vis_win):
             continue
+        if any(a - 1.0 < t0 < b + 0.3 for a, b, _ in anim_win):
+            continue
         layer, _pos = keyword_img(kw["text"])
         kd = min(2.8, dur - t0 - 0.2)
         ovs.append(Ov(layer, t0, t0 + kd, fi=0.25, fo=0.3, slide=90))
@@ -1048,6 +1114,10 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         for (a0, b0), rgb, al in zip(bands, hud_rgb, hud_a):
             reg = fr[a0:b0].astype(np.float32)
             fr[a0:b0] = (reg * (1 - al) + rgb * al).astype(np.uint8)
+        for a0, b0, sp in anim_win:
+            if a0 <= t < b0:
+                fr = _anim_canvas(sp, t - a0, b0 - a0, fr)
+                break
         for o in ovs:
             o.apply(fr, t)
         return fr

@@ -210,7 +210,35 @@ def frame_route(spec, p):
     return im
 
 
-KINDS = {"counter": frame_counter, "timeline": frame_timeline, "route": frame_route}
+
+# ------------------------------------------------------------------ 막대 비교
+def frame_bars(spec, p):
+    """rows: [{"label","value","unit"}] 같은 단위의 값을 가로 막대로 비교(최대값 기준). 막대가 차례로 자라며 숫자가 올라간다."""
+    im = Image.new("RGB", (S, S), BG)
+    d = ImageDraw.Draw(im)
+    _title(d, spec.get("title"))
+    rows = (spec.get("rows") or [])[:4]
+    n = max(len(rows), 1)
+    vmax = float(spec.get("max") or max([float(r.get("value") or 0) for r in rows] + [1]))
+    top, bot = 190, S - 80
+    band = (bot - top) / n
+    cols = [SKY, RED, YEL, (120, 220, 140)]
+    for k, r in enumerate(rows):
+        a = _ease((p - k * 0.18) / 0.6)
+        cy = top + band * k
+        v = float(r.get("value") or 0)
+        lab = str(r.get("label") or "")
+        _text_c(d, (90, cy + 36), lab, _fit(lab, 60, S - 180), WHITE, anchor="lm", stroke=3)
+        by = cy + 86
+        bh = min(120, band * 0.42)
+        d.rounded_rectangle((90, by, S - 90, by + bh), 14, fill=(34, 44, 76))
+        w = max((S - 180) * (v / vmax) * a, 18)
+        d.rounded_rectangle((90, by, 90 + w, by + bh), 14, fill=cols[k % 4])
+        txt = _fmt(v * a, int(r.get("dec") or 0)) + (" " + str(r.get("unit") or "") if r.get("unit") else "")
+        _text_c(d, (S - 100, by + bh + 40), txt, _fit(txt, 78, S - 200), cols[k % 4], anchor="rm", stroke=3)
+    return im
+
+KINDS = {"counter": frame_counter, "timeline": frame_timeline, "route": frame_route, "bars": frame_bars}
 
 
 def frame(spec, p):
