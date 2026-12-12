@@ -173,12 +173,12 @@ def list_videos(yt):
             break
     out = []
     for k in range(0, len(ids), 50):
-        r = yt.videos().list(part="snippet,status", id=",".join(ids[k:k + 50])).execute()
+        r = yt.videos().list(part="snippet,status,statistics", id=",".join(ids[k:k + 50])).execute()
         for x in r["items"]:
             sn, st = x["snippet"], x["status"]
             out.append({"id": x["id"], "title": sn.get("title", ""), "description": sn.get("description", ""),
                         "published": sn.get("publishedAt", ""), "privacy": st.get("privacyStatus", ""),
-                        "publishAt": st.get("publishAt", "")})
+                        "publishAt": st.get("publishAt", ""), "views": int((x.get("statistics") or {}).get("viewCount") or 0)})
     return out
 
 
@@ -198,6 +198,14 @@ def main():
     yt = build("youtube", "v3", credentials=c, cache_discovery=False)
     vids = list_videos(yt)
     print(f"채널 영상 {len(vids)}개")
+    try:                                   # 분석 API 는 1~2일 늦으므로, 방금 올린 영상은 Data API 조회수를 따로 저장
+        import datetime as _dt
+        cut = (_dt.datetime.utcnow() - _dt.timedelta(days=10)).strftime("%Y-%m-%d")
+        rv = {v["id"]: {"title": v["title"][:40], "published": v["published"][:10], "privacy": v["privacy"], "views": v.get("views")}
+              for v in vids if v["published"][:10] >= cut}
+        Path("recent_views.json").write_text(json.dumps({"updated": _dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M"), "videos": rv}, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception as e:
+        print(f"  최근 조회수 저장 실패 {type(e).__name__}")
     db = json.loads(DB.read_text(encoding="utf-8"))
     by_id = {v["id"]: v for v in vids}
 
