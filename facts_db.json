@@ -117698,7 +117698,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T09:32:31+00:00",
     "narration": "하와이에서는 스팸이 해마다 700만 캔씩 팔립니다. 스팸은 1937년 7월 5일 호멜이 출시한 통조림입니다. 주재료는 돼지고기와 햄, 소금, 물, 변성 감자 전분, 설탕, 아질산나트륨입니다. 이름은 공모전으로 정해졌고, 우승한 켄 디아그노는 상금 100달러를 받았습니다. 제2차 세계대전이 끝나기 전까지 스팸은 엄청난 양이 군대에 공급되었습니다. 하와이에서는 스팸을 밥 위에 올려 김으로 감싼 스팸 무스비가 대표 음식이 되었습니다. 스팸을 포르타지 스테이크라고 부르기도 합니다. 지금은 48개국에서 팔리고, 100개국 이상에서 상표가 등록되어 있습니다. 영국 코미디 몬티 파이튼의 스케치는 스팸이라는 단어를 전자 메일 스팸의 이름으로 만들었습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117747,7 +117747,14 @@
       "Spam musubi Hawaiian snack",
       "Spam porta steak",
       "Spam sold 48 countries",
-      "Monty Python spam sketch"
+      "Monty Python spam sketch",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -117757,7 +117764,170 @@
       "켄디아그노",
       "제2차세계대전"
     ],
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1040_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1040_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A bustling Hawaiian street market at sunset, rows of stalls displaying towering stacks of canned Spam boxes, tourists and locals walking among them, distant volcano silhouette.",
+      "A panoramic view of a Hawaiian beachfront picnic area, dozens of picnic tables covered with red-and-white checkered cloths, each topped with open Spam cans and tropical fruit, waves crashing in background.",
+      "An 1930s style kitchen showroom with a polished wooden counter, a vintage Hormel advertisement poster for Spam dated July 5, 1937, and a brass can opener beside a newly opened Spam can.",
+      "A close-up (but not facial) of a laboratory-like table showing raw pork, ham slices, salt crystals, a bowl of water, a sack of modified potato starch, sugar granules, and a small jar of sodium nitrite, all labeled with generic icons.",
+      "A rustic farmhouse pantry scene, hanging bundles of pork, a cured ham hanging from a beam, jars of salt and sugar, a sack of potato starch, and a glass container of sodium nitrite on a wooden shelf.",
+      "A 1950s community hall stage with a banner reading \"Spam Naming Contest\", a podium with a microphone, and a man in a suit receiving a $100 check from a judge, audience clapping from the side.",
+      "A vintage newspaper office with a typewriter, a printed contest announcement on the wall, and a young man named Ken Diagno holding a $100 bill, smiling, while coworkers look on.",
+      "A World War II army mess tent, rows of metal tables laden with open Spam cans, soldiers in uniform eating from them, a large American flag fluttering nearby.",
+      "A 1940s military cargo ship deck, crates labeled \"Spam\" being unloaded onto a dock, soldiers in helmets loading the cans onto trucks, with a distant warplane overhead.",
+      "A Hawaiian luau scene at dusk, a long table covered with banana leaves, a plate of Spam musubi—rice topped with a slice of Spam wrapped in nori—surrounded by smiling guests.",
+      "A busy Honolulu street food stall at night, neon signs, a chef assembling Spam musubi behind the counter, steam rising, and a line of customers waiting.",
+      "A modern kitchen with a sizzling skillet, a steak labeled \"Spam Portage Steak\" being flipped, herbs scattered, and a plated dish presented on a rustic wooden board.",
+      "A world map mural in a corporate office, pins marking 48 countries, with a shelf of Spam cans from various nations, and trademark certificates displayed on a glass case.",
+      "A sleek retail aisle in a multinational supermarket, aisles filled with Spam cans from different countries, a shopper reaching for a can, with signage showing over 100 trademark logos.",
+      "A 1970s British TV studio set, a comedy troupe performing a sketch with a giant inflatable Spam can, audience laughing, and a vintage television camera capturing the scene.",
+      "A retro living room with a television playing a Monty Python sketch, a family on a couch reacting, and a mailbox overflowing with junk email titled \"Spam\" on the coffee table."
+    ],
+    "ai_prompts_done": [
+      "A bustling Hawaiian street market at sunset, rows of stalls displaying towering stacks of canned Spam boxes, tourists and locals walking among them, distant volcano silhouette.",
+      "A panoramic view of a Hawaiian beachfront picnic area, dozens of picnic tables covered with red-and-white checkered cloths, each topped with open Spam cans and tropical fruit, waves crashing in background.",
+      "An 1930s style kitchen showroom with a polished wooden counter, a vintage Hormel advertisement poster for Spam dated July 5, 1937, and a brass can opener beside a newly opened Spam can.",
+      "A close-up (but not facial) of a laboratory-like table showing raw pork, ham slices, salt crystals, a bowl of water, a sack of modified potato starch, sugar granules, and a small jar of sodium nitrite, all labeled with generic icons.",
+      "A rustic farmhouse pantry scene, hanging bundles of pork, a cured ham hanging from a beam, jars of salt and sugar, a sack of potato starch, and a glass container of sodium nitrite on a wooden shelf.",
+      "A 1950s community hall stage with a banner reading \"Spam Naming Contest\", a podium with a microphone, and a man in a suit receiving a $100 check from a judge, audience clapping from the side.",
+      "A vintage newspaper office with a typewriter, a printed contest announcement on the wall, and a young man named Ken Diagno holding a $100 bill, smiling, while coworkers look on.",
+      "A World War II army mess tent, rows of metal tables laden with open Spam cans, soldiers in uniform eating from them, a large American flag fluttering nearby.",
+      "A 1940s military cargo ship deck, crates labeled \"Spam\" being unloaded onto a dock, soldiers in helmets loading the cans onto trucks, with a distant warplane overhead.",
+      "A Hawaiian luau scene at dusk, a long table covered with banana leaves, a plate of Spam musubi—rice topped with a slice of Spam wrapped in nori—surrounded by smiling guests.",
+      "A busy Honolulu street food stall at night, neon signs, a chef assembling Spam musubi behind the counter, steam rising, and a line of customers waiting.",
+      "A modern kitchen with a sizzling skillet, a steak labeled \"Spam Portage Steak\" being flipped, herbs scattered, and a plated dish presented on a rustic wooden board.",
+      "A world map mural in a corporate office, pins marking 48 countries, with a shelf of Spam cans from various nations, and trademark certificates displayed on a glass case.",
+      "A sleek retail aisle in a multinational supermarket, aisles filled with Spam cans from different countries, a shopper reaching for a can, with signage showing over 100 trademark logos.",
+      "A 1970s British TV studio set, a comedy troupe performing a sketch with a giant inflatable Spam can, audience laughing, and a vintage television camera capturing the scene.",
+      "A retro living room with a television playing a Monty Python sketch, a family on a couch reacting, and a mailbox overflowing with junk email titled \"Spam\" on the coffee table."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling Hawaiian street market at sunset, rows of stalls displaying towering "
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a Hawaiian beachfront picnic area, dozens of picnic tables c"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An 1930s style kitchen showroom with a polished wooden counter, a vintage Hormel"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up (but not facial) of a laboratory-like table showing raw pork, ham sli"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rustic farmhouse pantry scene, hanging bundles of pork, a cured ham hanging fr"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1950s community hall stage with a banner reading \"Spam Naming Contest\", a podi"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A vintage newspaper office with a typewriter, a printed contest announcement on "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A World War II army mess tent, rows of metal tables laden with open Spam cans, s"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1940s military cargo ship deck, crates labeled \"Spam\" being unloaded onto a do"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A Hawaiian luau scene at dusk, a long table covered with banana leaves, a plate "
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A busy Honolulu street food stall at night, neon signs, a chef assembling Spam m"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern kitchen with a sizzling skillet, a steak labeled \"Spam Portage Steak\" b"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A world map mural in a corporate office, pins marking 48 countries, with a shelf"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sleek retail aisle in a multinational supermarket, aisles filled with Spam can"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1970s British TV studio set, a comedy troupe performing a sketch with a giant "
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A retro living room with a television playing a Monty Python sketch, a family on"
+      }
+    ],
+    "image_queries_done": [
+      "Hawaii spam cans",
+      "1937 Spam can",
+      "Spam ingredients pork ham",
+      "Spam name contest prize",
+      "World War II army spam",
+      "Spam musubi Hawaiian snack",
+      "Spam porta steak",
+      "Spam sold 48 countries",
+      "Monty Python spam sketch",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1040_미국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1040_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "jpFVkpaZ9DA",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-13T00:15:32.552059+09:00"
   },
   {
     "country": "영국",
@@ -117774,7 +117944,7 @@
     "confidence": "source",
     "created_at": "2026-12-11T09:33:17+00:00",
     "narration": "선장 한 명과 충성파 18명이 작은 배 하나에 실려 바다 한가운데로 쫓겨났습니다. 1789년 4월 28일 남태평양에서 일어난 바운티호의 반란입니다. 선원들은 플레처 크리스천의 지휘로 선장 윌리엄 블라이를 추방했습니다. 바운티호는 1787년 타히티의 빵나무 열매를 서인도 제도로 옮기려고 영국을 떠난 배였습니다. 선원들은 타히티에서 5개월을 머물며 현지인들과 관계를 맺었고, 규율에 순응하지 않게 되었습니다. 반란 뒤 블라이 일행은 3,500해리, 약 6,500km를 항해해 영국에 도착했습니다. 크리스천 일행은 피트케언 섬에 정착했습니다. 그러나 1808년까지 살아남은 사람은 존 애덤스 한 명뿐이었습니다. 그래도 정착한 반란자와 타히티인의 후손들은 21세기까지 그 섬에 살아왔습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117823,7 +117993,14 @@
       "3500 nautical miles journey",
       "Pitcairn Island settlement",
       "sole survivor island",
-      "modern island descendants"
+      "modern island descendants",
+      "품질 파이프라인: 위키 인용구",
+      "United Kingdom landmark",
+      "United Kingdom culture",
+      "United Kingdom street",
+      "United Kingdom people",
+      "United Kingdom skyline",
+      "United Kingdom nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -117833,7 +118010,170 @@
       "타히티",
       "피트케언섬"
     ],
-    "narration_user_edited": true
+    "narration_user_edited": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1041_영국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1041_영국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A small open launch with a lone captain and eighteen loyal crew members rowing away into a vast, calm ocean under a cloudy sky, seen from a low angle behind the boat.",
+      "The same launch from a distant aerial view, the tiny vessel isolated on endless blue water with distant horizon, emphasizing isolation.",
+      "A dramatic sunrise over the South Pacific on April 28, 1789, with a fleet of ships silhouetted on the horizon, hinting at the upcoming mutiny.",
+      "A close-up of a weathered 18th‑century map of the South Pacific spread on a wooden table, the date 28 April 1789 marked with a red ink circle.",
+      "Sailors gathered on deck under a tattered British flag, following Fletcher Christian who points toward the helm where Captain William Bligh stands, seen from the stern.",
+      "A wide view of the deck showing sailors turning their backs on a solitary figure of Captain Bligh, while Fletcher Christian stands at the rail, the sea behind them.",
+      "The HMS Bounty anchored near Tahiti's shore in 1787, with crew unloading baskets of breadfruit under tropical palm trees, depicted from a side view.",
+      "A panoramic scene of the Bounty sailing away from Tahiti, the island fading behind, with visible cargo of breadfruit crates on deck.",
+      "Sailors lounging on a Tahitian beach, interacting with locals, dancing and sharing food, the scene bathed in warm sunset light, viewed from a distance.",
+      "A bustling Tahitian village with European sailors mingling among huts, trading goods, and laughing, captured from a high angle showing the cultural exchange.",
+      "A lone open boat navigating a vast ocean, the crew of Bligh charting a course over 3,500 nautical miles, with a distant coastline of England on the horizon.",
+      "An 18th‑century chart overlay showing a dotted line tracing a 6,500 km voyage from the South Pacific back to England, with tiny ship icons along the route.",
+      "A small, rugged settlement on Pitcairn Island with makeshift huts and a modest garden, the mutineers' flag fluttering, seen from a hill overlooking the coast.",
+      "A solitary elderly figure standing on a cliff overlooking Pitcairn Island in 1808, the lone survivor John Adams, silhouetted against a stormy sky.",
+      "A lone elderly figure standing on a cliff overlooking Pitcairn Island in 1808, the lone survivor John Adams, silhouetted against a stormy sky.",
+      "A modern aerial view of Pitcairn Island showing a blend of historic stone cottages and contemporary homes, indicating continuous habitation by descendants."
+    ],
+    "ai_prompts_done": [
+      "A small open launch with a lone captain and eighteen loyal crew members rowing away into a vast, calm ocean under a cloudy sky, seen from a low angle behind the boat.",
+      "The same launch from a distant aerial view, the tiny vessel isolated on endless blue water with distant horizon, emphasizing isolation.",
+      "A dramatic sunrise over the South Pacific on April 28, 1789, with a fleet of ships silhouetted on the horizon, hinting at the upcoming mutiny.",
+      "A close-up of a weathered 18th‑century map of the South Pacific spread on a wooden table, the date 28 April 1789 marked with a red ink circle.",
+      "Sailors gathered on deck under a tattered British flag, following Fletcher Christian who points toward the helm where Captain William Bligh stands, seen from the stern.",
+      "A wide view of the deck showing sailors turning their backs on a solitary figure of Captain Bligh, while Fletcher Christian stands at the rail, the sea behind them.",
+      "The HMS Bounty anchored near Tahiti's shore in 1787, with crew unloading baskets of breadfruit under tropical palm trees, depicted from a side view.",
+      "A panoramic scene of the Bounty sailing away from Tahiti, the island fading behind, with visible cargo of breadfruit crates on deck.",
+      "Sailors lounging on a Tahitian beach, interacting with locals, dancing and sharing food, the scene bathed in warm sunset light, viewed from a distance.",
+      "A bustling Tahitian village with European sailors mingling among huts, trading goods, and laughing, captured from a high angle showing the cultural exchange.",
+      "A lone open boat navigating a vast ocean, the crew of Bligh charting a course over 3,500 nautical miles, with a distant coastline of England on the horizon.",
+      "An 18th‑century chart overlay showing a dotted line tracing a 6,500 km voyage from the South Pacific back to England, with tiny ship icons along the route.",
+      "A small, rugged settlement on Pitcairn Island with makeshift huts and a modest garden, the mutineers' flag fluttering, seen from a hill overlooking the coast.",
+      "A solitary elderly figure standing on a cliff overlooking Pitcairn Island in 1808, the lone survivor John Adams, silhouetted against a stormy sky.",
+      "A lone elderly figure standing on a cliff overlooking Pitcairn Island in 1808, the lone survivor John Adams, silhouetted against a stormy sky.",
+      "A modern aerial view of Pitcairn Island showing a blend of historic stone cottages and contemporary homes, indicating continuous habitation by descendants."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A small open launch with a lone captain and eighteen loyal crew members rowing a"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same launch from a distant aerial view, the tiny vessel isolated on endless "
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic sunrise over the South Pacific on April 28, 1789, with a fleet of shi"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of a weathered 18th‑century map of the South Pacific spread on a wood"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sailors gathered on deck under a tattered British flag, following Fletcher Chris"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of the deck showing sailors turning their backs on a solitary figure"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The HMS Bounty anchored near Tahiti's shore in 1787, with crew unloading baskets"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic scene of the Bounty sailing away from Tahiti, the island fading behi"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sailors lounging on a Tahitian beach, interacting with locals, dancing and shari"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling Tahitian village with European sailors mingling among huts, trading g"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lone open boat navigating a vast ocean, the crew of Bligh charting a course ov"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An 18th‑century chart overlay showing a dotted line tracing a 6,500 km voyage fr"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A small, rugged settlement on Pitcairn Island with makeshift huts and a modest g"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solitary elderly figure standing on a cliff overlooking Pitcairn Island in 180"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lone elderly figure standing on a cliff overlooking Pitcairn Island in 1808, t"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern aerial view of Pitcairn Island showing a blend of historic stone cottag"
+      }
+    ],
+    "image_queries_done": [
+      "captain with eighteen crew",
+      "South Pacific 1789 mutiny",
+      "mutineer leader rebellion",
+      "Bounty ship Tahiti voyage",
+      "Tahiti island settlement",
+      "3500 nautical miles journey",
+      "Pitcairn Island settlement",
+      "sole survivor island",
+      "modern island descendants",
+      "품질 파이프라인: 위키 인용구",
+      "United Kingdom landmark",
+      "United Kingdom culture",
+      "United Kingdom street",
+      "United Kingdom people",
+      "United Kingdom skyline",
+      "United Kingdom nature"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1041_영국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1041_영국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "xsMA1vwZ6pg",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-13T00:17:13.637033+09:00"
   },
   {
     "country": "영국",
