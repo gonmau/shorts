@@ -118142,7 +118142,55 @@
     "status_v6": "video_done",
     "youtube_id": "eoEnrgRdQ8M",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-12T16:59:45.358500+09:00"
+    "uploaded_at": "2026-12-12T16:59:45.358500+09:00",
+    "anim": [
+      {
+        "kind": "counter",
+        "s": 4,
+        "e": 4,
+        "title": "핵반응로 고농축 우라늄",
+        "rows": [
+          {
+            "label": "고농축 우라늄",
+            "value": 50,
+            "unit": "킬로그램"
+          }
+        ]
+      },
+      {
+        "kind": "route",
+        "s": 6,
+        "e": 6,
+        "title": "파편이 떨어진 구간",
+        "points": [
+          {
+            "name": "그레이트슬레이브호",
+            "lat": 61.5,
+            "lon": -114.0
+          },
+          {
+            "name": "베이커호",
+            "lat": 64.3,
+            "lon": -96.1
+          }
+        ],
+        "label": "약 600킬로미터",
+        "pad": 0.5
+      },
+      {
+        "kind": "counter",
+        "s": 7,
+        "e": 7,
+        "title": "수색한 면적",
+        "rows": [
+          {
+            "label": "오퍼레이션 모닝 라이트",
+            "value": 124000,
+            "unit": "제곱킬로미터"
+          }
+        ]
+      }
+    ]
   },
   {
     "country": "미국",

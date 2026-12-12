@@ -932,6 +932,32 @@ def build_one(idx, item):
     except Exception as e:
         print(f"  편집 포인트 적용 실패: {type(e).__name__}: {e}")
 
+    # 움직이는 인포그래픽 장면(item["anim"]): 정한 문장 구간 동안 이미지 영역을 숫자·타임라인·지도 이동선으로 채운다
+    try:
+        import anim_info as AI
+        _sents = split_sentences(script)
+        _tot = sum(_nospace(x) for x in _sents) or 1
+        for k_, sp_ in enumerate(item.get("anim") or [], 1):
+            if sp_.get("on") is False:
+                continue
+            if not AI.verify(sp_, script):
+                print(f"  움직이는 그래픽 {k_} 건너뜀: 현재 대본과 맞지 않는 숫자")
+                continue
+            s_ = min(max(1, int(sp_.get("s") or 1)), len(_sents))
+            e_ = min(max(s_, int(sp_.get("e") or s_)), len(_sents))
+            t0_ = time_at_fraction(sum(_nospace(x) for x in _sents[:s_ - 1]) / _tot, timings)
+            t1_ = time_at_fraction(sum(_nospace(x) for x in _sents[:e_]) / _tot, timings)
+            t1_ = min(max(t1_, t0_ + 2.5), audio_duration)
+            d_ = t1_ - t0_
+
+            def _af(t, sp_=sp_, d_=d_):
+                return np.asarray(AI.frame(sp_, min(t / max(d_ * 0.85, 0.01), 1.0)), dtype=np.uint8)
+
+            scene_clips.append(VideoClip(_af, duration=d_).set_start(t0_).set_position((IMG_BOX[0], IMG_BOX[1])))
+            print(f"  움직이는 그래픽 {k_}: {sp_.get('kind')} {t0_:.1f}s~{t1_:.1f}s")
+    except Exception as e:
+        print(f"  움직이는 그래픽 적용 실패: {type(e).__name__}: {e}")
+
     # 배경 템플릿(프로필/제목/크레딧/하단바) + 이미지 박스 + 모서리 오버레이
     title1, title2 = split_title(item)
     template = make_template(
