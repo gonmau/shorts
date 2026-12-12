@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-12 20:45:59 (KST) · 기록 2831건 · 소재 1047개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-13 00:17:24 (KST) · 기록 2832건 · 소재 1047개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 87 | 14 | 10시간 15분 |
-| 쇼츠 | 158 | 12 | 12시간 17분 |
+| 쇼츠 | 159 | 12 | 12시간 17분 |
 | 코드업데이트 | 169 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-13
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 00:17 | Actions | 쇼츠 | culture-shorts-pipeline #171 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/48988989234 |
 
 ### 2026-12-12
 
@@ -1330,31 +1336,3 @@
 | 07:59 | PC | trend_research | trend_research.py --yt 세계는 지금, 핫 이슈, 금융,전쟁 --days 30 --reddit issue, money, war, ai --wiki --analyze --max-units 3000 | ✅ | 19초 |  |
 | 07:58 | PC | 코드업데이트 | gonmau/shorts: 1개 (trend_research.py) | ✅ |  |  |
 | 07:56 | PC | trend_research | trend_research.py --yt 세계는 지금, 핫 이슈, 금융,전쟁 --days 30 --reddit issue, money, war, ai --wiki --analyze --max-units 3000 | ❌ failed | 32초 |     obj, end = self.scan_once(s, idx)                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ','  |
-
-### 2026-11-13
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 23:50 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 1분 41초 |  |
-| 23:47 | PC | audience | audience.py --tag-new --limit 60 | ✅ | 2분 28초 |  |
-| 23:44 | PC | trend_research | trend_research.py --yt 돈 --days 30 --reddit todayilearned,travel,Damnthatsinteresting --wiki --analyze --max-units 3000 | ❌ failed | 22초 |     obj, end = self.scan_once(s, idx)                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ','  |
-| 23:36 | PC | generate_script | generate_script.py --limit 1 --start 578 | ✅ | 6초 |  |
-| 23:36 | PC | export_review | export_review.py --limit 1 --start 578 | ✅ | 0초 |  |
-| 23:36 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 23:36 | PC | redo_videos | redo_videos.py --script --indexes 578 | ✅ | 0초 |  |
-| 23:36 | PC | approve | approve.py --limit 1 --start 578 | ✅ | 0초 |  |
-| 23:36 | PC | promote_ready | promote_ready.py --start 578 | ✅ | 0초 |  |
-| 23:27 | PC | generate_script | generate_script.py --limit 1 --start 578 | ✅ | 12초 |  |
-| 23:27 | PC | export_review | export_review.py --limit 1 --start 578 | ✅ | 0초 |  |
-| 23:26 | PC | approve | approve.py --limit 1 --start 578 | ✅ | 0초 |  |
-| 23:26 | PC | promote_ready | promote_ready.py --start 578 | ✅ | 0초 |  |
-| 23:26 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 23:19 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 3분 5초 |  |
-| 23:14 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 27초 |  |
-| 23:09 | PC | trend_research | trend_research.py --yt 세계 문화 상식, 나라별 금기, 해외 풍습 --days 30 --reddit todayilearned,travel,Damnthatsinteresting --wiki --analyze --max-units 3000 | ❌ failed | 27초 |     obj, end = self.scan_once(s, idx)                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ','  |
-| 22:58 | PC | check_uploads | check_uploads.py --clear-missing | ✅ | 6초 |  |
-| 22:58 | PC | check_uploads | check_uploads.py | ✅ | 6초 |  |
-| 22:57 | PC | cleanup_media | cleanup_media.py --delete --clips --rejected | ✅ | 1초 |  |
-| 22:57 | PC | cleanup_media | cleanup_media.py --clips --rejected | ✅ | 0초 |  |
-| 22:57 | PC | cleanup_media | cleanup_media.py --rejected | ✅ | 1초 |  |
-| 22:54 | PC | check_uploads | check_uploads.py | ✅ | 7초 |  |
