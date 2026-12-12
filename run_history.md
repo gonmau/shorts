@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-11 18:54:32 (KST) · 기록 2829건 · 소재 1042개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-12 17:05:21 (KST) · 기록 2830건 · 소재 1047개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 87 | 14 | 10시간 15분 |
-| 쇼츠 | 156 | 12 | 12시간 17분 |
+| 쇼츠 | 157 | 12 | 12시간 17분 |
 | 코드업데이트 | 169 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-12
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 17:05 | Actions | 쇼츠 | culture-shorts-pipeline #169 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/48948159875 |
 
 ### 2026-12-11
 
@@ -1351,49 +1357,3 @@
 | 22:57 | PC | cleanup_media | cleanup_media.py --clips --rejected | ✅ | 0초 |  |
 | 22:57 | PC | cleanup_media | cleanup_media.py --rejected | ✅ | 1초 |  |
 | 22:54 | PC | check_uploads | check_uploads.py | ✅ | 7초 |  |
-
-### 2026-11-12
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 13:25 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 603 | ✅ | 0초 |  |
-| 13:25 | PC | build_video | build_video.py --limit 1 --start 603 --channel gonmauY --handle @gonmauY | ✅ | 11분 14초 |  |
-| 13:14 | PC | generate_tts | generate_tts.py --limit 1 --start 603 | ✅ | 2초 |  |
-| 13:13 | PC | fetch_images | fetch_images.py --limit 1 --start 603 --any | ✅ | 0초 |  |
-| 13:13 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 603 | ✅ | 1초 |  |
-| 13:13 | PC | generate_script | generate_script.py --limit 1 --start 603 | ✅ | 8초 |  |
-| 13:13 | PC | export_review | export_review.py --limit 1 --start 603 | ✅ | 0초 |  |
-| 13:13 | PC | promote_ready | promote_ready.py --start 603 | ✅ | 0초 |  |
-| 13:13 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 13:13 | PC | redo_videos | redo_videos.py --indexes 603 | ✅ | 0초 |  |
-| 13:13 | PC | approve | approve.py --limit 1 --start 603 | ✅ | 0초 |  |
-| 13:04 | PC | upload_to_youtube | upload_to_youtube.py --indexes 603 --daily-max 20 | ✅ | 21초 |  |
-| 13:03 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 603 | ✅ | 1초 |  |
-| 12:58 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 603 | ✅ | 1초 |  |
-| 12:58 | PC | build_video | build_video.py --index 603 --channel gonmauY --handle @gonmauY | ✅ | 10분 40초 |  |
-| 12:48 | PC | generate_script | generate_script.py --extras-only --index 603 | ✅ | 1초 |  |
-| 12:48 | PC | promote_ready | promote_ready.py --start 603 | ✅ | 0초 |  |
-| 12:48 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 12:48 | PC | redo_videos | redo_videos.py --indexes 603 | ✅ | 0초 |  |
-| 12:46 | PC | 코드업데이트 | gonmau/shorts: 2개 (build_video.py, infographic.py) | ✅ |  |  |
-| 12:39 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 603 | ✅ | 1초 |  |
-| 12:39 | PC | build_video | build_video.py --limit 1 --start 603 --channel gonmauY --handle @gonmauY | ✅ | 10분 24초 |  |
-| 12:28 | PC | generate_tts | generate_tts.py --limit 1 --start 603 | ✅ | 12초 |  |
-| 12:28 | PC | fetch_images | fetch_images.py --limit 1 --start 603 --any | ✅ | 1분 5초 |  |
-| 12:27 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 603 | ✅ | 1초 |  |
-| 12:27 | PC | generate_script | generate_script.py --limit 1 --start 603 | ✅ | 2분 6초 |  |
-| 12:27 | PC | export_review | export_review.py --limit 1 --start 603 | ✅ | 0초 |  |
-| 12:25 | PC | promote_ready | promote_ready.py --start 603 | ✅ | 0초 |  |
-| 12:25 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 12:25 | PC | approve | approve.py --limit 1 --start 603 | ✅ | 0초 |  |
-| 12:24 | PC | infographic | infographic.py --index 603 --force | ✅ | 3초 |  |
-| 12:23 | PC | generate_script | generate_script.py --limit 1 --start 603 | ✅ | 8초 |  |
-| 12:23 | PC | export_review | export_review.py --limit 1 --start 603 | ✅ | 0초 |  |
-| 12:22 | PC | promote_ready | promote_ready.py --start 603 | ✅ | 0초 |  |
-| 12:22 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 12:22 | PC | approve | approve.py --limit 1 --start 603 | ✅ | 0초 |  |
-| 12:19 | PC | 코드업데이트 | gonmau/shorts: 7개 (build_video.py, generate_script.py, infographic.py, local_ui.py, longform_render.py, longform_script.py) | ✅ |  |  |
-| 11:15 | PC | 롱폼 | build_longform.py --mode manual --indexes 556,602,593,583,581,562 --channel gonmauY --handle @gonmauY --style rich --clips --fill-images --require-ima | ✅ | 37분 8초 |  |
-| 10:31 | PC | 롱폼 | build_longform.py --mode manual --indexes 556,602,593,583,581,562 --channel gonmauY --handle @gonmauY --style rich --fill-images --require-images --ti | ✅ | 31분 7초 |  |
-| 09:32 | PC | 롱폼 | build_longform.py --mode manual --indexes 556,602,593,583,581,562 --channel gonmauY --handle @gonmauY --style rich --fill-images --require-images --ti | ✅ | 25분 15초 |  |
-| 08:23 | PC | 코드업데이트 | gonmau/shorts: 1개 (fetch_images.py) | ✅ |  |  |
