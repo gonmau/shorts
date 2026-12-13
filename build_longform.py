@@ -923,6 +923,29 @@ def run_rich(args, db, lf_db, members):
     # 5) 합치기 + 설명/썸네일/자막
     out_mp4 = OUT / f"longform_{lf_id:03d}.mp4"
     concat(parts, out_mp4)
+    if os.environ.get("LF_BGM", "1") != "0":
+        try:      # 배경음악: 섹션별 분위기(mood)에 맞춰 합성해 내레이션 아래에 깐다 (심층편 대본의 mood 값, 없으면 잔잔한 기본)
+            import lf_bgm as BGM
+            moods = []
+            _src = getattr(args, "deep_src", None)
+            if _src is not None:
+                import deep as _D
+                moods = [str(s_.get("mood") or "") for s_ in ((_D.load().get(str(_src)) or {}).get("sections") or [])]
+            tl, tt = [(0.0, intro_len, "mystery")], intro_len
+            for k_, d_ in enumerate(durs):
+                tl.append((tt, tt + d_, (moods[k_] if k_ < len(moods) and moods[k_] else "mystery")))
+                tt += d_
+            if recap_start is not None:
+                tl.append((tt, tt + recap_len + 5, "relief"))
+            tot_ = max(b for _, b, _ in tl) + 1
+            wav_ = WORK / "bgm.wav"
+            BGM.make(tot_, tl, wav_)
+            mixed_ = WORK / "with_bgm.mp4"
+            BGM.mix_into(out_mp4, wav_, mixed_)
+            shutil.move(str(mixed_), str(out_mp4))
+            print(f"배경음악 합성: {' > '.join(m for _, _, m in tl)}", flush=True)
+        except Exception as e_:
+            print(f"배경음악 건너뜀: {type(e_).__name__}: {e_}", flush=True)
     desc = make_description(db, members, durs, intro_len, title, extra=([(recap_start, "요약" if not IS_EN else "Recap")] if recap_start is not None else None))
     if clips_on:
         try:

@@ -47,7 +47,7 @@ sec("글라이더 조종사의 계산",
  [(1, "글라이더 조종사"), (6, "윈니펙 불가")],
  ["glider sailplane pilot soaring", "Blanik L-13 sailplane", "Gimli Manitoba former RCAF station runway aerial", "Winnipeg aerial view Manitoba", "airliner gliding without engines sky", "pilot calculating distance altitude gauge", "Manitoba prairie landscape Lake Winnipeg", "Royal Canadian Air Force base 1960s", "map of Manitoba Red Lake Gimli", "Lake Winnipeg shoreline Gimli"],
  "글라이더 경험의 피어슨과 옛 기지를 아는 퀸탈이 김리를 택했다.",
- [{"kind": "route", "s": 9, "e": 10, "title": "레드 레이크에서 김리까지", "points": [{"name": "레드 레이크", "lat": 51.02, "lon": -93.83}, {"name": "김리", "lat": 50.63, "lon": -96.99}], "label": "약 225킬로미터", "pad": 0.7}])
+ [{"kind": "route", "s": 9, "e": 10, "title": "레드 레이크에서 김리까지", "points": [{"name": "레드 레이크", "lat": 51.02, "lon": -93.83}, {"name": "김리", "lat": 50.63, "lon": -96.99}], "label": "약 225킬로미터", "pad": 0.3}])
 
 sec("경주 트랙 위의 착륙",
  "그런데 김리 활주로의 일부는 이미 자동차 경주 트랙으로 바뀌어 있었습니다. 그날은 윈니펙 스포츠카 클럽의 가족의 날이어서 활주로와 주변에 차와 캠핑객이 가득했습니다. 비행기는 너무 높고 빠르게 접근하고 있었습니다. 피어슨은 일부러 방향타와 조종간을 엇갈리게 밟아 비행기를 옆으로 미끄러뜨리는 포워드 슬립으로 고도를 깎았습니다. 바퀴는 중력으로 내려왔지만 앞바퀴는 완전히 잠기지 않았습니다. 착지하자마자 피어슨이 힘껏 브레이크를 밟아 타이어 두 개가 터졌고, 접힌 앞바퀴가 땅을 긁으며 불꽃이 튀었습니다. 자전거를 타던 소년 두 명이 가까스로 비켜났습니다. 비행기는 가드레일 근처에서 멈췄고, 코 부분의 작은 불은 경주 참가자들이 소화기로 껐습니다. 연료가 떨어진 지 17분 만이었습니다. 승객 61명을 포함한 69명이 전원 살아남았고, 10명이 다쳤는데 일부는 짧은 탈출 슬라이드 때문이었습니다.",
@@ -61,7 +61,20 @@ sec("영웅과 징계, 그 뒤의 비행기",
  [(3, "강등과 정직"), (5, "국제항공연맹 디플로마")],
  ["Air Canada Boeing 767 C-GAUN retired Mojave", "aircraft boneyard Mojave California", "Gimli Glider museum exhibit Manitoba", "aviation safety investigation report documents", "pilot receiving award diploma ceremony", "flight simulator cockpit training", "Air Canada Boeing 767 in flight 2000s", "Gimli Glider mural Manitoba", "Mojave airport aircraft storage desert", "airline pilots uniform portrait 1980s"],
  "두 조종사는 징계를 받았지만 항소로 복귀했고 비행기는 25년 더 날았다.",
- [{"kind": "timeline", "s": 3, "e": 5, "title": "사고 이후", "events": [{"when": "1983년 10월", "text": "기장 강등 · 부기장 정직"}, {"when": "1985년", "text": "국제항공연맹 첫 디플로마"}]}])
+ [{"kind": "timeline", "s": 3, "e": 5, "title": "사고 이후", "events": [{"when": "1983년 10월", "text": "기장 강등, 부기장 정직"}, {"when": "1985년", "text": "국제항공연맹 첫 디플로마"}]}])
+
+MOODS = ["mystery", "tension", "tension", "tension_high", "climax", "suspense", "peak", "relief"]
+TERMS = {
+ 2: [{"sentence": 2, "term": "연료량 지시 장치", "desc": "탱크에 연료가 얼마나 남았는지 계기판에 보여 주는 장치"}, {"sentence": 2, "term": "회로 차단기", "desc": "스위치를 뽑아 특정 장치의 전기를 끊는 안전 부품"}],
+ 3: [{"sentence": 3, "term": "연료 밀도", "desc": "연료 1리터의 무게. 이 값을 곱해야 리터가 킬로그램이 됩니다"}, {"sentence": 9, "term": "비행기관사", "desc": "조종사 옆에서 연료와 엔진을 관리하던 승무원"}],
+ 5: [{"sentence": 6, "term": "승강계", "desc": "비행기가 얼마나 빨리 오르내리는지 보여 주는 계기"}, {"sentence": 7, "term": "램 에어 터빈", "desc": "바람의 힘으로 돌아 비상용 전기와 유압을 만드는 장치"}],
+ 6: [{"sentence": 3, "term": "노트", "desc": "배와 비행기의 속도 단위. 1노트는 시속 약 1.85킬로미터"}, {"sentence": 4, "term": "활공비", "desc": "높이 1을 잃는 동안 앞으로 가는 거리. 12대 1이면 12배"}],
+ 7: [{"sentence": 4, "term": "포워드 슬립", "desc": "비행기를 옆으로 미끄러뜨려 공기 저항을 키우고 고도를 빠르게 낮추는 조종법"}],
+}
+for i, s_ in enumerate(S, 1):
+    s_["mood"] = MOODS[i - 1]
+    if i in TERMS:
+        s_["terms"] = TERMS[i]
 
 data = {
  "manual": True, "style": "story", "n": len(S), "minutes": 9.0, "created": time.strftime("%Y-%m-%d %H:%M"), "instruction": "수작업 대본(김리 글라이더)", "sections": S,

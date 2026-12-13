@@ -40,6 +40,11 @@ def _ease(p):
 
 
 def _text_c(d, xy, text, font, fill, anchor="mm", stroke=0):
+    try:
+        import textfix
+        text = textfix.fix_for(font, str(text))
+    except Exception:
+        text = str(text).replace("\u00b7", ",")
     d.text(xy, text, font=font, fill=fill, anchor=anchor, stroke_width=stroke, stroke_fill=(0, 0, 0))
 
 

@@ -399,7 +399,7 @@ def materialize(src, data):
         _clips = [c for c in _allc if c.get("use", True)]
         _noclip = bool(s.get("clips")) and not _clips   # 받은 영상을 전부 '사용 안 함'으로 했으면 다시 검색하지 않는다
         LS.update_rec(i, {**_rs, "narration": s["narration"], "keywords": kw_, "compare": None, "recap": s.get("recap", ""),
-                          "broll": [], "anim": list(s.get("anim") or []), "clip_queries": ([] if _noclip else list(s.get("clip_queries") or [q for q in (db[i].get("image_queries") or []) if q][:3])), "clips": _clips, "images": [], "compare_at": 0, "title1": s.get("title", ""),
+                          "broll": [], "anim": list(s.get("anim") or []), "terms": list(s.get("terms") or []), "clip_queries": ([] if _noclip else list(s.get("clip_queries") or [q for q in (db[i].get("image_queries") or []) if q][:3])), "clips": _clips, "images": [], "compare_at": 0, "title1": s.get("title", ""),
                           "title2": str(item.get("country", ""))})
     return new
 
@@ -419,7 +419,7 @@ def save_manual(idx, sections, style="story", minutes=8, extra=None):
                      "recap": str(s.get("recap", "")).strip() or str(s.get("title", "")).strip(), "image_queries": [q for q in (s.get("image_queries") or []) if q],
                      "angle": s.get("angle", "직접 입력"), "locked": True,
                      **({"kw_manual": True} if s.get("kw_manual") else {}), **({"clip_queries": s["clip_queries"]} if s.get("clip_queries") else {}),
-                     **({"clips": s["clips"]} if s.get("clips") else {}), **({"anim": s["anim"]} if s.get("anim") else {})})
+                     **({"clips": s["clips"]} if s.get("clips") else {}), **({"anim": s["anim"]} if s.get("anim") else {}), **({"terms": s["terms"]} if s.get("terms") else {}), **({"mood": s["mood"]} if s.get("mood") else {})})
     new = {**cur, "style": style, "n": len(secs), "minutes": minutes, "manual": True, "created": cur.get("created") or time.strftime("%Y-%m-%d %H:%M"),
            "sections": secs}
     for k, v in (extra or {}).items():

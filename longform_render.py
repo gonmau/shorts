@@ -512,6 +512,27 @@ def keyword_img(text):
     return layer, (x0, y0)
 
 
+def term_img(term, desc):
+    """전문 용어 설명 카드 (오른쪽 위, 키워드 카드 아래): 용어는 노란 글씨, 설명은 흰 글씨 2~3줄"""
+    layer = new_layer()
+    d = ImageDraw.Draw(layer)
+    ft = font(54)
+    fd, lines = fit_lines(d, desc, 700, 40, 30, 3, bold=False)
+    asc, dsc = fd.getmetrics()
+    lh = asc + dsc + 6
+    wmax = max([d.textlength(term, font=ft)] + [d.textlength(x, font=fd) for x in lines])
+    bw, bh = int(wmax) + 90, 54 + 26 + lh * len(lines) + 44
+    x0, y0 = W - 60 - bw, 330
+    rrect(layer, (x0, y0, x0 + bw, y0 + bh), 24, (10, 10, 16, 170))
+    d.rounded_rectangle((x0, y0, x0 + 14, y0 + bh), radius=7, fill=PURPLE)
+    d.text((x0 + 48, y0 + 22), term, font=ft, fill=YELLOW, stroke_width=2, stroke_fill=(0, 0, 0))
+    y = y0 + 22 + 54 + 14
+    for x in lines:
+        d.text((x0 + 48, y), x, font=fd, fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+        y += lh
+    return layer
+
+
 def compare_imgs(cmp_):
     """비교 카드 단계별 이미지 [행 0개 ... 행 N개] (줄이 하나씩 나타나게)"""
     rows = cmp_["rows"][:3]
@@ -904,11 +925,20 @@ def _anim_canvas(spec, lt, d, fr):
         v = 1 - 0.35 * (((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
         _ANIM_BG = np.stack([10 * v, 14 * v, 28 * v], -1).clip(0, 255).astype(np.uint8)
     p = min(lt / max(d * 0.82, 0.01), 1.0)
-    g = AI.frame(spec, p).resize((880, 880), Image.LANCZOS)
-    cv = _ANIM_BG.copy()
-    cv[30:910, (W - 880) // 2:(W + 880) // 2] = np.asarray(g.convert("RGB"))
+    g = np.asarray(AI.frame(spec, p).resize((880, 880), Image.BILINEAR).convert("RGB")).astype(np.float32)
+    # 뒤 장면 사진은 어둡게 + 흐리게(축소 후 확대)로 깔고, 그래픽의 배경색 픽셀은 반투명으로 비워 사진이 비치게 한다
+    small = fr[::8, ::8].astype(np.float32)
+    back = np.asarray(Image.fromarray(small.astype(np.uint8)).resize((W, H), Image.BILINEAR)).astype(np.float32) * 0.62
+    x0 = (W - 880) // 2
+    cv = back.copy()
+    sharp = fr[30:910, x0:x0 + 880].astype(np.float32) * 0.55     # 가운데 패널 뒤는 선명한 사진 (조금 더 어둡게)
+    al = np.full((880, 880, 1), 1.0, np.float32)
+    for col, aa in (((12, 16, 30), 0.42), ((10, 16, 32), 0.42), ((58, 74, 112), 0.78), ((34, 44, 76), 0.7), ((48, 58, 92), 0.8)):
+        m = (np.abs(g - np.array(col, np.float32)).max(axis=2) <= 3)[..., None]
+        al = np.where(m, aa, al)
+    cv[30:910, x0:x0 + 880] = sharp * (1 - al) + g * al
     a = min(1.0, lt / 0.35, max(0.0, (d - lt) / 0.35))
-    return (fr.astype(np.float32) * (1 - a) + cv.astype(np.float32) * a).astype(np.uint8) if a < 1.0 else cv
+    return ((fr.astype(np.float32) * (1 - a) + cv * a)).astype(np.uint8) if a < 1.0 else cv.astype(np.uint8)
 
 
 def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=True):
@@ -1075,6 +1105,16 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         print(f"    [움직이는 그래픽 건너뜀] {type(e_).__name__}: {e_}", flush=True)
     if anim_win:
         print(f"    움직이는 그래픽 {len(anim_win)}개: " + ", ".join(f"{a['kind']} {t0:.0f}~{t1:.0f}s" for t0, t1, a in anim_win), flush=True)
+
+    for tm_ in rec.get("terms") or []:    # 전문 용어 설명 카드: 해당 문장이 시작될 때 오른쪽 위에 5초 (그래픽·키워드와 겹치면 건너뜀)
+        try:
+            n_ = max(1, min(int(tm_.get("sentence", 1)), len(sents)))
+            t0 = sent_time(n_) + 0.3
+            if t0 > dur - 3.0 or any(a - 0.5 < t0 < b + 0.5 for a, b, _ in anim_win):
+                continue
+            ovs.append(Ov(term_img(tm_["term"], tm_["desc"]), t0, min(t0 + 5.5, dur - 0.3), fi=0.3, fo=0.4, slide=80))
+        except Exception as e_:
+            print(f"    [용어 설명 건너뜀] {type(e_).__name__}: {e_}", flush=True)
 
     kws_ = sorted(rec.get("keywords") or [], key=lambda k: int(k["sentence"]))
     max_kw = max(2, int(round(dur / 35.0)))          # 약 35초에 1개 (110초 챕터면 3개): 필요한 만큼만
