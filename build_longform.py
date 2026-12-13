@@ -470,7 +470,10 @@ def make_description(db, members, durations, intro_len, title, extra=None):
     for no, (idx, dur) in enumerate(zip(members, durations), start=1):
         it = db[idx]
         t1, t2 = (it.get("title_line1") or "", it.get("title_line2") or "")
-        name = f"{no}. {DISP(it.get('country', ''))} - {(t1 + ' ' + t2).strip() or it.get('topic', '')}"
+        if it.get("status") == "deep_part":          # 심층편: 챕터 이름은 소주제만 (나라 이름 반복 X)
+            name = f"{no}. {t1 or it.get('topic', '')}"
+        else:
+            name = f"{no}. {DISP(it.get('country', ''))} - {(t1 + ' ' + t2).strip() or it.get('topic', '')}"
         chapters.append((fmt_time(t), name[:90]))
         t += dur
     for et, en_ in (extra or []):
@@ -487,6 +490,13 @@ def make_description(db, members, durations, intro_len, title, extra=None):
         for tg in common.youtube_tags(db[idx])[:2]:
             if tg not in tags:
                 tags.append(tg)
+    _lead = []
+    try:                                              # 심층편: 설명란 맨 위에 오프닝 요약 문단
+        if db[members[0]].get("status") == "deep_part":
+            import deep as _D
+            _lead = [str((_D.load().get(str(db[members[0]].get("deep_of"))) or {}).get("intro_text") or "").strip()]
+    except Exception:
+        _lead = []
     tail = [common.CHANNEL_BLURB, " ".join("#" + x for x in (tags[:10] + list(common.FIXED_TAGS)[:3]))]
     head = "\n".join(f"{a} {b}" for a, b in chapters)
     make_description.full_credits = ""
@@ -494,6 +504,7 @@ def make_description(db, members, durations, intro_len, title, extra=None):
 
     def _b(txt):
         return len(txt.encode("utf-8"))
+    head = "\n\n".join([x for x in _lead if x] + [head])
     full = "\n\n".join([head] + (["\n".join(credits)] if credits else []) + tail)
     if _b(full) <= LIMIT:
         return full

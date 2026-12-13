@@ -71,6 +71,10 @@ on:
         description: "챕터별 비교 카드 넣기 (끄면 저장된 비교 카드가 있어도 쓰지 않음, 오프닝 멘트의 비교 언급도 뺌)"
         type: boolean
         default: true
+      upload:
+        description: "끝나면 유튜브에 비공개로 자동 업로드 (저장소 변수 AUTO_UPLOAD=on 일 때만)"
+        type: boolean
+        default: true
       deep:
         description: "심층편 (manual + 번호 1개: 그 소재 하나를 소주제 여러 개로 나눠 긴 영상 1편으로)"
         type: boolean
@@ -119,6 +123,7 @@ jobs:
       DEEPARGS: ${{ github.event.inputs.deep == 'true' && format('--deep --sections {0} --minutes {1}', github.event.inputs.sections || '5', github.event.inputs.minutes || '8') || '' }}
       CROSS_CHECK: ${{ github.event.inputs.cross_check == 'true' && '1' || '0' }}
       PYTHONUNBUFFERED: "1"
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 롱폼 확장 대본/교차검증용
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}   # 썸네일 AI 그림 (Cloudflare Workers AI)
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
@@ -187,6 +192,15 @@ jobs:
         if: ${{ env.PREVIEW == '' }}
         run: |
           python build_longform.py --mode "$MODE" --indexes "$INDEXES" --theme "$THEME" --count "$COUNT" --start "$START" --title "$TITLE" $DEEPARGS --channel "${{ vars.CHANNEL_NAME || 'gonmauY' }}" --handle "${{ vars.CHANNEL_HANDLE || '@gonmauY' }}"
+
+      - name: 유튜브 비공개 업로드 (롱폼)
+        if: ${{ env.PREVIEW == '' && vars.AUTO_UPLOAD == 'on' && github.event.inputs.upload != 'false' && env.YT_REFRESH_TOKEN != '' }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python upload_longform.py
 
       # facts_db.json 은 음성/이미지 경로가 바뀌었을 수 있어도 저장하지 않는다 (longform_db.json 만 커밋)
       - name: longform_db.json 커밋
