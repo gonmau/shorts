@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-13 21:30:09 (KST) · 기록 2841건 · 소재 1049개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-13 22:28:38 (KST) · 기록 2842건 · 소재 1048개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -39,7 +39,7 @@
 | update_description | 7 | 1 | 22초 |
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
-| 롱폼 | 90 | 18 | 10시간 15분 |
+| 롱폼 | 90 | 19 | 10시간 15분 |
 | 쇼츠 | 160 | 12 | 12시간 17분 |
 | 코드업데이트 | 170 | 0 | 0초 |
 
@@ -49,6 +49,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 22:28 | Actions | 롱폼 | culture-longform #31 | ❌ failure |  | https://github.com/gonmau/shorts/actions/runs/49115015012 |
 | 17:28 | Actions | 롱폼 | culture-longform #30 | ❌ failure |  | https://github.com/gonmau/shorts/actions/runs/49085836954 |
 | 15:07 | Actions | 롱폼 | culture-longform #29 | ❌ failure |  | https://github.com/gonmau/shorts/actions/runs/49074030100 |
 | 14:30 | Actions | 롱폼 | culture-longform #28 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/49070065031 |
