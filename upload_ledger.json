@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12 16:16",
- "channel_videos": 267,
- "normal": 211,
+ "updated": "2026-12-13 13:53",
+ "channel_videos": 275,
+ "normal": 217,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 233,
-  "private": 2,
+  "public": 238,
+  "private": 3,
   "?": 4
  },
  "rows": [
@@ -2773,6 +2773,78 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1040,
+   "title": "하와이 사람들은 해마다 스팸 700만 캔 소비",
+   "normal": {
+    "idx": 1040,
+    "id": "jpFVkpaZ9DA",
+    "privacy": "public",
+    "date": "2026-12-13",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1041,
+   "title": "바운티호 반란, 충성파 18명 작은 배로 추방",
+   "normal": {
+    "idx": 1041,
+    "id": "xsMA1vwZ6pg",
+    "privacy": "public",
+    "date": "2026-12-13",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1043,
+   "title": "소련 핵위성이 캐나다에 방사성 파편 흩뿌림",
+   "normal": {
+    "idx": 1043,
+    "id": "22alyhE1T8A",
+    "privacy": "private",
+    "date": "2026-12-13",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1044,
+   "title": "미국이 박쥐에 소이탄을 달아 일본 공습 계획",
+   "normal": {
+    "idx": 1044,
+    "id": "Cvy0kSgTiHE",
+    "privacy": "public",
+    "date": "2026-12-12",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1045,
+   "title": "단위 하나 때문에 사라진 화성 탐사선",
+   "normal": {
+    "idx": 1045,
+    "id": "lD42HBhziFk",
+    "privacy": "public",
+    "date": "2026-12-12",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1046,
+   "title": "여객기가 허드슨강에 불시착 155명 생존",
+   "normal": {
+    "idx": 1046,
+    "id": "HExqzpK3IaY",
+    "privacy": "public",
+    "date": "2026-12-12",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
@@ -2785,6 +2857,16 @@
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "Nj-B0giJc6g",
+    "title": "연료 없이 17분을 날아 69명을 살린 비행기, 김리 글라이더",
+    "privacy": "private"
+   },
+   {
+    "id": "eoEnrgRdQ8M",
+    "title": "소련 핵위성이 캐나다에 방사성 파편 흩뿌림",
+    "privacy": "public"
+   },
    {
     "id": "LpMOIQca-5I",
     "title": "한 뼘짜리 땅에 세계가 맞선 이유? 돼지·술병·무인도·쿠릴·세우타…",
@@ -2803,6 +2885,11 @@
    {
     "id": "l4UaXwvmgWw",
     "title": "소므 전투, 141일간의 지옥 | 역사 랩",
+    "privacy": "public"
+   },
+   {
+    "id": "e_SAS5pRYi0",
+    "title": "미국 잠수함, 호수 박물관 랩으로 듣는 이야기",
     "privacy": "public"
    },
    {
