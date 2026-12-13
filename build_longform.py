@@ -914,7 +914,11 @@ def run_rich(args, db, lf_db, members):
         out_rec = LS.prepare_extra("lf_outro", outro_txt) if (client or LS.enabled()) and not args.no_expand else None
         rp = WORK / "seg_99_recap.mp4"
         R.stage("요약 화면", n_stage, n_stage)
-        recap_len = R.recap_screen(items, bg_last, (out_rec or {}).get("audio"), args.channel, args.handle, args.avatar, rp, cards=cards_on, text=outro_txt, timing_path=(out_rec or {}).get("timing"), key_phrase=custom_.get("outro_key"))
+        if os.environ.get("LF_RECAP_STYLE", "snapshot") == "snapshot":
+            _pics = [(_a["img"] if agenda_ else imgs[k_ % len(imgs)]) for k_, _a in enumerate(agenda_ or [None] * len(members))]
+            recap_len = R.recap_snapshot(items, _pics, (out_rec or {}).get("audio"), args.channel, args.handle, rp, key_phrase=custom_.get("outro_key"))
+        else:
+          recap_len = R.recap_screen(items, bg_last, (out_rec or {}).get("audio"), args.channel, args.handle, args.avatar, rp, cards=cards_on, text=outro_txt, timing_path=(out_rec or {}).get("timing"), key_phrase=custom_.get("outro_key"))
         parts.append(rp)
         recap_start = t_acc
     else:

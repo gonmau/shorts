@@ -878,6 +878,94 @@ def recap_screen(items, bg_img, audio_path, channel, handle, av_path, out_path, 
     return dur
 
 
+def recap_snapshot(items, pics, audio_path, channel, handle, out_path, key_phrase=None, text=None, timing_path=None):
+    """요약을 PPT식 목록 대신 '스냅샷'으로: 장면마다 핵심 사진(천천히 움직임) + 큰 핵심 문구가 차례로 지나가고,
+    지나간 장면은 아래에 작은 사진 띠로 쌓인다. 마지막에 핵심 문장."""
+    from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip, VideoClip
+    audio = AudioFileClip(exact_audio(audio_path)) if audio_path and Path(audio_path).exists() else None
+    n = len(items)
+    A_ = audio.duration if audio else 0.0
+    dur = max(10.0, A_ + 2.5)
+    bgsrc = pics[0].convert("RGB").resize((W, H))
+    bg = ImageClip(arr(blurred(bgsrc, 0.72))).set_duration(dur)
+    span0, span1 = 0.6, max(0.6 + 2.0 * n, (A_ or dur) * (0.72 if key_phrase else 0.95))
+    step = (span1 - span0) / n
+    marks = [(span0 + i * step, span0 + (i + 1) * step) for i in range(n)]
+    PW, PH = 760, 640                  # 사진 크기
+    px, py = 150, 150
+    tw_ = int(min(200, (W - 300) / max(1, n) - 14))
+    th = tw_ * 3 // 4
+    strip_y = H - th - 60
+    clips = []
+    for i, (a, b) in enumerate(marks):
+        b2 = marks[i + 1][0] + 0.3 if i + 1 < n else (span1 + 0.3)
+        d_ = max(1.0, b2 - a)
+        no, head_, line = items[i]
+        lay = new_layer()
+        dh = ImageDraw.Draw(lay)
+        rrect(lay, (px - 16, py - 16, px + PW + 16, py + PH + 16), 14, (255, 255, 255, 245))        # 스냅샷 테두리
+        # 오른쪽: 번호 + 핵심어 + 한 줄
+        tx = px + PW + 90
+        tw = W - tx - 120
+        dh.ellipse((tx, py + 10, tx + 90, py + 100), fill=PURPLE + (255,))
+        dh.text((tx + 45, py + 55), str(no), font=font(56), fill="white", anchor="mm")
+        f1, l1 = fit_lines(dh, str(head_), tw, 92, 52, 2)
+        a1, d1 = f1.getmetrics()
+        y = py + 130
+        for x in l1:
+            dh.text((tx, y), x, font=f1, fill=YELLOW, stroke_width=4, stroke_fill=(0, 0, 0))
+            y += a1 + d1 + 4
+        f2, l2 = fit_lines(dh, str(line), tw, 50, 34, 3, bold=False)
+        a2, d2 = f2.getmetrics()
+        y += 24
+        for x in l2:
+            dh.text((tx, y), x, font=f2, fill=(255, 255, 255, 245), stroke_width=2, stroke_fill=(0, 0, 0))
+            y += a2 + d2 + 4
+        # 지나간 장면 띠
+        for j in range(i):
+            tx0 = 150 + j * (tw_ + 14)
+            rrect(lay, (tx0 - 5, strip_y - 5, tx0 + tw_ + 5, strip_y + th + 5), 8, (255, 255, 255, 200))
+            th_im = pics[j % len(pics)].convert("RGB").resize((tw_, th))
+            lay.paste(th_im.convert("RGBA"), (tx0, strip_y))
+        clips.append(ImageClip(arr(lay)).set_start(a).set_duration(d_).crossfadein(0.35))
+        src = pics[i % len(pics)].convert("RGB")
+        base = src.resize((int(PW * 1.2), int(PH * 1.2)))
+        def mk(t, base=base, d_=d_):
+            z = 1.0 + 0.12 * min(1.0, t / max(1.0, d_))
+            cw, ch = PW / (1.2 * z), PH / (1.2 * z)
+            cx, cy = base.width / 2, base.height / 2
+            box = (cx - cw * 1.2 / 2 * 1.0, cy - ch * 1.2 / 2 * 1.0, cx + cw * 1.2 / 2, cy + ch * 1.2 / 2)
+            return np.asarray(base.crop(tuple(int(v) for v in box)).resize((PW, PH)))
+        pv = VideoClip(mk, duration=d_).set_start(a).set_position((px, py)).crossfadein(0.35)
+        clips.append(pv)
+    kp = str(key_phrase or "").strip()
+    if kp:
+        t_end = span1 + 0.3
+        lay = new_layer()
+        dk = ImageDraw.Draw(lay)
+        f, ls = fit_lines(dk, kp, W - 360, 104, 58, 3)
+        asc, desc = f.getmetrics()
+        hh = (asc + desc + 12) * len(ls)
+        y = (H - hh) // 2 - 20
+        rrect(lay, (150, y - 50, W - 150, y + hh + 50), 40, (10, 10, 18, 190))
+        for x in ls:
+            text_c(dk, W // 2, y, x, f, YELLOW, 5)
+            y += asc + desc + 12
+        clips.append(ImageClip(arr(lay)).set_start(t_end).set_duration(max(1.0, dur - t_end)).crossfadein(0.4))
+    cta = str(BRAND.get("cta") or "").strip()
+    if cta:
+        end = new_layer()
+        de = ImageDraw.Draw(end)
+        rrect(end, (W // 2 - 420, 900, W // 2 + 420, 1010), 50, PURPLE + (255,))
+        text_c(de, W // 2, 918, cta, font(46), "white")
+        clips.append(ImageClip(arr(end)).set_start(max(span1 + 0.3, dur - 4.5)).set_duration(min(4.5, dur - span1 - 0.3)).crossfadein(0.4))
+    final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.5)
+    final = final.set_audio(padded_audio(audio, dur, 0.4) if audio else silent(dur))
+    write_clip(final, out_path)
+    close_all(final, audio) if audio else close_all(final)
+    return dur
+
+
 # ---------------------------------------------------------------- 빠른 합성 (본편)
 class Ov:
     """시간 구간 동안 프레임 위에 얹는 작은 RGBA 조각 (투명 부분은 잘라내 계산량을 줄임)"""
@@ -1020,7 +1108,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
 
     ovs = [Ov(lower_third(t1, t2), 0.6, 0.6 + min(6.0, max(2.0, dur - 1)), fi=0.4, fo=0.4)]
     cmp_win = None
-    cmp_ = rec.get("compare") if os.environ.get("LF_COMPARE", "1") != "0" else None     # 비교 카드 전체 끄기
+    cmp_ = rec.get("compare") if (os.environ.get("LF_COMPARE", "1") != "0" and not (rec.get("anim") or rec.get("deep"))) else None     # 비교 카드 전체 끄기
     if cmp_ and len(cmp_.get("rows") or []) >= 2 and dur > 25:
         t0 = B.time_at_fraction(0.55, timings)
         try:
@@ -1040,7 +1128,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
     ig_win = None
     try:   # 인포그래픽 카드: 해당 문장 시점에 화면 전체로 (현재 대본과 대조해 안 맞으면 생략)
         import infographic as IG
-        g_ = IG.active(rec)
+        g_ = None if (rec.get("anim") or rec.get("deep")) else IG.active(rec)      # 직접 만든 움직이는 그래픽(anim)이 있으면 자동 인포그래픽은 쓰지 않는다(겹침 방지)
         g_ok = IG.verify(g_, rec.get("narration", "")) if g_ else None
         if g_ok and dur > 20:
             n_ = max(1, min(int(g_.get("s") or 1), len(sents)))
@@ -1106,15 +1194,29 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
     if anim_win:
         print(f"    움직이는 그래픽 {len(anim_win)}개: " + ", ".join(f"{a['kind']} {t0:.0f}~{t1:.0f}s" for t0, t1, a in anim_win), flush=True)
 
-    for tm_ in rec.get("terms") or []:    # 전문 용어 설명 카드: 해당 문장이 시작될 때 오른쪽 위에 5초 (그래픽·키워드와 겹치면 건너뜀)
+    busy_ = list(anim_win and [(a, b) for a, b, _ in anim_win]) + list(vis_win) + ([ig_win] if ig_win else []) + ([cmp_win] if cmp_win else [])
+    term_win = []
+    for tm_ in sorted(rec.get("terms") or [], key=lambda x: int(x.get("sentence", 1) or 1)):    # 전문 용어 설명 카드: 어떤 그래픽과도 겹치지 않을 때만, 겹칠 구간은 잘라서
         try:
             n_ = max(1, min(int(tm_.get("sentence", 1)), len(sents)))
             t0 = sent_time(n_) + 0.3
-            if t0 > dur - 3.0 or any(a - 0.5 < t0 < b + 0.5 for a, b, _ in anim_win):
+            if any(a - 0.3 < t0 < b + 0.3 for a, b in busy_):
+                nb_ = [b for a, b in busy_ if a - 0.3 < t0 < b + 0.3]
+                t0 = max(nb_) + 0.4            # 그래픽이 끝난 직후로 미룸
+            t1 = min(t0 + 5.5, dur - 0.3)
+            nxt_ = [a for a, b in busy_ + term_win if a > t0]
+            if nxt_:
+                t1 = min(t1, min(nxt_) - 0.4)
+            if any(a - 0.3 < t0 < b + 0.3 for a, b in term_win):
+                t0 = max(b for a, b in term_win if a - 0.3 < t0 < b + 0.3) + 0.4
+            if t1 - t0 < 3.0 or t0 > dur - 3.0:
                 continue
-            ovs.append(Ov(term_img(tm_["term"], tm_["desc"]), t0, min(t0 + 5.5, dur - 0.3), fi=0.3, fo=0.4, slide=80))
+            ovs.append(Ov(term_img(tm_["term"], tm_["desc"]), t0, t1, fi=0.3, fo=0.4, slide=80))
+            term_win.append((t0, t1))
         except Exception as e_:
             print(f"    [용어 설명 건너뜀] {type(e_).__name__}: {e_}", flush=True)
+    if term_win:
+        print("    용어 카드: " + ", ".join(f"{a:.0f}~{b:.0f}s" for a, b in term_win), flush=True)
 
     kws_ = sorted(rec.get("keywords") or [], key=lambda k: int(k["sentence"]))
     max_kw = max(2, int(round(dur / 35.0)))          # 약 35초에 1개 (110초 챕터면 3개): 필요한 만큼만
@@ -1136,6 +1238,8 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         if any(a - 1.0 < t0 < b + 0.3 for a, b in vis_win):
             continue
         if any(a - 1.0 < t0 < b + 0.3 for a, b, _ in anim_win):
+            continue
+        if any(a - 0.8 < t0 < b + 0.3 or a - 0.3 < t0 + 2.8 < b for a, b in term_win):
             continue
         layer, _pos = keyword_img(kw["text"])
         kd = min(2.8, dur - t0 - 0.2)

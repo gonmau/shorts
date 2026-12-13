@@ -399,7 +399,7 @@ def materialize(src, data):
         _clips = [c for c in _allc if c.get("use", True)]
         _noclip = bool(s.get("clips")) and not _clips   # 받은 영상을 전부 '사용 안 함'으로 했으면 다시 검색하지 않는다
         LS.update_rec(i, {**_rs, "narration": s["narration"], "keywords": kw_, "compare": None, "recap": s.get("recap", ""),
-                          "broll": [], "anim": list(s.get("anim") or []), "terms": list(s.get("terms") or []), "clip_queries": ([] if _noclip else list(s.get("clip_queries") or [q for q in (db[i].get("image_queries") or []) if q][:3])), "clips": _clips, "images": [], "compare_at": 0, "title1": s.get("title", ""),
+                          "broll": [], "deep": True, "anim": list(s.get("anim") or []), "terms": list(s.get("terms") or []), "clip_queries": ([] if _noclip else list(s.get("clip_queries") or [q for q in (db[i].get("image_queries") or []) if q][:3])), "clips": _clips, "images": [], "compare_at": 0, "title1": s.get("title", ""),
                           "title2": str(item.get("country", ""))})
     return new
 
