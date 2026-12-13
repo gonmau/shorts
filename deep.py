@@ -363,6 +363,11 @@ def cleanup():
                     pass
     except Exception:
         pass
+    try:
+        import deep_persist
+        deep_persist.save()
+    except Exception as e:
+        print(f"    [심층편] 이미지 보관 실패: {type(e).__name__}: {e}", flush=True)
     keep = [f for f in db if not (isinstance(f, dict) and f.get("deep_of") is not None)]
     _save_db(keep)
     return len(vidx)
@@ -372,6 +377,11 @@ def materialize(src, data):
     """섹션마다 가상 소재를 facts_db.json 끝에 붙인다 -> (새 번호 목록). 롱폼 대본(잠금)도 같이 저장."""
     import longform_script as LS
     cleanup()
+    try:   # 저장소(deep_img)에 보관된 이미지를 먼저 되살려 이어서 만든다
+        import deep_persist
+        deep_persist.restore(src)
+    except Exception as e:
+        print(f"    [심층편] 보관 이미지 복원 실패: {type(e).__name__}: {e}", flush=True)
     db = _load_db()
     item = db[src]
     new = []

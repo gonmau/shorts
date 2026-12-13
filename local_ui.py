@@ -3141,6 +3141,40 @@ with TL:
                 if st.button("이 주제로 시작 (소재 번호가 채워집니다)", key="dn_go", disabled=not _ntop.strip()):
                     import deep_topics as _DT2
                     st.session_state["deep_src"] = int(_DT2.seed(_nlab.strip(), _ntop.strip(), _nhook.strip())); st.rerun()
+        # ---- 이미지 진행 현황 (저장소 deep_img 기준) + 이어서 하기. 이미지가 가장 큰 병목이라 어디까지 됐는지 한눈에 보고 바로 이어서 돌린다
+        try:
+            import deep_persist as _DPS
+            _stl = _DPS.status()
+        except Exception as _e_st:
+            _stl = []
+            st.caption(f"이미지 현황을 읽지 못했습니다: {type(_e_st).__name__}")
+        if _stl:
+            st.markdown("**🖼 이미지 진행 현황** — 소재마다 이미지가 몇 장 모였는지. 한도(Cloudflare)가 풀릴 때마다 '이어서'를 누르면 빠진 장면부터 만듭니다.")
+            _pg1, _pg2 = st.columns(2)
+            if _pg1.button("⬇ GitHub에서 보관된 이미지 받기", key="dpull", disabled=not _gh_token(), help="GitHub Actions가 만들어 저장소(deep_img)에 보관한 이미지를 이 PC로 받습니다 (GITHUB_TOKEN 필요)"):
+                try:
+                    _n_pl = _DPS.pull(TTS_CFG["gh_repo"], _gh_token())
+                    st.success(f"{_n_pl}개 받음"); st.rerun()
+                except Exception as _e_pl:
+                    st.error(f"받기 실패: {type(_e_pl).__name__}: {_e_pl}")
+            _pg2.caption("이 PC에서 만든 이미지는 자동으로 deep_img에 보관됩니다. GitHub로 올리려면 '⬆ my_images' 와 같은 방식으로 커밋하세요.")
+            for _s in _stl:
+                if _s["need"] <= 0:
+                    continue
+                _done_all = _s["have"] >= _s["need"]
+                _c1, _c2, _c3 = st.columns([6, 2, 3])
+                _c1.progress(min(1.0, _s["have"] / _s["need"]), text=f"{_s['src']} · {str(_s['topic'])[:34]} — {_s['have']}/{_s['need']}장" + (" ✅ 이미지 완료" if _done_all else ""))
+                if _c2.button("이 소재 선택", key=f"dpick_{_s['src']}"):
+                    st.session_state["deep_src"] = int(_s["src"]); st.rerun()
+                if _c3.button(("▶ 영상 만들기 (GitHub)" if _done_all else "▶ 이어서 만들기 (GitHub)"), key=f"dgo_{_s['src']}", disabled=not _gh_token(),
+                              help="GitHub Actions 롱폼을 실행: 빠진 이미지부터 이어서 만들고, 다 모이면 영상 합성 + 비공개 업로드까지 진행합니다. 한도에 막히면 만든 만큼 보관하고 멈춥니다"):
+                    _ok_d, _r_d = _gh_api("POST", "/actions/workflows/culture-longform.yml/dispatches",
+                                          {"ref": "main", "inputs": {"mode": "manual", "indexes": str(_s["src"]), "deep": "true", "sections": str(len(_s["sections"])),
+                                                                     "minutes": "7", "preview": "off", "fill_images": "true", "clips": "false", "upload": "true"}})
+                    st.success("GitHub Actions에서 시작했습니다. 끝나면 이 현황이 갱신됩니다.") if _ok_d else st.error(f"실행 실패: {_r_d}")
+                with st.expander(f"└ {_s['src']} 섹션별 이미지", expanded=False):
+                    for _x in _s["sections"]:
+                        st.caption(f"{_x['part']}. {_x['title']} — {_x['have']}/{_x['need']}장" + (" ✅" if _x["have"] >= _x["need"] else ""))
         d1, d2, d3 = st.columns(3)
         _dsrc = d1.number_input("소재 번호", min_value=0, value=0, step=1, key="deep_src")
         _dsec = d2.slider("소주제 개수", 3, 8, 5, key="deep_sec")

@@ -199,6 +199,10 @@ jobs:
             *)      python build_longform.py --preview "$PREVIEW" --mode "$MODE" --indexes "$INDEXES" --theme "$THEME" --count "$COUNT" --start "$START" $DEEPARGS ;;
           esac
 
+      - name: 보관된 심층편 이미지 복원
+        continue-on-error: true
+        run: python deep_persist.py restore
+
       - name: 롱폼 만들기
         if: ${{ env.PREVIEW == '' }}
         run: |
@@ -248,6 +252,24 @@ jobs:
           else
             echo "DRIVE_REFRESH_TOKEN Secret이 없어 드라이브 저장을 건너뜁니다."
           fi
+
+      # 이미지는 한도 때문에 여러 번에 나눠 만들므로, 빌드가 중간에 멈춰도(실패 포함) 만든 이미지를 저장소(deep_img/)에 보관한다. UI·다음 실행이 이어서 쓴다
+      - name: 심층편 이미지 보관 (deep_img 커밋)
+        if: ${{ always() }}
+        continue-on-error: true
+        run: |
+          python deep_persist.py save
+          git config user.name "culture-shorts-bot"
+          git config user.email "bot@users.noreply.github.com"
+          [ -d deep_img ] && git add deep_img || true
+          git diff --cached --quiet || git commit -m "chore: deep_img 이미지 보관 [skip ci]"
+          git checkout -- . 2>/dev/null || true
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME:-main}" && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 3
+          done
+          echo "push 실패"; exit 1
 
       - name: 심층편 사진·음성 캐시 저장
         if: ${{ always() }}
