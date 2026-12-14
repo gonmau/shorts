@@ -143,10 +143,11 @@ Return pure JSON only:
 - 확실하지 않은 숫자·연도·이름·금액은 쓰지 말고 '약', '대체로', '일부 지역에서' 같은 표현을 쓰거나 빼세요. 참고 자료와 쇼츠 대본의 사실을 우선하세요.
 - title: 화면에 띄울 섹션 소제목 (12자 이내).
 - keywords: 핵심만 2~3개(최대 4개), 화면에 띄울 짧은 문구(14자 이내)와, 그 말이 나오는 문장 번호(1부터).
+- title_en: 소제목의 영어 번역(40자 이내). keywords 의 en: 각 문구의 짧은 영어 번역(30자 이내). 화면에 한글 밑 작은 글씨로 들어갑니다.
 - image_queries: 장면 순서에 맞는 서로 다른 영어 스톡사진 검색어 정확히 {nq}개 (2~5단어, 구체적이고 다양하게). 브랜드/특정 인물 금지.
 - recap: 이 섹션 한 줄 요약 (30자 이내).{story_ko}{ins}
 순수 JSON만 출력:
-{{"title":"...","narration":"...","keywords":[{{"sentence":1,"text":"..."}}],"image_queries":["..."],"recap":"..."}}"""
+{{"title":"...","title_en":"...","narration":"...","keywords":[{{"sentence":1,"text":"...","en":"..."}}],"image_queries":["..."],"recap":"..."}}"""
 
 
 def generate(client, models, idx, item, n=5, minutes=8, instruction="", only=None, style="topic"):
@@ -205,6 +206,20 @@ def generate(client, models, idx, item, n=5, minutes=8, instruction="", only=Non
         qs = [LS.clean(x)[:80] for x in (raw.get("image_queries") or []) if isinstance(x, str) and LS.clean(x)]
         sec = {"title": LS.clean(raw.get("title"))[: (28 if en else 14)] or ang[0], "narration": res["narration"], "keywords": res["keywords"],
                "recap": res["recap"] or ang[0], "image_queries": qs, "angle": ang[0], "locked": False}
+        if not en:      # 한글 영상 화면에 작게 들어갈 영어 병기
+            _te = LS.clean(raw.get("title_en"))[:60]
+            if _te:
+                sec["title_en"] = _te
+            _enm = {}
+            for _k in (raw.get("keywords") or []):
+                if isinstance(_k, dict) and _k.get("en"):
+                    try:
+                        _enm[int(_k.get("sentence", 0))] = LS.clean(_k["en"])[:40]
+                    except (TypeError, ValueError):
+                        pass
+            for _k in sec["keywords"]:
+                if isinstance(_k, dict) and _enm.get(int(_k.get("sentence", 0))):
+                    _k["en"] = _enm[int(_k["sentence"])]
         secs.append(sec)
         prev.append(f"{sec['title']}: " + " ".join(LS.split_sentences(sec["narration"])[:2]))
         print(f"    [심층편] 섹션 {k}/{n} '{sec['title']}': {len(sec['narration'])}자, 키워드 {len(sec['keywords'])}, 검색어 {len(qs)}개", flush=True)
@@ -389,7 +404,7 @@ def materialize(src, data):
         qs = [q for q in (s.get("image_queries") or []) if q] or [f"{item.get('country', '')} travel"] * 6
         qs = qs[:30]
         f = {"country": item.get("country", ""), "topic": f"{item.get('topic', '')} - {s.get('title', '')}",
-             "title_line1": s.get("title", ""), "title_line2": str(item.get("country", "")), "narration": s["narration"],
+             "title_line1": s.get("title", ""), "title_line2": "", "title_en": str(s.get("title_en", "") or ""), "narration": s["narration"],
              "status": "deep_part", "deep_of": src, "deep_part": k, "image_queries": qs, "scene_count": len(qs),
              "theme": item.get("theme", ""), "hook": "", "body": "", "twist": ""}
         db.append(f)
@@ -429,7 +444,7 @@ def save_manual(idx, sections, style="story", minutes=8, extra=None):
                      "recap": str(s.get("recap", "")).strip() or str(s.get("title", "")).strip(), "image_queries": [q for q in (s.get("image_queries") or []) if q],
                      "angle": s.get("angle", "직접 입력"), "locked": True,
                      **({"kw_manual": True} if s.get("kw_manual") else {}), **({"clip_queries": s["clip_queries"]} if s.get("clip_queries") else {}),
-                     **({"clips": s["clips"]} if s.get("clips") else {}), **({"anim": s["anim"]} if s.get("anim") else {}), **({"terms": s["terms"]} if s.get("terms") else {}), **({"mood": s["mood"]} if s.get("mood") else {})})
+                     **({"clips": s["clips"]} if s.get("clips") else {}), **({"anim": s["anim"]} if s.get("anim") else {}), **({"terms": s["terms"]} if s.get("terms") else {}), **({"mood": s["mood"]} if s.get("mood") else {}), **({"title_en": s["title_en"]} if s.get("title_en") else {})})
     new = {**cur, "style": style, "n": len(secs), "minutes": minutes, "manual": True, "created": cur.get("created") or time.strftime("%Y-%m-%d %H:%M"),
            "sections": secs}
     for k, v in (extra or {}).items():

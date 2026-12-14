@@ -78,6 +78,17 @@ for i, s_ in enumerate(S, 1):
     if i in TERMS:
         s_["terms"] = TERMS[i]
 
+import deep_en
+deep_en.apply(S, {
+ "titles": ["The harbour before the blast", "A ship loaded with explosives", "Collision in the Narrows", "The burning ship", "The last telegram", "9:04:35 a.m.", "Rescue in a blizzard", "Who was to blame?"],
+ "kw": {"전시 항구": "A wartime port", "뉴욕 → 보르도": "New York to Bordeaux", "피크르산 2,300톤": "2,300 t of picric acid", "떠다니는 화약고": "A floating powder keg",
+        "속도 위반": "Speeding", "경적 세 번": "Three whistle blasts", "배를 버려라": "Abandon ship", "6번 부두": "Pier 6", "도망치지 않았다": "He did not flee",
+        "열차를 세우시오": "Hold the train", "핵 이전 최대 폭발": "Largest blast before nuclear weapons", "리치먼드 소멸": "Richmond wiped out", "사망 1,782명": "At least 1,782 dead",
+        "눈보라": "Blizzard", "양쪽 모두 책임": "Both ships at fault", "무죄 판결": "No one convicted"},
+ "terms": {"피크르산": ("Picric acid", "A yellow crystal used to make powerful explosives; sensitive to shock and heat"), "벤졸": ("Benzol", "A clear liquid fuel whose vapor ignites easily"),
+           "도선사": ("Harbour pilot", "A local expert who guides ships through a port"), "노트": ("Knot", "Speed unit; 1 knot is about 1.85 km/h"),
+           "전신": ("Telegraph", "Sends text by electric signals; key to railway operations then"), "킬로톤": ("Kiloton", "Unit of blast power; 1 kt equals 1,000 t of TNT"),
+           "추밀원": ("Privy Council", "The final court of appeal for the British Empire at the time")}})
 data = {
  "manual": True, "style": "story", "n": len(S), "minutes": 8.0, "created": time.strftime("%Y-%m-%d %H:%M"), "instruction": "수작업 대본(핼리팩스 폭발 1917)", "sections": S,
  "intro_text": "1917년 12월 6일 아침, 시속 2킬로미터도 안 되는 느린 충돌이 항구 도시 하나를 지웠습니다. 폭약을 가득 실은 배는 왜 그 수로에 있었고, 불타는 배를 두고 사람들은 무엇을 했을까요? 이 영상은 충돌의 순간, 마지막 전보를 보낸 기사, 핵 이전 최대 폭발, 그리고 책임을 가린 재판까지 순서대로 따라갑니다.",

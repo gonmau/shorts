@@ -351,7 +351,7 @@ def hybrid_bg(entries, dur, starts, zoom=0.10, xfade=0.5, scene_texts=None):
 
 
 # ---------------------------------------------------------------- 항상 보이는 표시 (HUD)
-def make_hud(no, total, head, channel, handle, av_path, credit):
+def make_hud(no, total, head, channel, handle, av_path, credit, en=""):
     ys = np.arange(H)
     bottom = np.clip((ys - (H - 430)) / 430.0, 0, 1) ** 1.6 * 205
     top = np.clip((230 - ys) / 230.0, 0, 1) ** 1.4 * 150
@@ -366,6 +366,9 @@ def make_hud(no, total, head, channel, handle, av_path, credit):
     d.text((184, 50), f"{no} / {total}", font=sf, fill=(235, 235, 245), stroke_width=2, stroke_fill=(0, 0, 0))
     hf, hl = fit_lines(d, str(head or ""), 900, 44, 28, 1)
     d.text((184, 92), hl[0], font=hf, fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
+    if str(en or "").strip():       # 한글 제목 밑에 작게 영어 (다국어 시청자용)
+        ef, el = fit_lines(d, str(en).strip(), 900, 28, 20, 1, bold=False)
+        d.text((186, 92 + hf.getmetrics()[0] + hf.getmetrics()[1] + 4), el[0], font=ef, fill=(235, 235, 245, 235), stroke_width=2, stroke_fill=(0, 0, 0))
     # 오른쪽 위: 채널 (이름 / 주소 / 이미지를 각각 켜고 끄고, 문구도 바꿀 수 있음 - UI '채널 표시')
     if BRAND.get("hud", True):
         show_av = BRAND.get("hud_avatar", True)
@@ -494,14 +497,17 @@ def caption_img(text):
 
 
 # ---------------------------------------------------------------- 키워드 / 비교 카드
-def keyword_img(text):
+def keyword_img(text, en=""):
     layer = new_layer()
     d = ImageDraw.Draw(layer)
     f, lines = fit_lines(d, text, 560, 72, 40, 2)
     asc, desc = f.getmetrics()
     lh = asc + desc + 6
-    wmax = max(d.textlength(x, font=f) for x in lines)
-    bw, bh = int(wmax) + 90, lh * len(lines) + 36
+    en = str(en or "").strip()
+    fe, el = (fit_lines(d, en, 560, 30, 20, 1, bold=False) if en else (None, []))
+    eh = (fe.getmetrics()[0] + fe.getmetrics()[1] + 4) if en else 0
+    wmax = max([d.textlength(x, font=f) for x in lines] + ([d.textlength(el[0], font=fe)] if en else []))
+    bw, bh = int(wmax) + 90, lh * len(lines) + 36 + eh
     x0, y0 = W - 60 - bw, 150
     rrect(layer, (x0, y0, x0 + bw, y0 + bh), 24, (10, 10, 16, 120))
     d.rounded_rectangle((x0, y0, x0 + 16, y0 + bh), radius=8, fill=YELLOW)
@@ -509,10 +515,12 @@ def keyword_img(text):
     for x in lines:
         d.text((x0 + 52, y), x, font=f, fill=YELLOW, stroke_width=2, stroke_fill=(0, 0, 0))
         y += lh
+    if en:
+        d.text((x0 + 52, y), el[0], font=fe, fill=(240, 240, 248, 240), stroke_width=2, stroke_fill=(0, 0, 0))
     return layer, (x0, y0)
 
 
-def term_img(term, desc):
+def term_img(term, desc, term_en="", desc_en=""):
     """전문 용어 설명 카드 (오른쪽 위, 키워드 카드 아래): 용어는 노란 글씨, 설명은 흰 글씨 2~3줄"""
     layer = new_layer()
     d = ImageDraw.Draw(layer)
@@ -520,8 +528,11 @@ def term_img(term, desc):
     fd, lines = fit_lines(d, desc, 700, 40, 30, 3, bold=False)
     asc, dsc = fd.getmetrics()
     lh = asc + dsc + 6
-    wmax = max([d.textlength(term, font=ft)] + [d.textlength(x, font=fd) for x in lines])
-    bw, bh = int(wmax) + 90, 54 + 26 + lh * len(lines) + 44
+    en_txt = (str(term_en or "").strip() + (" - " + str(desc_en).strip() if str(desc_en or "").strip() else "")).strip(" -")
+    fe, el = (fit_lines(d, en_txt, 700, 28, 20, 2, bold=False) if en_txt else (None, []))
+    eh = ((fe.getmetrics()[0] + fe.getmetrics()[1] + 4) * len(el) + 10) if en_txt else 0
+    wmax = max([d.textlength(term, font=ft)] + [d.textlength(x, font=fd) for x in lines] + [d.textlength(x, font=fe) for x in el])
+    bw, bh = int(wmax) + 90, 54 + 26 + lh * len(lines) + 44 + eh
     x0, y0 = W - 60 - bw, 330
     rrect(layer, (x0, y0, x0 + bw, y0 + bh), 24, (10, 10, 16, 170))
     d.rounded_rectangle((x0, y0, x0 + 14, y0 + bh), radius=7, fill=PURPLE)
@@ -530,6 +541,10 @@ def term_img(term, desc):
     for x in lines:
         d.text((x0 + 48, y), x, font=fd, fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
         y += lh
+    y += 8
+    for x in el:
+        d.text((x0 + 48, y), x, font=fe, fill=(225, 225, 235, 235), stroke_width=2, stroke_fill=(0, 0, 0))
+        y += fe.getmetrics()[0] + fe.getmetrics()[1] + 4
     return layer
 
 
@@ -1101,7 +1116,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         bg = motion_clip([e[1] for e in entries], dur, starts=starts_bg, zoom=0.15, scene_texts=_stx)
 
     # 항상 보이는 표시(위/아래 그라데이션 포함)는 위·아래 띠 영역만 계산한다
-    hud = np.asarray(make_hud(no, total, str(rec.get("head") or (t1 + " " + t2).strip()), channel, handle, av_path, credit), dtype=np.float32)
+    hud = np.asarray(make_hud(no, total, str(rec.get("head") or (t1 + " " + t2).strip()), channel, handle, av_path, credit, en=str(rec.get("title_en") or item.get("title_en") or "")), dtype=np.float32)
     bands = [(0, 250), (H - 450, H)]
     hud_rgb = [hud[a:b, :, :3] for a, b in bands]
     hud_a = [hud[a:b, :, 3:4] / 255.0 for a, b in bands]
@@ -1211,7 +1226,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
                 t0 = max(b for a, b in term_win if a - 0.3 < t0 < b + 0.3) + 0.4
             if t1 - t0 < 3.0 or t0 > dur - 3.0:
                 continue
-            ovs.append(Ov(term_img(tm_["term"], tm_["desc"]), t0, t1, fi=0.3, fo=0.4, slide=80))
+            ovs.append(Ov(term_img(tm_["term"], tm_["desc"], tm_.get("term_en", ""), tm_.get("desc_en", "")), t0, t1, fi=0.3, fo=0.4, slide=80))
             term_win.append((t0, t1))
         except Exception as e_:
             print(f"    [용어 설명 건너뜀] {type(e_).__name__}: {e_}", flush=True)
@@ -1241,7 +1256,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
             continue
         if any(a - 0.8 < t0 < b + 0.3 or a - 0.3 < t0 + 2.8 < b for a, b in term_win):
             continue
-        layer, _pos = keyword_img(kw["text"])
+        layer, _pos = keyword_img(kw["text"], kw.get("en", ""))
         kd = min(2.8, dur - t0 - 0.2)
         ovs.append(Ov(layer, t0, t0 + kd, fi=0.25, fo=0.3, slide=90))
         last_end = t0 + kd

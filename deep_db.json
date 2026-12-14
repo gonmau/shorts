@@ -593,18 +593,11 @@
  },
  "1037": {
   "manual": true,
-  "intro_text": "연료가 절반뿐인 여객기가 41,000피트에서 엔진 두 개를 모두 잃었습니다. 조종사들은 어떻게 17분을 더 날았고, 어디에 내려앉았을까요? 이 영상은 사고의 씨앗이 된 연료 계산, 엔진이 멈춘 순간의 조종실, 글라이더 조종사의 판단, 그리고 그 뒤에 벌어진 일을 순서대로 따라갑니다.",
-  "outro_text": "연료 계산에서 파운드를 킬로그램으로 잘못 읽은 순간부터, 17분의 활공과 경주장 착륙까지. 69명은 한 사람의 영웅이 아니라, 서로 다른 경험을 가진 두 조종사의 판단 덕분에 살아남았습니다. 다음에도 놓치지 않을 만한 사건 이야기로 돌아오겠습니다.",
-  "thumb": {
-   "banner": "엔진 두 개가 멈췄다",
-   "big": "연료 절반뿐인 767",
-   "count": "17분 활공 · 69명 전원 생존"
-  },
   "style": "story",
   "n": 8,
-  "minutes": 7.0,
-  "created": "2026-12-14 01:23",
-  "instruction": "",
+  "minutes": 9.0,
+  "created": "2026-12-14 17:43",
+  "instruction": "수작업 대본(김리 글라이더)",
   "sections": [
    {
     "title": "엔진이 멈춘 신형 여객기",
@@ -612,11 +605,13 @@
     "keywords": [
      {
       "sentence": 1,
-      "text": "엔진 두 개 정지"
+      "text": "엔진 두 개 정지",
+      "en": "Both engines out"
      },
      {
       "sentence": 3,
-      "text": "47번째 767"
+      "text": "47번째 767",
+      "en": "The 47th Boeing 767"
      }
     ],
     "kw_manual": true,
@@ -650,7 +645,8 @@
       ]
      }
     ],
-    "mood": "mystery"
+    "mood": "mystery",
+    "title_en": "A new jet with both engines dead"
    },
    {
     "title": "고장 난 연료계",
@@ -658,11 +654,13 @@
     "keywords": [
      {
       "sentence": 2,
-      "text": "연료계 결함"
+      "text": "연료계 결함",
+      "en": "Faulty fuel gauge"
      },
      {
       "sentence": 6,
-      "text": "계기판 먹통"
+      "text": "계기판 먹통",
+      "en": "Dead cockpit display"
      }
     ],
     "kw_manual": true,
@@ -686,14 +684,19 @@
      {
       "sentence": 2,
       "term": "연료량 지시 장치",
-      "desc": "탱크에 연료가 얼마나 남았는지 계기판에 보여 주는 장치"
+      "desc": "탱크에 연료가 얼마나 남았는지 계기판에 보여 주는 장치",
+      "term_en": "Fuel quantity indicator",
+      "desc_en": "Shows how much fuel is left in each tank"
      },
      {
       "sentence": 2,
       "term": "회로 차단기",
-      "desc": "스위치를 뽑아 특정 장치의 전기를 끊는 안전 부품"
+      "desc": "스위치를 뽑아 특정 장치의 전기를 끊는 안전 부품",
+      "term_en": "Circuit breaker",
+      "desc_en": "A safety switch that cuts power to a system"
      }
-    ]
+    ],
+    "title_en": "The broken fuel gauge"
    },
    {
     "title": "킬로그램과 파운드의 함정",
@@ -701,11 +704,13 @@
     "keywords": [
      {
       "sentence": 4,
-      "text": "0.803 대 1.77"
+      "text": "0.803 대 1.77",
+      "en": "0.803 vs 1.77"
      },
      {
       "sentence": 7,
-      "text": "필요량의 절반"
+      "text": "필요량의 절반",
+      "en": "Half the fuel needed"
      }
     ],
     "kw_manual": true,
@@ -749,14 +754,19 @@
      {
       "sentence": 3,
       "term": "연료 밀도",
-      "desc": "연료 1리터의 무게. 이 값을 곱해야 리터가 킬로그램이 됩니다"
+      "desc": "연료 1리터의 무게. 이 값을 곱해야 리터가 킬로그램이 됩니다",
+      "term_en": "Fuel density",
+      "desc_en": "Weight per liter; needed to convert liters to kilograms"
      },
      {
       "sentence": 9,
       "term": "비행기관사",
-      "desc": "조종사 옆에서 연료와 엔진을 관리하던 승무원"
+      "desc": "조종사 옆에서 연료와 엔진을 관리하던 승무원",
+      "term_en": "Flight engineer",
+      "desc_en": "Crew member who once managed fuel and engines"
      }
-    ]
+    ],
+    "title_en": "The kilogram and pound trap"
    },
    {
     "title": "오타와에서도 반복된 계산",
@@ -764,11 +774,13 @@
     "keywords": [
      {
       "sentence": 2,
-      "text": "11,430리터"
+      "text": "11,430리터",
+      "en": "11,430 liters"
      },
      {
       "sentence": 4,
-      "text": "입력 20,400kg"
+      "text": "입력 20,400kg",
+      "en": "20,400 kg entered"
      }
     ],
     "kw_manual": true,
@@ -807,7 +819,8 @@
       ]
      }
     ],
-    "mood": "tension_high"
+    "mood": "tension_high",
+    "title_en": "The same math, repeated in Ottawa"
    },
    {
     "title": "41,000피트의 경보음",
@@ -815,11 +828,13 @@
     "keywords": [
      {
       "sentence": 2,
-      "text": "연료 압력 경보"
+      "text": "연료 압력 경보",
+      "en": "Fuel pressure alarm"
      },
      {
       "sentence": 4,
-      "text": "모든 엔진 정지"
+      "text": "모든 엔진 정지",
+      "en": "All engines stopped"
      }
     ],
     "kw_manual": true,
@@ -843,14 +858,19 @@
      {
       "sentence": 6,
       "term": "승강계",
-      "desc": "비행기가 얼마나 빨리 오르내리는지 보여 주는 계기"
+      "desc": "비행기가 얼마나 빨리 오르내리는지 보여 주는 계기",
+      "term_en": "Vertical speed indicator",
+      "desc_en": "Shows how fast the plane climbs or descends"
      },
      {
       "sentence": 7,
       "term": "램 에어 터빈",
-      "desc": "바람의 힘으로 돌아 비상용 전기와 유압을 만드는 장치"
+      "desc": "바람의 힘으로 돌아 비상용 전기와 유압을 만드는 장치",
+      "term_en": "Ram air turbine",
+      "desc_en": "A wind-driven backup source of electric and hydraulic power"
      }
-    ]
+    ],
+    "title_en": "The alarm at 41,000 feet"
    },
    {
     "title": "글라이더 조종사의 계산",
@@ -858,11 +878,13 @@
     "keywords": [
      {
       "sentence": 1,
-      "text": "글라이더 조종사"
+      "text": "글라이더 조종사",
+      "en": "A glider pilot"
      },
      {
       "sentence": 6,
-      "text": "윈니펙 불가"
+      "text": "윈니펙 불가",
+      "en": "Winnipeg out of reach"
      }
     ],
     "kw_manual": true,
@@ -908,14 +930,19 @@
      {
       "sentence": 3,
       "term": "노트",
-      "desc": "배와 비행기의 속도 단위. 1노트는 시속 약 1.85킬로미터"
+      "desc": "배와 비행기의 속도 단위. 1노트는 시속 약 1.85킬로미터",
+      "term_en": "Knot",
+      "desc_en": "Speed unit; 1 knot is about 1.85 km/h"
      },
      {
       "sentence": 4,
       "term": "활공비",
-      "desc": "높이 1을 잃는 동안 앞으로 가는 거리. 12대 1이면 12배"
+      "desc": "높이 1을 잃는 동안 앞으로 가는 거리. 12대 1이면 12배",
+      "term_en": "Glide ratio",
+      "desc_en": "Distance covered per unit of height lost; 12:1 means 12 times"
      }
-    ]
+    ],
+    "title_en": "The glider pilot's calculation"
    },
    {
     "title": "경주 트랙 위의 착륙",
@@ -923,11 +950,13 @@
     "keywords": [
      {
       "sentence": 4,
-      "text": "포워드 슬립"
+      "text": "포워드 슬립",
+      "en": "Forward slip"
      },
      {
       "sentence": 9,
-      "text": "17분 만에 착륙"
+      "text": "17분 만에 착륙",
+      "en": "Landed after 17 minutes"
      }
     ],
     "kw_manual": true,
@@ -971,9 +1000,12 @@
      {
       "sentence": 4,
       "term": "포워드 슬립",
-      "desc": "비행기를 옆으로 미끄러뜨려 공기 저항을 키우고 고도를 빠르게 낮추는 조종법"
+      "desc": "비행기를 옆으로 미끄러뜨려 공기 저항을 키우고 고도를 빠르게 낮추는 조종법",
+      "term_en": "Forward slip",
+      "desc_en": "Flying sideways to add drag and lose altitude fast"
      }
-    ]
+    ],
+    "title_en": "Landing on a racetrack"
    },
    {
     "title": "영웅과 징계, 그 뒤의 비행기",
@@ -981,11 +1013,13 @@
     "keywords": [
      {
       "sentence": 3,
-      "text": "강등과 정직"
+      "text": "강등과 정직",
+      "en": "Demotion and suspension"
      },
      {
       "sentence": 5,
-      "text": "국제항공연맹 디플로마"
+      "text": "국제항공연맹 디플로마",
+      "en": "FAI diploma"
      }
     ],
     "kw_manual": true,
@@ -1022,16 +1056,24 @@
       ]
      }
     ],
-    "mood": "relief"
+    "mood": "relief",
+    "title_en": "Hero, discipline, and the plane afterwards"
    }
-  ]
+  ],
+  "intro_text": "연료가 절반뿐인 여객기가 41,000피트에서 엔진 두 개를 모두 잃었습니다. 조종사들은 어떻게 17분을 더 날았고, 어디에 내려앉았을까요? 이 영상은 사고의 씨앗이 된 연료 계산, 엔진이 멈춘 순간의 조종실, 글라이더 조종사의 판단, 그리고 그 뒤에 벌어진 일을 순서대로 따라갑니다.",
+  "outro_text": "연료 계산에서 파운드를 킬로그램으로 잘못 읽은 순간부터, 17분의 활공과 경주장 착륙까지. 69명은 한 사람의 영웅이 아니라, 서로 다른 경험을 가진 두 조종사의 판단 덕분에 살아남았습니다. 다음에도 놓치지 않을 만한 사건 이야기로 돌아오겠습니다.",
+  "thumb": {
+   "banner": "엔진 두 개가 멈췄다",
+   "big": "연료 절반뿐인 767",
+   "count": "17분 활공 · 69명 전원 생존"
+  }
  },
  "1047": {
   "manual": true,
   "style": "story",
   "n": 8,
   "minutes": 8.0,
-  "created": "2026-12-14 13:07",
+  "created": "2026-12-14 17:43",
   "instruction": "수작업 대본(핼리팩스 폭발 1917)",
   "sections": [
    {
@@ -1040,11 +1082,13 @@
     "keywords": [
      {
       "sentence": 2,
-      "text": "전시 항구"
+      "text": "전시 항구",
+      "en": "A wartime port"
      },
      {
       "sentence": 6,
-      "text": "뉴욕 → 보르도"
+      "text": "뉴욕 → 보르도",
+      "en": "New York to Bordeaux"
      }
     ],
     "kw_manual": true,
@@ -1090,7 +1134,8 @@
       "pad": 0.15
      }
     ],
-    "mood": "mystery"
+    "mood": "mystery",
+    "title_en": "The harbour before the blast"
    },
    {
     "title": "폭탄을 실은 배",
@@ -1098,11 +1143,13 @@
     "keywords": [
      {
       "sentence": 1,
-      "text": "피크르산 2,300톤"
+      "text": "피크르산 2,300톤",
+      "en": "2,300 t of picric acid"
      },
      {
       "sentence": 4,
-      "text": "떠다니는 화약고"
+      "text": "떠다니는 화약고",
+      "en": "A floating powder keg"
      }
     ],
     "kw_manual": true,
@@ -1151,14 +1198,19 @@
      {
       "sentence": 1,
       "term": "피크르산",
-      "desc": "강력한 폭약의 원료가 되는 노란 결정. 충격과 열에 민감합니다"
+      "desc": "강력한 폭약의 원료가 되는 노란 결정. 충격과 열에 민감합니다",
+      "term_en": "Picric acid",
+      "desc_en": "A yellow crystal used to make powerful explosives; sensitive to shock and heat"
      },
      {
       "sentence": 3,
       "term": "벤졸",
-      "desc": "불이 잘 붙는 증기를 내는 투명한 액체 연료"
+      "desc": "불이 잘 붙는 증기를 내는 투명한 액체 연료",
+      "term_en": "Benzol",
+      "desc_en": "A clear liquid fuel whose vapor ignites easily"
      }
-    ]
+    ],
+    "title_en": "A ship loaded with explosives"
    },
    {
     "title": "좁은 수로의 충돌",
@@ -1166,11 +1218,13 @@
     "keywords": [
      {
       "sentence": 2,
-      "text": "속도 위반"
+      "text": "속도 위반",
+      "en": "Speeding"
      },
      {
       "sentence": 4,
-      "text": "경적 세 번"
+      "text": "경적 세 번",
+      "en": "Three whistle blasts"
      }
     ],
     "kw_manual": true,
@@ -1194,14 +1248,19 @@
      {
       "sentence": 1,
       "term": "도선사",
-      "desc": "항구의 물길을 잘 아는 현지 전문가. 배에 올라 안전하게 안내합니다"
+      "desc": "항구의 물길을 잘 아는 현지 전문가. 배에 올라 안전하게 안내합니다",
+      "term_en": "Harbour pilot",
+      "desc_en": "A local expert who guides ships through a port"
      },
      {
       "sentence": 8,
       "term": "노트",
-      "desc": "배의 속도 단위. 1노트는 시속 약 1.85킬로미터"
+      "desc": "배의 속도 단위. 1노트는 시속 약 1.85킬로미터",
+      "term_en": "Knot",
+      "desc_en": "Speed unit; 1 knot is about 1.85 km/h"
      }
-    ]
+    ],
+    "title_en": "Collision in the Narrows"
    },
    {
     "title": "불타는 배",
@@ -1209,11 +1268,13 @@
     "keywords": [
      {
       "sentence": 3,
-      "text": "배를 버려라"
+      "text": "배를 버려라",
+      "en": "Abandon ship"
      },
      {
       "sentence": 5,
-      "text": "6번 부두"
+      "text": "6번 부두",
+      "en": "Pier 6"
      }
     ],
     "kw_manual": true,
@@ -1254,7 +1315,8 @@
       ]
      }
     ],
-    "mood": "tension_high"
+    "mood": "tension_high",
+    "title_en": "The burning ship"
    },
    {
     "title": "마지막 전보",
@@ -1262,11 +1324,13 @@
     "keywords": [
      {
       "sentence": 4,
-      "text": "도망치지 않았다"
+      "text": "도망치지 않았다",
+      "en": "He did not flee"
      },
      {
       "sentence": 6,
-      "text": "열차를 세우시오"
+      "text": "열차를 세우시오",
+      "en": "Hold the train"
      }
     ],
     "kw_manual": true,
@@ -1310,9 +1374,12 @@
      {
       "sentence": 1,
       "term": "전신",
-      "desc": "전기 신호로 글자를 멀리 보내는 통신. 당시 철도 운행의 핵심이었습니다"
+      "desc": "전기 신호로 글자를 멀리 보내는 통신. 당시 철도 운행의 핵심이었습니다",
+      "term_en": "Telegraph",
+      "desc_en": "Sends text by electric signals; key to railway operations then"
      }
-    ]
+    ],
+    "title_en": "The last telegram"
    },
    {
     "title": "오전 9시 4분 35초",
@@ -1320,11 +1387,13 @@
     "keywords": [
      {
       "sentence": 2,
-      "text": "핵 이전 최대 폭발"
+      "text": "핵 이전 최대 폭발",
+      "en": "Largest blast before nuclear weapons"
      },
      {
       "sentence": 3,
-      "text": "리치먼드 소멸"
+      "text": "리치먼드 소멸",
+      "en": "Richmond wiped out"
      }
     ],
     "kw_manual": true,
@@ -1373,9 +1442,12 @@
      {
       "sentence": 2,
       "term": "킬로톤",
-      "desc": "폭발의 위력 단위. 1킬로톤은 TNT 1,000톤이 터지는 에너지"
+      "desc": "폭발의 위력 단위. 1킬로톤은 TNT 1,000톤이 터지는 에너지",
+      "term_en": "Kiloton",
+      "desc_en": "Unit of blast power; 1 kt equals 1,000 t of TNT"
      }
-    ]
+    ],
+    "title_en": "9:04:35 a.m."
    },
    {
     "title": "눈보라 속의 구조",
@@ -1383,11 +1455,13 @@
     "keywords": [
      {
       "sentence": 2,
-      "text": "사망 1,782명"
+      "text": "사망 1,782명",
+      "en": "At least 1,782 dead"
      },
      {
       "sentence": 4,
-      "text": "눈보라"
+      "text": "눈보라",
+      "en": "Blizzard"
      }
     ],
     "kw_manual": true,
@@ -1426,7 +1500,8 @@
       ]
      }
     ],
-    "mood": "suspense"
+    "mood": "suspense",
+    "title_en": "Rescue in a blizzard"
    },
    {
     "title": "책임은 누구에게",
@@ -1434,11 +1509,13 @@
     "keywords": [
      {
       "sentence": 3,
-      "text": "양쪽 모두 책임"
+      "text": "양쪽 모두 책임",
+      "en": "Both ships at fault"
      },
      {
       "sentence": 4,
-      "text": "무죄 판결"
+      "text": "무죄 판결",
+      "en": "No one convicted"
      }
     ],
     "kw_manual": true,
@@ -1484,9 +1561,12 @@
      {
       "sentence": 3,
       "term": "추밀원",
-      "desc": "당시 영국 제국에서 식민지 재판의 최종 항소를 맡던 기관"
+      "desc": "당시 영국 제국에서 식민지 재판의 최종 항소를 맡던 기관",
+      "term_en": "Privy Council",
+      "desc_en": "The final court of appeal for the British Empire at the time"
      }
-    ]
+    ],
+    "title_en": "Who was to blame?"
    }
   ],
   "intro_text": "1917년 12월 6일 아침, 시속 2킬로미터도 안 되는 느린 충돌이 항구 도시 하나를 지웠습니다. 폭약을 가득 실은 배는 왜 그 수로에 있었고, 불타는 배를 두고 사람들은 무엇을 했을까요? 이 영상은 충돌의 순간, 마지막 전보를 보낸 기사, 핵 이전 최대 폭발, 그리고 책임을 가린 재판까지 순서대로 따라갑니다.",

@@ -3269,7 +3269,7 @@ with TL:
                         "kw_manual": bool((_old or {}).get("kw_manual")) and bool(_old and _old.get("narration") == _nar),
                         "clip_queries": (_old or {}).get("clip_queries") or [], "clips": (_old or {}).get("clips") or [],
                         "angle": (_old or {}).get("angle", "직접 입력"),
-                        **({"mood": _old["mood"]} if _old and _old.get("mood") else {}),    # 움직이는 그래픽·용어 카드는 대본 문장 번호에 묶여 있어, 나레이션을 안 고쳤을 때만 보존
+                        **({"mood": _old["mood"]} if _old and _old.get("mood") else {}), **({"title_en": _old["title_en"]} if _old and _old.get("title_en") else {}),    # 움직이는 그래픽·용어 카드는 대본 문장 번호에 묶여 있어, 나레이션을 안 고쳤을 때만 보존
                         **({"anim": _old["anim"]} if _old and _old.get("anim") and _old.get("narration") == _nar else {}),
                         **({"terms": _old["terms"]} if _old and _old.get("terms") and _old.get("narration") == _nar else {})}))
                 _rows.sort(key=lambda z: z[0])

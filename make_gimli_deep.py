@@ -76,6 +76,18 @@ for i, s_ in enumerate(S, 1):
     if i in TERMS:
         s_["terms"] = TERMS[i]
 
+import deep_en
+deep_en.apply(S, {
+ "titles": ["A new jet with both engines dead", "The broken fuel gauge", "The kilogram and pound trap", "The same math, repeated in Ottawa", "The alarm at 41,000 feet", "The glider pilot's calculation", "Landing on a racetrack", "Hero, discipline, and the plane afterwards"],
+ "kw": {"엔진 두 개 정지": "Both engines out", "47번째 767": "The 47th Boeing 767", "연료계 결함": "Faulty fuel gauge", "계기판 먹통": "Dead cockpit display",
+        "0.803 대 1.77": "0.803 vs 1.77", "필요량의 절반": "Half the fuel needed", "11,430리터": "11,430 liters", "입력 20,400kg": "20,400 kg entered",
+        "연료 압력 경보": "Fuel pressure alarm", "모든 엔진 정지": "All engines stopped", "글라이더 조종사": "A glider pilot", "윈니펙 불가": "Winnipeg out of reach",
+        "포워드 슬립": "Forward slip", "17분 만에 착륙": "Landed after 17 minutes", "강등과 정직": "Demotion and suspension", "국제항공연맹 디플로마": "FAI diploma"},
+ "terms": {"연료량 지시 장치": ("Fuel quantity indicator", "Shows how much fuel is left in each tank"), "회로 차단기": ("Circuit breaker", "A safety switch that cuts power to a system"),
+           "연료 밀도": ("Fuel density", "Weight per liter; needed to convert liters to kilograms"), "비행기관사": ("Flight engineer", "Crew member who once managed fuel and engines"),
+           "승강계": ("Vertical speed indicator", "Shows how fast the plane climbs or descends"), "램 에어 터빈": ("Ram air turbine", "A wind-driven backup source of electric and hydraulic power"),
+           "노트": ("Knot", "Speed unit; 1 knot is about 1.85 km/h"), "활공비": ("Glide ratio", "Distance covered per unit of height lost; 12:1 means 12 times"),
+           "포워드 슬립": ("Forward slip", "Flying sideways to add drag and lose altitude fast")}})
 data = {
  "manual": True, "style": "story", "n": len(S), "minutes": 9.0, "created": time.strftime("%Y-%m-%d %H:%M"), "instruction": "수작업 대본(김리 글라이더)", "sections": S,
  "intro_text": "연료가 절반뿐인 여객기가 41,000피트에서 엔진 두 개를 모두 잃었습니다. 조종사들은 어떻게 17분을 더 날았고, 어디에 내려앉았을까요? 이 영상은 사고의 씨앗이 된 연료 계산, 엔진이 멈춘 순간의 조종실, 글라이더 조종사의 판단, 그리고 그 뒤에 벌어진 일을 순서대로 따라갑니다.",
