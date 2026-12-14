@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-14 23:11:33 (KST) · 기록 2847건 · 소재 1048개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-15 06:37:00 (KST) · 기록 2848건 · 소재 1051개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 91 | 22 | 10시간 15분 |
-| 쇼츠 | 161 | 12 | 12시간 17분 |
+| 쇼츠 | 162 | 12 | 12시간 17분 |
 | 코드업데이트 | 170 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-15
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 06:37 | Actions | 쇼츠 | culture-shorts-pipeline #174 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/49394041611 |
 
 ### 2026-12-14
 
@@ -1224,27 +1230,3 @@
 | 13:22 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
 | 13:22 | PC | approve | approve.py --limit 1 --start 0 | ✅ | 0초 |  |
 | 13:22 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-
-### 2026-11-15
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 21:54 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 52 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --clips --fill-imag | ✅ | 34분 9초 |  |
-| 20:39 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 52 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --clips --fill-imag | ✅ | 1분 19초 |  |
-| 20:34 | PC | 코드업데이트 | gonmau/shorts: 5개 (build_longform.py, deep.py, infographic.py, local_ui.py, longform_render.py) | ✅ |  |  |
-| 18:11 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 296 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --clips --fill-ima | ✅ | 26분 17초 |  |
-| 16:38 | PC | 코드업데이트 | gonmau/shorts: 2개 (deep.py, local_ui.py) | ✅ |  |  |
-| 16:30 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 296 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --clips --fill-ima | ✅ | 28분 19초 |  |
-| 16:01 | PC | 코드업데이트 | gonmau/shorts: 1개 (deep.py) | ✅ |  |  |
-| 15:54 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 15:42 | PC | 코드업데이트 | gonmau/shorts: 2개 (deep_topics.py, local_ui.py) | ✅ |  |  |
-| 15:37 | PC | deep_topics | deep_topics.py --propose 8 | ✅ | 4초 |  |
-| 15:33 | PC | 코드업데이트 | gonmau/shorts: 3개 (build_longform.py, deep.py, local_ui.py) | ✅ |  |  |
-| 15:28 | PC | 코드업데이트 | gonmau/shorts: 4개 (build_longform.py, lf_manual.py, lf_thumb.py, local_ui.py) | ✅ |  |  |
-| 11:22 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 296 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --fill-images --re | ✅ | 20분 23초 |  |
-| 09:47 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 296 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --fill-images --re | ✅ | 31분 14초 |  |
-| 09:14 | PC | deep_topics | deep_topics.py --propose 8 | ✅ | 3초 |  |
-| 09:03 | PC | 코드업데이트 | gonmau/shorts: 1개 (longform_script.py) | ✅ |  |  |
-| 09:01 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 296 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --fill-images --pl | ✅ | 1분 17초 |  |
-| 08:55 | PC | 코드업데이트 | gonmau/shorts: 4개 (build_longform.py, deep.py, deep_topics.py, local_ui.py) | ✅ |  |  |
-| 02:11 | Actions | 롱폼 | culture-longform #15 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/43618126090 |
