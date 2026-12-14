@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-13 22:28:38 (KST) · 기록 2842건 · 소재 1048개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-14 10:45:52 (KST) · 기록 2843건 · 소재 1048개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -39,11 +39,17 @@
 | update_description | 7 | 1 | 22초 |
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
-| 롱폼 | 90 | 19 | 10시간 15분 |
+| 롱폼 | 91 | 19 | 10시간 15분 |
 | 쇼츠 | 160 | 12 | 12시간 17분 |
 | 코드업데이트 | 170 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-14
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 10:45 | Actions | 롱폼 | culture-longform #32 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/49191286628 |
 
 ### 2026-12-13
 
@@ -1238,111 +1244,3 @@
 | 09:01 | PC | 롱폼 | build_longform.py --deep --deep-style story --indexes 296 --sections 5 --minutes 8 --channel gonmauY --handle @gonmauY --style rich --fill-images --pl | ✅ | 1분 17초 |  |
 | 08:55 | PC | 코드업데이트 | gonmau/shorts: 4개 (build_longform.py, deep.py, deep_topics.py, local_ui.py) | ✅ |  |  |
 | 02:11 | Actions | 롱폼 | culture-longform #15 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/43618126090 |
-
-### 2026-11-14
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 22:34 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 693 | ✅ | 1초 |  |
-| 22:34 | PC | build_video | build_video.py --index 693 --channel gonmauY --handle @gonmauY | ✅ | 1분 50초 |  |
-| 22:32 | PC | generate_script | generate_script.py --extras-only --index 693 | ✅ | 1초 |  |
-| 22:32 | PC | redo_videos | redo_videos.py --indexes 693 | ✅ | 0초 |  |
-| 22:32 | PC | promote_ready | promote_ready.py --start 693 | ✅ | 0초 |  |
-| 22:32 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:28 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 693 | ✅ | 1초 |  |
-| 22:28 | PC | build_video | build_video.py --index 693 --channel gonmauY --handle @gonmauY | ✅ | 1분 51초 |  |
-| 22:26 | PC | generate_script | generate_script.py --extras-only --index 693 | ✅ | 1초 |  |
-| 22:26 | PC | promote_ready | promote_ready.py --start 693 | ✅ | 0초 |  |
-| 22:26 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:26 | PC | fetch_images | fetch_images.py --limit 1 --start 693 --any | ✅ | 36초 |  |
-| 22:26 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 693 | ✅ | 2초 |  |
-| 22:25 | PC | promote_ready | promote_ready.py --start 693 | ✅ | 0초 |  |
-| 22:25 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:25 | PC | generate_tts | generate_tts.py --index 693 | ✅ | 6초 |  |
-| 22:25 | PC | promote_ready | promote_ready.py --start 693 | ✅ | 0초 |  |
-| 22:25 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:23 | PC | generate_tts | generate_tts.py --index 693 | ✅ | 6초 |  |
-| 22:23 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:23 | PC | promote_ready | promote_ready.py --start 693 | ✅ | 0초 |  |
-| 22:22 | PC | generate_tts | generate_tts.py --index 693 | ✅ | 34초 |  |
-| 22:22 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:22 | PC | promote_ready | promote_ready.py --start 693 | ✅ | 0초 |  |
-| 22:19 | PC | 코드업데이트 | gonmau/shorts: 2개 (add_topic.py, local_ui.py) | ✅ |  |  |
-| 22:17 | PC | export_review | export_review.py --limit 1 --start 693 | ✅ | 0초 |  |
-| 22:17 | PC | generate_script | generate_script.py --start 693 --limit 1 | ✅ | 8초 |  |
-| 22:16 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 22:00 | PC | generate_script | generate_script.py --limit 1 --start 682 | ✅ | 8초 |  |
-| 22:00 | PC | export_review | export_review.py --limit 1 --start 682 | ✅ | 0초 |  |
-| 22:00 | PC | promote_ready | promote_ready.py --start 682 | ✅ | 0초 |  |
-| 22:00 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:00 | PC | approve | approve.py --limit 1 --start 682 | ✅ | 0초 |  |
-| 21:57 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 1분 42초 |  |
-| 12:54 | PC | upload_to_youtube | upload_to_youtube.py --indexes 680 --daily-max 20 | ✅ | 22초 |  |
-| 12:54 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 680 | ✅ | 1초 |  |
-| 12:44 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 680 | ✅ | 1초 |  |
-| 12:44 | PC | build_video | build_video.py --index 680 --channel gonmauY --handle @gonmauY | ✅ | 9분 44초 |  |
-| 12:34 | PC | generate_script | generate_script.py --extras-only --index 680 | ✅ | 1초 |  |
-| 12:34 | PC | promote_ready | promote_ready.py --start 680 | ✅ | 0초 |  |
-| 12:34 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 12:32 | PC | generate_tts | generate_tts.py --index 680 | ✅ | 11초 |  |
-| 12:32 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 12:32 | PC | promote_ready | promote_ready.py --start 680 | ✅ | 0초 |  |
-| 12:32 | PC | fetch_images | fetch_images.py --index 680 --scene 10 --source pixabay --type illustration | ✅ | 5초 |  |
-| 12:31 | PC | fetch_images | fetch_images.py --index 680 --scene 10 --source commons --type photo | ❌ failed | 3초 | 장면 10: Commons에서 쓸 수 있는 사진(CC0/퍼블릭도메인/CC BY)을 못 찾았습니다 (직접 입력한 대본). 기존 사진 유지 |
-| 12:30 | PC | fetch_images | fetch_images.py --index 680 --scene 7 --source pixabay --type illustration | ✅ | 2초 |  |
-| 12:30 | PC | fetch_images | fetch_images.py --index 680 --scene 7 --source commons --type photo | ❌ failed | 4초 | 장면 7: Commons에서 쓸 수 있는 사진(CC0/퍼블릭도메인/CC BY)을 못 찾았습니다 (crowded mountain autumn foliage). 기존 사진 유지 |
-| 12:30 | PC | fetch_images | fetch_images.py --index 680 --scene 4 --source pixabay --type illustration | ✅ | 5초 |  |
-| 12:29 | PC | fetch_images | fetch_images.py --index 680 --scene 6 --source pixabay --type illustration | ✅ | 2초 |  |
-| 12:29 | PC | fetch_images | fetch_images.py --index 680 --scene 6 --source commons --type photo | ❌ failed | 4초 | 장면 6: Commons에서 쓸 수 있는 사진(CC0/퍼블릭도메인/CC BY)을 못 찾았습니다 (sweaty climb autumn leaves). 기존 사진 유지 |
-| 12:28 | PC | fetch_images | fetch_images.py --index 680 --scene 5 --source pixabay --type illustration | ✅ | 2초 |  |
-| 12:28 | PC | fetch_images | fetch_images.py --index 680 --scene 5 --source commons --type photo | ❌ failed | 3초 | 장면 5: Commons에서 쓸 수 있는 사진(CC0/퍼블릭도메인/CC BY)을 못 찾았습니다 (effort justification concept). 기존 사진 유지 |
-| 12:27 | PC | fetch_images | fetch_images.py --limit 1 --start 680 --any | ✅ | 1초 |  |
-| 12:27 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 680 | ✅ | 2초 |  |
-| 12:27 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 12:27 | PC | promote_ready | promote_ready.py --start 680 | ✅ | 0초 |  |
-| 12:25 | PC | ai_prompts | ai_prompts.py --cuts 6 --style A lone hiker standing on a mountain ridge overlooking an endless sea of red and golden autumn trees at sunset, small hu | ✅ | 0초 |  |
-| 12:25 | PC | ai_prompts | ai_prompts.py --cuts 5 --style A lone hiker sitting on a rocky mountain viewpoint after a strenuous climb, hiking boots and backpack visible, gazing q | ✅ | 0초 |  |
-| 12:25 | PC | ai_prompts | ai_prompts.py --cuts 4 --style A tired but satisfied hiker reaching a mountain summit overlooking an enormous valley filled with red orange and golden | ✅ | 0초 |  |
-| 12:25 | PC | ai_prompts | ai_prompts.py --cuts 3 --style Close-up of brilliant red and golden maple leaves at peak autumn colors, warm sunlight shining through translucent leav | ✅ | 0초 |  |
-| 12:25 | PC | ai_prompts | ai_prompts.py --cuts 2 --style A long line of hikers climbing a steep mountain trail in South Korea during peak autumn foliage season, backpacks and h | ✅ | 0초 |  |
-| 12:24 | PC | ai_prompts | ai_prompts.py --cuts 1 --style A breathtaking Korean autumn mountain covered in vivid red and golden maple trees, beautiful foliage visible from a nea | ✅ | 0초 |  |
-| 12:20 | PC | fetch_images | fetch_images.py --limit 1 --start 680 --any | ✅ | 57초 |  |
-| 12:19 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 680 | ✅ | 2초 |  |
-| 12:19 | PC | promote_ready | promote_ready.py --start 680 | ✅ | 0초 |  |
-| 12:19 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 12:19 | PC | generate_script | generate_script.py --extras-only --index 680 | ✅ | 5초 |  |
-| 12:19 | PC | export_review | export_review.py --limit 1 --start 680 | ✅ | 0초 |  |
-| 12:15 | PC | generate_script | generate_script.py --extras-only --index 679 | ✅ | 7초 |  |
-| 12:15 | PC | export_review | export_review.py --limit 1 --start 679 | ✅ | 0초 |  |
-| 11:31 | PC | upload_to_youtube | upload_to_youtube.py --indexes 678 --daily-max 20 | ✅ | 21초 |  |
-| 11:30 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 678 | ✅ | 0초 |  |
-| 10:58 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 678 | ✅ | 1초 |  |
-| 10:58 | PC | build_video | build_video.py --index 678 --channel gonmauY --handle @gonmauY | ✅ | 17분 11초 |  |
-| 10:41 | PC | generate_script | generate_script.py --extras-only --index 678 | ✅ | 2초 |  |
-| 10:41 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:41 | PC | promote_ready | promote_ready.py --start 678 | ✅ | 0초 |  |
-| 10:41 | PC | generate_tts | generate_tts.py --index 678 | ✅ | 54초 |  |
-| 10:40 | PC | promote_ready | promote_ready.py --start 678 | ✅ | 0초 |  |
-| 10:40 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:39 | PC | generate_script | generate_script.py --extras-only --index 678 | ✅ | 1초 |  |
-| 10:39 | PC | promote_ready | promote_ready.py --start 678 | ✅ | 0초 |  |
-| 10:39 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:34 | PC | generate_tts | generate_tts.py --index 678 | ✅ | 9초 |  |
-| 10:34 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:34 | PC | promote_ready | promote_ready.py --start 678 | ✅ | 0초 |  |
-| 10:33 | PC | fetch_images | fetch_images.py --limit 1 --start 678 --any | ✅ | 15초 |  |
-| 10:33 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 678 | ✅ | 1초 |  |
-| 10:33 | PC | promote_ready | promote_ready.py --start 678 | ✅ | 0초 |  |
-| 10:33 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:31 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 10:31 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:29 | PC | export_review | export_review.py --limit 1 --start 678 | ✅ | 0초 |  |
-| 10:29 | PC | generate_script | generate_script.py --extras-only --index 678 | ✅ | 6초 |  |
-| 10:27 | PC | 코드업데이트 | gonmau/shorts: 3개 (generate_culture_facts.py, local_ui.py, wiki_source.py) | ✅ |  |  |
-| 10:18 | PC | 코드업데이트 | gonmau/shorts: 10개 (add_topic.py, build_longform.py, check_country.py, fetch_images.py, find_dup_topics.py, generate_culture_facts.py) | ✅ |  |  |
-| 09:20 | PC | grounding | grounding.py --llm --recheck --thr 5.0 | ✅ | 1분 44초 |  |
-| 09:12 | PC | audience | audience.py --tag-new --limit 100 | ✅ | 3분 59초 |  |
-| 08:04 | PC | audience | audience.py --tag-new --limit 100 | ✅ | 4분 19초 |  |
-| 07:59 | PC | trend_research | trend_research.py --yt 세계는 지금, 핫 이슈, 금융,전쟁 --days 30 --reddit issue, money, war, ai --wiki --analyze --max-units 3000 | ✅ | 19초 |  |
-| 07:58 | PC | 코드업데이트 | gonmau/shorts: 1개 (trend_research.py) | ✅ |  |  |
-| 07:56 | PC | trend_research | trend_research.py --yt 세계는 지금, 핫 이슈, 금융,전쟁 --days 30 --reddit issue, money, war, ai --wiki --analyze --max-units 3000 | ❌ failed | 32초 |     obj, end = self.scan_once(s, idx)                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ','  |
