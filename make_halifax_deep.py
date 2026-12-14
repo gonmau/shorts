@@ -111,6 +111,9 @@ if "--write" in sys.argv and ok:
                    "source_url": "https://en.wikipedia.org/wiki/Halifax_Explosion", "status": "deep_src", "narration": "", "image_queries": [], "scene_count": 0})
         src = len(db) - 1
         json.dump(db, open("facts_db.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    db[src]["narration"] = " ".join(x["narration"] for x in S)      # 심층편 소재는 대본이 비어 있으면 시작하지 않는다
+    db[src]["hook"] = S[0]["narration"].split(". ")[0] + "."
+    json.dump(db, open("facts_db.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     d = json.load(open("deep_db.json", encoding="utf-8"))
     d[str(src)] = data
     json.dump(d, open("deep_db.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
