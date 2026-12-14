@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13 13:53",
- "channel_videos": 275,
+ "updated": "2026-12-14 12:58",
+ "channel_videos": 276,
  "normal": 217,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 238,
-  "private": 3,
+  "public": 239,
+  "private": 2,
   "?": 4
  },
  "rows": [
@@ -1263,7 +1263,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 3,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2804,7 +2804,7 @@
    "normal": {
     "idx": 1043,
     "id": "22alyhE1T8A",
-    "privacy": "private",
+    "privacy": "public",
     "date": "2026-12-13",
     "views": null,
     "missing": false
@@ -2849,7 +2849,6 @@
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   400,
    550,
    919,
    1022,
@@ -2857,6 +2856,11 @@
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "kOAl58sLAtU",
+    "title": "연료 없이 17분을 날아 69명을 살린 비행기, 김리 글라이더",
+    "privacy": "private"
+   },
    {
     "id": "Nj-B0giJc6g",
     "title": "연료 없이 17분을 날아 69명을 살린 비행기, 김리 글라이더",
