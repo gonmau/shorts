@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-15 22:54:03 (KST) · 기록 2857건 · 소재 1053개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-16 06:46:27 (KST) · 기록 2858건 · 소재 1053개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 91 | 24 | 10시간 15분 |
-| 쇼츠 | 169 | 12 | 12시간 17분 |
+| 쇼츠 | 170 | 12 | 12시간 17분 |
 | 코드업데이트 | 170 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-16
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 06:46 | Actions | 쇼츠 | culture-shorts-pipeline #182 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/49652258468 |
 
 ### 2026-12-15
 
@@ -1161,81 +1167,3 @@
 | 20:57 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
 | 20:57 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
 | 19:55 | PC | 코드업데이트 | gonmau/shorts: 5개 (ai_images.py, common.py, fetch_images.py, local_ui.py, pipeline_settings.py) | ✅ |  |  |
-
-### 2026-11-16
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 20:47 | PC | upload_to_youtube | upload_to_youtube.py --indexes 658 --daily-max 20 | ✅ | 18초 |  |
-| 20:46 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 658 | ✅ | 0초 |  |
-| 20:34 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 658 | ✅ | 1초 |  |
-| 20:34 | PC | build_video | build_video.py --index 658 --channel gonmauY --handle @gonmauY | ✅ | 7분 10초 |  |
-| 20:27 | PC | generate_script | generate_script.py --extras-only --index 658 | ✅ | 3초 |  |
-| 20:27 | PC | promote_ready | promote_ready.py --start 658 | ✅ | 0초 |  |
-| 20:27 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 20:25 | PC | 코드업데이트 | gonmau/shorts: 3개 (local_ui.py, make_thumbnail.py, thumb_hook.py) | ✅ |  |  |
-| 20:19 | PC | generate_tts | generate_tts.py --index 658 | ✅ | 6초 |  |
-| 20:19 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 20:19 | PC | promote_ready | promote_ready.py --start 658 | ✅ | 0초 |  |
-| 20:15 | PC | 코드업데이트 | gonmau/shorts: 2개 (build_video.py, local_ui.py) | ✅ |  |  |
-| 20:08 | PC | 코드업데이트 | gonmau/shorts: 4개 (build_longform.py, build_video.py, local_ui.py, longform_render.py) | ✅ |  |  |
-| 19:39 | PC | 코드업데이트 | gonmau/shorts: 5개 (build_longform.py, build_video.py, local_ui.py, longform_render.py, scenes.py) | ✅ |  |  |
-| 15:56 | PC | fetch_images | fetch_images.py --limit 1 --start 658 --any | ✅ | 0초 |  |
-| 15:56 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 658 | ✅ | 2초 |  |
-| 15:56 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 15:55 | PC | promote_ready | promote_ready.py --start 658 | ✅ | 0초 |  |
-| 15:34 | PC | fetch_images | fetch_images.py --limit 1 --start 658 --any | ✅ | 31초 |  |
-| 15:33 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 658 | ✅ | 1초 |  |
-| 15:33 | PC | promote_ready | promote_ready.py --start 658 | ✅ | 0초 |  |
-| 15:33 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 15:27 | PC | export_review | export_review.py --limit 1 --start 658 | ✅ | 0초 |  |
-| 15:27 | PC | generate_script | generate_script.py --limit 1 --start 658 | ✅ | 8초 |  |
-| 15:27 | PC | promote_ready | promote_ready.py --start 658 | ✅ | 0초 |  |
-| 15:27 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 15:27 | PC | approve | approve.py --limit 1 --start 658 | ✅ | 0초 |  |
-| 15:04 | PC | upload_to_youtube | upload_to_youtube.py --indexes 649 --daily-max 20 | ✅ | 20초 |  |
-| 15:03 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 649 | ✅ | 1초 |  |
-| 14:54 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 649 | ✅ | 1초 |  |
-| 14:54 | PC | build_video | build_video.py --index 649 --channel gonmauY --handle @gonmauY | ✅ | 7분 26초 |  |
-| 14:47 | PC | generate_script | generate_script.py --extras-only --index 649 | ✅ | 3초 |  |
-| 14:47 | PC | promote_ready | promote_ready.py --start 649 | ✅ | 1초 |  |
-| 14:47 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 14:46 | PC | generate_tts | generate_tts.py --index 649 | ✅ | 6초 |  |
-| 14:46 | PC | promote_ready | promote_ready.py --start 649 | ✅ | 0초 |  |
-| 14:46 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 14:43 | PC | fetch_images | fetch_images.py --index 649 --scene 8 --source pixabay --type illustration | ✅ | 4초 |  |
-| 14:43 | PC | fetch_images | fetch_images.py --index 649 --scene 8 --source commons --type photo | ❌ failed | 3초 | 장면 8: Commons에서 쓸 수 있는 사진(CC0/퍼블릭도메인/CC BY)을 못 찾았습니다 (Pig War (1859)). 기존 사진 유지 |
-| 14:41 | PC | 코드업데이트 | gonmau/shorts: 4개 (build_video.py, common.py, local_ui.py, pipeline_settings.py) | ✅ |  |  |
-| 14:35 | PC | fetch_images | fetch_images.py --limit 1 --start 649 --any | ✅ | 30초 |  |
-| 14:35 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 649 | ✅ | 1초 |  |
-| 14:35 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 14:35 | PC | promote_ready | promote_ready.py --start 649 | ✅ | 0초 |  |
-| 14:30 | PC | export_review | export_review.py --limit 1 --start 649 | ✅ | 0초 |  |
-| 14:30 | PC | generate_script | generate_script.py --limit 1 --start 649 | ✅ | 8초 |  |
-| 14:29 | PC | approve | approve.py --limit 1 --start 649 | ✅ | 0초 |  |
-| 14:29 | PC | promote_ready | promote_ready.py --start 649 | ✅ | 0초 |  |
-| 14:29 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 14:24 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 13:56 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 681 | ✅ | 1초 |  |
-| 13:56 | PC | build_video | build_video.py --index 681 --channel gonmauY --handle @gonmauY | ✅ | 5분 44초 |  |
-| 13:51 | PC | generate_script | generate_script.py --extras-only --index 681 | ✅ | 1초 |  |
-| 13:51 | PC | promote_ready | promote_ready.py --start 681 | ✅ | 0초 |  |
-| 13:51 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 13:49 | PC | generate_tts | generate_tts.py --index 681 | ✅ | 13초 |  |
-| 13:49 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 13:49 | PC | promote_ready | promote_ready.py --start 681 | ✅ | 0초 |  |
-| 13:37 | PC | fetch_images | fetch_images.py --index 681 --scene 1 --source commons --type photo | ✅ | 6초 |  |
-| 13:33 | PC | fetch_images | fetch_images.py --limit 1 --start 681 --any | ✅ | 17초 |  |
-| 13:33 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 681 | ✅ | 1초 |  |
-| 13:33 | PC | promote_ready | promote_ready.py --start 681 | ✅ | 0초 |  |
-| 13:33 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 13:25 | PC | export_review | export_review.py --limit 1 --start 681 | ✅ | 0초 |  |
-| 13:25 | PC | generate_script | generate_script.py --limit 1 --start 681 | ✅ | 7초 |  |
-| 13:24 | PC | approve | approve.py --limit 1 --start 681 | ✅ | 0초 |  |
-| 13:24 | PC | promote_ready | promote_ready.py --start 681 | ✅ | 0초 |  |
-| 13:24 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 13:23 | PC | generate_script | generate_script.py --limit 1 --start 0 | ✅ | 9초 |  |
-| 13:23 | PC | export_review | export_review.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 13:22 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 13:22 | PC | approve | approve.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 13:22 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
