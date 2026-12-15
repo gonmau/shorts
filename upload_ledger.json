@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14 12:58",
- "channel_videos": 276,
- "normal": 217,
+ "updated": "2026-12-15 19:19",
+ "channel_videos": 279,
+ "normal": 221,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 239,
+  "public": 243,
   "private": 2,
   "?": 4
  },
@@ -2799,6 +2799,18 @@
    }
   },
   {
+   "idx": 1042,
+   "title": "영국 에뮤 전쟁 400마리 사살",
+   "normal": {
+    "idx": 1042,
+    "id": "MMGot63CQLk",
+    "privacy": "public",
+    "date": "2026-12-15",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 1043,
    "title": "소련 핵위성이 캐나다에 방사성 파편 흩뿌림",
    "normal": {
@@ -2845,6 +2857,42 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1048,
+   "title": "튕기는 폭탄으로 독일 댐 무너뜨림",
+   "normal": {
+    "idx": 1048,
+    "id": "EdNQ_A0mPZQ",
+    "privacy": "public",
+    "date": "2026-12-15",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1049,
+   "title": "소련이 터뜨린 역대 최대 수소폭탄",
+   "normal": {
+    "idx": 1049,
+    "id": "-LOcWvf5UTA",
+    "privacy": "public",
+    "date": "2026-12-15",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1050,
+   "title": "보스턴 거리 덮친 당밀 파도 21명 사망",
+   "normal": {
+    "idx": 1050,
+    "id": "cj8LRqDmi0I",
+    "privacy": "public",
+    "date": "2026-12-15",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
@@ -2858,13 +2906,8 @@
   "연결 안 된 채널 영상": [
    {
     "id": "kOAl58sLAtU",
-    "title": "연료 없이 17분을 날아 69명을 살린 비행기, 김리 글라이더",
-    "privacy": "private"
-   },
-   {
-    "id": "Nj-B0giJc6g",
-    "title": "연료 없이 17분을 날아 69명을 살린 비행기, 김리 글라이더",
-    "privacy": "private"
+    "title": "41,000피트에서 엔진이 멈추고도 전원 생존한 이유? 보잉 767 김리",
+    "privacy": "public"
    },
    {
     "id": "eoEnrgRdQ8M",
