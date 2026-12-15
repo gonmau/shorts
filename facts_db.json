@@ -120568,7 +120568,7 @@
     },
     "title_line1": "영국이 구상한",
     "title_line2": "600미터 얼음 항모",
-    "scene_count": 16,
+    "scene_count": 10,
     "hashtags": [
       "하바쿡프로젝트",
       "제프리파이키",
@@ -120603,7 +120603,32 @@
     "purpose": "얼음으로 배를 만든다는 황당한 계획이 장난이 아니라 실제 절차를 밟았다는 걸 보여 주며 궁금증을 풀어 줌",
     "feeling": "황당함 뒤의 안쓰러운 집념",
     "human_detail": "외교 가방에 라벨까지 붙여 보낸 제안서",
-    "prev_status": "scripted"
+    "prev_status": "scripted",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "영국, 600미터 *항공모함*"
+      },
+      {
+        "s": 4,
+        "text": "외교 가방에 라벨 붙인 *제안서*"
+      },
+      {
+        "s": 7,
+        "text": "캐나다 호수에 작은 *시제품*"
+      }
+    ],
+    "image_queries": [
+      "UK warship blueprint",
+      "ice wood composite",
+      "serious engineering plan",
+      "diplomatic briefcase label",
+      "strong ice material",
+      "cold storage requirement",
+      "Canadian lake prototype",
+      "budget increase cancellation",
+      "single lake prototype"
+    ]
   },
   {
     "country": "영국",
@@ -120638,7 +120663,7 @@
     },
     "title_line1": "독일 소 노린 영국",
     "title_line2": "탄저균 사료 계획",
-    "scene_count": 16,
+    "scene_count": 10,
     "hashtags": [
       "탄저균",
       "그루인아드섬",
@@ -120671,6 +120696,32 @@
     "purpose": "평범한 사람들이 일상 일터에서 만든 것이 사람이 아닌 소를 죽이는 무기였다는 소름을 담담한 사실로 보여 줌",
     "feeling": "소름",
     "human_detail": "비누 공장에서 일하던 여성 13명이 케이크에 탄저균을 넣는 모습",
-    "prev_status": "scripted"
+    "prev_status": "scripted",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "영국 *탄저균* 케이크"
+      },
+      {
+        "s": 5,
+        "text": "비누 공장 13명"
+      },
+      {
+        "s": 8,
+        "text": "그루인아드 60마리"
+      }
+    ],
+    "image_queries": [
+      "British wartime feed cakes",
+      "Vegetarian operation",
+      "seeds cake production",
+      "April 1943 deadline",
+      "soap factory women",
+      "boxed feed cakes",
+      "Lancaster bombers",
+      "Glenurquhart 60 sheep",
+      "infected mainland livestock",
+      "closed 1990 island"
+    ]
   }
 ]
