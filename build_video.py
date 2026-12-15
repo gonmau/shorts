@@ -1209,7 +1209,8 @@ def main():
             success += 1
         except Exception as e:
             print(f"실패: {idx} / {type(e).__name__}: {e}")
-            item["render_fail"] = int(item.get("render_fail") or 0) + 1      # auto_resolve 가 3회 연속 실패하면 폐기해 자리를 비운다
+            if "이미지 누락" not in str(e):       # 이미지 한도(429)로 못 만든 건 소재 잘못이 아니므로 폐기 횟수에 넣지 않는다
+                item["render_fail"] = int(item.get("render_fail") or 0) + 1      # auto_resolve 가 3회 연속 실패하면 폐기해 자리를 비운다
             item["render_fail_why"] = f"{type(e).__name__}: {str(e)[:120]}"
 
     save_db(db)
