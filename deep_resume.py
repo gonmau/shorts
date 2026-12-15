@@ -31,8 +31,9 @@ def main():
         return
     deep = json.loads((B / "deep_db.json").read_text(encoding="utf-8")).get(str(src)) or {}
     n = len(deep.get("sections") or []) or 8
-    args = ["gh", "workflow", "run", "culture-longform.yml", "-f", "mode=manual", "-f", f"indexes={src}", "-f", "deep=true", "-f", f"sections={n}",
-            "-f", "minutes=7", "-f", "preview=off", "-f", "fill_images=true", "-f", "clips=false", "-f", "upload=true"]
+    repo = os.environ.get("GH_REPO") or os.environ.get("GITHUB_REPOSITORY", "gonmau/shorts")
+    ins = {"mode": "manual", "indexes": str(src), "deep": "true", "sections": str(n), "minutes": "7", "preview": "off", "fill_images": "true", "clips": "false", "upload": "true"}
+    args = ["gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/culture-longform.yml/dispatches", "-f", "ref=main"] + sum([["-f", f"inputs[{k}]={v}"] for k, v in ins.items()], [])
     print("이어서 실행:", src)
     r = subprocess.run(args, capture_output=True, text=True)
     print(r.stdout, r.stderr)
