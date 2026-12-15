@@ -28,6 +28,11 @@ on:
 #    - cron: "17 10 * * *"
   workflow_dispatch:
     inputs:
+      bgm:
+        description: "쇼츠 배경음 (default=저장소 변수 SHORTS_BGM, 기본 꺼짐 / on=이번 실행만 켬 / off=끔)"
+        type: choice
+        options: [default, "on", "off"]
+        default: default
       redo:
         description: "이미 만든 영상 다시 제작할 DB 번호 (예: 98,99 / 비워두면 안 함)"
         default: ""
@@ -118,6 +123,7 @@ jobs:
       TTS_RATE: ${{ github.event.inputs.speed || '' }}
       SFX: ${{ vars.SFX || 'off' }}             # 효과음 (기본 꺼짐, 켜려면 저장소 변수 SFX=on)
       SFX_VOL: ${{ vars.SFX_VOL || '1.0' }}
+      SHORTS_BGM: ${{ (github.event.inputs.bgm && github.event.inputs.bgm != 'default') && github.event.inputs.bgm || vars.SHORTS_BGM || 'off' }}   # 쇼츠 배경음(합성 음악, 내레이션 때 자동으로 줄임)
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}   # AI 이미지 생성(Cloudflare Workers AI). 설정의 'AI로 생성'이 켜져 있을 때만 사용

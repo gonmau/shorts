@@ -1105,6 +1105,13 @@ def build_one(idx, item):
     )
 
     try:
+        import shorts_bgm
+        if shorts_bgm.enabled(item):
+            item["bgm_mood_used"] = shorts_bgm.apply(out_path, item)
+    except Exception as _e:      # 배경음 때문에 영상 제작이 멈추면 안 됨
+        print(f"  (배경음 건너뜀: {_e})")
+
+    try:
         import loudness; loudness.normalize(out_path)      # 음량을 -14 LUFS 로 일정하게 (LOUDNORM=off 로 끔)
     except Exception as _e:
         print(f"  (음량 맞춤 건너뜀: {_e})")
