@@ -1,0 +1,20 @@
+name: culture-longform-resume
+# 이미지 한도(Cloudflare 무료 한도)로 멈춘 심층 롱폼을 3시간마다 자동으로 이어서 돌린다.
+# 대상: deep_queue.json 의 소재(앞에서부터, 영상이 아직 안 나온 것 하나). 끄려면 deep_queue.json 을 [] 로 비우거나 이 워크플로를 비활성화.
+on:
+  schedule:
+    - cron: "20 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  resume:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 deep_resume.py
