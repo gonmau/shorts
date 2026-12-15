@@ -409,6 +409,22 @@ def validate_narration(text):
 TITLE_MAX_CHARS = 14  # 프롬프트는 10자 이내를 요청하되, 14자까지 허용 (썸네일 글자를 크게 키우기 위해)
 
 
+def purpose_block(fact, kind):
+    p = str(fact.get("purpose") or "").strip()
+    if not p:
+        return ""
+    extra = ""
+    if fact.get("human_detail"):
+        extra = f"\n핵심 장면: {fact['human_detail']}"
+    if kind == "title":
+        how = "제목은 이 목적에 답하는 구체적 사건·결과여야 합니다. 시청자가 제목을 보고 '이게 내가 궁금한 그것'이라고 느껴야 합니다."
+    elif kind == "highlight":
+        how = "핵심 문구는 이 목적을 풀어 주는 장면·숫자·단어를 우선 고릅니다."
+    else:
+        how = "이미지는 이 목적을 풀어 주는 장면(핵심 장면 포함)을 우선 보여 주도록 고릅니다."
+    return f"\n[영상의 목적]\n{p}{extra}\n{how}\n"
+
+
 def build_title_prompt(fact, narration):
     return f"""
 당신은 한국어 유튜브 쇼츠 제목 작가입니다.
@@ -422,7 +438,7 @@ def build_title_prompt(fact, narration):
 
 [훅]
 {fact.get("hook", "")}
-
+{purpose_block(fact, 'title')}
 [대본]
 {narration}
 
@@ -615,7 +631,7 @@ def build_highlight_prompt(fact, narration):
 
 [국가] {fact.get("country", "")}
 [주제] {fact.get("topic", "")}
-
+{purpose_block(fact, 'highlight')}
 [대본 - 문장 번호]
 {numbered}
 
@@ -692,6 +708,7 @@ for a free stock photo site (Pixabay).
 [Country] {fact.get("country", "")}
 [Topic] {fact.get("topic", "")}
 [Main subject keywords] {subject}
+{purpose_block(fact, 'image')}
 
 {chr(10).join(blocks)}
 

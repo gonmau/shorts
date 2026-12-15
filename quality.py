@@ -302,6 +302,7 @@ def stage_angle(it, llm):
 
 한국 시청자가 이 문화를 처음 접한다고 가정하고 영상 방향을 정하세요.
 - story_line: 이 영상 전체를 관통하는 한 줄 이야기(예: '돼지 한 마리가 두 나라 군대를 12년간 대치시켰다'). 모든 문장은 이 줄기에 이바지해야 하고, 곁가지(다른 행사·다른 나라·협회·제도 연혁 등)는 쓰지 않습니다\n- viewer_question: 시청자가 가장 먼저 궁금해할 질문 한 개 (대본 첫 문장에서 질문으로 던지지는 않음, 방향용)
+- purpose: 이 영상을 만드는 목적 한 줄. 시청자가 이 소재를 클릭하는 이유(궁금증·호기심·분노·감탄 등 보러 온 마음)와, 영상이 그것을 어떻게 풀어 주는지를 함께 씁니다(예: '얼음으로 배를 만들겠다는 황당한 계획이 왜 진지하게 추진됐는지 궁금해서 → 준비 과정의 진지함을 보여 주며 풀어 줌'). 제목·대본·이미지 컷이 모두 이 목적을 향해야 합니다
 - feeling: 영상이 끝났을 때 시청자 마음에 남아야 할 감정 하나(경외/소름/허탈한 아이러니/안도/연민/분노/묘한 웃음 중). 주 시청층은 40~60대 남성(사건·사고·무기·작전 이야기를 좋아하고, 사람의 판단과 실수, 작은 것이 큰 일을 만드는 이야기에 반응함). 이 감정이 왜 이 소재를 보러 올 이유인지 생각해서 고릅니다
 - human_detail: 그 감정을 실어 나를 구체적인 사람·물건·순간 한 가지(예: 도망치지 않고 전신기 앞에 남은 기사, 비누 공장에서 일하던 여성들). 감정을 설명하는 문장("놀랍습니다", "충격적입니다")은 쓰지 말고, 이 디테일을 담담하게 보여 주는 것으로 대신합니다. 사실표에 있는 것만 씁니다
 - hook_id: 첫 문장으로 쓸 가장 강한 사실 id (숫자가 있으면 우선)
@@ -309,7 +310,7 @@ def stage_angle(it, llm):
 - core_ids: 본문에 쓸 사실 id 4~5개 (story_line 에 직접 이어지는 것만. 곁가지 사실은 과감히 버림) (순서대로, hook_id·turn_id 포함). 인구·면적·연도 나열 같은 건조한 통계는 정말 놀라울 때만 쓰고, '질문 → 의외의 답 → 반전 → 구체적 여운'으로 이어지는 이야기 흐름이 되게 고릅니다
 - payoff: 마지막 문장의 방향. 교훈·일반론("~를 보여줍니다", "~를 생각하게 합니다")이 아니라 구체적 장면이나 사실 하나로 끝낼 것. 한국에 대한 구체적 사실 주장은 금지
 - avoid: 과장·오해하기 쉬운 점 1~3개 (자료 범위를 넘는 일반화 등). '위험도가 낮다·안전하다·인기 있다' 같은 평가 표현은 사실표에 그대로 있을 때만 씁니다
-JSON만 출력: {{"story_line": "", "viewer_question": "", "feeling": "", "human_detail": "", "hook_id": "c1", "turn_id": "c4", "core_ids": ["c1"], "payoff": "", "avoid": [""]}}"""
+JSON만 출력: {{"story_line": "", "purpose": "", "viewer_question": "", "feeling": "", "human_detail": "", "hook_id": "c1", "turn_id": "c4", "core_ids": ["c1"], "payoff": "", "avoid": [""]}}"""
     res = llm.ask("당신은 시청자 입장에서 생각하는 쇼츠 기획자입니다. JSON만 출력합니다.", prompt, 1200, lambda t: jparse(t), temperature=0.4)
     if not res:
         return None
@@ -328,6 +329,7 @@ JSON만 출력: {{"story_line": "", "viewer_question": "", "feeling": "", "human
 def stage_scenario(it, llm):
     a = it["angle"]
     prompt = f"""소재: {it['seed']['country']} · {it['seed']['subject']}
+영상의 목적(모든 비트가 이것을 풀어 줘야 함): {a.get('purpose')}
 시청자 질문: {a.get('viewer_question')}
 마무리 방향: {a.get('payoff')}
 남길 감정(직접 말하지 말고 장면으로 전달): {a.get('feeling')}
@@ -536,6 +538,7 @@ def stage_finalize(it, llm):
         "wiki_title": en["title"], "source_url": en["url"], "source_excerpt": en["text"][:300],
         "verify_note": f"품질 파이프라인: 위키 인용구 대조 통과 사실 {len(it['claims'])}개 / 자료 {', '.join(p['title'] for p in srcs)}",
         "confidence": "source", "created_at": now(), "narration": it["narration"], "status": "scripted", "review_ok": True,
+        "purpose": (it["angle"].get("purpose") or "").strip(), "feeling": (it["angle"].get("feeling") or "").strip(), "human_detail": (it["angle"].get("human_detail") or "").strip(),
         "curate_top": True, "curate_score": 9, "quality": True, "quality_id": it["id"], "upload_kind": "normal",
         "hook_check": {"ok": True, "issues": [], "advice": [], "auto_ok": "quality"}, "infographic": {"on": False},
     }
