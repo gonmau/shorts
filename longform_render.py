@@ -351,24 +351,7 @@ def hybrid_bg(entries, dur, starts, zoom=0.10, xfade=0.5, scene_texts=None):
 
 
 # ---------------------------------------------------------------- 항상 보이는 표시 (HUD)
-def make_hud(no, total, head, channel, handle, av_path, credit, en=""):
-    ys = np.arange(H)
-    bottom = np.clip((ys - (H - 430)) / 430.0, 0, 1) ** 1.6 * 205
-    top = np.clip((230 - ys) / 230.0, 0, 1) ** 1.4 * 150
-    base = np.zeros((H, W, 4), np.uint8)
-    base[..., 3] = np.maximum(bottom, top)[:, None].astype(np.uint8)
-    im = Image.fromarray(base, "RGBA")
-    d = ImageDraw.Draw(im)
-    # 왼쪽 위: 번호 / 나라
-    nf, sf, cf = font(60), font(34, False), font(46)
-    d.ellipse((56, 44, 56 + 104, 44 + 104), fill=PURPLE)
-    d.text((56 + 52, 44 + 52), f"{no}", font=nf, fill="white", anchor="mm")      # 원 정중앙
-    d.text((184, 50), f"{no} / {total}", font=sf, fill=(235, 235, 245), stroke_width=2, stroke_fill=(0, 0, 0))
-    hf, hl = fit_lines(d, str(head or ""), 900, 44, 28, 1)
-    d.text((184, 92), hl[0], font=hf, fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
-    if str(en or "").strip():       # 한글 제목 밑에 작게 영어 (다국어 시청자용)
-        ef, el = fit_lines(d, str(en).strip(), 900, 28, 20, 1, bold=False)
-        d.text((186, 92 + hf.getmetrics()[0] + hf.getmetrics()[1] + 4), el[0], font=ef, fill=(235, 235, 245, 235), stroke_width=2, stroke_fill=(0, 0, 0))
+def _hud_channel(im, d, channel, handle, av_path):
     # 오른쪽 위: 채널 (이름 / 주소 / 이미지를 각각 켜고 끄고, 문구도 바꿀 수 있음 - UI '채널 표시')
     if BRAND.get("hud", True):
         show_av = BRAND.get("hud_avatar", True)
@@ -388,6 +371,35 @@ def make_hud(no, total, head, channel, handle, av_path, credit, en=""):
             im.paste(av, (right - 64, 52), av)
         if name:
             d.text((left, 66), name, font=f2, fill=(255, 255, 255, 240), stroke_width=2, stroke_fill=(0, 0, 0))
+
+
+def make_hud(no, total, head, channel, handle, av_path, credit, en="", part="all"):
+    """part: all=전부, base=채널 표시 뺀 것, pill=채널 표시만(영상 첫머리에만 얹는 용)"""
+    ys = np.arange(H)
+    bottom = np.clip((ys - (H - 430)) / 430.0, 0, 1) ** 1.6 * 205
+    top = np.clip((230 - ys) / 230.0, 0, 1) ** 1.4 * 150
+    base = np.zeros((H, W, 4), np.uint8)
+    base[..., 3] = np.maximum(bottom, top)[:, None].astype(np.uint8)
+    if part == "pill":
+        base[..., 3] = 0
+    im = Image.fromarray(base, "RGBA")
+    d = ImageDraw.Draw(im)
+    if part == "pill":
+        _hud_channel(im, d, channel, handle, av_path)
+        return im
+    # 왼쪽 위: 번호 / 나라
+    nf, sf, cf = font(60), font(34, False), font(46)
+    d.ellipse((56, 44, 56 + 104, 44 + 104), fill=PURPLE)
+    d.text((56 + 52, 44 + 52), f"{no}", font=nf, fill="white", anchor="mm")      # 원 정중앙
+    d.text((184, 50), f"{no} / {total}", font=sf, fill=(235, 235, 245), stroke_width=2, stroke_fill=(0, 0, 0))
+    hf, hl = fit_lines(d, str(head or ""), 900, 44, 28, 1)
+    d.text((184, 92), hl[0], font=hf, fill="white", stroke_width=3, stroke_fill=(0, 0, 0))
+    if str(en or "").strip():       # 한글 제목 밑에 작게 영어 (다국어 시청자용)
+        ef, el = fit_lines(d, str(en).strip(), 900, 28, 20, 1, bold=False)
+        d.text((186, 92 + hf.getmetrics()[0] + hf.getmetrics()[1] + 4), el[0], font=ef, fill=(235, 235, 245, 235), stroke_width=2, stroke_fill=(0, 0, 0))
+    if part != "base":
+        _hud_channel(im, d, channel, handle, av_path)
+        d = ImageDraw.Draw(im)
     # 아래: 진행 막대 + 사진 출처
     d.rectangle((0, H - 8, W, H), fill=(255, 255, 255, 60))
     d.rectangle((0, H - 8, int(W * no / max(1, total)), H), fill=PURPLE)
@@ -401,14 +413,17 @@ def make_hud(no, total, head, channel, handle, av_path, credit, en=""):
     return im
 
 
-def lower_third(title1, title2):
+def lower_third(title1, title2, en=""):
     layer = new_layer()
     d = ImageDraw.Draw(layer)
     f1, l1 = fit_lines(d, title1, 1000, 56, 36, 2)
     f2, l2 = fit_lines(d, title2, 1000, 56, 36, 2) if str(title2 or "").strip() else (None, [])
     h1 = sum(f1.getmetrics()[0] + f1.getmetrics()[1] + 6 for _ in l1)
     h2 = sum(f2.getmetrics()[0] + f2.getmetrics()[1] + 6 for _ in l2) if f2 else 0
-    wmax = max([d.textlength(x, font=f1) for x in l1] + ([d.textlength(x, font=f2) for x in l2] if f2 else [0]))
+    fe, le = (fit_lines(d, str(en).strip(), 1000, 30, 20, 1, bold=False) if str(en or "").strip() else (None, []))
+    he = (fe.getmetrics()[0] + fe.getmetrics()[1] + 6) if le else 0
+    wmax = max([d.textlength(x, font=f1) for x in l1] + ([d.textlength(x, font=f2) for x in l2] if f2 else [0]) + ([d.textlength(x, font=fe) for x in le] if le else [0]))
+    h2 += he
     bh = h1 + h2 + 36
     y0 = H - 36 - CAP_IMG_H - 24 - bh
     rrect(layer, (60, y0, 60 + int(wmax) + 80, y0 + bh), 22, (10, 10, 16, 190))
@@ -421,6 +436,9 @@ def lower_third(title1, title2):
     for x in l2:
         layer2.text((96, y), x, font=f2, fill=YELLOW)
         y += f2.getmetrics()[0] + f2.getmetrics()[1] + 6
+    for x in le:
+        layer2.text((98, y), x, font=fe, fill=(235, 235, 245, 235))
+        y += fe.getmetrics()[0] + fe.getmetrics()[1] + 6
     return layer
 
 
@@ -590,7 +608,7 @@ def blurred(img, dark=0.55):
     return Image.blend(b, Image.new("RGB", b.size, (8, 8, 14)), dark)
 
 
-def chapter_card(no, total, head, sub_q, bg_img, out_path, seconds=3.0):
+def chapter_card(no, total, head, sub_q, bg_img, out_path, seconds=3.0, en=""):
     """챕터 카드: 번호 + 소재 제목(한글(영어)) + 이 소재가 던지는 소주제 질문. (나라/장소 이름이 아니라 '무슨 이야기인지'가 먼저 보이게)"""
     from moviepy.editor import ImageClip
     im = blurred(bg_img).convert("RGBA")
@@ -604,6 +622,10 @@ def chapter_card(no, total, head, sub_q, bg_img, out_path, seconds=3.0):
     for x in ls:
         text_c(d, cx, y, x, f, "white", 4)
         y += f.getmetrics()[0] + f.getmetrics()[1] + 6
+    if str(en or "").strip():       # 한글 제목 밑 작은 영어
+        ef, el = fit_lines(d, str(en).strip(), 1500, 44, 28, 1, bold=False)
+        text_c(d, cx, y + 4, el[0], ef, (235, 235, 245), 3)
+        y += ef.getmetrics()[0] + ef.getmetrics()[1] + 10
     if str(sub_q or "").strip():
         y += 24
         tf, tl = fit_lines(d, str(sub_q), 1500, 70, 40, 2)
@@ -1116,12 +1138,15 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         bg = motion_clip([e[1] for e in entries], dur, starts=starts_bg, zoom=0.15, scene_texts=_stx)
 
     # 항상 보이는 표시(위/아래 그라데이션 포함)는 위·아래 띠 영역만 계산한다
-    hud = np.asarray(make_hud(no, total, str(rec.get("head") or (t1 + " " + t2).strip()), channel, handle, av_path, credit, en=str(rec.get("title_en") or item.get("title_en") or "")), dtype=np.float32)
+    _en_ = str(rec.get("title_en") or item.get("title_en") or "")
+    hud = np.asarray(make_hud(no, total, str(rec.get("head") or (t1 + " " + t2).strip()), channel, handle, av_path, credit, en=_en_, part="base"), dtype=np.float32)
     bands = [(0, 250), (H - 450, H)]
     hud_rgb = [hud[a:b, :, :3] for a, b in bands]
     hud_a = [hud[a:b, :, 3:4] / 255.0 for a, b in bands]
 
-    ovs = [Ov(lower_third(t1, t2), 0.6, 0.6 + min(6.0, max(2.0, dur - 1)), fi=0.4, fo=0.4)]
+    ovs = [Ov(lower_third(t1, t2, _en_), 0.6, 0.6 + min(6.0, max(2.0, dur - 1)), fi=0.4, fo=0.4)]
+    if no == 1 and BRAND.get("hud", True):       # 채널 표시는 영상 첫머리에만 잠깐 (시작되면 가림)
+        ovs.append(Ov(make_hud(no, total, "", channel, handle, av_path, "", part="pill"), 0.0, min(7.0, max(2.0, dur - 1)), fi=0.3, fo=0.6))
     cmp_win = None
     cmp_ = rec.get("compare") if (os.environ.get("LF_COMPARE", "1") != "0" and not (rec.get("anim") or rec.get("deep"))) else None     # 비교 카드 전체 끄기
     if cmp_ and len(cmp_.get("rows") or []) >= 2 and dur > 25:

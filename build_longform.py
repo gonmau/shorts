@@ -894,7 +894,7 @@ def run_rich(args, db, lf_db, members):
         sp = WORK / f"seg_{no:02d}.mp4"
         R.stage(f"챕터 {no}/{total} {B.safe_country(item)}", 1 + no, n_stage)
         print(f"\n== [{1 + no}/{n_stage}] 챕터 {no}/{total} {B.safe_country(item)} 합성 시작 ({time.strftime('%H:%M:%S')})", flush=True)
-        card_len = R.chapter_card(no, total, str(recs[idx].get("head") or (t1 + " " + t2).strip()), recs[idx].get("sub_q") or "", imgs[(no - 1) % len(imgs)], cp)
+        card_len = R.chapter_card(no, total, str(recs[idx].get("head") or (t1 + " " + t2).strip()), recs[idx].get("sub_q") or "", imgs[(no - 1) % len(imgs)], cp, en=str(recs[idx].get("title_en") or db[idx].get("title_en") or ""))
         dur, cues, first_img = R.segment(idx, item, recs[idx], no, total, sp, args.channel, args.handle, args.avatar, burn=burn)
         bg_last = first_img
         parts += [cp, sp]
