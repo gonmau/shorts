@@ -120597,22 +120597,16 @@
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
     "ai_prompts": [
-      "A sprawling WWII-era British shipyard on a foggy morning, massive wooden scaffolding surrounding a half‑constructed hull made of white ice blocks mixed with pulp, workers in 1940s uniforms observing from a distance.",
-      "Aerial view of the same shipyard showing the icy hull outline stretching across the water, with cranes silhouetted against a cloudy sky and distant hills beyond.",
-      "A panoramic shot of a secretive wartime briefing room, maps and blueprints spread on a large table, shadowy figures in military coats listening as a presenter points to a model of a floating iceberg carrier.",
-      "A sweeping side view of a colossal 600‑meter concept ship drawn on a large drafting table, its length compared to nearby docked vessels, with scale markers indicating its unprecedented size.",
-      "A quiet office corridor in the Allied Operations Headquarters, a lone figure named Jeffrey Pike (seen from behind) placing a thick dossier into a leather diplomatic case on a polished wooden desk.",
-      "Close‑up of a diplomatic briefcase on a metal table, a red seal and a small label reading “Mountbatten Only” attached, the case slightly ajar to reveal stacked papers inside.",
-      "Same diplomatic briefcase on a different angle, now shown from above with a hand (out of frame) sliding the label to reveal the sealed interior, a faint glow of lamplight highlighting the papers.",
-      "A frozen laboratory scene showing vats of clear water mixed with fibrous pulp, steam rising as the mixture freezes into large blocks of pinkish‑white pykrete on industrial racks.",
-      "A side‑by‑side comparison in a workshop: a chunk of ordinary ice cracking under a hammer versus a pykrete block remaining intact, both illuminated by harsh workshop lighting.",
-      "A wide shot of a winter testing ground where engineers use saws and drills on massive pykrete slabs, the blocks showing smooth, wood‑like surfaces under a low winter sun.",
-      "An expansive view of a refrigerated hangar interior, massive cooling pipes running along the walls, temperature gauges reading -16°C, with a pykrete hull model slowly settling into the cold air.",
-      "A night‑time aerial view of the same hangar, glowing blue coolant lines outlining the structure, frost forming on the exterior of a pykrete prototype as cold vapor rises.",
-      "A serene lakeside scene at Patricia Lake, Alberta, with a small circular pykrete prototype floating amid icy water, surrounded by snow‑capped pine trees and a lone researcher observing from a distance.",
-      "A low‑angle view from the lake shore showing the pykrete prototype partially submerged, steam rising as the sun reflects off its surface, with a distant mountain range in the background.",
-      "A bustling wartime control room filled with charts and radio equipment, officials gesturing at rising cost graphs and new aircraft silhouettes, indicating expanding requirements for long‑range bombers and escort carriers.",
-      "A wide exterior shot of a deserted dock where the lone pykrete prototype sits abandoned, rusted cranes looming overhead, symbolizing the project's abrupt end after a single test model."
+      "UK warship blueprint, documentary scene, wide shot",
+      "ice wood composite, documentary scene, wide shot",
+      "serious engineering plan, documentary scene, wide shot",
+      "diplomatic briefcase label, documentary scene, wide shot",
+      "strong ice material, documentary scene, wide shot",
+      "cold storage requirement, documentary scene, wide shot",
+      "Canadian lake prototype, documentary scene, wide shot",
+      "budget increase cancellation, documentary scene, wide shot",
+      "single lake prototype, documentary scene, wide shot",
+      "품질 파이프라인: 위키 인용구, documentary scene, wide shot"
     ],
     "ai_prompts_done": [],
     "image_credits": [],
@@ -120643,8 +120637,22 @@
       "cold storage requirement",
       "Canadian lake prototype",
       "budget increase cancellation",
-      "single lake prototype"
-    ]
+      "single lake prototype",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_wait": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_"
   },
   {
     "country": "영국",
@@ -120692,22 +120700,16 @@
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
     "ai_prompts": [
-      "A World War II era British factory floor, rows of metal trays holding tiny round feed cakes, workers in period overalls moving them on conveyor belts under dim industrial lighting.",
-      "Aerial view of a sprawling British countryside estate with hidden storage barns, each roof dotted with small crates labeled for covert operations, mist hovering over the fields at dawn.",
-      "A dimly lit underground laboratory in 1940s Britain, scientists in lab coats examining a single 2.5 cm feed cake on a glass platter, surrounded by glass jars of spores.",
-      "A close‑up (but not hand‑focused) of a wooden tray being loaded onto a Lancaster bomber’s bomb bay, the tray filled with dozens of tiny feed cakes, daylight streaming through the open hatch.",
-      "A high‑angle shot of a map table in a British command bunker, pins marking German farms, with a miniature model of a feed cake placed beside a tiny aircraft figurine.",
-      "A 1940s British kitchen converted into a makeshift production line, women in aprons rolling dough into 2.5 cm circles on a large wooden board, steam rising from nearby kettles.",
-      "A wide shot of a bustling wartime London street, a discreet delivery van parked near a covert warehouse, crates marked with coded symbols being unloaded by silhouetted figures.",
-      "A vintage calendar on a wall showing April 1943 highlighted, surrounded by military paperwork and a ticking analog clock, evoking a looming deadline.",
-      "A group of thirteen women in 1940s factory uniforms standing in front of a former soap factory, holding empty trays, with industrial machinery in the background.",
-      "A night‑time interior of the former soap factory, rows of workstations illuminated by single bulbs, women carefully pouring a fine powder into tiny feed cakes.",
-      "A low‑angle view of a Lancaster bomber on a grassy airfield, wooden trays strapped to its wings, with the sun setting behind, casting long shadows.",
-      "A remote Scottish island landscape in 1940, a fenced pasture where sixty sheep graze, a lone researcher in a coat observing from a distance, clouds gathering overhead.",
-      "A misty dawn on the same island, a small wooden hut where scientists load feed cakes onto a cart, with a line of sheep waiting nearby, their silhouettes stark against the fog.",
-      "A close‑up (wide perspective) of a dead sheep lying in the grass, surrounded by wilted vegetation, the scene bathed in cold morning light to convey sudden mortality.",
-      "A panoramic view of a German farmstead in 1943, livestock pens empty, a faint plume of smoke rising in the distance, suggesting a recent outbreak.",
-      "An abandoned island pier covered in rust and overgrown vines, warning signs in multiple languages, the water still, hinting at long‑term contamination."
+      "British wartime feed cakes, documentary scene, wide shot",
+      "Vegetarian operation, documentary scene, wide shot",
+      "seeds cake production, documentary scene, wide shot",
+      "April 1943 deadline, documentary scene, wide shot",
+      "soap factory women, documentary scene, wide shot",
+      "boxed feed cakes, documentary scene, wide shot",
+      "Lancaster bombers, documentary scene, wide shot",
+      "Glenurquhart 60 sheep, documentary scene, wide shot",
+      "infected mainland livestock, documentary scene, wide shot",
+      "closed 1990 island, documentary scene, wide shot"
     ],
     "purpose": "평범한 사람들이 일상 일터에서 만든 것이 사람이 아닌 소를 죽이는 무기였다는 소름을 담담한 사실로 보여 줌",
     "feeling": "소름",
@@ -120738,6 +120740,19 @@
       "Glenurquhart 60 sheep",
       "infected mainland livestock",
       "closed 1990 island"
-    ]
+    ],
+    "image_wait": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 AL"
   }
 ]
