@@ -120566,7 +120566,7 @@
     "confidence": "source",
     "created_at": "2026-12-15T08:50:45+00:00",
     "narration": "영국은 제2차 세계대전 중 얼음으로 길이 600미터짜리 항공모함을 만들려고 했습니다. 얼음에 목재 펄프를 섞은 파이크리트로 만드는 하바쿡 프로젝트였습니다. 계획은 엉뚱해 보였지만 절차는 진지했습니다. 제프리 파이키는 제안서를 외교 가방에 넣고, 마운트배튼만 열어볼 수 있게 라벨을 붙여 보냈습니다. 파이크리트는 일반 얼음보다 강하고 녹는 속도가 느렸으며, 목재처럼 가공할 수 있었습니다. 다만 서서히 처지는 성질이 있어서 영하 16도로 계속 냉각해야 했습니다. 파이키는 캐나다 파트리샤 호수에 작은 원형 시제품을 만들었습니다. 그 뒤 비용이 오르고 장거리 항공기와 호위 항공모함이 등장하면서 프로젝트는 중단됐습니다. 얼음 항공모함은 호수 위 시제품 하나로 끝났습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -120608,8 +120608,80 @@
       "A bustling 1940s airfield with long‑range bombers and sleek escort carriers under construction, juxtaposed with a faded poster of the ice carrier, indicating the project's abandonment, seen from a wide panoramic angle.",
       "A tranquil frozen lake at dusk, the lone circular ice‑carrier prototype bobbing gently, reflected in the water, with distant mountains, emphasizing the project's final solitary outcome."
     ],
-    "ai_prompts_done": [],
-    "image_credits": [],
+    "ai_prompts_done": [
+      "A sprawling wartime dockyard in 1940s Britain, massive wooden scaffolding outlines the shape of a 600‑meter long aircraft carrier made of ice, foggy sunrise over the Thames, viewed from a high aerial perspective.",
+      "Aerial view of the same dockyard with workers in period uniforms arranging huge ice blocks on a concrete slipway, the future carrier's hull glinting under overcast sky, distant cranes silhouetted.",
+      "Close‑up (wide enough) of a laboratory table in a 1940s British research facility, scientists in lab coats mixing powdered wood pulp into translucent ice, vats steaming, blue‑white lighting.",
+      "A formal meeting room with a long polished table, British officers in uniforms studying detailed blueprints of the ice carrier, serious expressions, heavy curtains, low‑angle shot showing the room's grandeur.",
+      "A vintage leather diplomatic briefcase on a wooden desk, label reading \"Mountbatten Only\" attached, the briefcase open to reveal rolled parchment plans of the ice carrier, soft lamplight casting shadows.",
+      "A cross‑section illustration of pykrete blocks, showing crystalline ice reinforced with wood fibers, compared side‑by‑side with regular ice, set against a chalkboard with equations, viewed from a slight top angle.",
+      "A cold outdoor testing site at -16°C, massive pykrete slab slowly sagging under its own weight, steam rising, engineers in period coats observing with binoculars from a distance.",
+      "A serene winter scene on Lake Patricia in Canada, a small circular pykrete prototype floating on the frozen surface, surrounded by snow‑covered trees and a few silhouetted figures watching from the shore.",
+      "A bustling 1940s airfield with long‑range bombers and sleek escort carriers under construction, juxtaposed with a faded poster of the ice carrier, indicating the project's abandonment, seen from a wide panoramic angle.",
+      "A tranquil frozen lake at dusk, the lone circular ice‑carrier prototype bobbing gently, reflected in the water, with distant mountains, emphasizing the project's final solitary outcome."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sprawling wartime dockyard in 1940s Britain, massive wooden scaffolding outlin"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aerial view of the same dockyard with workers in period uniforms arranging huge "
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close‑up (wide enough) of a laboratory table in a 1940s British research facilit"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A formal meeting room with a long polished table, British officers in uniforms s"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A vintage leather diplomatic briefcase on a wooden desk, label reading \"Mountbat"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A cross‑section illustration of pykrete blocks, showing crystalline ice reinforc"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A cold outdoor testing site at -16°C, massive pykrete slab slowly sagging under "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A serene winter scene on Lake Patricia in Canada, a small circular pykrete proto"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling 1940s airfield with long‑range bombers and sleek escort carriers unde"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A tranquil frozen lake at dusk, the lone circular ice‑carrier prototype bobbing "
+      }
+    ],
     "purpose": "얼음으로 배를 만든다는 황당한 계획이 장난이 아니라 실제 절차를 밟았다는 걸 보여 주며 궁금증을 풀어 줌",
     "feeling": "황당함 뒤의 안쓰러운 집념",
     "human_detail": "외교 가방에 라벨까지 붙여 보낸 제안서",
@@ -120640,19 +120712,25 @@
       "single lake prototype",
       "품질 파이프라인: 위키 인용구"
     ],
-    "image_wait": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
+    "image_queries_done": [
+      "UK warship blueprint",
+      "ice wood composite",
+      "serious engineering plan",
+      "diplomatic briefcase label",
+      "strong ice material",
+      "cold storage requirement",
+      "Canadian lake prototype",
+      "budget increase cancellation",
+      "single lake prototype",
+      "품질 파이프라인: 위키 인용구"
     ],
-    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_"
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1051_영국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1051_영국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "-bgBpFbZVo8",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-16T06:44:35.820748+09:00"
   },
   {
     "country": "영국",
@@ -120669,7 +120747,7 @@
     "confidence": "source",
     "created_at": "2026-12-15T08:50:49+00:00",
     "narration": "영국은 독일 소를 죽이려고 탄저균을 넣은 사료 케이크 5,273,400개를 만들 계획을 세웠습니다. 채식 작전입니다. 케이크는 지름 2.5센티미터, 무게 10그램의 아마씨 케이크였고, 일주일에 18만 개에서 25만 개씩 만들려고 했습니다. 목표 기한은 1943년 4월이었습니다. 케이크에 탄저균을 주입하는 일은 원래 비누 공장에서 일하던 여성 13명에게 맡겨졌습니다. 완성된 케이크는 한 변 18센티미터 상자에 400개씩 담았습니다. 투하는 랭커스터, 핼리팩스, 스털링 폭격기가 맡을 예정이었습니다. 스코틀랜드 그루인아드 섬에서 1940년과 1941년에 양 60마리로 실험했을 때, 양들은 며칠 만에 모두 죽었습니다. 몇 달 뒤에는 본토 가축까지 감염됐습니다. 작전은 쓰이지 않았지만, 그루인아드 섬은 1990년까지 폐쇄된 채였습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -120741,18 +120819,98 @@
       "infected mainland livestock",
       "closed 1990 island"
     ],
-    "image_wait": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
+    "ai_prompts_done": [
+      "A sprawling World War II British factory yard at dusk, rows of metal trays holding tiny 2.5 cm seed cakes being loaded onto conveyor belts, distant clouds of smoke, aerial view.",
+      "A dimly lit underground bunker filled with stacked wooden crates labeled with vegetable symbols, a lone silhouette of a woman turning a valve, seen from behind.",
+      "Close‑up (but not facial) of a massive wooden table in a 1940s kitchen, dozens of tiny seed cakes arranged in neat rows, a vintage scale weighing a single cake, top‑down perspective.",
+      "A chalk‑filled wartime office wall displaying a large handwritten calendar marked April 1943, with a red circle around the date, viewed from a low angle.",
+      "A group of thirteen women in 1940s factory overalls standing beside a large soap‑making machine, their backs to the camera, the machine’s gears turning, captured from a side angle.",
+      "A wooden shipping crate opened to reveal exactly four hundred seed cakes stacked neatly, the crate placed on a dock with a foggy harbor background, shot from a low horizon line.",
+      "A squadron of Lancaster, Halifax, and Stirling bombers lined up on a misty airfield runway, their tails glinting in sunrise, viewed from a high angle across the tarmac.",
+      "Sheep grazing on the rugged cliffs of Gruinard Island in 1940, a stormy sky overhead, a lone researcher in a coat observing from a distance, captured from a wide landscape perspective.",
+      "A bleak Scottish farmyard in early spring, dead livestock scattered among straw, a distant silhouette of a farmer looking out over the fields, seen from a far‑range viewpoint.",
+      "The abandoned concrete ruins of Gruinard Island's research facility, overgrown with moss and seaweed, a lone lighthouse flashing in the background, captured at twilight from a distant shoreline."
     ],
-    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 AL"
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sprawling World War II British factory yard at dusk, rows of metal trays holdi"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit underground bunker filled with stacked wooden crates labeled with ve"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close‑up (but not facial) of a massive wooden table in a 1940s kitchen, dozens o"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A chalk‑filled wartime office wall displaying a large handwritten calendar marke"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A group of thirteen women in 1940s factory overalls standing beside a large soap"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wooden shipping crate opened to reveal exactly four hundred seed cakes stacked"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A squadron of Lancaster, Halifax, and Stirling bombers lined up on a misty airfi"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sheep grazing on the rugged cliffs of Gruinard Island in 1940, a stormy sky over"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bleak Scottish farmyard in early spring, dead livestock scattered among straw,"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The abandoned concrete ruins of Gruinard Island's research facility, overgrown w"
+      }
+    ],
+    "image_queries_done": [
+      "British wartime feed cakes",
+      "Vegetarian operation",
+      "seeds cake production",
+      "April 1943 deadline",
+      "soap factory women",
+      "boxed feed cakes",
+      "Lancaster bombers",
+      "Glenurquhart 60 sheep",
+      "infected mainland livestock",
+      "closed 1990 island"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1052_영국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1052_영국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "BSZaWKPKJ6Q",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-16T06:46:17.873036+09:00"
   }
 ]
