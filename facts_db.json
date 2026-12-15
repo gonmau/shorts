@@ -120624,10 +120624,6 @@
       "알버타주",
       "파트리샤호수"
     ],
-    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1051_영국_v2.mp3",
-    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1051_영국_v2_timing.json",
-    "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done",
     "ai_prompts": [
       "A sprawling wartime dockyard in 1940s Britain, massive wooden scaffolding outlines the shape of a 600‑meter long aircraft carrier made of ice, foggy sunrise over the Thames, viewed from a high aerial perspective.",
       "Aerial view of the same dockyard with workers in period uniforms arranging huge ice blocks on a concrete slipway, the future carrier's hull glinting under overcast sky, distant cranes silhouetted.",
@@ -120758,11 +120754,17 @@
     ],
     "image_source": "commons",
     "srt_path": "/home/runner/work/shorts/shorts/videos/1051_영국.srt",
-    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1051_영국.mp4",
-    "status_v6": "video_done",
     "youtube_id": "-bgBpFbZVo8",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-16T06:44:35.820748+09:00"
+    "uploaded_at": "2026-12-16T06:44:35.820748+09:00",
+    "redo_ts": 1797377803.2008717,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1051_영국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1051_영국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "bgm_mood_used": "suspense",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1051_영국.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "영국",
