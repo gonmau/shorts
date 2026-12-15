@@ -116902,7 +116902,8 @@
       "Colacho jump babies mattresses",
       "Corpus Christi Spain festival",
       "El Colacho Burgos",
-      "Salto del Colacho"
+      "Salto del Colacho",
+      "품질 파이프라인: 위키 인용구"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -116911,7 +116912,38 @@
       "점프",
       "아기",
       "채찍"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1033_스페인_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1033_스페인_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A bustling 17th‑century Spanish village square at dusk, a line of men in flamboyant devil costumes leaping over a sleeping infant on a straw mattress, seen from a low wide angle.",
+      "A stylized banner fluttering above the crowd, displaying the name \"El Colaço\" in ornate script, while distant devil figures prepare to jump, captured from a high aerial perspective.",
+      "A group of devil‑clad performers in vivid red and yellow garments brandishing large castanets and whips, positioned on a cobblestone plaza, viewed from a side‑wide shot.",
+      "Spectators in period clothing jeering from the sidelines as a drum‑bearer approaches, the scene illuminated by lanterns, filmed from a diagonal angle showing the crowd and performers.",
+      "A soft mattress spread on the ground surrounded by tiny blankets, cradling newborns, with devil silhouettes looming in the background, captured from an overhead view.",
+      "A solemn moment as the lead devil pauses mid‑air, shadows stretching over the infants, the atmosphere thick with ritual, seen from a distant rear‑view perspective.",
+      "An ethereal glow surrounds a devil as it passes over a baby, symbolizing the absorption of sin, portrayed from a wide, slightly elevated angle focusing on the motion.",
+      "An ancient stone wall covered in faded frescoes hinting at unknown origins of the tradition, with distant devils marching past, captured from a low angle emphasizing the wall.",
+      "A quiet scene of a newborn swaddled in white, a faint golden aura suggesting protection from original sin, viewed from a gentle side perspective with the plaza blurred behind.",
+      "The final leap of a devil over the infant, the crowd raising lanterns in reverence, the act portrayed as a protective rite, seen from a wide panoramic shot over the festival."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [],
+    "image_wait": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 AL"
   },
   {
     "country": "볼리비아",
