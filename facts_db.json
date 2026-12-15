@@ -112057,7 +112057,17 @@
     "curate_score": 7,
     "curate_why": "전쟁 참여 숫자 가산, 전쟁·권력 연결",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "프랑스 전쟁 참여 횟수와 ‘가장 성공적인 군사 강국’이라는 평가는 프랑스 고유의 역사적 사실이며, 구체적인 연도·전쟁 수치가 제시돼 있어 구체적이고 근거가 명확함.",
+      "avg": 7.7,
+      "flags": []
+    }
   },
   {
     "topic": "핵폭탄이 터지기 전 만든 강철은 방사능 오염이 없어 입자 탐지기와 전신계측 장비에 쓰인다.",
@@ -113924,7 +113934,19 @@
     "curate_score": 6,
     "curate_why": "조선 수군·일본 격파, 전쟁",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "조선 수군의 설립 목적과 임진왜란 해전 승리는 한국·조선만의 특수한 사례이며, 전투 결과와 역할이 구체적으로 언급돼 있어 충분히 검증 가능함.",
+      "avg": 7.3,
+      "flags": [
+        "수치·원어 표기 같은 구체 정보 없음"
+      ]
+    }
   },
   {
     "topic": "농민 반란이 백년전쟁 재정에 미친 영향",
@@ -113965,7 +113987,17 @@
     "curate_score": 6,
     "curate_why": "1846년 3제국 반란, 숫자·전쟁",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 9,
+      "concrete": 6,
+      "supported": 6,
+      "reason": "‘3대 제국 동시 반란’이라는 구상은 폴란드 고유의 역사적 사건이지만, 실제 실행되지 않은 계획이라 구체적 수치·전개가 부족하고 문서화 정도가 다소 제한적임.",
+      "avg": 7.0,
+      "flags": []
+    }
   },
   {
     "topic": "데이비드 크로켓(David Crockett)은 텍사스 혁명에 참여했지만 인디언 강제 이주법에 강력히 반대한 정치인",
@@ -114048,7 +114080,19 @@
     "curate_score": 6,
     "curate_why": "1623년 90명·3개월 항해, 전쟁",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 8,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "1623년 플리머스 도착 선박과 승객 수, 군사용 개조 사실은 미국 초기 식민지 역사에만 해당하는 구체적 데이터이며, 출처가 명확해 신뢰성이 높음.",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "휴고 위빙(Hugo Weaving)이 영국 시민권을 유지한 채 호주에서 활약하는 배우라는 사실",
@@ -114131,7 +114175,19 @@
     "curate_score": 6,
     "curate_why": "1492년 프랑스 침공·전쟁",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 5,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "이탈리아 전쟁은 여러 국가가 얽힌 광범위한 사건이라 ‘이탈리아만의’ 특수성은 낮지만, 1494년 나폴리 침공 등 구체적 연도·전투는 명확히 제시돼 있음.",
+      "avg": 6.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "한 눈을 잃은 에그버트가 오토 1세를 비난하며 반란에 참여",
@@ -114235,7 +114291,19 @@
     "curate_score": 6,
     "curate_why": "1939년 삼각 동맹·배신, 전쟁",
     "rap_score": 6,
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "1939년 모스크바 삼각 동맹 협상은 소련·영국·프랑스만의 독특한 외교 사건이며, 협상 기간·주요 인물·결과(몰로토프‑리벤트로프 조약) 등 구체적 사실이 충분히 문서화돼 있음.",
+      "avg": 8.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "제1차 세계대전 직전 영국 해군이 만든 마지막 설계 구축함 22척",
@@ -114255,7 +114323,19 @@
     "curate_score": 6,
     "curate_why": "전쟁·제국·숫자·반전",
     "rap_score": 8,
-    "curate_top": false
+    "curate_top": false,
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "라포리급 구축함은 영국 해군 고유의 설계이며, 건조 수, 전몰·해체 연도 등 구체적 수치와 절차가 명시돼 있어 구체성과 근거가 강함.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "인도와 스리랑카는 육지는 안 맞지만 해양만 맞는다",
@@ -114313,7 +114393,21 @@
     "verify_note": "Christmas traditions",
     "confidence": "source",
     "created_at": "2026-12-08T11:41:46.719984+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 3,
+      "concrete": 2,
+      "supported": 4,
+      "reason": "‘크리스마스 전통’은 전 세계적 주제라 구체성이 낮고, 네덜란드만의 특수 내용이 부족해 독창성이 약함.",
+      "avg": 3.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음",
+        "수치·원어 표기 같은 구체 정보 없음"
+      ]
+    },
+    "reject_reason": "근거 부실(자동): distinct 3/concrete 2/supported 4 (평균 3.0) ‘크리스마스 전통’은 전 세계적 주제라 구체성이 낮고, 네덜란드만의 특수 내용이 부족해 독창성이 약함. · 규칙: 근거 문서에 나라 언급 없음, 수치·원어 표기 같은 구체 정보 없음"
   },
   {
     "topic": "인도 2009년 무게·측정 기준 법령 제정",
@@ -114329,7 +114423,17 @@
     "verify_note": "Legal Metrology Act, 2009",
     "confidence": "source",
     "created_at": "2026-12-08T11:41:50.971274+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "인도 법령명·제정 연도·대체 법률 등 고유명사와 구체적 내용이 풍부하고, 공식 법률 문서와 일치해 신뢰성이 높음.",
+      "avg": 7.7,
+      "flags": []
+    }
   },
   {
     "topic": "식초와 설탕·소금으로 양념한 초밥 밥이 핵심",
@@ -114345,7 +114449,20 @@
     "verify_note": "Sushi",
     "confidence": "source",
     "created_at": "2026-12-08T11:42:27.340692+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 2,
+      "concrete": 5,
+      "supported": 6,
+      "reason": "초밥은 일본 고유이지만 ‘캄보디아’라는 틀에 맞지 않으며, 재료 비율 등 구체적 수치는 부족하지만 위키피디아 내용은 사실에 부합함.",
+      "avg": 4.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "reject_reason": "근거 부실(자동): distinct 2/concrete 5/supported 6 (평균 4.3) 초밥은 일본 고유이지만 ‘캄보디아’라는 틀에 맞지 않으며, 재료 비율 등 구체적 수치는 부족하지만 위키피디아 내용은 사실에 부합함. · 규칙: 근거 문서에 나라 언급 없음"
   },
   {
     "topic": "하늘로 살아 올라간 엘리야의 기적",
@@ -114361,7 +114478,18 @@
     "verify_note": "Elijah",
     "confidence": "source",
     "created_at": "2026-12-08T11:42:27.340692+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 4,
+      "concrete": 3,
+      "supported": 5,
+      "reason": "엘리야 이야기는 이스라엘 성경에만 존재하는 전설로, 지역적 특수성은 있으나 구체적 증거가 없고 신화적 성격이 강함.",
+      "avg": 4.0,
+      "flags": []
+    },
+    "reject_reason": "근거 부실(자동): distinct 4/concrete 3/supported 5 (평균 4.0) 엘리야 이야기는 이스라엘 성경에만 존재하는 전설로, 지역적 특수성은 있으나 구체적 증거가 없고 신화적 성격이 강함."
   },
   {
     "topic": "전통 치유 의식 powwow",
@@ -114377,7 +114505,19 @@
     "verify_note": "Braucherei",
     "confidence": "source",
     "created_at": "2026-12-08T11:43:01.623552+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "‘powwow’ 의식은 펜실베이니아 독일계 문화에 한정된 독특한 내용이며, 명칭·시기·절차 등 구체적 정보가 제공돼 근거가 충분함.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "불가리아가 바다에서 독점 권리를 갖는 구역",
@@ -114393,7 +114533,20 @@
     "verify_note": "Exclusive economic zone",
     "confidence": "source",
     "created_at": "2026-12-08T11:43:26.425568+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 2,
+      "concrete": 5,
+      "supported": 6,
+      "reason": "EEZ는 전 세계에 적용되는 국제법이므로 불가리아만의 고유 내용은 아니지만 구체적인 수치와 절차가 제시돼 있어 어느 정도 영상 소재가 된다.",
+      "avg": 4.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "reject_reason": "근거 부실(자동): distinct 2/concrete 5/supported 6 (평균 4.3) EEZ는 전 세계에 적용되는 국제법이므로 불가리아만의 고유 내용은 아니지만 구체적인 수치와 절차가 제시돼 있어 어느 정도 영상 소재가 된다. · 규칙: 근거 문서에 나라 언급 없음"
   },
   {
     "topic": "전투·현장 상황에서 쓰이는 1인용 자체포장 식량",
@@ -114409,7 +114562,20 @@
     "verify_note": "Meal, Ready-to-Eat",
     "confidence": "source",
     "created_at": "2026-12-08T11:43:55.099440+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 3,
+      "concrete": 6,
+      "supported": 7,
+      "reason": "MRE는 미국 군대 전용이지만 전투·재난 상황에서의 활용 사례는 보편적이며, 연도·대체식품 등 구체적 정보가 충분히 제공된다.",
+      "avg": 5.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "reject_reason": "근거 부실(자동): distinct 3/concrete 6/supported 7 (평균 5.3) MRE는 미국 군대 전용이지만 전투·재난 상황에서의 활용 사례는 보편적이며, 연도·대체식품 등 구체적 정보가 충분히 제공된다. · 규칙: 근거 문서에 나라 언급 없음"
   },
   {
     "topic": "수라바야 전투, 독립 투쟁의 상징적 대규모 전투",
@@ -114425,7 +114591,17 @@
     "verify_note": "Battle of Surabaya",
     "confidence": "source",
     "created_at": "2026-12-08T11:43:55.099440+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "수라바야 전투는 인도네시아 독립 투쟁의 핵심 사건으로 고유명사·시기·규모가 명확히 제시돼 있어 매우 구체적이고 검증 가능하다.",
+      "avg": 7.7,
+      "flags": []
+    }
   },
   {
     "topic": "군대 외에도 쓰이는 경례 문화",
@@ -114441,7 +114617,20 @@
     "verify_note": "Salute",
     "confidence": "source",
     "created_at": "2026-12-08T11:43:59.174680+00:00",
-    "status": "unverified"
+    "status": "rejected",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 4,
+      "concrete": 5,
+      "supported": 5,
+      "reason": "경례 문화는 군대 외에도 민간 단체에 쓰이지만, 카자흐스탄에만 국한된 내용은 아니며 구체적 사례가 다소 일반적이다.",
+      "avg": 4.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 경례 문화는 군대 외에도 민간 단체에 쓰이지만, 카자흐스탄에만 국한된 내용은 아니며 구체적 사례가 다소 일반적이다. · 규칙: 근거 문서에 나라 언급 없음"
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -114691,7 +114880,17 @@
     "verify_note": "James Robert Conroy",
     "confidence": "source",
     "created_at": "2026-12-09T05:07:32.567204+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 7,
+      "concrete": 6,
+      "supported": 6,
+      "reason": "스텁비와 콘로이 이야기는 미국 WWI 특유의 일화이며, 인물·개 이름·부대 등 구체적 요소가 있어 영상화에 충분하지만, 일부 세부는 확인이 필요하다.",
+      "avg": 6.3,
+      "flags": []
+    }
   },
   {
     "topic": "1789년 루마니아 지역에서 러시아·오스트리아 연합이 오스만군을 격파",
@@ -114707,7 +114906,17 @@
     "verify_note": "Battle of Rymnik",
     "confidence": "source",
     "created_at": "2026-12-09T05:07:32.567204+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "리믹 전투는 루마니아 지역에서 일어난 구체적 전투이며, 날짜·장군·전쟁명 등 상세 정보가 제공돼 검증 가능하고 독특한 소재다.",
+      "avg": 7.7,
+      "flags": []
+    }
   },
   {
     "topic": "ICGV Ægir(아이슬란드 해양경비대) 배는 마지막 어업전쟁에 참여한 마지막 순양함",
@@ -114723,7 +114932,17 @@
     "verify_note": "ICGV Ægir",
     "confidence": "source",
     "created_at": "2026-12-09T05:07:38.542249+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "아이슬란드 전용 해양경비함이라는 점은 지역적이지만, 건조국이 덴마크라는 사실은 일반적이지 않음; 건조연도·퇴역·판매 시기 등 구체적 수치가 풍부하고 위키피디아 발췌와 일치해 신뢰도 높음.",
+      "avg": 8.0,
+      "flags": []
+    }
   },
   {
     "topic": "칠레가 페루 독립 전쟁에 군사 지원을 한 사례",
@@ -114739,7 +114958,17 @@
     "verify_note": "Chile–Peru relations",
     "confidence": "source",
     "created_at": "2026-12-09T05:08:21.977319+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "칠레가 페루 독립 전쟁에 군사 지원을 했다는 내용은 양국 관계에 특화된 사례지만, ‘군대와 해군 지원’ 정도만 언급돼 구체적 규모·시기·부대명 등은 부족함; 위키피디아 내용과 일치해 신뢰는 있음.",
+      "avg": 6.7,
+      "flags": []
+    }
   },
   {
     "topic": "남아프리카에 영국 연방을 강제하려다 파문당한 프레어",
@@ -114755,7 +114984,19 @@
     "verify_note": "Henry Bartle Frere",
     "confidence": "source",
     "created_at": "2026-12-09T05:08:36.921186+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "프레어가 남아프리카 연방 강제 정책을 추진한 점은 지역·시대에 특화된 사실이며, 정책 내용·전쟁·정부 전복 등 구체적 사건이 제시됨; 발췌문과 일치해 신뢰도 높음.",
+      "avg": 7.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "제2차 세계대전 동부전선 최대 규모 전투",
@@ -114771,7 +115012,17 @@
     "verify_note": "Battle of Kursk",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:02.940971+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 5,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "쿠르스크 전투는 전쟁 전반에 걸친 사례라 보편적이지만, ‘역사상 최대 전투’, ‘항공 손실 최고 기록’ 등 구체적 수치와 특징이 풍부; 위키피디아 내용과 일치해 신뢰도 높음.",
+      "avg": 7.3,
+      "flags": []
+    }
   },
   {
     "topic": "1030년 노르웨이의 대표적 전투와 왕의 운명",
@@ -114787,7 +115038,17 @@
     "verify_note": "Battle of Stiklestad",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:02.940971+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "노르웨이 1030년 스틱레스타드 전투는 매우 지역·시대 한정된 사건이며, 왕의 사망·성인 선언·하랄드 하르드라다의 나이·후일 왕위 등 구체적 정보가 충분함; 위키피디아와 일치.",
+      "avg": 8.7,
+      "flags": []
+    }
   },
   {
     "topic": "1944~45년 서부전선 최후의 대규모 기습 작전",
@@ -114803,7 +115064,19 @@
     "verify_note": "Battle of the Bulge",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:02.940971+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 5,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "아른덴 전투는 서부전선 전반에 걸친 유명 사건이라 보편적이지만, 작전명·시작·종료일·목표·지역 등 구체적 디테일이 풍부; 위키피디아 발췌와 일치해 신뢰도 높음.",
+      "avg": 7.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "한니발이 로마군을 완전히 포위해 거의 전멸시킨 전술",
@@ -114819,7 +115092,19 @@
     "verify_note": "Battle of Cannae",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:38.635376+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "한니발의 칸나에 전투는 카르타고 고유의 전술이며, 전투 일시·장소·군사 규모·전술적 세부가 명확히 제시돼 구체적이고 근거가 확실함.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "칼루크 용병이 전투 중 진영을 바꿔 탤라스 전투 판도를 뒤집음",
@@ -114835,7 +115120,19 @@
     "verify_note": "Battle of Talas",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:38.635376+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 7,
+      "reason": "칼루크 용병의 배신·전환은 당-아바스 전투의 특수 사례이지만, 사료마다 해석 차이가 있어 약간 불확실함.",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "스파르타 왕 레오니다스가 이끈 그리스 연합군이 3일간 페르시아 제국을 맞섰다",
@@ -114851,7 +115148,19 @@
     "verify_note": "Battle of Thermopylae",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:05.726867+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "테르모필레 전투는 그리스·페르시아 전쟁에 한정된 사건이며, 일자·기간·동시 해전 등 구체적 수치와 근거가 충분함.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "소수의 영국군이 10km를 달려 온 줄무늬 전사들을 막아냈다",
@@ -114867,7 +115176,19 @@
     "verify_note": "Battle of Rorke's Drift",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:05.726867+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 7,
+      "reason": "Rorke's Drift는 영국·줄루 전쟁의 특정 전투로 독특하지만, ‘10km를 걸어 온 줄무늬 전사’ 표현이 과장돼 구체성에 약간 감점.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "중국 9군단이 27일 새벽 미군 X군을 기습해 2주간 눈보라 속 전투를 벌인 사건",
@@ -114883,7 +115204,17 @@
     "verify_note": "Battle of Chosin Reservoir",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:32.535197+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "장진호 전투는 한국전쟁 중 중국·미군 충돌이라는 고유 사건이며, 날짜·부대·인원·기후 등 구체적 정보가 풍부함.",
+      "avg": 8.3,
+      "flags": []
+    }
   },
   {
     "topic": "성인동맹(Holy League)이 오스만 제국(Ottoman Empire)을 격파한 1571년 해전",
@@ -114899,7 +115230,19 @@
     "verify_note": "Battle of Lepanto",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:32.535197+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-15",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "레판토 해전은 서구·오스만 양측의 연합·대립이라는 독특한 사건이며, 일시·참전 국가·함대 이동 경로 등 구체적 사실이 명확히 기록돼 있음.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "영국이 프랑스를 크게 앞선 1415년 전투와 그 후 14년간의 지배",
@@ -120275,7 +120618,7 @@
       15,
       16
     ],
-    "render_fail": 2,
+    "render_fail": 3,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_",
     "purpose": "얼음으로 배를 만든다는 황당한 계획이 장난이 아니라 실제 절차를 밟았다는 걸 보여 주며 궁금증을 풀어 줌",
     "feeling": "황당함 뒤의 안쓰러운 집념",
@@ -120362,7 +120705,7 @@
       15,
       16
     ],
-    "render_fail": 2,
+    "render_fail": 3,
     "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 AL",
     "purpose": "평범한 사람들이 일상 일터에서 만든 것이 사람이 아닌 소를 죽이는 무기였다는 소름을 담담한 사실로 보여 줌",
     "feeling": "소름",
