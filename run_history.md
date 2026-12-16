@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-16 18:43:31 (KST) · 기록 2866건 · 소재 1053개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-17 06:17:22 (KST) · 기록 2867건 · 소재 1053개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 93 | 24 | 10시간 15분 |
-| 쇼츠 | 176 | 12 | 12시간 17분 |
+| 쇼츠 | 177 | 12 | 12시간 17분 |
 | 코드업데이트 | 170 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-17
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 06:17 | Actions | 쇼츠 | culture-shorts-pipeline #189 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/49906504217 |
 
 ### 2026-12-16
 
@@ -1104,74 +1110,3 @@
 | 11:14 | Actions | 쇼츠 | culture-shorts-pipeline #126 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44219429627 |
 | 08:23 | Actions | 쇼츠 | culture-shorts-pipeline #125 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44197724753 |
 | 06:59 | Actions | 쇼츠 | culture-shorts-pipeline #124 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44181808863 |
-
-### 2026-11-17
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 23:24 | PC | ai_images | ai_images.py --index 665 --scene 4 | ✅ | 8초 |  |
-| 23:23 | PC | ai_images | ai_images.py --index 665 --scene 3 | ✅ | 4초 |  |
-| 23:17 | PC | ai_images | ai_images.py --index 665 --scene 2 | ✅ | 8초 |  |
-| 23:16 | PC | ai_images | ai_images.py --index 665 --scene 1 | ✅ | 15초 |  |
-| 23:12 | PC | update_description | update_description.py --indexes 663 | ✅ | 2초 |  |
-| 23:12 | PC | ai_images | ai_images.py --index 663 --scene 1 | ✅ | 4초 |  |
-| 23:12 | PC | update_description | update_description.py --indexes 663 | ✅ | 3초 |  |
-| 23:12 | PC | ai_images | ai_images.py --index 663 --scene 2 | ✅ | 5초 |  |
-| 22:57 | PC | ai_images | ai_images.py --index 663 --scene 2 | ❌ failed | 0초 | Cloudflare 키가 없습니다. UI를 실행한 환경에 빠진 환경변수: CF_ACCOUNT_ID, CF_API_TOKEN (설정 후 UI를 완전히 껐다 켜세요) |
-| 22:57 | PC | 코드업데이트 | gonmau/shorts: 1개 (ai_images.py) | ✅ |  |  |
-| 22:54 | PC | ai_images | ai_images.py --index 663 --scene 2 | ❌ failed | 2초 |   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing detail |
-| 22:52 | PC | 코드업데이트 | gonmau/shorts: 2개 (ai_images.py, generate_script.py) | ✅ |  |  |
-| 22:51 | PC | ai_images | ai_images.py --index 663 --scene 2 | ❌ failed | 39초 |     scene_02: AI 생성 실패 (RuntimeError: 한도 초과(429)) -> 검색 사진으로 대체 |
-| 22:46 | PC | upload_to_youtube | upload_to_youtube.py --indexes 663 --daily-max 20 | ✅ | 19초 |  |
-| 22:46 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 663 | ✅ | 1초 |  |
-| 22:31 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 663 | ✅ | 1초 |  |
-| 22:31 | PC | build_video | build_video.py --index 663 --channel gonmauY --handle @gonmauY | ✅ | 9분 0초 |  |
-| 22:22 | PC | generate_script | generate_script.py --extras-only --index 663 | ✅ | 6초 |  |
-| 22:22 | PC | redo_videos | redo_videos.py --indexes 663 | ✅ | 0초 |  |
-| 22:22 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 22:22 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:21 | PC | generate_tts | generate_tts.py --index 663 | ✅ | 2초 |  |
-| 22:21 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:21 | PC | redo_videos | redo_videos.py --indexes 663 | ✅ | 0초 |  |
-| 22:21 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 22:18 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 663 | ✅ | 1초 |  |
-| 22:17 | PC | build_video | build_video.py --index 663 --channel gonmauY --handle @gonmauY | ✅ | 12분 28초 |  |
-| 22:05 | PC | generate_script | generate_script.py --extras-only --index 663 | ✅ | 9초 |  |
-| 22:05 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 22:05 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 22:02 | PC | ai_images | ai_images.py --index 663 --scene 2 | ❌ failed | 39초 |     scene_02: AI 생성 실패 (RuntimeError: 한도 초과(429)) -> 검색 사진으로 대체 |
-| 22:00 | PC | fetch_images | fetch_images.py --limit 1 --start 663 --any | ✅ | 37초 |  |
-| 22:00 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 663 | ✅ | 7초 |  |
-| 21:59 | PC | apply_review | apply_review.py | ✅ | 1초 |  |
-| 21:59 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 21:59 | PC | generate_tts | generate_tts.py --index 663 | ✅ | 3초 |  |
-| 21:59 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 21:59 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 21:58 | PC | ai_images | ai_images.py --index 663 --scene 1 | ❌ failed | 38초 |     scene_01: AI 생성 실패 (RuntimeError: 한도 초과(429)) -> 검색 사진으로 대체 |
-| 21:56 | PC | ai_images | ai_images.py --index 663 --prompts | ✅ | 2초 |  |
-| 21:53 | PC | generate_tts | generate_tts.py --index 663 | ✅ | 6초 |  |
-| 21:53 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 21:53 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 21:52 | PC | generate_tts | generate_tts.py --index 663 | ✅ | 6초 |  |
-| 21:52 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 21:52 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 21:48 | PC | generate_tts | generate_tts.py --index 663 | ✅ | 6초 |  |
-| 21:48 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 21:48 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 21:47 | PC | generate_tts | generate_tts.py --index 663 | ✅ | 9초 |  |
-| 21:47 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 21:47 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 21:45 | PC | fetch_images | fetch_images.py --limit 1 --start 663 --any | ✅ | 17초 |  |
-| 21:45 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 663 | ✅ | 8초 |  |
-| 21:45 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 21:45 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 21:33 | PC | fetch_images | fetch_images.py --limit 1 --start 663 --any | ✅ | 32초 |  |
-| 21:32 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 663 | ✅ | 1초 |  |
-| 21:32 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 21:32 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 20:57 | PC | generate_script | generate_script.py --limit 1 --start 663 | ✅ | 8초 |  |
-| 20:57 | PC | export_review | export_review.py --limit 1 --start 663 | ✅ | 0초 |  |
-| 20:57 | PC | approve | approve.py --limit 1 --start 663 | ✅ | 0초 |  |
-| 20:57 | PC | promote_ready | promote_ready.py --start 663 | ✅ | 0초 |  |
-| 20:57 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 19:55 | PC | 코드업데이트 | gonmau/shorts: 5개 (ai_images.py, common.py, fetch_images.py, local_ui.py, pipeline_settings.py) | ✅ |  |  |
