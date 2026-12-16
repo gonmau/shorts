@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15 19:19",
- "channel_videos": 279,
- "normal": 221,
+ "updated": "2026-12-16 15:06",
+ "channel_videos": 284,
+ "normal": 223,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 243,
-  "private": 2,
+  "public": 244,
+  "private": 3,
   "?": 4
  },
  "rows": [
@@ -1959,7 +1959,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 45,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2311,7 +2311,7 @@
     "privacy": "public",
     "date": "2026-12-05",
     "views": 337,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2893,17 +2893,58 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1051,
+   "title": "영국이 구상한 600미터 얼음 항모",
+   "normal": {
+    "idx": 1051,
+    "id": "mblVbwQe9ns",
+    "privacy": "private",
+    "date": "2026-12-16",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1052,
+   "title": "독일 소 노린 영국 탄저균 사료 계획",
+   "normal": {
+    "idx": 1052,
+    "id": "BSZaWKPKJ6Q",
+    "privacy": "public",
+    "date": "2026-12-16",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
    550,
+   614,
+   825,
    919,
    1022,
    1026
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "YTsDJWZskQs",
+    "title": "김리 글라이더 — 연료 없이 날아간 여객기 | 그 뒤에 숨은 이야기",
+    "privacy": "private"
+   },
+   {
+    "id": "ARQRYRkZrTQ",
+    "title": "핼리팩스 폭발 (1917) | 그 뒤에 숨은 이야기",
+    "privacy": "private"
+   },
+   {
+    "id": "-bgBpFbZVo8",
+    "title": "영국이 구상한 600미터 얼음 항모",
+    "privacy": "public"
+   },
    {
     "id": "kOAl58sLAtU",
     "title": "41,000피트에서 엔진이 멈추고도 전원 생존한 이유? 보잉 767 김리",
