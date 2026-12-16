@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 15:06",
- "channel_videos": 284,
+ "updated": "2026-12-17 06:23",
+ "channel_videos": 285,
  "normal": 223,
  "rap": 27,
  "both": 23,
@@ -775,7 +775,7 @@
     "privacy": "public",
     "date": "2026-10-18",
     "views": 4,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1959,7 +1959,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 45,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2311,7 +2311,7 @@
     "privacy": "public",
     "date": "2026-12-05",
     "views": 337,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2899,7 +2899,7 @@
    "title": "영국이 구상한 600미터 얼음 항모",
    "normal": {
     "idx": 1051,
-    "id": "mblVbwQe9ns",
+    "id": "fzjv6lJjXW8",
     "privacy": "private",
     "date": "2026-12-16",
     "views": null,
@@ -2921,9 +2921,8 @@
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
+   186,
    550,
-   614,
-   825,
    919,
    1022,
    1026
@@ -2938,6 +2937,11 @@
    {
     "id": "ARQRYRkZrTQ",
     "title": "핼리팩스 폭발 (1917) | 그 뒤에 숨은 이야기",
+    "privacy": "public"
+   },
+   {
+    "id": "mblVbwQe9ns",
+    "title": "영국이 구상한 600미터 얼음 항모",
     "privacy": "private"
    },
    {
