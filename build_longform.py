@@ -945,7 +945,7 @@ def run_rich(args, db, lf_db, members):
             wav_ = WORK / "bgm.wav"
             BGM.make(tot_, tl, wav_)
             mixed_ = WORK / "with_bgm.mp4"
-            BGM.mix_into(out_mp4, wav_, mixed_)
+            BGM.mix_into(out_mp4, wav_, mixed_, rel_db=float(os.environ.get("LF_BGM_REL_DB", "11") or 11))
             shutil.move(str(mixed_), str(out_mp4))
             print(f"배경음악 합성: {' > '.join(m for _, _, m in tl)}", flush=True)
         except Exception as e_:
