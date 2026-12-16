@@ -8,7 +8,7 @@ from pathlib import Path
 
 import lf_bgm
 
-LEVEL = float(os.environ.get("SHORTS_BGM_LEVEL", "0.25") or 0.25)
+REL_DB = float(os.environ.get("SHORTS_BGM_REL_DB", "9") or 9)   # 배경음을 목소리보다 몇 dB 작게 깔지(작을수록 크게 들림)
 
 RULES = [  # (분위기, 키워드) 위에서부터 먼저 맞는 것
     ("tension_high", ("폭발", "폭탄", "침몰", "사망", "전쟁", "학살", "붕괴", "홍수", "추락", "총", "살해", "전투")),
@@ -42,7 +42,7 @@ def apply(video_path, item):
     with tempfile.TemporaryDirectory() as td:
         wav, tmp = Path(td) / "bgm.wav", Path(td) / "out.mp4"
         lf_bgm.make(dur, [(0.0, dur, mood)], wav, fade=1.5)
-        lf_bgm.mix_into(video_path, wav, tmp, level=LEVEL)
+        lf_bgm.mix_into(video_path, wav, tmp, rel_db=REL_DB)
         video_path.write_bytes(tmp.read_bytes())
-    print(f"배경음 적용: {mood} (음량 {LEVEL})")
+    print(f"배경음 적용: {mood} (목소리보다 {REL_DB:g}dB 작게)")
     return mood

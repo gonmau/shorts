@@ -5,6 +5,7 @@ mood: mystery(오프닝·궁금증) / tension(조여 오는 긴장) / tension_hi
       stall(엔진이 멈춘 직후: 거의 정적 + 낮은 울림) / suspense(조용한 긴장 유지) / peak(착륙 직전 최고조) / relief(안도·마무리)
 timeline = [(시작초, 끝초, mood), ...]  -> make(total_sec, timeline, out_wav)
 """
+import re
 import subprocess
 from pathlib import Path
 
@@ -238,9 +239,19 @@ def make(total, timeline, out_wav, fade=2.5):
     return out_wav
 
 
-def mix_into(video_in, bgm_wav, video_out, level=0.38):
+def _rms_db(path):
+    r = subprocess.run(["ffmpeg", "-i", str(path), "-vn", "-af", "astats=metadata=0", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = re.findall(r"RMS level dB: (-?[\d.]+)", r)
+    return float(m[-1]) if m else -30.0
+
+
+def mix_into(video_in, bgm_wav, video_out, level=0.38, thr=0.015, ratio=12, rel_db=None):
+    """rel_db 를 주면 배경음을 '목소리보다 rel_db 만큼 작게'(실제 음량 측정 기준) 맞춘다. level/thr/ratio 는 그때 무시하고 약한 덕킹만 건다."""
+    if rel_db is not None:
+        level = 10 ** ((_rms_db(video_in) - rel_db - _rms_db(bgm_wav)) / 20)
+        thr, ratio = 0.05, 2.5
     """내레이션이 나올 때 배경음악을 눌러(sidechain) 섞는다. 영상은 다시 인코딩하지 않고 오디오만 새로 인코딩."""
-    fc = (f"[1:a]volume={level}[b];[b][0:a]sidechaincompress=threshold=0.015:ratio=12:attack=10:release=700[bd];"
+    fc = (f"[1:a]volume={level}[b];[b][0:a]sidechaincompress=threshold={thr}:ratio={ratio}:attack=10:release=700[bd];"
           f"[0:a][bd]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video_in), "-i", str(bgm_wav), "-filter_complex", fc,
                         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", str(video_out)], capture_output=True, text=True)
