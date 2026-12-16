@@ -117005,7 +117005,8 @@
       "Tinku dancers Bolivia",
       "Potosi Bolivia",
       "pututu horn",
-      "Tinku Andean festival"
+      "Tinku Andean festival",
+      "품질 파이프라인: 위키 인용구"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -117014,7 +117015,36 @@
       "Andean",
       "Pachakuti",
       "Puntu"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1034_볼리비아_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1034_볼리비아_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide shot of high Andes mountains at sunrise, two groups of men in traditional Quechua garments facing each other, fists raised in a ceremonial standoff, seen from a low angle emphasizing the rugged terrain.",
+      "A panoramic view of a bustling Bolivian town square in the late afternoon, colorful banners fluttering, a crowd gathered around a central open space where a Tinku ritual is about to begin, captured from an elevated drone perspective.",
+      "A vibrant scene of men and women from different indigenous communities entering a circular arena, beginning to dance together, their skirts and ponchos swirling, viewed from a side angle that shows the full circle of participants.",
+      "A bird's-eye view of a large open field where women form a concentric circle singing, while men outside the circle clash with fists, dust rising, highlighting the contrast between the peaceful chorus and the violent melee.",
+      "An angled shot from behind the women’s singing circle, showing them turning toward the chaotic fight as men leap into the fray, their traditional attire fluttering, with the Andes foothills in the distant background.",
+      "A sunrise landscape of the Potosí region in early May, tents and makeshift stages set up for the Tinku festival, crowds moving through the dusty streets, captured from a wide, sweeping perspective.",
+      "A rustic village scene at dusk, a lone player blowing a long, curved pututu horn atop a stone platform, sound waves visualized as ripples in the air, farmers gathering from the fields toward the central plaza.",
+      "A low-angle view of male dancers in traditional dress kneeling and rotating in a tight circle, fists thrust forward mid‑motion, their skirts and sashes creating dynamic patterns against the earth.",
+      "A festive nighttime tableau of a staged Tinku dance on a illuminated stage, performers mimicking combat with stylized movements, no actual fighting, captured from a front‑wide angle showing the full troupe.",
+      "An action shot of dancers leaping high above the ground, feet landing with a dramatic thud on wooden platforms, fists extended outward, the motion frozen mid‑air against a backdrop of torches and mountain silhouettes."
+    ],
+    "image_wait": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 AL"
   },
   {
     "country": "미국",
