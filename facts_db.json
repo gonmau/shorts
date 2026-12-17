@@ -121145,5 +121145,361 @@
     "youtube_publish_at": "",
     "yt_title": "독일 소 노린 영국 탄저균 사료 계획",
     "yt_missing": false
+  },
+  {
+    "country": "미국",
+    "topic": "프로젝트 플루토 (핵 램제트 미사일)",
+    "theme": "문화",
+    "hook": "미국은 1964년까지 핵 연료로 달리는 램제트 엔진을 두 번 시험 가동했고, 이것을 순항 미사일에 달려고 했습니다.",
+    "twist": "ICBM 기술이 예상보다 빠르게 발전하면서 순항 미사일에 대한 필요성이 감소했다.",
+    "body": "보다 큰 Tory II‑C 엔진은 1964년 5월 20일에 461 MW 전력을 전량 가동해 핵 램제트의 실현 가능성을 입증했다. ICBM 기술이 예상보다 빠르게 발전하면서 순항 미사일에 대한 필요성이 감소했다. 프로젝트 플루토는 1964년 7월 1일, 시작 후 7년 6개월 만에 공식적으로 취소되었다. 핵 램제트 미사일은 마하 3(약 시속 3,700km)로 비행하며 고도 150미터(500피트)까지 낮게 날아 기존 방공망을 회피할 수 있었다. 핵 연료는 고농축 우라늄 산화물이며, 베릴륨 산화물이 중성자 감속재와 반사재로 동시에 사용되었다.",
+    "caveat": "핵 램제트가 실제 전투에 투입되었다는 오해; 프로젝트가 성공적으로 완성되었다는 일반화; 핵 연료 사용이 당시 안전하다고 평가된다는 표현",
+    "wiki_title": "Project Pluto",
+    "source_url": "https://en.wikipedia.org/wiki/Project_Pluto",
+    "source_excerpt": "Project Pluto was a United States government program to develop nuclear-powered ramjet engines for use in cruise missiles. Two experimental engines were tested at the Nevada Test Site (NTS) in 1961 and 1964 respectively.\nOn 1 January 1957, the U.S. Air Force and the U.S. Atomic Energy Commission sel",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 12개 / 자료 Project Pluto",
+    "confidence": "source",
+    "created_at": "2026-12-17T01:12:33+00:00",
+    "narration": "미국은 1964년까지 핵 연료로 달리는 램제트 엔진을 두 번 시험 가동했고, 이것을 순항 미사일에 달려고 했습니다. 1957년 1월 1일 공군과 원자력 위원회가 이 연구를 맡겼고, 시험장은 네바다 주 잭애스 플랫츠에 120만 달러를 들여 지었습니다. 이 미사일은 마하 3, 약 시속 3,700킬로미터로 날아갈 계획이었습니다. 고도 150미터까지 낮게 날아 방공망을 피하도록 설계됐습니다. 1961년 5월 14일 첫 엔진은 46메가와트로 전량 가동했고, 1964년 5월 20일 더 큰 엔진은 461메가와트를 냈습니다. 그런데 대륙간탄도미사일 기술이 예상보다 빨리 발전했고, 대기 중에 방사성 물질을 퍼뜨릴 위험에 대한 우려도 커졌습니다. 프로젝트 플루토는 1964년 7월 1일, 시작 7년 6개월 만에 취소됐습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "너무 위험해서 시험만 하고 끝난 핵 미사일이 실제로 어디까지 갔는지 궁금증을 풀어 줌",
+    "feeling": "황당함 뒤의 오싹함",
+    "human_detail": "네바다 사막에서 461메가와트로 전량 가동한 엔진",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 52,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "미국 네바다 핵엔진",
+    "title_line2": "461메가와트 가동",
+    "highlights": [
+      {
+        "s": 3,
+        "text": "마하 *3* 비행"
+      },
+      {
+        "s": 4,
+        "text": "고도 *150*미터 비행"
+      },
+      {
+        "s": 5,
+        "text": "첫 엔진 *46*메가"
+      },
+      {
+        "s": 7,
+        "text": "프로젝트 *취소*"
+      }
+    ],
+    "image_queries": [
+      "1960s US ramjet engine test",
+      "Nevada Jackass Flats test site",
+      "Mach 3 flight",
+      "150 meter altitude flight",
+      "46 megawatt rocket engine",
+      "Cold war missile development",
+      "Project Pluto cancellation"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "프로젝트플루토",
+      "핵램제트",
+      "잭애스플랫츠",
+      "핵미사일"
+    ]
+  },
+  {
+    "country": "소련",
+    "topic": "페트로프 핵경보 오인 사건",
+    "theme": "문화",
+    "hook": "1983년 9월 26일, 소련의 조기경보 시스템 오코는 미국이 쏜 대륙간탄도미사일 1발을 감지했습니다.",
+    "twist": "소련의 전략은 조기경보가 들어오면 즉시 미국에 대한 핵 반격(launch on warning)을 수행하도록 규정돼 있었다.",
+    "body": "1983년 9월 26일에 소련의 조기경보 시스템 Oko가 미국으로부터 발사된 ICBM 1발과 그 뒤에 4발을 보고했다. 당시 경보를 받은 스탠리사프 페트로프는 즉시 상부에 보고하지 않고 추가 증거를 기다리기로 결정했다. 소련의 전략은 조기경보가 들어오면 즉시 미국에 대한 핵 반격(launch on warning)을 수행하도록 규정돼 있었다. 조사 결과 위성 경보 시스템이 실제로 오작동한 것으로 밝혀졌다.",
+    "caveat": "소련 전체가 항상 실수에 취약했다는 일반화; Oko 시스템이 전 세계 모든 조기경보 시스템과 동일하게 오작동한다는 주장",
+    "wiki_title": "1983 Soviet nuclear false alarm incident",
+    "source_url": "https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident",
+    "source_excerpt": "On 26 September 1983, during the Cold War, the Soviet nuclear early warning system Oko reported the launch of one intercontinental ballistic missile with four more missiles behind it, from the United States. These missile attack warnings were suspected to be false alarms by Stanislav Petrov (1939–20",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 8개 / 자료 1983 Soviet nuclear false alarm incident",
+    "confidence": "source",
+    "created_at": "2026-12-17T01:12:37+00:00",
+    "narration": "1983년 9월 26일, 소련의 조기경보 시스템 오코는 미국이 쏜 대륙간탄도미사일 1발을 감지했습니다. 곧이어 4발이 더 있다고 보고했습니다. 당시 소련 규정은 경보가 들어오면 즉시 미국에 핵 반격을 하도록 되어 있었습니다. 모스크바 근교 세르푸호프 15 벙커에서 근무하던 스타니슬라프 페트로프 중령은 이 경보를 곧바로 상부에 올리지 않고 추가 증거를 기다리기로 결정했습니다. 조사 결과 경보를 낸 것은 위성 경보 시스템의 오작동이었습니다. 핵 전문가 브루스 블레어는 이 사건을 우연히 핵전쟁에 가장 가까이 다가간 순간이라고 평가했습니다. 그는 당시 소련이 작은 실수와 사고에도 매우 취약한 일촉즉발의 경계 상태였다고 말했습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "미사일 경보 한 번에 세계가 갈릴 뻔한 순간, 한 사람이 기다리기로 한 선택을 보여 줌",
+    "feeling": "소름 뒤의 안도",
+    "human_detail": "경보를 올리지 않고 추가 증거를 기다린 한 장교",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 53,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "소련 9월 26일",
+    "title_line2": "핵전쟁 위기 회피",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*미사일* 감지"
+      },
+      {
+        "s": 3,
+        "text": "*즉시* 반격 규정"
+      },
+      {
+        "s": 4,
+        "text": "*페트로프* 기다림"
+      },
+      {
+        "s": 5,
+        "text": "*오작동* 위성"
+      },
+      {
+        "s": 6,
+        "text": "*핵전쟁* 직전"
+      }
+    ],
+    "image_queries": [
+      "Soviet missile detection radar",
+      "Four incoming missiles illustration",
+      "Soviet nuclear launch console",
+      "Petrov waiting bunker",
+      "Satellite malfunction alarm",
+      "Nuclear war near miss",
+      "Soviet tense alert state"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "핵경보",
+      "페트로프",
+      "위성경보",
+      "핵전쟁위기"
+    ]
+  },
+  {
+    "country": "미국",
+    "topic": "골즈버러 수소폭탄 낙하 사고",
+    "theme": "문화",
+    "hook": "1961년 1월 24일, 미국 노스캐롤라이나 주 골즈버러 근처에서 B-52 폭격기가 추락했습니다.",
+    "twist": "한 폭탄은 폭발에 한 단계만 남은 안전 스위치 상태였으며, 폭발 가능성이 ‘믿을 만하다’고 평가되었다.",
+    "body": "1961년 1월 24일, 미국 노스캐롤라이나 주 골즈버러 인근에서 B‑52 폭격기가 추락했다. 두 핵폭탄 모두 분리되면서 발사 순서를 시작했으며, 안전장치가 작동하지 않았다. 한 폭탄은 폭발에 한 단계만 남은 안전 스위치 상태였으며, 폭발 가능성이 ‘믿을 만하다’고 평가되었다. 다른 폭탄은 발사 순서가 덜 진행됐지만, 이차 단계(thermonuclear \"secondary\")가 회수 불가능한 상태로 남았다. 현장에 도착한 폭발물 처리팀은 접근이 쉬운 한 폭탄을 신속히 해제했다.",
+    "caveat": "핵폭탄이 실제로 폭발했다는 오해; 미국 전역에 동일한 사고가 빈번했다는 일반화; 안전 장치가 완벽히 작동한다는 과장",
+    "wiki_title": "1961 Goldsboro B-52 crash",
+    "source_url": "https://en.wikipedia.org/wiki/1961_Goldsboro_B-52_crash",
+    "source_excerpt": "The 1961 Goldsboro B-52 crash was an aviation accident that occurred near Goldsboro, North Carolina, United States, on 24 January 1961. A Boeing B-52 Stratofortress carrying two 3.8-megaton Mark 39 nuclear bombs broke up in mid-air, dropping its nuclear payload in the process. Five crewmen successfu",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 11개 / 자료 1961 Goldsboro B-52 crash",
+    "confidence": "source",
+    "created_at": "2026-12-17T01:13:09+00:00",
+    "narration": "1961년 1월 24일, 미국 노스캐롤라이나 주 골즈버러 근처에서 B-52 폭격기가 추락했습니다. 이 폭격기에는 3.8메가톤급 마크 39 수소폭탄 두 개가 실려 있었습니다. 폭격기는 10,000피트 고도에서 스핀에 빠졌고, 조종사는 9,000피트에서 승무원에게 탈출을 명령했습니다. 연료는 3분 만에 37,000파운드가 새어 나갔습니다. 두 폭탄은 모두 분리되면서 발사 순서를 시작했고, 안전장치가 제대로 작동하지 않았습니다. 그중 한 폭탄은 폭발까지 안전 스위치 단 하나만 남은 상태였습니다. 폭탄은 담배와 면 농지 약 5.2제곱킬로미터에 흩어졌고, 현장에 도착한 폭발물 처리팀은 접근하기 쉬운 폭탄부터 해제했습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "수소폭탄이 정말 터질 뻔했는지 궁금한 마음을 스위치 하나라는 사실로 풀어 줌",
+    "feeling": "아찔함",
+    "human_detail": "폭발까지 안전 스위치 하나만 남은 폭탄",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 54,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "미국 골즈버러 추락",
+    "title_line2": "안전스위치1개남음",
+    "highlights": [
+      {
+        "s": 2,
+        "text": "*수소폭탄* 2개"
+      },
+      {
+        "s": 5,
+        "text": "안전 *장치* 오작동"
+      },
+      {
+        "s": 6,
+        "text": "*스위치* 하나"
+      }
+    ],
+    "image_queries": [
+      "Goldsboro North Carolina crash site",
+      "Mark 39 hydrogen bomb",
+      "B-52 bomber cockpit",
+      "aircraft fuel leak",
+      "bomb safety mechanism failure",
+      "single safety switch",
+      "explosive ordnance disposal team"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "골즈버러",
+      "수소폭탄",
+      "B52",
+      "마크39",
+      "북캐롤라이나"
+    ]
+  },
+  {
+    "country": "스페인",
+    "topic": "팔로마레스 수소폭탄 분실 사고",
+    "theme": "문화",
+    "hook": "1966년 1월 17일, 작전 크롬 돔에 참여하던 미국 B-52 폭격기가 스페인 팔로마레스 상공에서 수소폭탄 4개를 떨어뜨렸습니다.",
+    "twist": "세 개의 폭탄은 육지에 떨어졌으며, 두 개는 충격으로 일반 폭약이 폭발해 플루토늄이 2km²에 걸쳐 퍼졌다.",
+    "body": "네 번째 폭탄은 지중해에 떨어졌고 80일 뒤에 회수되었다. 세 개의 폭탄은 육지에 떨어졌으며, 두 개는 충격으로 일반 폭약이 폭발해 플루토늄이 2km²에 걸쳐 퍼졌다. 현지 어부 프란시스코 시모 오르츠가 폭탄이 바다에 떨어지는 모습을 목격하고 회수에 도움을 줬다. 미국과 스페인 당국은 약 1,750톤의 오염된 토양을 미국으로 수송해 처리했다. 이 사고 이후 스페인은 핵무장을 실은 미국 항공기의 자국 영공 비행을 금지했다.",
+    "caveat": "핵폭탄 사고가 스페인 전체에 지속적인 방사능 위험을 초래했다고 일반화; 미국이 이후 모든 핵무장 항공기의 스페인 영공 비행을 금지했다고 단정",
+    "wiki_title": "1966 Palomares accident",
+    "source_url": "https://en.wikipedia.org/wiki/1966_Palomares_accident",
+    "source_excerpt": "The Palomares accident occurred on 17 January 1966, when a United States Air Force B-52G bomber collided with a KC-135 tanker during mid-air refueling at 31,000 feet (9,450 m) over the Mediterranean Sea, near the Spanish village of Palomares in Almería province. The collision destroyed the tanker, k",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 11개 / 자료 1966 Palomares accident",
+    "confidence": "source",
+    "created_at": "2026-12-17T01:13:50+00:00",
+    "narration": "1966년 1월 17일, 작전 크롬 돔에 참여하던 미국 B-52 폭격기가 스페인 팔로마레스 상공에서 수소폭탄 4개를 떨어뜨렸습니다. 세 개는 육지에 떨어졌습니다. 그중 두 개는 충격으로 일반 폭약이 터져 플루토늄이 2제곱킬로미터에 퍼졌습니다. 네 번째 폭탄은 지중해에 빠졌고, 80일 뒤에야 회수됐습니다. 오염된 토양 약 1,750톤은 미국으로 옮겨 처리했습니다. 스페인은 이 사고 뒤 핵무기를 실은 미국 항공기의 자국 영공 비행을 금지했습니다. 이 사고와 1968년 툴레 추락 사고는 작전 크롬 돔이 끝나는 데 영향을 줬습니다. 하지만 마을에는 이 사건을 기념하는 공식 기념비가 없고, 1966년 1월 17일을 뜻하는 거리 이름만 남아 있습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "바다에 빠진 수소폭탄을 찾던 일과 그 뒤에 남은 것을 보여 줌",
+    "feeling": "허탈한 씁쓸함",
+    "human_detail": "기념비 없이 날짜 거리 이름만 남은 마을",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 55,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "스페인 팔로마레스",
+    "title_line2": "80일 회수",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*수소폭탄* 4발"
+      },
+      {
+        "s": 4,
+        "text": "바다에 빠진 *폭탄* 80일"
+      },
+      {
+        "s": 5,
+        "text": "*오염토양* 1,750톤"
+      },
+      {
+        "s": 8,
+        "text": "기념비 없는 *날짜* 거리"
+      }
+    ],
+    "image_queries": [
+      "hydrogen bomb Spain",
+      "bomb fragments on Spanish ground",
+      "plutonium contamination Spain",
+      "bomb in sea Spain",
+      "contaminated soil piles Spain",
+      "no-fly zone over Spain",
+      "chrome dome operation Spain",
+      "Spanish street name plaque"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "팔로마레스",
+      "수소폭탄",
+      "크롬돔",
+      "B52",
+      "플루토늄"
+    ]
+  },
+  {
+    "country": "영국",
+    "topic": "멀버리 인공 항구",
+    "theme": "문화",
+    "hook": "영국은 하루 12,000톤을 처리하는 임시 항구를 통째로 만들어 노르망디 해안으로 끌고 갔습니다.",
+    "twist": "멀버리 A 항구는 6월 19일 폭풍으로 심각한 손상을 입어 포기되었다.",
+    "body": "멀버리 항구는 제2차 세계대전 중 영국 해군과 육군이 개발한 두 개의 임시 이동식 항구이다. 멀버리 항구는 1942년에 설계되고 1년 미만의 비밀 작업으로 건조되었다. 노르망디 상륙 작전 직후, 항구 부품은 영국 남부에서 견인돼 오마하 해변(멀버리 A)과 골드 해변(멀버리 B)에 배치되었다. 인공 항구는 부유식이면서 가라앉을 수 있는 방파제, 부유식 포톤, 부두와 부유식 도로로 구성되었다. 인공 항구는 12,000톤을 하루에 처리하도록 설계되었다. 멀버리 A 항구는 6월 19일 폭풍으로 심각한 손상을 입어 포기되었다.",
+    "caveat": "멀버리 항구가 전쟁 전체를 승리로 이끌었다는 과장; 모든 연합군이 동일한 기술을 사용했다는 일반화",
+    "wiki_title": "Mulberry harbours",
+    "source_url": "https://en.wikipedia.org/wiki/Mulberry_harbours",
+    "source_excerpt": "The Mulberry harbours were two temporary portable harbours developed by the British Admiralty and War Office during the Second World War to facilitate the rapid offloading of cargo onto beaches during the Allied invasion of Normandy in June 1944. They were designed in 1942, then built in under a yea",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 10개 / 자료 Mulberry harbours",
+    "confidence": "source",
+    "created_at": "2026-12-17T01:14:37+00:00",
+    "narration": "영국은 하루 12,000톤을 처리하는 임시 항구를 통째로 만들어 노르망디 해안으로 끌고 갔습니다. 계기는 1942년 다이프 레이드였습니다. 프랑스 해안의 항구를 점령할 수 없다는 교훈을 얻었기 때문입니다. 1943년 8월 4일에는 영국 토목학회에서 인공 항구 소위원회가 첫 회의를 열었습니다. 그래서 1942년에 설계를 시작해 1년도 안 되는 비밀 작업으로 항구를 만들었습니다. 가라앉힐 수 있는 방파제와 떠 있는 부두, 부유식 도로로 이루어진 부품은 영국 남부에서 견인돼 오마하 해변과 골드 해변에 놓였습니다. 오마하의 멀버리 A는 미국 해군 공병대가 조립했지만 6월 19일 폭풍으로 심하게 부서져 포기됐습니다. 멀버리 항구는 처음 쓰이는 혁신적이고 기술적으로 어려운 시스템이었습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "항구를 통째로 만들어 끌고 간다는 발상이 어떻게 가능했는지 풀어 줌",
+    "feeling": "경외",
+    "human_detail": "바다 위에 놓인 가라앉힐 수 있는 방파제와 떠 있는 도로",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 57,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "영국 멀버리",
+    "title_line2": "12000톤 이동",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "하루 *12,000톤* 처리"
+      },
+      {
+        "s": 6,
+        "text": "가라앉히는 *방파제*"
+      },
+      {
+        "s": 7,
+        "text": "폭풍에 *부서진* 멀버리"
+      }
+    ],
+    "image_queries": [
+      "British temporary harbour 12000 tons",
+      "1942 Dieppe raid",
+      "French coast occupied port",
+      "British civil engineering committee meeting 1943",
+      "secret wartime harbour construction",
+      "sinkable breakwater floating road",
+      "storm damaged Mulberry harbour",
+      "innovative WWII artificial harbour"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "멀버리인공항구",
+      "다이프레이드",
+      "노르망디해안",
+      "영국토목학회",
+      "오마하해변"
+    ]
   }
 ]
