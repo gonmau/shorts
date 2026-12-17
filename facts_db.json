@@ -121161,7 +121161,7 @@
     "confidence": "source",
     "created_at": "2026-12-17T01:12:33+00:00",
     "narration": "미국은 1964년까지 핵 연료로 달리는 램제트 엔진을 두 번 시험 가동했고, 이것을 순항 미사일에 달려고 했습니다. 1957년 1월 1일 공군과 원자력 위원회가 이 연구를 맡겼고, 시험장은 네바다 주 잭애스 플랫츠에 120만 달러를 들여 지었습니다. 이 미사일은 마하 3, 약 시속 3,700킬로미터로 날아갈 계획이었습니다. 고도 150미터까지 낮게 날아 방공망을 피하도록 설계됐습니다. 1961년 5월 14일 첫 엔진은 46메가와트로 전량 가동했고, 1964년 5월 20일 더 큰 엔진은 461메가와트를 냈습니다. 그런데 대륙간탄도미사일 기술이 예상보다 빨리 발전했고, 대기 중에 방사성 물질을 퍼뜨릴 위험에 대한 우려도 커졌습니다. 프로젝트 플루토는 1964년 7월 1일, 시작 7년 6개월 만에 취소됐습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "너무 위험해서 시험만 하고 끝난 핵 미사일이 실제로 어디까지 갔는지 궁금증을 풀어 줌",
     "feeling": "황당함 뒤의 오싹함",
@@ -121207,7 +121207,16 @@
       "150 meter altitude flight",
       "46 megawatt rocket engine",
       "Cold war missile development",
-      "Project Pluto cancellation"
+      "Project Pluto cancellation",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature",
+      "United States tradition",
+      "United States travel"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -121215,7 +121224,182 @@
       "핵램제트",
       "잭애스플랫츠",
       "핵미사일"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1053_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1053_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A 1960s era test stand in a desert clearing, showing a large ramjet engine with glowing exhaust, surrounded by military trucks and engineers in period uniforms, viewed from a low angle.",
+      "A wide aerial view of a barren Nevada test site at sunrise, with two ramjet test rigs emitting faint plumes, silhouetted against distant mountain ranges.",
+      "A distant perspective of a convoy of 1960s military vehicles transporting a ramjet engine across a flat desert, dust swirling behind them.",
+      "A 1957 style briefing tent set up on the Jackass Flats, with a vintage map of the test area and a stack of documents labeled $1.2 million, seen from behind the officers.",
+      "An early morning construction scene at Jackass Flats showing workers and bulldozers building concrete pads for test facilities, with the Nevada horizon in the background.",
+      "A panoramic view of the Jackass Flats test complex with rows of antennae and fuel tanks, under a clear blue sky, emphasizing the scale of the $1.2 million project.",
+      "A side profile of a sleek, futuristic missile on a launch rail, its nose pointed upward, with speed lines suggesting Mach 3 travel, set against a desert sunset.",
+      "A distant shot of a missile soaring above a barren landscape, leaving a faint contrail, illustrating a velocity of roughly 3,700 km/h.",
+      "A low-angle view of a missile skimming just above the desert floor at 150 m altitude, with a faint dust cloud indicating it is evading radar detection.",
+      "A 1961 control room with analog gauges glowing as a 46‑megawatt ramjet powers up, engineers watching large screen displays, viewed from the back of the room.",
+      "An outdoor test stand in 1964 showing a massive ramjet engine emitting a bright plume, labeled 461 megawatts, with a crowd of observers in period attire standing at a distance.",
+      "A night-time shot of the 1964 engine test, the 461 MW ramjet blazing against a starry sky, with silhouettes of guard towers and distant mountains.",
+      "A somber 1960s conference hall with shadowy figures discussing missile threats, a large map of the world on the wall, and a faint radioactive symbol overlay, seen from behind the speakers.",
+      "A wide view of a 1960s press conference outside a missile silo, journalists with microphones, and a banner hinting at concerns over atmospheric fallout, captured from a side angle.",
+      "A panoramic desert scene showing abandoned missile components and warning signs about radioactive contamination, under a cloudy sky, evoking growing public anxiety.",
+      "A 1964 July 1st scene of an empty office with a 'Project Pluto' sign being taken down, a calendar flipping to July, and a lone briefcase left on a desk, symbolizing the program's cancellation."
+    ],
+    "ai_prompts_done": [
+      "A 1960s era test stand in a desert clearing, showing a large ramjet engine with glowing exhaust, surrounded by military trucks and engineers in period uniforms, viewed from a low angle.",
+      "A wide aerial view of a barren Nevada test site at sunrise, with two ramjet test rigs emitting faint plumes, silhouetted against distant mountain ranges.",
+      "A distant perspective of a convoy of 1960s military vehicles transporting a ramjet engine across a flat desert, dust swirling behind them.",
+      "A 1957 style briefing tent set up on the Jackass Flats, with a vintage map of the test area and a stack of documents labeled $1.2 million, seen from behind the officers.",
+      "An early morning construction scene at Jackass Flats showing workers and bulldozers building concrete pads for test facilities, with the Nevada horizon in the background.",
+      "A panoramic view of the Jackass Flats test complex with rows of antennae and fuel tanks, under a clear blue sky, emphasizing the scale of the $1.2 million project.",
+      "A side profile of a sleek, futuristic missile on a launch rail, its nose pointed upward, with speed lines suggesting Mach 3 travel, set against a desert sunset.",
+      "A distant shot of a missile soaring above a barren landscape, leaving a faint contrail, illustrating a velocity of roughly 3,700 km/h.",
+      "A low-angle view of a missile skimming just above the desert floor at 150 m altitude, with a faint dust cloud indicating it is evading radar detection.",
+      "A 1961 control room with analog gauges glowing as a 46‑megawatt ramjet powers up, engineers watching large screen displays, viewed from the back of the room.",
+      "An outdoor test stand in 1964 showing a massive ramjet engine emitting a bright plume, labeled 461 megawatts, with a crowd of observers in period attire standing at a distance.",
+      "A night-time shot of the 1964 engine test, the 461 MW ramjet blazing against a starry sky, with silhouettes of guard towers and distant mountains.",
+      "A somber 1960s conference hall with shadowy figures discussing missile threats, a large map of the world on the wall, and a faint radioactive symbol overlay, seen from behind the speakers.",
+      "A wide view of a 1960s press conference outside a missile silo, journalists with microphones, and a banner hinting at concerns over atmospheric fallout, captured from a side angle.",
+      "A panoramic desert scene showing abandoned missile components and warning signs about radioactive contamination, under a cloudy sky, evoking growing public anxiety.",
+      "A 1964 July 1st scene of an empty office with a 'Project Pluto' sign being taken down, a calendar flipping to July, and a lone briefcase left on a desk, symbolizing the program's cancellation."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1960s era test stand in a desert clearing, showing a large ramjet engine with "
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of a barren Nevada test site at sunrise, with two ramjet test"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective of a convoy of 1960s military vehicles transporting a ramj"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1957 style briefing tent set up on the Jackass Flats, with a vintage map of th"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An early morning construction scene at Jackass Flats showing workers and bulldoz"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of the Jackass Flats test complex with rows of antennae and fue"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side profile of a sleek, futuristic missile on a launch rail, its nose pointed"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant shot of a missile soaring above a barren landscape, leaving a faint co"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle view of a missile skimming just above the desert floor at 150 m alti"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1961 control room with analog gauges glowing as a 46‑megawatt ramjet powers up"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An outdoor test stand in 1964 showing a massive ramjet engine emitting a bright "
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A night-time shot of the 1964 engine test, the 461 MW ramjet blazing against a s"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber 1960s conference hall with shadowy figures discussing missile threats, "
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of a 1960s press conference outside a missile silo, journalists with"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic desert scene showing abandoned missile components and warning signs "
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1964 July 1st scene of an empty office with a 'Project Pluto' sign being taken"
+      }
+    ],
+    "image_queries_done": [
+      "1960s US ramjet engine test",
+      "Nevada Jackass Flats test site",
+      "Mach 3 flight",
+      "150 meter altitude flight",
+      "46 megawatt rocket engine",
+      "Cold war missile development",
+      "Project Pluto cancellation",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature",
+      "United States tradition",
+      "United States travel"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Lawrence Livermore Laboratory",
+        "license": "Public domain",
+        "title": "Tory-IIC at Jackass flats.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tory-IIC_at_Jackass_flats.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1053_미국.srt",
+    "bgm_mood_used": "suspense",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1053_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "exe934QxxyA",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-17T10:40:58.976917+09:00"
   },
   {
     "country": "소련",
@@ -121232,7 +121416,7 @@
     "confidence": "source",
     "created_at": "2026-12-17T01:12:37+00:00",
     "narration": "1983년 9월 26일, 소련의 조기경보 시스템 오코는 미국이 쏜 대륙간탄도미사일 1발을 감지했습니다. 곧이어 4발이 더 있다고 보고했습니다. 당시 소련 규정은 경보가 들어오면 즉시 미국에 핵 반격을 하도록 되어 있었습니다. 모스크바 근교 세르푸호프 15 벙커에서 근무하던 스타니슬라프 페트로프 중령은 이 경보를 곧바로 상부에 올리지 않고 추가 증거를 기다리기로 결정했습니다. 조사 결과 경보를 낸 것은 위성 경보 시스템의 오작동이었습니다. 핵 전문가 브루스 블레어는 이 사건을 우연히 핵전쟁에 가장 가까이 다가간 순간이라고 평가했습니다. 그는 당시 소련이 작은 실수와 사고에도 매우 취약한 일촉즉발의 경계 상태였다고 말했습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "미사일 경보 한 번에 세계가 갈릴 뻔한 순간, 한 사람이 기다리기로 한 선택을 보여 줌",
     "feeling": "소름 뒤의 안도",
@@ -121282,7 +121466,16 @@
       "Petrov waiting bunker",
       "Satellite malfunction alarm",
       "Nuclear war near miss",
-      "Soviet tense alert state"
+      "Soviet tense alert state",
+      "품질 파이프라인: 위키 인용구",
+      "소련 landmark",
+      "소련 culture",
+      "소련 street",
+      "소련 people",
+      "소련 skyline",
+      "소련 nature",
+      "소련 tradition",
+      "소련 travel"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -121290,7 +121483,171 @@
       "페트로프",
       "위성경보",
       "핵전쟁위기"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1054_소련_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1054_소련_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A Soviet early-warning radar dome at night, glowing red lights, silhouetted against a starry sky over a frozen steppe, radar dishes rotating slowly.",
+      "A wide view of the Oko satellite control room in a concrete bunker, rows of analog gauges flickering, Soviet officers in uniform watching a scrolling radar trace.",
+      "A distant horizon over the Soviet Union with a faint missile plume rising from the west, illuminated against a twilight sky, clouds swirling above.",
+      "A panoramic shot of a Soviet command center displaying multiple radar screens, four red blips appearing simultaneously, officers pointing upward.",
+      "An austere Soviet command hall with a massive red button labeled 'Launch', officers in uniform standing in rigid formation awaiting orders.",
+      "A high-angle view of a Soviet underground bunker corridor lined with steel doors, a lone officer holding a sealed briefing folder, tension palpable.",
+      "A rear view of Colonel Stanislav Petrov standing before a large map table, his back to the camera, contemplating a marked point labeled 'Alert'.",
+      "A side-angle of the same bunker, Petrov leaning over a console, his silhouette highlighted by the glow of a malfunctioning satellite data readout.",
+      "A distant shot of Petrov walking through a dimly lit hallway, his coat trailing, as other officers discuss the alert in hushed tones.",
+      "An overhead view of the bunker’s central operations floor, Petrov’s figure isolated near a blinking red indicator, other stations empty.",
+      "A close-up of a satellite dish outside the bunker, its antenna cracked, sparking, indicating a technical failure under a cold dawn sky.",
+      "A wide-angle view of the Soviet satellite control satellite in orbit, its solar panels glinting, a glitch symbol flickering on a ground monitor.",
+      "A blurred crowd of international journalists outside a conference hall, a silhouette of a nuclear expert gesturing passionately, no faces visible.",
+      "A distant view of a Soviet-era lecture hall, rows of empty chairs, a podium with a microphone, the atmosphere heavy with anticipation.",
+      "A stark landscape of a Soviet military training ground, missile silos standing like tombstones under a gray sky, clouds looming ominously.",
+      "A panoramic sunrise over a frozen Russian forest, the faint outline of a hidden bunker entrance barely visible among the trees."
+    ],
+    "ai_prompts_done": [
+      "A Soviet early-warning radar dome at night, glowing red lights, silhouetted against a starry sky over a frozen steppe, radar dishes rotating slowly.",
+      "A wide view of the Oko satellite control room in a concrete bunker, rows of analog gauges flickering, Soviet officers in uniform watching a scrolling radar trace.",
+      "A distant horizon over the Soviet Union with a faint missile plume rising from the west, illuminated against a twilight sky, clouds swirling above.",
+      "A panoramic shot of a Soviet command center displaying multiple radar screens, four red blips appearing simultaneously, officers pointing upward.",
+      "An austere Soviet command hall with a massive red button labeled 'Launch', officers in uniform standing in rigid formation awaiting orders.",
+      "A high-angle view of a Soviet underground bunker corridor lined with steel doors, a lone officer holding a sealed briefing folder, tension palpable.",
+      "A rear view of Colonel Stanislav Petrov standing before a large map table, his back to the camera, contemplating a marked point labeled 'Alert'.",
+      "A side-angle of the same bunker, Petrov leaning over a console, his silhouette highlighted by the glow of a malfunctioning satellite data readout.",
+      "A distant shot of Petrov walking through a dimly lit hallway, his coat trailing, as other officers discuss the alert in hushed tones.",
+      "An overhead view of the bunker’s central operations floor, Petrov’s figure isolated near a blinking red indicator, other stations empty.",
+      "A close-up of a satellite dish outside the bunker, its antenna cracked, sparking, indicating a technical failure under a cold dawn sky.",
+      "A wide-angle view of the Soviet satellite control satellite in orbit, its solar panels glinting, a glitch symbol flickering on a ground monitor.",
+      "A blurred crowd of international journalists outside a conference hall, a silhouette of a nuclear expert gesturing passionately, no faces visible.",
+      "A distant view of a Soviet-era lecture hall, rows of empty chairs, a podium with a microphone, the atmosphere heavy with anticipation.",
+      "A stark landscape of a Soviet military training ground, missile silos standing like tombstones under a gray sky, clouds looming ominously.",
+      "A panoramic sunrise over a frozen Russian forest, the faint outline of a hidden bunker entrance barely visible among the trees."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A Soviet early-warning radar dome at night, glowing red lights, silhouetted agai"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of the Oko satellite control room in a concrete bunker, rows of anal"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant horizon over the Soviet Union with a faint missile plume rising from t"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic shot of a Soviet command center displaying multiple radar screens, f"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An austere Soviet command hall with a massive red button labeled 'Launch', offic"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A high-angle view of a Soviet underground bunker corridor lined with steel doors"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rear view of Colonel Stanislav Petrov standing before a large map table, his b"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side-angle of the same bunker, Petrov leaning over a console, his silhouette h"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant shot of Petrov walking through a dimly lit hallway, his coat trailing,"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead view of the bunker’s central operations floor, Petrov’s figure isola"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of a satellite dish outside the bunker, its antenna cracked, sparking"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle view of the Soviet satellite control satellite in orbit, its solar "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A blurred crowd of international journalists outside a conference hall, a silhou"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of a Soviet-era lecture hall, rows of empty chairs, a podium with"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stark landscape of a Soviet military training ground, missile silos standing l"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic sunrise over a frozen Russian forest, the faint outline of a hidden "
+      }
+    ],
+    "image_queries_done": [
+      "Soviet missile detection radar",
+      "Four incoming missiles illustration",
+      "Soviet nuclear launch console",
+      "Petrov waiting bunker",
+      "Satellite malfunction alarm",
+      "Nuclear war near miss",
+      "Soviet tense alert state",
+      "품질 파이프라인: 위키 인용구",
+      "소련 landmark",
+      "소련 culture",
+      "소련 street",
+      "소련 people",
+      "소련 skyline",
+      "소련 nature",
+      "소련 tradition",
+      "소련 travel"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1054_소련.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1054_소련.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "pf6M1H-pf-0",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-17T10:42:38.740900+09:00"
   },
   {
     "country": "미국",
@@ -121307,7 +121664,7 @@
     "confidence": "source",
     "created_at": "2026-12-17T01:13:09+00:00",
     "narration": "1961년 1월 24일, 미국 노스캐롤라이나 주 골즈버러 근처에서 B-52 폭격기가 추락했습니다. 이 폭격기에는 3.8메가톤급 마크 39 수소폭탄 두 개가 실려 있었습니다. 폭격기는 10,000피트 고도에서 스핀에 빠졌고, 조종사는 9,000피트에서 승무원에게 탈출을 명령했습니다. 연료는 3분 만에 37,000파운드가 새어 나갔습니다. 두 폭탄은 모두 분리되면서 발사 순서를 시작했고, 안전장치가 제대로 작동하지 않았습니다. 그중 한 폭탄은 폭발까지 안전 스위치 단 하나만 남은 상태였습니다. 폭탄은 담배와 면 농지 약 5.2제곱킬로미터에 흩어졌고, 현장에 도착한 폭발물 처리팀은 접근하기 쉬운 폭탄부터 해제했습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "수소폭탄이 정말 터질 뻔했는지 궁금한 마음을 스위치 하나라는 사실로 풀어 줌",
     "feeling": "아찔함",
@@ -121349,7 +121706,16 @@
       "aircraft fuel leak",
       "bomb safety mechanism failure",
       "single safety switch",
-      "explosive ordnance disposal team"
+      "explosive ordnance disposal team",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature",
+      "United States tradition",
+      "United States travel"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -121358,7 +121724,171 @@
       "B52",
       "마크39",
       "북캐롤라이나"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1055_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1055_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of the rural outskirts of Goldsboro, North Carolina on a clear winter morning, showing a large B-52 bomber descending rapidly toward a forested field.",
+      "A distant perspective of the B-52 bomber trailing smoke as it crashes into a wooded clearing near Goldsboro, with snow-dusted trees surrounding the impact site.",
+      "An overhead shot of the wreckage plume rising from the B-52 crash site, illuminated by the low winter sun, with emergency lights beginning to flicker in the distance.",
+      "Two massive Mark 39 hydrogen bombs, each the size of a small car, positioned on a military transport pallet under a gray sky, with safety tags indicating 3.8‑megaton yield.",
+      "A close‑up (but not facial) view of the bomb bays of a B-52, showing the two Mark 39 hydrogen bombs secured by metal straps and red safety pins against a backdrop of aircraft interior panels.",
+      "The B-52 spiraling in a tight spin at 10,000 feet, captured from a side angle with clouds swirling around, while a cockpit silhouette points toward the open canopy for evacuation.",
+      "A view from behind the pilot's seat looking out over the instrument panel as the commander shouts the evacuation order, with altitude markers indicating 9,000 feet.",
+      "A dramatic side view of the B-52's tail section descending rapidly, smoke trailing, while crew members are seen scrambling toward the rear hatch from a distance.",
+      "A ground-level scene of fuel hoses rupturing, with a torrent of dark liquid gushing onto the tarmac, measured by a digital gauge reading 37,000 pounds lost in three minutes.",
+      "Two Mark 39 bombs separating mid‑air, each with a faint plume of vapor as safety mechanisms fail, captured from a low angle against a cloudy horizon.",
+      "An angled view of the bomb separation sequence, showing the bombs tumbling away from the aircraft, with one safety latch visibly broken and sparking.",
+      "A distant perspective of the two bombs descending toward the countryside, their release mechanisms malfunctioning, with a faint trail of smoke marking their paths.",
+      "One of the bombs descending with a single safety switch still engaged, highlighted by a glowing red indicator against a backdrop of rolling farmland.",
+      "A panoramic view of a 5.2‑square‑kilometer patch of tobacco and cotton fields dotted with scattered bomb casings, while a bomb‑squad in protective gear approaches the nearest device.",
+      "An elevated shot of the bomb‑squad moving methodically through the fields, setting up a de‑mining perimeter around the first accessible unexploded bomb.",
+      "A wide-angle scene of the bomb‑squad using remote robots to disarm a bomb near a cotton field, with the expansive agricultural landscape stretching under a hazy sky."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of the rural outskirts of Goldsboro, North Carolina on a clear winter morning, showing a large B-52 bomber descending rapidly toward a forested field.",
+      "A distant perspective of the B-52 bomber trailing smoke as it crashes into a wooded clearing near Goldsboro, with snow-dusted trees surrounding the impact site.",
+      "An overhead shot of the wreckage plume rising from the B-52 crash site, illuminated by the low winter sun, with emergency lights beginning to flicker in the distance.",
+      "Two massive Mark 39 hydrogen bombs, each the size of a small car, positioned on a military transport pallet under a gray sky, with safety tags indicating 3.8‑megaton yield.",
+      "A close‑up (but not facial) view of the bomb bays of a B-52, showing the two Mark 39 hydrogen bombs secured by metal straps and red safety pins against a backdrop of aircraft interior panels.",
+      "The B-52 spiraling in a tight spin at 10,000 feet, captured from a side angle with clouds swirling around, while a cockpit silhouette points toward the open canopy for evacuation.",
+      "A view from behind the pilot's seat looking out over the instrument panel as the commander shouts the evacuation order, with altitude markers indicating 9,000 feet.",
+      "A dramatic side view of the B-52's tail section descending rapidly, smoke trailing, while crew members are seen scrambling toward the rear hatch from a distance.",
+      "A ground-level scene of fuel hoses rupturing, with a torrent of dark liquid gushing onto the tarmac, measured by a digital gauge reading 37,000 pounds lost in three minutes.",
+      "Two Mark 39 bombs separating mid‑air, each with a faint plume of vapor as safety mechanisms fail, captured from a low angle against a cloudy horizon.",
+      "An angled view of the bomb separation sequence, showing the bombs tumbling away from the aircraft, with one safety latch visibly broken and sparking.",
+      "A distant perspective of the two bombs descending toward the countryside, their release mechanisms malfunctioning, with a faint trail of smoke marking their paths.",
+      "One of the bombs descending with a single safety switch still engaged, highlighted by a glowing red indicator against a backdrop of rolling farmland.",
+      "A panoramic view of a 5.2‑square‑kilometer patch of tobacco and cotton fields dotted with scattered bomb casings, while a bomb‑squad in protective gear approaches the nearest device.",
+      "An elevated shot of the bomb‑squad moving methodically through the fields, setting up a de‑mining perimeter around the first accessible unexploded bomb.",
+      "A wide-angle scene of the bomb‑squad using remote robots to disarm a bomb near a cotton field, with the expansive agricultural landscape stretching under a hazy sky."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the rural outskirts of Goldsboro, North Carolina on a clea"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective of the B-52 bomber trailing smoke as it crashes into a woo"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead shot of the wreckage plume rising from the B-52 crash site, illumina"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Two massive Mark 39 hydrogen bombs, each the size of a small car, positioned on "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up (but not facial) view of the bomb bays of a B-52, showing the two Mar"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The B-52 spiraling in a tight spin at 10,000 feet, captured from a side angle wi"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A view from behind the pilot's seat looking out over the instrument panel as the"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic side view of the B-52's tail section descending rapidly, smoke traili"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A ground-level scene of fuel hoses rupturing, with a torrent of dark liquid gush"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Two Mark 39 bombs separating mid‑air, each with a faint plume of vapor as safety"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An angled view of the bomb separation sequence, showing the bombs tumbling away "
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective of the two bombs descending toward the countryside, their "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "One of the bombs descending with a single safety switch still engaged, highlight"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a 5.2‑square‑kilometer patch of tobacco and cotton fields do"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An elevated shot of the bomb‑squad moving methodically through the fields, setti"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle scene of the bomb‑squad using remote robots to disarm a bomb near a"
+      }
+    ],
+    "image_queries_done": [
+      "Goldsboro North Carolina crash site",
+      "Mark 39 hydrogen bomb",
+      "B-52 bomber cockpit",
+      "aircraft fuel leak",
+      "bomb safety mechanism failure",
+      "single safety switch",
+      "explosive ordnance disposal team",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature",
+      "United States tradition",
+      "United States travel"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1055_미국.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1055_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "EQHbsMcE_nw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-17T10:44:16.789282+09:00"
   },
   {
     "country": "스페인",
@@ -121375,7 +121905,7 @@
     "confidence": "source",
     "created_at": "2026-12-17T01:13:50+00:00",
     "narration": "1966년 1월 17일, 작전 크롬 돔에 참여하던 미국 B-52 폭격기가 스페인 팔로마레스 상공에서 수소폭탄 4개를 떨어뜨렸습니다. 세 개는 육지에 떨어졌습니다. 그중 두 개는 충격으로 일반 폭약이 터져 플루토늄이 2제곱킬로미터에 퍼졌습니다. 네 번째 폭탄은 지중해에 빠졌고, 80일 뒤에야 회수됐습니다. 오염된 토양 약 1,750톤은 미국으로 옮겨 처리했습니다. 스페인은 이 사고 뒤 핵무기를 실은 미국 항공기의 자국 영공 비행을 금지했습니다. 이 사고와 1968년 툴레 추락 사고는 작전 크롬 돔이 끝나는 데 영향을 줬습니다. 하지만 마을에는 이 사건을 기념하는 공식 기념비가 없고, 1966년 1월 17일을 뜻하는 거리 이름만 남아 있습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "바다에 빠진 수소폭탄을 찾던 일과 그 뒤에 남은 것을 보여 줌",
     "feeling": "허탈한 씁쓸함",
@@ -121422,7 +121952,15 @@
       "contaminated soil piles Spain",
       "no-fly zone over Spain",
       "chrome dome operation Spain",
-      "Spanish street name plaque"
+      "Spanish street name plaque",
+      "품질 파이프라인: 위키 인용구",
+      "Spain landmark",
+      "Spain culture",
+      "Spain street",
+      "Spain people",
+      "Spain skyline",
+      "Spain nature",
+      "Spain tradition"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -121431,7 +121969,182 @@
       "크롬돔",
       "B52",
       "플루토늄"
-    ]
+    ],
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1056_스페인_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1056_스페인_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A high‑altitude view of a massive B‑52 bomber flying over the clear sky above the Spanish coast near Palomares, with a faint plume indicating four bomb releases, 1966 era.",
+      "Side perspective of the same B‑52 cruising low over the Mediterranean, its wing tips reflecting sunlight, the moment before the bombs separate, 1960s military paint scheme.",
+      "Distant shot of the B‑52 disappearing into clouds, a faint shadow on the sea below, emphasizing the scale of the aircraft against the horizon, 1966.",
+      "A panoramic view of the Spanish countryside below, with the B‑52 high above, the moment four bright flashes appear as the bombs are dropped, early morning light.",
+      "A wide shot of three bomb craters scattered across arid farmland near Palomares, dust rising, with distant hills and a lone farmhouse on the horizon.",
+      "A low‑angle view of two crater sites where conventional explosives detonated, showing a spreading orange‑brown plume of contaminated dust covering a two‑square‑kilometer area.",
+      "An aerial perspective of the same two contaminated zones, the landscape mottled with a hazy, radioactive sheen, emphasizing the extensive spread of plutonium.",
+      "A calm Mediterranean surface with a small splash where the fourth bomb sank, a faint ripple spreading outward, and a distant recovery ship on the horizon, 80 days later.",
+      "A convoy of military trucks transporting sealed barrels of contaminated soil across a dusty road toward a waiting cargo plane, the Spanish landscape stretching behind them.",
+      "A large cargo aircraft on a runway loading dozens of sealed containers of radioactive soil, with military personnel in 1960s uniforms overseeing the operation.",
+      "A wide view of a Spanish air traffic control tower with a “No Nuclear Flights” sign, and fighter jets patrolling the sky, indicating a new restriction on US nuclear‑armed aircraft.",
+      "A panoramic scene of a Spanish coastline with a barred airspace map overlay, showing the enforced exclusion zone for US nuclear‑armed planes after the incident.",
+      "A historic newspaper collage showing headlines about the Palomares accident and the 1968 Thule crash, with a faded map of Operation Chrome Dome routes being redrawn.",
+      "An archival style illustration of a decommissioned flight path map, arrows crossing out the Chrome Dome routes over Europe, reflecting policy changes after the accidents.",
+      "A quiet street in Palomares with a modest plaque embedded in the pavement reading “17 January 1966”, no monument in sight, locals walking past.",
+      "A dusk‑lit alley in Palomares where the street name sign “17 January 1966” glows softly, the surrounding buildings empty, emphasizing the absence of any memorial structure."
+    ],
+    "ai_prompts_done": [
+      "A high‑altitude view of a massive B‑52 bomber flying over the clear sky above the Spanish coast near Palomares, with a faint plume indicating four bomb releases, 1966 era.",
+      "Side perspective of the same B‑52 cruising low over the Mediterranean, its wing tips reflecting sunlight, the moment before the bombs separate, 1960s military paint scheme.",
+      "Distant shot of the B‑52 disappearing into clouds, a faint shadow on the sea below, emphasizing the scale of the aircraft against the horizon, 1966.",
+      "A panoramic view of the Spanish countryside below, with the B‑52 high above, the moment four bright flashes appear as the bombs are dropped, early morning light.",
+      "A wide shot of three bomb craters scattered across arid farmland near Palomares, dust rising, with distant hills and a lone farmhouse on the horizon.",
+      "A low‑angle view of two crater sites where conventional explosives detonated, showing a spreading orange‑brown plume of contaminated dust covering a two‑square‑kilometer area.",
+      "An aerial perspective of the same two contaminated zones, the landscape mottled with a hazy, radioactive sheen, emphasizing the extensive spread of plutonium.",
+      "A calm Mediterranean surface with a small splash where the fourth bomb sank, a faint ripple spreading outward, and a distant recovery ship on the horizon, 80 days later.",
+      "A convoy of military trucks transporting sealed barrels of contaminated soil across a dusty road toward a waiting cargo plane, the Spanish landscape stretching behind them.",
+      "A large cargo aircraft on a runway loading dozens of sealed containers of radioactive soil, with military personnel in 1960s uniforms overseeing the operation.",
+      "A wide view of a Spanish air traffic control tower with a “No Nuclear Flights” sign, and fighter jets patrolling the sky, indicating a new restriction on US nuclear‑armed aircraft.",
+      "A panoramic scene of a Spanish coastline with a barred airspace map overlay, showing the enforced exclusion zone for US nuclear‑armed planes after the incident.",
+      "A historic newspaper collage showing headlines about the Palomares accident and the 1968 Thule crash, with a faded map of Operation Chrome Dome routes being redrawn.",
+      "An archival style illustration of a decommissioned flight path map, arrows crossing out the Chrome Dome routes over Europe, reflecting policy changes after the accidents.",
+      "A quiet street in Palomares with a modest plaque embedded in the pavement reading “17 January 1966”, no monument in sight, locals walking past.",
+      "A dusk‑lit alley in Palomares where the street name sign “17 January 1966” glows softly, the surrounding buildings empty, emphasizing the absence of any memorial structure."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A high‑altitude view of a massive B‑52 bomber flying over the clear sky above th"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Side perspective of the same B‑52 cruising low over the Mediterranean, its wing "
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Distant shot of the B‑52 disappearing into clouds, a faint shadow on the sea bel"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of the Spanish countryside below, with the B‑52 high above, the"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of three bomb craters scattered across arid farmland near Palomares,"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low‑angle view of two crater sites where conventional explosives detonated, sh"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial perspective of the same two contaminated zones, the landscape mottled "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A calm Mediterranean surface with a small splash where the fourth bomb sank, a f"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A convoy of military trucks transporting sealed barrels of contaminated soil acr"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A large cargo aircraft on a runway loading dozens of sealed containers of radioa"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of a Spanish air traffic control tower with a “No Nuclear Flights” s"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic scene of a Spanish coastline with a barred airspace map overlay, sho"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A historic newspaper collage showing headlines about the Palomares accident and "
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An archival style illustration of a decommissioned flight path map, arrows cross"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A quiet street in Palomares with a modest plaque embedded in the pavement readin"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dusk‑lit alley in Palomares where the street name sign “17 January 1966” glows"
+      }
+    ],
+    "image_queries_done": [
+      "hydrogen bomb Spain",
+      "bomb fragments on Spanish ground",
+      "plutonium contamination Spain",
+      "bomb in sea Spain",
+      "contaminated soil piles Spain",
+      "no-fly zone over Spain",
+      "chrome dome operation Spain",
+      "Spanish street name plaque",
+      "품질 파이프라인: 위키 인용구",
+      "Spain landmark",
+      "Spain culture",
+      "Spain street",
+      "Spain people",
+      "Spain skyline",
+      "Spain nature",
+      "Spain tradition"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "DEFENSE NUCLEAR AGENCY KIRTLAND AFB NM TECHNOLOGY AND ANALYSIS DIRECTORATE",
+        "license": "Public domain",
+        "title": "Palomares ADA955702 Page 124.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Palomares_ADA955702_Page_124.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1056_스페인.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1056_스페인.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "kPIJTToSwUY",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-17T10:45:56.171734+09:00"
   },
   {
     "country": "영국",
