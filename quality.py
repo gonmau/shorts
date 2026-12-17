@@ -650,12 +650,31 @@ def status():
     summary(q)
 
 
+def queue_size():
+    """영상으로 만들 수 있는 대기 소재 수: (대본 끝났지만 영상·업로드 전인 소재, 중복·폐기 제외) + 품질 제작 진행 중인 소재(곧 대본이 끝남)"""
+    db, q = common.load_db(), load()
+    n = 0
+    for i, f in enumerate(db):
+        if f.get("rap") or f.get("youtube_id") or f.get("status") not in ("scripted", "tts_done"):
+            continue
+        if f.get("status_v6") == "video_done" or f.get("video_path_v6") or dedupe_guard.dup_of(db, i) is not None:
+            continue
+        if f.get("review_needed") and not f.get("review_ok"):
+            continue
+        if not f.get("quality") and not f.get("manual_verified"):      # 예전 자동 대량 소재(품질 미검증)는 세지 않는다
+            continue
+        n += 1
+    n += sum(1 for x in q if x.get("status") == "active" and x.get("stage") != "done")
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--propose", type=int, default=0)
     ap.add_argument("--run", action="store_true")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--retry", type=int, default=None)
+    ap.add_argument("--keep", type=int, default=0, help="영상으로 만들 대기 소재가 이 개수 이상 되도록 후보를 보충")
     ap.add_argument("--max-items", type=int, default=3)
     ap.add_argument("--max-minutes", type=float, default=40)
     a = ap.parse_args()
@@ -672,7 +691,7 @@ def main():
         save(q)
         print(f"#{a.retry} 다시 진행 대기 (단계: {[x for x in q if x['id'] == a.retry][0]['stage']})")
         return
-    if not (a.propose or a.run):
+    if not (a.propose or a.run or a.keep):
         ap.print_help()
         return
     from groq import Groq
@@ -685,6 +704,11 @@ def main():
     print("모델 순서:", models)
     llm = LLM(client, models)
     try:
+        if a.keep:
+            need = a.keep - queue_size()
+            print(f"[대기 확보] 목표 {a.keep}개, 현재 대기 {a.keep - need}개 -> {max(need, 0)}개 보충")
+            if need > 0:
+                propose(llm, need)
         if a.propose:
             propose(llm, a.propose)
         if a.run:

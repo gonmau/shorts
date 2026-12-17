@@ -5,8 +5,13 @@ name: culture-quality
 #  - 끝난 소재는 facts_db.json 에 '대본 완료'로 들어감 → culture-shorts-pipeline (stage=render, priority=true, skip_fill=true) 로 영상 제작
 #  - 사람 검수가 필요한 소재(status=review)는 작업 요약에 이유가 표시됨. 고친 뒤 retry 에 번호를 넣고 다시 실행
 on:
+  schedule:
+    - cron: "10 20 * * *"      # 한국시간 05:10 매일: 대기 소재가 keep(기본 8)개 밑이면 후보를 보충하고 3개까지 마무리
   workflow_dispatch:
     inputs:
+      keep:
+        description: "영상 대기 소재를 이 개수 이상으로 유지(부족분을 새 후보로 보충). 0이면 안 함. (예약 실행은 8)"
+        default: "0"
       propose:
         description: "새 소재 후보를 몇 개 추가할지 (시청자가 접해보지 못한 문화). 0이면 기존 진행 중인 소재만 이어서"
         default: "0"
@@ -60,6 +65,8 @@ jobs:
           P="${{ github.event.inputs.propose || '0' }}"
           ARGS="--run --max-items ${{ github.event.inputs.max_items || '3' }} --max-minutes ${{ github.event.inputs.max_minutes || '40' }}"
           [ "$P" != "0" ] && ARGS="$ARGS --propose $P"
+          KEEP="${{ github.event.inputs.keep || '8' }}"
+          [ "$KEEP" != "0" ] && ARGS="$ARGS --keep $KEEP"
           python quality.py $ARGS
           echo '### 현황' >> "$GITHUB_STEP_SUMMARY"
           python quality.py --status | sed 's/^/    /' >> "$GITHUB_STEP_SUMMARY"
