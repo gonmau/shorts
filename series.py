@@ -43,7 +43,7 @@ def next_topic(db, idx):
     try:
         import common
         for i, f in common.pending_render(db):
-            if i != idx and in_series(f):
+            if i > idx and in_series(f) and not f.get("series_no"):
                 return short_title(f)
     except Exception:
         pass
@@ -76,7 +76,8 @@ def stamp(db, idx):
     f["narration"] = f["narration"].rstrip() + " " + tail(db, idx, f)
     f["series_stamped"] = True
     f["cta_text"] = "다음 기록 · " + f["series_next"] if f.get("series_next") else "다음 사건 기록도 이어집니다"
-    f["cta_text"] = f["cta_text"][:22]
+    if len(f["cta_text"]) > 22:
+        f["cta_text"] = "다음 기록도 이어집니다"
     return True
 
 
