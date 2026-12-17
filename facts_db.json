@@ -16954,7 +16954,7 @@
     "upload_kind": "normal",
     "youtube_publish_at": "",
     "yt_title": "사모아 타로가 점이 아니라고?",
-    "yt_missing": true
+    "yt_missing": false
   },
   {
     "topic": "Coldplay(콜드플레이)의 8번째 정규 앨범 'Everyday Life'",
@@ -20755,7 +20755,7 @@
     "upload_kind": "normal",
     "youtube_publish_at": "",
     "yt_title": "네팔 전통 식탁 라임 한 조각 변주",
-    "yt_missing": false
+    "yt_missing": true
   },
   {
     "topic": "기계식 기능이 달린 특수 모자",
@@ -117022,7 +117022,11 @@
     "status_v6": "video_done",
     "youtube_id": "SXc0bxcvjrA",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-17T09:32:12.040298+09:00"
+    "uploaded_at": "2026-12-17",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스페인 아기 위를 뛰어넘는 1620년 악마 축제",
+    "yt_missing": false
   },
   {
     "country": "볼리비아",
@@ -117204,7 +117208,11 @@
     "status_v6": "video_done",
     "youtube_id": "K0CIO4djdtQ",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-17T09:33:49.803690+09:00"
+    "uploaded_at": "2026-12-17",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "볼리비아 만남이란 이름의 의례 안데스 주먹다짐",
+    "yt_missing": false
   },
   {
     "country": "미국",
@@ -120952,14 +120960,16 @@
     "status_tts_v2": "done",
     "bgm_mood_used": "suspense",
     "youtube_id_old": "mblVbwQe9ns",
-    "youtube_privacy": "private",
+    "youtube_privacy": "public",
     "youtube_publish_at": "",
     "yt_title": "영국이 구상한 600미터 얼음 항모",
     "yt_missing": false,
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/1051_영국.mp4",
     "status_v6": "video_done",
-    "youtube_id": "fzjv6lJjXW8",
-    "uploaded_at": "2026-12-16"
+    "youtube_id": "-bgBpFbZVo8",
+    "uploaded_at": "2026-12-16",
+    "prev_youtube_id": "fzjv6lJjXW8",
+    "uploaded_manually": true
   },
   {
     "country": "영국",
@@ -121399,7 +121409,11 @@
     "status_v6": "video_done",
     "youtube_id": "exe934QxxyA",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-17T10:40:58.976917+09:00"
+    "uploaded_at": "2026-12-17",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 핵 램제트 미사일 461메가와트 가동",
+    "yt_missing": false
   },
   {
     "country": "소련",
@@ -121647,7 +121661,11 @@
     "status_v6": "video_done",
     "youtube_id": "pf6M1H-pf-0",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-17T10:42:38.740900+09:00"
+    "uploaded_at": "2026-12-17",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "소련 미사일 5발 경보 기다린 한 장교",
+    "yt_missing": false
   },
   {
     "country": "미국",
@@ -121888,7 +121906,11 @@
     "status_v6": "video_done",
     "youtube_id": "EQHbsMcE_nw",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-17T10:44:16.789282+09:00"
+    "uploaded_at": "2026-12-17",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "미국 수소폭탄 낙하 스위치 하나 남음",
+    "yt_missing": false
   },
   {
     "country": "스페인",
@@ -122144,7 +122166,11 @@
     "status_v6": "video_done",
     "youtube_id": "kPIJTToSwUY",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-17T10:45:56.171734+09:00"
+    "uploaded_at": "2026-12-17",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "스페인 바다에 빠진 수소폭탄 80일 만에 회수",
+    "yt_missing": false
   },
   {
     "country": "영국",
@@ -122213,6 +122239,79 @@
       "노르망디해안",
       "영국토목학회",
       "오마하해변"
+    ]
+  },
+  {
+    "country": "미국",
+    "topic": "데이비 크로켓 (휴대용 핵무기)",
+    "theme": "문화",
+    "hook": "총 2,100대만 생산된 데이비 크로켓, 그 숫자는 상상하기 어려울 정도로 적습니다.",
+    "twist": "이 무기는 10~20톤 TNT에 해당하는 폭발력을 가진 가장 작은 핵무기 체계 중 하나이다.",
+    "body": "총 2,100대만 실제로 생산되었으며, 원래는 6,247대를 제조하도록 승인되었다. M28·M29 데이비 크로켓 무기체계는 전술 핵탄두를 발사하는 무반동 평활보강 포였다. 이 무기는 10~20톤 TNT에 해당하는 폭발력을 가진 가장 작은 핵무기 체계 중 하나이다. 핵탄두인 M388은 50.9파운드(23.1kg) 무게의 순수 핵분열 장치이며, 포탄 전체 중량은 76파운드(34kg)이다. 미국 82공수 사단 소속 55·56보병소대가 마지막으로 M29 데이비 크로켓을 장착했다.",
+    "caveat": "소형 핵무기가 현재에도 널리 사용된다는 일반화; 핵무기의 위험도가 낮다고 평가하는 표현; 미국 외 다른 국가에서도 동일한 시스템이 운영됐다고 암시",
+    "wiki_title": "Davy Crockett (nuclear device)",
+    "source_url": "https://en.wikipedia.org/wiki/Davy_Crockett_(nuclear_device)",
+    "source_excerpt": "The M28 or M29 Davy Crockett Weapon System was a tactical nuclear recoilless smoothbore gun for firing the M388 nuclear projectile, armed with the W54 nuclear warhead, that was deployed by the United States during the Cold War. It was the first project assigned to the United States Army Weapon Comma",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 17개 / 자료 Davy Crockett (nuclear device)",
+    "confidence": "source",
+    "created_at": "2026-12-17T06:17:44+00:00",
+    "narration": "총 2,100대만 생산된 데이비 크로켓, 그 숫자는 상상하기 어려울 정도로 적습니다. 그런데 이 무기는 무반동 평활보강 포로 전술 핵탄두를 발사했습니다. 핵탄두 M388은 무게가 23.1kg에 불과하고, 포탄 전체는 34kg에 머물죠. 그런데 34kg짜리 포탄이 10~20톤 TNT에 해당하는 폭발력을 가지고 있었습니다. 한국 시청자라면 손에 들 수 있는 무게가 핵무기라는 점이 가장 낯설 겁니다. 마지막으로 미 육군 55·56보병소대가 M29 데이비 크로켓을 장착했습니다. 그 작은 포탄을 0.45톤 트럭에 싣고 공중 투하 준비를 하는 모습은 눈앞에 생생합니다. 1971년 마지막 핵탄두가 은퇴한 뒤 남은 것은 오염된 토양과 소름 끼치는 침묵뿐이었습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "‘핵무기가 이렇게 작게 만들 수 있다’는 충격과 호기심을 풀어, 소형 핵무기의 실존과 배치 방식을 구체적으로 보여준다",
+    "feeling": "소름",
+    "human_detail": "미 육군 55·56보병소대가 0.45톤 트럭 한 대에 데이비 크로켓을 실어 공중 투하 준비를 하는 모습",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 56,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "미국 소형핵무기",
+    "title_line2": "2100발 트럭투하",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "총 *2100*대 생산"
+      },
+      {
+        "s": 4,
+        "text": "포탄 *10톤*"
+      },
+      {
+        "s": 6,
+        "text": "*데이비* 장착"
+      },
+      {
+        "s": 7,
+        "text": "*투하* 준비"
+      }
+    ],
+    "image_queries": [
+      "2100 Davy Crockett rockets",
+      "Davy Crockett artillery shell",
+      "M388 nuclear warhead 23kg",
+      "34kg shell 10 ton TNT",
+      "handheld small nuclear device",
+      "Davy Crockett on military truck",
+      "Davy Crockett truck deployment",
+      "1971 abandoned nuclear test site"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "데이비크로켓",
+      "M388",
+      "M29",
+      "미육군",
+      "핵탄두"
     ]
   }
 ]
