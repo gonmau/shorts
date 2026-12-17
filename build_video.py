@@ -818,6 +818,30 @@ def infographic_overlay(idx, item, script, timings, audio_duration):
         return None
 
 
+def key_photo_overlay(idx, item, audio_duration):
+    """위키백과/Commons 의 핵심 실제 사진 1장을 이미지 영역 왼쪽 아래에 액자 카드로 잠깐 얹는다. 없으면 None."""
+    try:
+        import key_photo
+        if not key_photo.enabled(item):
+            return None
+        p = key_photo.fetch(item, idx)
+        if not p:
+            return None
+        card = key_photo.card(p)
+        st = max(audio_duration * 0.32, 4.0)
+        dur = min(4.5, max(2.5, audio_duration - st - 1.5))
+        wpct = 54
+        cw = 1080 * wpct / 100
+        ch = cw * (Image.open(card).height / Image.open(card).width)
+        xc = (IMG_BOX[0] + 14 + cw / 2) / 1080 * 100
+        yc = (IMG_BOX[3] - 14 - ch / 2) / 1920 * 100
+        print(f"핵심 사진 얹기: {st:.1f}초부터 {dur:.1f}초")
+        return {"image": str(card), "start": st, "dur": dur, "x": xc, "y": yc, "width": wpct, "rotate": -3, "effect": "슬라이드왼쪽", "radius": 14, "shadow": True, "border": "#FFFFFF", "bw": 4}
+    except Exception as e:
+        print(f"  핵심 사진 건너뜀 ({type(e).__name__}: {e})")
+        return None
+
+
 def build_one(idx, item):
     country = safe_country(item)
 
@@ -1050,7 +1074,8 @@ def build_one(idx, item):
                          "x": 50, "y": 81, "size": 66, "color": "#FFFFFF", "stroke": "#000000", "bold": True, "effect": "팝", "bg": "#E02020"})   # 끝 3초 화면 문구 구독 안내(구독자 0 대응 실험)
     overlay_clips = overlays.make_clips(_ov_list, audio_duration)
     _ig_ov = infographic_overlay(idx, item, script, timings, audio_duration)
-    _img_clips = overlays.make_image_clips(list(item.get("image_overlays") or []) + ([_ig_ov] if _ig_ov else []), audio_duration)   # 이미지 얹기(+인포그래픽): 문구보다 아래층
+    _kp_ov = key_photo_overlay(idx, item, audio_duration)
+    _img_clips = overlays.make_image_clips(list(item.get("image_overlays") or []) + ([_ig_ov] if _ig_ov else []) + ([_kp_ov] if _kp_ov else []), audio_duration)   # 이미지 얹기(+인포그래픽): 문구보다 아래층
     if _img_clips:
         print(f"이미지 얹기 {len(_img_clips)}개 적용")
     _shape_clips = overlays.make_shape_clips(item.get("shape_overlays"), audio_duration)   # 도형 강조(원·사각형·화살표)
