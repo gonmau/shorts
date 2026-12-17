@@ -152,6 +152,10 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-noto-cjk
 
       - run: pip install -r requirements.txt
+      - name: 채널 업로드 현황 동기화 (이미 올라간 소재·삭제된 영상 반영 — 중복 제작/업로드 방지)
+        if: ${{ env.YT_REFRESH_TOKEN != '' }}
+        continue-on-error: true
+        run: python sync_uploads.py
 
       - name: 공유 설정 적용 (PC UI의 목소리·속도·자막 설정, 수동 실행 입력이 있으면 그 값 우선)
         run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"

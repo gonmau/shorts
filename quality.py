@@ -16,6 +16,7 @@
 import argparse
 import difflib
 import json
+import dedupe_guard
 import os
 import re
 import sys
@@ -159,7 +160,8 @@ JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한
         if added >= n:
             break
         wq = str(r["wiki_title"]).strip()
-        if wq.lower() in used or _dup_topic(db, r):
+        _why = dedupe_guard.wiki_taken(db, q, wq)
+        if wq.lower() in used or _why or _dup_topic(db, r):
             print(f"[제안] 중복 건너뜀: {r.get('subject')}")
             continue
         used.add(wq.lower())
@@ -194,6 +196,9 @@ def stage_research(it, llm):
     s = it["seed"]
     # 토큰 한도(요청 크기)를 넘지 않도록 영어 본문 앞 5000자 + 한국어 1000자만 쓴다 (문서 앞부분이 가장 핵심)
     pages = []
+    _why = dedupe_guard.wiki_taken([x for x in common.load_db() if not x.get("quality") or x.get("youtube_id")], [x for x in load() if x["id"] != it["id"]], s["wiki_title"])
+    if _why and not it.get("allow_dup"):
+        return drop(it, f"이미 만든 소재와 중복: {_why}")
     en = _wiki_exact("en", s["wiki_title"], 5000)
     if not en:
         return drop(it, f"영어 위키백과에 '{s['wiki_title']}' 문서가 없음 (지어낸 소재일 수 있음)")

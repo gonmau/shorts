@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """파이프라인 공통 함수 (DB 입출력, 문장 분리, 폴더 이름 등)."""
 import json
+import dedupe_guard
 import os
 import re
 import unicodedata
@@ -168,6 +169,12 @@ def pending_render(db, start=0, include_wait=False):
         if i < start or i in _cov:      # 랩 버전이 이미 올라간 원본은 일반 버전으로 또 만들지 않는다 (필요하면 번호를 직접 지정)
             continue
         if f.get("video_path_v6") or f.get("status_v6") == "video_done":
+            continue
+        _d = dedupe_guard.dup_of(db, i)
+        if _d is not None:       # 같은 문서로 이미 올라간 소재가 있으면 만들지 않는다 (정말 또 만들려면 allow_dup=True)
+            if not f.get("dup_of"):
+                print(f"  [중복 건너뜀] #{i} {f.get('topic')} ← 이미 올라간 #{_d}")
+            f["dup_of"] = _d
             continue
         if f.get("image_wait") and not include_wait:
             continue    # AI 이미지가 아직 다 안 만들어진 소재(한도 초과로 중단): 완성될 때까지 영상으로 만들지 않는다 (대체 카드로 낮은 품질 영상이 나가는 것 방지)

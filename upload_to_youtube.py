@@ -7,6 +7,7 @@ PUBLISH_SLOTS=off 이면 예약 없이 비공개로만 올립니다.
 """
 import argparse
 import json
+import dedupe_guard
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -94,6 +95,11 @@ def main():
         if item.get("status") == "rejected":      # 폐기한 소재는 영상이 있어도 올리지 않는다
             continue
         if item.get("status_v6") != "video_done" or item.get("youtube_id") or not path or not Path(path).exists():
+            continue
+        _d = dedupe_guard.dup_of(db, _n)
+        if _d is not None:       # 같은 소재가 이미 채널에 있으면 올리지 않음
+            print(f"  [중복 업로드 막음] #{_n} ← 이미 올라간 #{_d} (올리려면 allow_dup=True)")
+            item["dup_of"] = _d
             continue
         title, description = youtube_meta(item)
         body = {
