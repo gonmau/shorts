@@ -116853,7 +116853,7 @@
     "confidence": "source",
     "created_at": "2026-12-10T01:33:22+00:00",
     "narration": "1620년부터 이어졌다는 스페인 축제에서는 악마 분장을 한 남자들이 아기 위를 뛰어넘습니다. 이름은 '엘 콜라초', 말 그대로 '악마의 점프'입니다. 붉은색과 노란색 옷을 입은 악마들은 채찍과 커다란 캐스터네츠를 들고 있습니다. 점프 전에는 구경꾼들을 놀리다가, 북 치는 사람이 도착하면 점프가 시작됩니다. 뛰어넘는 대상은 지난 한 해 안에 태어난 아기들로, 바닥의 매트리스 위에 누워 있습니다. 그런데 이 점프에는 의미가 있습니다. 악마가 아기의 죄를 흡수해서 가져간다는 상징입니다. 이 전통의 정확한 기원은 알려져 있지 않습니다. 다만 아기의 원죄를 없애고 평생 병과 악령을 막아 준다는 설이 있습니다. 그래서 악마가 아기를 뛰어넘는 장면이 오히려 보호 의식이 됩니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -116929,21 +116929,100 @@
       "A quiet scene of a newborn swaddled in white, a faint golden aura suggesting protection from original sin, viewed from a gentle side perspective with the plaza blurred behind.",
       "The final leap of a devil over the infant, the crowd raising lanterns in reverence, the act portrayed as a protective rite, seen from a wide panoramic shot over the festival."
     ],
-    "ai_prompts_done": [],
-    "image_credits": [],
-    "image_wait": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
+    "ai_prompts_done": [
+      "A bustling 17th‑century Spanish village square at dusk, a line of men in flamboyant devil costumes leaping over a sleeping infant on a straw mattress, seen from a low wide angle.",
+      "A stylized banner fluttering above the crowd, displaying the name \"El Colaço\" in ornate script, while distant devil figures prepare to jump, captured from a high aerial perspective.",
+      "A group of devil‑clad performers in vivid red and yellow garments brandishing large castanets and whips, positioned on a cobblestone plaza, viewed from a side‑wide shot.",
+      "Spectators in period clothing jeering from the sidelines as a drum‑bearer approaches, the scene illuminated by lanterns, filmed from a diagonal angle showing the crowd and performers.",
+      "A soft mattress spread on the ground surrounded by tiny blankets, cradling newborns, with devil silhouettes looming in the background, captured from an overhead view.",
+      "A solemn moment as the lead devil pauses mid‑air, shadows stretching over the infants, the atmosphere thick with ritual, seen from a distant rear‑view perspective.",
+      "An ethereal glow surrounds a devil as it passes over a baby, symbolizing the absorption of sin, portrayed from a wide, slightly elevated angle focusing on the motion.",
+      "An ancient stone wall covered in faded frescoes hinting at unknown origins of the tradition, with distant devils marching past, captured from a low angle emphasizing the wall.",
+      "A quiet scene of a newborn swaddled in white, a faint golden aura suggesting protection from original sin, viewed from a gentle side perspective with the plaza blurred behind.",
+      "The final leap of a devil over the infant, the crowd raising lanterns in reverence, the act portrayed as a protective rite, seen from a wide panoramic shot over the festival."
     ],
-    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 AL"
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling 17th‑century Spanish village square at dusk, a line of men in flamboy"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized banner fluttering above the crowd, displaying the name \"El Colaço\" in"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A group of devil‑clad performers in vivid red and yellow garments brandishing la"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Spectators in period clothing jeering from the sidelines as a drum‑bearer approa"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A soft mattress spread on the ground surrounded by tiny blankets, cradling newbo"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn moment as the lead devil pauses mid‑air, shadows stretching over the in"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An ethereal glow surrounds a devil as it passes over a baby, symbolizing the abs"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An ancient stone wall covered in faded frescoes hinting at unknown origins of th"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A quiet scene of a newborn swaddled in white, a faint golden aura suggesting pro"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The final leap of a devil over the infant, the crowd raising lanterns in reveren"
+      }
+    ],
+    "image_queries_done": [
+      "El Colacho",
+      "El Colacho baby jumping",
+      "El Colacho Castrillo de Murcia",
+      "El Colacho devil costume",
+      "baby jumping festival Spain",
+      "Colacho jump babies mattresses",
+      "Corpus Christi Spain festival",
+      "El Colacho Burgos",
+      "Salto del Colacho",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1033_스페인.srt",
+    "bgm_mood_used": "mystery",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1033_스페인.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "SXc0bxcvjrA",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-17T09:32:12.040298+09:00"
   },
   {
     "country": "볼리비아",
@@ -116960,7 +117039,7 @@
     "confidence": "source",
     "created_at": "2026-12-10T01:34:00+00:00",
     "narration": "케추아어로 '만남'이라는 뜻의 의례가 안데스에서는 주먹다짐으로 이어집니다. 볼리비아의 '띤쿠'입니다. 서로 다른 공동체의 남녀가 만나 먼저 춤을 추며 축제를 시작합니다. 그런데 여성들이 원을 만들어 노래하는 동안, 남성들이 서로 싸우기 시작합니다. 결국 여성들도 싸움에 함께 뛰어듭니다. 이런 큰 띤쿠는 포토시에서 5월 첫 몇 주 동안 열립니다. 옛날에는 푸투투라는 나팔을 불어 띤쿠 모임을 알리고 농부들을 불러 모았습니다. 띤쿠 춤을 출 때 남성들은 무릎을 굽힌 채 원을 돌며 주먹을 내던집니다. 반면 이 의례를 본뜬 축제용 춤 띤쿠는 실제로 싸우지 않습니다. 대신 점프할 때마다 발을 쾅 구르고 주먹을 내질러 의례의 폭력을 표현합니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117032,19 +117111,100 @@
       "A festive nighttime tableau of a staged Tinku dance on a illuminated stage, performers mimicking combat with stylized movements, no actual fighting, captured from a front‑wide angle showing the full troupe.",
       "An action shot of dancers leaping high above the ground, feet landing with a dramatic thud on wooden platforms, fists extended outward, the motion frozen mid‑air against a backdrop of torches and mountain silhouettes."
     ],
-    "image_wait": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
+    "ai_prompts_done": [
+      "A wide shot of high Andes mountains at sunrise, two groups of men in traditional Quechua garments facing each other, fists raised in a ceremonial standoff, seen from a low angle emphasizing the rugged terrain.",
+      "A panoramic view of a bustling Bolivian town square in the late afternoon, colorful banners fluttering, a crowd gathered around a central open space where a Tinku ritual is about to begin, captured from an elevated drone perspective.",
+      "A vibrant scene of men and women from different indigenous communities entering a circular arena, beginning to dance together, their skirts and ponchos swirling, viewed from a side angle that shows the full circle of participants.",
+      "A bird's-eye view of a large open field where women form a concentric circle singing, while men outside the circle clash with fists, dust rising, highlighting the contrast between the peaceful chorus and the violent melee.",
+      "An angled shot from behind the women’s singing circle, showing them turning toward the chaotic fight as men leap into the fray, their traditional attire fluttering, with the Andes foothills in the distant background.",
+      "A sunrise landscape of the Potosí region in early May, tents and makeshift stages set up for the Tinku festival, crowds moving through the dusty streets, captured from a wide, sweeping perspective.",
+      "A rustic village scene at dusk, a lone player blowing a long, curved pututu horn atop a stone platform, sound waves visualized as ripples in the air, farmers gathering from the fields toward the central plaza.",
+      "A low-angle view of male dancers in traditional dress kneeling and rotating in a tight circle, fists thrust forward mid‑motion, their skirts and sashes creating dynamic patterns against the earth.",
+      "A festive nighttime tableau of a staged Tinku dance on a illuminated stage, performers mimicking combat with stylized movements, no actual fighting, captured from a front‑wide angle showing the full troupe.",
+      "An action shot of dancers leaping high above the ground, feet landing with a dramatic thud on wooden platforms, fists extended outward, the motion frozen mid‑air against a backdrop of torches and mountain silhouettes."
     ],
-    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 AL"
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of high Andes mountains at sunrise, two groups of men in traditional"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a bustling Bolivian town square in the late afternoon, color"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A vibrant scene of men and women from different indigenous communities entering "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bird's-eye view of a large open field where women form a concentric circle sin"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An angled shot from behind the women’s singing circle, showing them turning towa"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sunrise landscape of the Potosí region in early May, tents and makeshift stage"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rustic village scene at dusk, a lone player blowing a long, curved pututu horn"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle view of male dancers in traditional dress kneeling and rotating in a"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A festive nighttime tableau of a staged Tinku dance on a illuminated stage, perf"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An action shot of dancers leaping high above the ground, feet landing with a dra"
+      }
+    ],
+    "image_queries_done": [
+      "Tinku Bolivia",
+      "Tinku Macha Potosi",
+      "Tinku dance Bolivia",
+      "Tinku ritual fight",
+      "Tinku festival costume",
+      "Tinku dancers Bolivia",
+      "Potosi Bolivia",
+      "pututu horn",
+      "Tinku Andean festival",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1034_볼리비아.srt",
+    "bgm_mood_used": "mystery",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1034_볼리비아.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "K0CIO4djdtQ",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-17T09:33:49.803690+09:00"
   },
   {
     "country": "미국",
