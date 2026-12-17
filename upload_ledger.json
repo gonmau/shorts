@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17 06:23",
- "channel_videos": 285,
- "normal": 223,
+ "updated": "2026-12-18 03:03",
+ "channel_videos": 289,
+ "normal": 229,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 244,
-  "private": 3,
+  "public": 251,
+  "private": 2,
   "?": 4
  },
  "rows": [
@@ -775,7 +775,7 @@
     "privacy": "public",
     "date": "2026-10-18",
     "views": 4,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -823,7 +823,7 @@
     "privacy": "public",
     "date": "2026-10-19",
     "views": 1,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2715,6 +2715,30 @@
    }
   },
   {
+   "idx": 1033,
+   "title": "아기 위를 뛰어넘는 1620년 악마 축제",
+   "normal": {
+    "idx": 1033,
+    "id": "SXc0bxcvjrA",
+    "privacy": "public",
+    "date": "2026-12-17",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1034,
+   "title": "만남이란 이름의 의례 안데스 주먹다짐",
+   "normal": {
+    "idx": 1034,
+    "id": "K0CIO4djdtQ",
+    "privacy": "public",
+    "date": "2026-12-17",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 1035,
    "title": "닭 분쟁이 만든 관세 픽업트럭 25%",
    "normal": {
@@ -2899,8 +2923,8 @@
    "title": "영국이 구상한 600미터 얼음 항모",
    "normal": {
     "idx": 1051,
-    "id": "fzjv6lJjXW8",
-    "privacy": "private",
+    "id": "-bgBpFbZVo8",
+    "privacy": "public",
     "date": "2026-12-16",
     "views": null,
     "missing": false
@@ -2917,11 +2941,59 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1053,
+   "title": "핵 램제트 미사일 461메가와트 가동",
+   "normal": {
+    "idx": 1053,
+    "id": "exe934QxxyA",
+    "privacy": "public",
+    "date": "2026-12-17",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1054,
+   "title": "미사일 5발 경보 기다린 한 장교",
+   "normal": {
+    "idx": 1054,
+    "id": "pf6M1H-pf-0",
+    "privacy": "public",
+    "date": "2026-12-17",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1055,
+   "title": "수소폭탄 낙하 스위치 하나 남음",
+   "normal": {
+    "idx": 1055,
+    "id": "EQHbsMcE_nw",
+    "privacy": "public",
+    "date": "2026-12-17",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1056,
+   "title": "바다에 빠진 수소폭탄 80일 만에 회수",
+   "normal": {
+    "idx": 1056,
+    "id": "kPIJTToSwUY",
+    "privacy": "public",
+    "date": "2026-12-17",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   186,
+   247,
    550,
    919,
    1022,
@@ -2937,16 +3009,6 @@
    {
     "id": "ARQRYRkZrTQ",
     "title": "핼리팩스 폭발 (1917) | 그 뒤에 숨은 이야기",
-    "privacy": "public"
-   },
-   {
-    "id": "mblVbwQe9ns",
-    "title": "영국이 구상한 600미터 얼음 항모",
-    "privacy": "private"
-   },
-   {
-    "id": "-bgBpFbZVo8",
-    "title": "영국이 구상한 600미터 얼음 항모",
     "privacy": "public"
    },
    {
