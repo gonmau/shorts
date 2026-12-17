@@ -819,27 +819,36 @@ def infographic_overlay(idx, item, script, timings, audio_duration):
 
 
 def key_photo_overlay(idx, item, audio_duration):
-    """위키백과/Commons 의 핵심 실제 사진 1장을 이미지 영역 왼쪽 아래에 액자 카드로 잠깐 얹는다. 없으면 None."""
+    """핵심 실제 사진을 최대 KEY_PHOTO_MAX(기본 3)장, 영상 중간중간 이미지 영역 아래쪽에 액자 카드로 잠깐씩 얹는다(좌우 번갈아). 없으면 []."""
     try:
         import key_photo
         if not key_photo.enabled(item):
-            return None
-        p = key_photo.fetch(item, idx)
-        if not p:
-            return None
-        card = key_photo.card(p)
-        st = max(audio_duration * 0.32, 4.0)
-        dur = min(4.5, max(2.5, audio_duration - st - 1.5))
-        wpct = 54
-        cw = 1080 * wpct / 100
-        ch = cw * (Image.open(card).height / Image.open(card).width)
-        xc = (IMG_BOX[0] + 14 + cw / 2) / 1080 * 100
-        yc = (IMG_BOX[3] - 14 - ch / 2) / 1920 * 100
-        print(f"핵심 사진 얹기: {st:.1f}초부터 {dur:.1f}초")
-        return {"image": str(card), "start": st, "dur": dur, "x": xc, "y": yc, "width": wpct, "rotate": -3, "effect": "슬라이드왼쪽", "radius": 14, "shadow": True, "border": "#FFFFFF", "bw": 4}
+            return []
+        mx = int(os.environ.get("KEY_PHOTO_MAX", "3") or 3)
+        paths = key_photo.fetch_many(item, idx, mx)
+        out = []
+        n = len(paths)
+        for k, p in enumerate(paths):
+            card = key_photo.card(p)
+            st = audio_duration * (0.22 + 0.55 * k / max(n, 1)) if n > 1 else max(audio_duration * 0.32, 4.0)
+            st = max(st, 3.5)
+            dur = min(3.8, max(2.2, audio_duration - st - 1.5))
+            if st + dur > audio_duration - 1.0:
+                continue
+            wpct = 52
+            cw = 1080 * wpct / 100
+            im = Image.open(card)
+            ch = cw * (im.height / im.width)
+            left = (k % 2 == 0)
+            xc = ((IMG_BOX[0] + 14 + cw / 2) if left else (IMG_BOX[2] - 14 - cw / 2)) / 1080 * 100
+            yc = (IMG_BOX[3] - 14 - ch / 2) / 1920 * 100
+            out.append({"image": str(card), "start": st, "dur": dur, "x": xc, "y": yc, "width": wpct, "rotate": -3 if left else 3,
+                        "effect": "슬라이드왼쪽" if left else "슬라이드오른쪽", "radius": 14, "shadow": True, "border": "#FFFFFF", "bw": 4})
+            print(f"핵심 사진 {k + 1}/{n} 얹기: {st:.1f}초부터 {dur:.1f}초")
+        return out
     except Exception as e:
         print(f"  핵심 사진 건너뜀 ({type(e).__name__}: {e})")
-        return None
+        return []
 
 
 def build_one(idx, item):
@@ -1075,7 +1084,7 @@ def build_one(idx, item):
     overlay_clips = overlays.make_clips(_ov_list, audio_duration)
     _ig_ov = infographic_overlay(idx, item, script, timings, audio_duration)
     _kp_ov = key_photo_overlay(idx, item, audio_duration)
-    _img_clips = overlays.make_image_clips(list(item.get("image_overlays") or []) + ([_ig_ov] if _ig_ov else []) + ([_kp_ov] if _kp_ov else []), audio_duration)   # 이미지 얹기(+인포그래픽): 문구보다 아래층
+    _img_clips = overlays.make_image_clips(list(item.get("image_overlays") or []) + ([_ig_ov] if _ig_ov else []) + list(_kp_ov or []), audio_duration)   # 이미지 얹기(+인포그래픽): 문구보다 아래층
     if _img_clips:
         print(f"이미지 얹기 {len(_img_clips)}개 적용")
     _shape_clips = overlays.make_shape_clips(item.get("shape_overlays"), audio_duration)   # 도형 강조(원·사각형·화살표)

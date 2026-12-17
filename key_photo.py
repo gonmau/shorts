@@ -58,40 +58,85 @@ def _lead_image(session, wiki_title):
     return None
 
 
-def fetch(item, key):
-    """핵심 사진을 받아 경로를 돌려준다(없으면 None). item['edit_credits'] 에 출처를 넣는다."""
+_SKIP = re.compile(r"(logo|icon|flag|map|symbol|commons-logo|wiki|stub|seal|coat[_ ]of[_ ]arms|diagram|chart|signature|blank|question|edit-|ambox|padlock|crystal|folder|increase|decrease|steady)", re.I)
+
+
+def _article_images(session, wiki_title, limit=40):
+    r = session.get(WIKI_API, params={"action": "query", "format": "json", "titles": wiki_title, "prop": "images",
+                                      "imlimit": limit, "redirects": 1}, headers={"User-Agent": UA}, timeout=30)
+    r.raise_for_status()
+    out = []
+    for p in ((r.json().get("query") or {}).get("pages") or {}).values():
+        for im in p.get("images") or []:
+            t = im.get("title", "")
+            if t.lower().endswith((".jpg", ".jpeg", ".png")) and not _SKIP.search(t):
+                out.append(t)
+    return out
+
+
+def fetch_many(item, key, maxn=3):
+    """핵심 사진을 최대 maxn장 받아 [경로, ...] 로. 대표 사진 → 문서 안 다른 사진 → Commons 검색 순.
+    item['edit_credits'] 에 출처를 넣는다."""
     CACHE.mkdir(exist_ok=True)
-    dest = CACHE / f"{key}.jpg"
     s = requests.Session()
-    found = None
     q = str(item.get("key_photo_query") or "").strip()
+    cands, credits, paths = [], [], []
     try:
         if not q and item.get("wiki_title"):
-            ft = _lead_image(s, item["wiki_title"])
-            if ft:
-                found = _meta_credit(s, ft)
-        if not found:
-            q = q or str(item.get("wiki_title") or "").replace("_", " ")
-            if q:
-                c = commons.search(s, q)
-                if c:
-                    found = (c["url"], {"scene": 0, "source": "commons", "user": c["artist"], "license": c["license"],
-                                        "title": c["title"], "page": c["page"], "note": "key photo"})
-        if not found:
-            return None
-        url, credit = found
-        r = s.get(url, headers={"User-Agent": UA}, timeout=60)
-        r.raise_for_status()
-        from PIL import Image
-        import io
-        Image.open(io.BytesIO(r.content)).convert("RGB").save(dest, quality=90)
+            lead = _lead_image(s, item["wiki_title"])
+            if lead:
+                cands.append(lead)
+            cands += [t for t in _article_images(s, item["wiki_title"]) if t not in cands]
+        seen = set()
+        for ft in cands:
+            if len(paths) >= maxn:
+                break
+            if ft in seen:
+                continue
+            seen.add(ft)
+            got = _meta_credit(s, ft)
+            if got:
+                paths.append(_save(s, got, key, len(paths)))
+                credits.append(got[1])
+        if len(paths) < maxn:
+            qq = q or str(item.get("wiki_title") or "").replace("_", " ")
+            if qq:
+                for c in commons.search_many(s, qq, maxn - len(paths)) if hasattr(commons, "search_many") else [commons.search(s, qq)]:
+                    if c and len(paths) < maxn and c["title"] not in [x["title"] for x in credits]:
+                        got = (c["url"], {"scene": 0, "source": "commons", "user": c["artist"], "license": c["license"],
+                                          "title": c["title"], "page": c["page"], "note": "key photo"})
+                        paths.append(_save(s, got, key, len(paths)))
+                        credits.append(got[1])
     except Exception as e:
-        print(f"  핵심 사진 건너뜀 ({type(e).__name__}: {e})")
+        print(f"  핵심 사진 일부 건너뜀 ({type(e).__name__}: {e})")
+    paths = [p for p in paths if p]
+    credits = credits[:len(paths)]
+    if not paths:
+        return []
+    item["edit_credits"] = [c for c in (item.get("edit_credits") or []) if c.get("note") != "key photo"] + credits
+    for c in credits:
+        print(f"  핵심 사진: {c['title']} ({c['license']}, {c['user']})")
+    return paths
+
+
+def _save(session, got, key, n):
+    import io
+    from PIL import Image
+    url, credit = got
+    try:
+        r = session.get(url, headers={"User-Agent": UA}, timeout=60)
+        r.raise_for_status()
+        dest = CACHE / f"{key}_{n}.jpg"
+        Image.open(io.BytesIO(r.content)).convert("RGB").save(dest, quality=90)
+        return dest
+    except Exception as e:
+        print(f"  사진 받기 실패 ({e})")
         return None
-    ec = [c for c in (item.get("edit_credits") or []) if c.get("note") != "key photo"] + [credit]
-    item["edit_credits"] = ec
-    print(f"  핵심 사진: {credit['title']} ({credit['license']}, {credit['user']})")
-    return dest
+
+
+def fetch(item, key):
+    p = fetch_many(item, key, 1)
+    return p[0] if p else None
 
 
 def card(path, caption="Photo: Wikimedia Commons"):
