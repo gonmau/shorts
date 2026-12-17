@@ -263,6 +263,13 @@ def main():
     ok = 0
     for n, (idx, fact) in enumerate(targets, start=1):
         country = fact.get("country", "Unknown")
+        try:
+            import series
+            if series.stamp(db, idx):
+                save_db(db)
+                log(f"  시리즈 문장 추가: {series.NAME} #{fact.get('series_no')}")
+        except Exception as e:
+            log(f"  시리즈 문장 건너뜀: {e}")
         text = fact.get("narration", "").strip()
         if fact.get("rap") and text:
             from rap_short import tts_text      # 랩: Yo/Yeah 를 읽게 하고 숫자를 또박또박 (자막 원문은 rap_short align 이 복원)

@@ -313,6 +313,13 @@ def youtube_meta(item):
         parts.append(str(item["body"]).strip())
     if item.get("twist"):
         parts.append(f"💡 {str(item['twist']).strip()}")
+    try:
+        import series
+        _sl = series.desc_line(item)
+        if _sl:
+            parts.append(_sl)
+    except Exception:
+        pass
     parts.append(CHANNEL_BLURB)
     credit = image_credit_lines(item)
     if credit:

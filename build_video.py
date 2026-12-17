@@ -1079,7 +1079,7 @@ def build_one(idx, item):
     # 직접 넣은 문구(overlays): UI '문구 넣기' 탭에서 입력한 시점/위치/효과대로 자막 위에 합성
     _ov_list = list(item.get("overlays") or [])
     if os.environ.get("END_CTA", "1") != "0" and not item.get("no_end_cta") and audio_duration > 12:
-        _ov_list.append({"text": os.environ.get("END_CTA_TEXT") or "다음 사건이 궁금하다면 구독", "start": audio_duration - 3.2, "dur": 3.2,
+        _ov_list.append({"text": item.get("cta_text") or os.environ.get("END_CTA_TEXT") or "다음 사건이 궁금하다면 구독", "start": audio_duration - 3.2, "dur": 3.2,
                          "x": 50, "y": 81, "size": 66, "color": "#FFFFFF", "stroke": "#000000", "bold": True, "effect": "팝", "bg": "#E02020"})   # 끝 3초 화면 문구 구독 안내(구독자 0 대응 실험)
     overlay_clips = overlays.make_clips(_ov_list, audio_duration)
     _ig_ov = infographic_overlay(idx, item, script, timings, audio_duration)
