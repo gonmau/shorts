@@ -2592,128 +2592,562 @@
    "korean_view": "하루 20만 개 도시락을 글씨 거의 없이 정확히 배달하는 시스템",
    "interest": 8
   },
-  "stage": "done",
-  "status": "done",
-  "tries": {
-   "research": 1,
-   "factsheet": 1,
-   "angle": 1,
-   "scenario": 1,
-   "critique": 1,
-   "finalize": 1
+  {
+    "id": 56,
+    "seed": {
+      "country": "미국",
+      "subject": "데이비 크로켓 (휴대용 핵무기)",
+      "wiki_title": "Davy Crockett (nuclear device)",
+      "ko_title": "",
+      "korean_view": "지프에 얹어 쏘려던 소형 핵무기",
+      "interest": 9
+    },
+    "stage": "done",
+    "status": "done",
+    "tries": {
+      "research": 1,
+      "factsheet": 1,
+      "angle": 1,
+      "scenario": 1,
+      "script": 1,
+      "critique": 1,
+      "finalize": 1
+    },
+    "created": "2026-12-17T09:55:14",
+    "log": [
+      "2026-12-17T06:16:08+00:00 research ok",
+      "2026-12-17T06:16:52+00:00 factsheet ok",
+      "2026-12-17T06:17:05+00:00 angle ok",
+      "2026-12-17T06:17:17+00:00 scenario ok",
+      "2026-12-17T06:17:34+00:00 script ok",
+      "2026-12-17T06:17:44+00:00 critique ok",
+      "2026-12-17T06:18:29+00:00 finalize ok"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "ko": "M28·M29 데이비 크로켓 무기체계는 전술 핵탄두를 발사하는 무반동 평활보강 포였다.",
+        "src": "S1",
+        "quote": "The M28 or M29 Davy Crockett Weapon System was a tactical nuclear recoilless smoothbore gun for firing the M388 nuclear projectile, armed with the W54 nuclear warhead, that was deployed by the United States during the Cold War.",
+        "wow": false
+      },
+      {
+        "id": "c2",
+        "ko": "1958년 8월, 육군은 이 시스템을 미국 영웅 데이비 크로켓의 이름으로 공식 명명했다.",
+        "src": "S1",
+        "quote": "In August 1958, the Army began to officially refer to the BGADS as the Davy Crockett, after the American folk hero who died at the Battle of the Alamo in 1836.",
+        "wow": false
+      },
+      {
+        "id": "c3",
+        "ko": "M28·M29는 1961년 5월에 현역에 편입되었다.",
+        "src": "S1",
+        "quote": "After four years of testing at Forts Greeley and Wainwright in Alaska, and the Yuma Test Station in Arizona, the M28/M29 Davy Crockett entered service in May 1961.",
+        "wow": false
+      },
+      {
+        "id": "c4",
+        "ko": "총 2,100대만 실제로 생산되었으며, 원래는 6,247대를 제조하도록 승인되었다.",
+        "src": "S1",
+        "quote": "There was approval for funding of 6,247 to be manufactured, but a total of 2,100 were actually made.",
+        "wow": true
+      },
+      {
+        "id": "c5",
+        "ko": "1962~1968년 사이에 하와이 포하쿨로아 훈련장에서 714발의 감쇠우라늄 스포터 라운드가 발사되었다.",
+        "src": "S1",
+        "quote": "714 M101 depleted uranium finned spotter rounds were fired in training between 1962 and 1968 at the Pohakuloa Training Area on Hawaiʻi island.",
+        "wow": false
+      },
+      {
+        "id": "c6",
+        "ko": "핵탄두인 M388은 50.9파운드(23.1kg) 무게의 순수 핵분열 장치이며, 포탄 전체 중량은 76파운드(34kg)이다.",
+        "src": "S1",
+        "quote": "It was a very compact pure fission device weighing 50.9 pounds (23.1 kg) and when packaged in the M388 round weighed 76 pounds (34 kg).",
+        "wow": false
+      },
+      {
+        "id": "c7",
+        "ko": "2005년 미 육군은 데이비 크로켓 훈련장에 남은 600파운드(270 kg)의 감쇠우라늄을 발견했고, 12,405에이커(5,020 ha)의 토양이 오염될 가능성을 제시했다.",
+        "src": "S1",
+        "quote": "In 2005 the US Army announced that it uncovered 600 pounds (270 kg) of depleted uranium from the training sites used for the Davy Crockett's development. They said that 12,405 acres (5,020 ha) of land could likely be tainted by this.",
+        "wow": true
+      },
+      {
+        "id": "c8",
+        "ko": "M28·M29 데이비 크로켓 무기체계는 전투용 핵탄두 W54를 장착한 전술 핵 무기이다.",
+        "src": "S1",
+        "quote": "The M28 or M29 Davy Crockett Weapon System was a tactical nuclear recoilless smoothbore gun for firing the M388 nuclear projectile, armed with the W54 nuclear warhead, that was deployed by the United States during the Cold War.",
+        "wow": false
+      },
+      {
+        "id": "c9",
+        "ko": "이 무기는 10~20톤 TNT에 해당하는 폭발력을 가진 가장 작은 핵무기 체계 중 하나이다.",
+        "src": "S1",
+        "quote": "It remains one of the smallest nuclear weapon systems ever built, incorporating a warhead with yields of 10 to 20 tons of TNT (42 to 84 GJ).",
+        "wow": true
+      },
+      {
+        "id": "c10",
+        "ko": "1958년 8월, 육군은 이 시스템을 ‘데이비 크로켓’이라 명명했다.",
+        "src": "S1",
+        "quote": "In August 1958, the Army began to officially refer to the BGADS as the Davy Crockett, after the American folk hero who died at the Battle of the Alamo in 1836.",
+        "wow": false
+      },
+      {
+        "id": "c11",
+        "ko": "총 2,100대가 생산되었으며, 원래는 6,247대를 제조하도록 승인되었다.",
+        "src": "S1",
+        "quote": "There was approval for funding of 6,247 to be manufactured, but a total of 2,100 were actually made.",
+        "wow": true
+      },
+      {
+        "id": "c12",
+        "ko": "1962~1968년 사이에 하와이 포하쿨로아 훈련장에서 714발의 탈우라늄 표적탄이 발사되었다.",
+        "src": "S1",
+        "quote": "714 M101 depleted uranium finned spotter rounds were fired in training between 1962 and 1968 at the Pohakuloa Training Area on Hawaiʻi island.",
+        "wow": false
+      },
+      {
+        "id": "c13",
+        "ko": "미국 82공수 사단 소속 55·56보병소대가 마지막으로 M29 데이비 크로켓을 장착했다.",
+        "src": "S1",
+        "quote": "The 55th and 56th Infantry Platoons, attached to the Division Artillery of the US 82nd Airborne Division, were the last units equipped with the M29 Davy Crockett weapons system.",
+        "wow": false
+      },
+      {
+        "id": "c14",
+        "ko": "이 부대는 0.45톤 트럭 1대와 함께 공중 투하가 가능하도록 구성되었다.",
+        "src": "S1",
+        "quote": "with a 1⁄2-short-ton (0.45 t) truck per section (three per platoon), were fully air droppable.",
+        "wow": false
+      },
+      {
+        "id": "c15",
+        "ko": "핵탄두 M388은 50.9파운드(23.1kg) 무게의 순수 핵분열 장치이며, 포장 상태에서는 76파운드(34kg)이다.",
+        "src": "S1",
+        "quote": "It was a very compact pure fission device weighing 50.9 pounds (23.1 kg) and when packaged in the M388 round weighed 76 pounds (34 kg).",
+        "wow": true
+      },
+      {
+        "id": "c16",
+        "ko": "1971년에 마지막 핵탄두가 은퇴하면서 시스템은 완전히 퇴역했다.",
+        "src": "S1",
+        "quote": "The last nuclear-equipped warhead was retired in 1971.",
+        "wow": false
+      },
+      {
+        "id": "c17",
+        "ko": "2005년, 미 육군은 데이비 크로켓 훈련장에 600파운드(270 kg)의 탈우라늄이 남아 있음을 발견했다.",
+        "src": "S1",
+        "quote": "In 2005 the US Army announced that it uncovered 600 pounds (270 kg) of depleted uranium from the training sites used for the Davy Crockett's development.",
+        "wow": true
+      },
+      {
+        "id": "c20",
+        "ko": "M28 사거리 2km(1.25마일), M29 사거리 4km(2.5마일).",
+        "src": "S2",
+        "quote": "Effective firing range: M28 1.25 miles (2.01 km); M29 2.5 miles (4.0 km)",
+        "wow": false
+      },
+      {
+        "id": "c21",
+        "ko": "핵탄두 무게 23.1kg, 포탄 전체 34kg.",
+        "src": "S2",
+        "quote": "weighing 50.9 pounds (23.1 kg) and when packaged in the M388 round weighed 76 pounds (34 kg)",
+        "wow": false
+      },
+      {
+        "id": "c22",
+        "ko": "1961년부터 1971년까지 미 육군에 배치되었다.",
+        "src": "S2",
+        "quote": "The Davy Crockett was deployed with U.S. Army forces from 1961 to 1971.",
+        "wow": false
+      },
+      {
+        "id": "c23",
+        "ko": "방사선 치명선량(600렘)이 1/4마일(약 400m) 안에 미쳤다.",
+        "src": "S2",
+        "quote": "a fatal dose of 600 rem within a ¼-mile radius",
+        "wow": false
+      },
+      {
+        "id": "c24",
+        "ko": "본 발사 전에 37mm 관측용 총을 먼저 쏴 궤적을 조정했다.",
+        "src": "S2",
+        "quote": "the 37-millimeter spotting gun is being loaded (this gun is fired before the warhead to check the weapon's trajectory",
+        "wow": false
+      },
+      {
+        "id": "c26",
+        "ko": "M388 탄두는 1967년 8월 서독 주둔 미 육군 유럽 부대에서 철수했고, 마지막 핵탄두는 1971년 퇴역했다.",
+        "src": "S2",
+        "quote": "The Davy Crockett's nuclear warhead, the M388, was removed from US Army Europe (in West Germany) in August 1967. The last nuclear-equipped warhead was retired in 1971.",
+        "wow": false
+      },
+      {
+        "id": "c25",
+        "ko": "1950년대 미군은 병력이 위험할 정도로 부족하다고 인식했다.",
+        "src": "S2",
+        "quote": "In the 1950s U.S. forces were stretched dangerously thin.",
+        "wow": false
+      }
+    ],
+    "claim_notes": [
+      "c2: 숫자 54 가 인용구에 없음",
+      "c7: 인용구가 원문에 없음",
+      "c9: 숫자 388 가 인용구에 없음",
+      "c10: 인용구가 원문에 없음",
+      "c12: 인용구가 원문에 없음",
+      "c4: 인용구가 원문에 없음",
+      "c10: 인용구가 원문에 없음"
+    ],
+    "angle": {
+      "story_line": "작은 핵탄두 하나가 지프에 실려 전장을 뒤흔들었다",
+      "purpose": "‘핵무기가 이렇게 작게 만들 수 있다’는 충격과 호기심을 풀어, 소형 핵무기의 실존과 배치 방식을 구체적으로 보여준다",
+      "viewer_question": "핵탄두가 이렇게 가볍고 작아도 실제 전투에 쓸 수 있었을까?",
+      "feeling": "소름",
+      "human_detail": "미 육군 55·56보병소대가 0.45톤 트럭 한 대에 데이비 크로켓을 실어 공중 투하 준비를 하는 모습",
+      "hook_id": "c4",
+      "turn_id": "c9",
+      "core_ids": [
+        "c4",
+        "c1",
+        "c9",
+        "c6",
+        "c13"
+      ],
+      "payoff": "1971년 마지막 핵탄두가 은퇴하면서, 그 작은 포탄이 사라진 채 남은 것은 오염된 토양뿐이었다",
+      "avoid": [
+        "소형 핵무기가 현재에도 널리 사용된다는 일반화",
+        "핵무기의 위험도가 낮다고 평가하는 표현",
+        "미국 외 다른 국가에서도 동일한 시스템이 운영됐다고 암시"
+      ]
+    },
+    "scenario": [
+      {
+        "role": "hook",
+        "claim_ids": [
+          "c4"
+        ],
+        "note": "총 2,100대만 생산된 데이비 크로켓, 그 수가 얼마나 적은지 강조합니다."
+      },
+      {
+        "role": "context",
+        "claim_ids": [
+          "c1"
+        ],
+        "note": "M28·M29 데이비 크로켓은 무반동 평활보강 포로 전술 핵탄두를 발사했습니다."
+      },
+      {
+        "role": "detail",
+        "claim_ids": [
+          "c6"
+        ],
+        "note": "핵탄두 M388은 무게 23.1kg, 전체 포탄 무게는 34kg에 불과합니다."
+      },
+      {
+        "role": "turn",
+        "claim_ids": [
+          "c9"
+        ],
+        "note": "그런데 이 34kg 포탄이 10~20톤 TNT에 해당하는 폭발력을 가지고 있었습니다."
+      },
+      {
+        "role": "lens",
+        "claim_ids": [],
+        "note": "한국 시청자에게는 손에 들 수 있는 무게가 핵무기라는 점이 충격적으로 다가옵니다."
+      },
+      {
+        "role": "context",
+        "claim_ids": [
+          "c13"
+        ],
+        "note": "미 육군 55·56보병소대가 마지막으로 M29 데이비 크로켓을 장착했습니다."
+      },
+      {
+        "role": "detail",
+        "claim_ids": [
+          "c6"
+        ],
+        "note": "이 작은 포탄을 0.45톤 트럭에 싣고 공중 투하 준비를 하는 모습은 실감 나게 보여줍니다."
+      },
+      {
+        "role": "close",
+        "claim_ids": [],
+        "note": "1971년 마지막 핵탄두가 은퇴한 뒤 남은 것은 오염된 토양뿐, 소름이 돋는 침묵이 남았습니다."
+      }
+    ],
+    "narration": "미군은 데이비 크로켓이라는 이름의 핵포를 만들어, 23.1kg짜리 핵탄두를 1961년부터 일반 보병 부대에 배치했습니다. 포탄 하나가 34kg이었고 폭발력은 TNT 10~20톤이었습니다. 소련과 맞선 냉전에서 병력이 모자라다고 본 미군이, 전선에 핵을 직접 가져가려고 만든 무기였습니다. 사거리는 가벼운 M28이 2km, 무거운 M29가 4km였습니다. 문제는 방사선이었습니다. 폭발 지점에서 400m 안은 치명적인 선량이었습니다. 게다가 정확도가 낮아서, 본 발사 전에 37mm 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 탄두를 거뒀고 1971년에 마지막 핵탄두가 퇴역했습니다. 핵을 작게 만드는 데는 성공했습니다.",
+    "script_issues": [],
+    "critique": {
+      "unsupported": [],
+      "off_topic": [],
+      "flow": 8,
+      "weak": [],
+      "score": 8,
+      "round": 1
+    },
+    "db_index": 1058,
+    "manual_verified": true,
+    "manual": true
   },
-  "created": "2026-12-10T07:48:29",
-  "log": [
-   "2026-12-09T22:49:16+00:00 research ok",
-   "2026-12-09T22:49:17+00:00 factsheet ok",
-   "2026-12-09T22:49:18+00:00 angle ok",
-   "2026-12-09T22:49:19+00:00 scenario ok",
-   "2026-12-10T01:32:15+00:00 finalize ok"
-  ],
-  "manual": true,
-  "claims": [
-   {
-    "id": "c1",
-    "ko": "다바왈라는 인도와 파키스탄, 특히 뭄바이와 카라치에서 가정과 식당에서 직장인에게 뜨거운 점심을 배달하는 노동자이다.",
-    "src": "S1",
-    "quote": "A dabbawala (also spelled dabbawalla or dabbawallah, called tiffin wallah in older sources) is a worker who delivers hot lunches from homes and restaurants to people at work in India and Pakistan, especially in Mumbai and Karachi.",
-    "wow": false
-   },
-   {
-    "id": "c2",
-    "ko": "점심 상자는 아침 늦게 수거되어 주로 자전거와 기차를 이용해 배달되고, 오후에는 빈 상자가 다시 수거된다.",
-    "src": "S1",
-    "quote": "The lunchboxes are picked up in the late morning, delivered predominantly using bicycles and railway trains, and returned empty in the afternoon.",
-    "wow": false
-   },
-   {
-    "id": "c3",
-    "ko": "1890년 Mahadeo Havaji Bachche가 약 백 명의 인원으로 뭄바이에서 점심 배달 서비스를 시작했다.",
-    "src": "S1",
-    "quote": "So, in 1890, Mahadeo Havaji Bachche started a lunch delivery service in Bombay with about a hundred men.",
-    "wow": false
-   },
-   {
-    "id": "c4",
-    "ko": "1930년에 그는 비공식적으로 다바왈라들을 조직화하려 했으며, 1956년에 Nutan Mumbai Tiffin Box Suppliers Trust라는 자선 신탁이 등록되었다.",
-    "src": "S1",
-    "quote": "In 1930, he informally attempted to unionize the dabbawalas. Later, a charitable trust was registered in 1956 under the name of Nutan Mumbai Tiffin Box Suppliers Trust.",
-    "wow": false
-   },
-   {
-    "id": "c5",
-    "ko": "다바왈라가 갖추어야 할 최소 자본은 자전거 두 대, 티핀용 목재 상자, 흰색 코트 파자마, 그리고 흰색 가디 캡(토피)이다.",
-    "src": "S1",
-    "quote": "Each dabbawala is required to contribute a minimum capital in kind, in the form of two bicycles, a wooden crate for the tiffins, white cotton kurta-pyjamas, and the white Gandhi cap (topi).",
-    "wow": false
-   },
-   {
-    "id": "c6",
-    "ko": "점심 상자는 색상 코드와 기호를 사용해 목적지와 수령인을 식별한다.",
-    "src": "S1",
-    "quote": "A colour-coding system identifies the destination and recipient.",
-    "wow": false
-   },
-   {
-    "id": "c7",
-    "ko": "다바왈라들은 주로 15세에서 20세 사이에 일을 시작한다.",
-    "src": "S1",
-    "quote": "Typically, they begin between the ages of 15 and 20.",
-    "wow": false
-   },
-   {
-    "id": "c8",
-    "ko": "다바왈라의 평균 문해 수준은 8학년 수준이다.",
-    "src": "S1",
-    "quote": "Because the average literacy of dabbawallahs is that of 8th grade, the dabbas (boxes) have some sort of distinguishing mark on them, such as a colour or group of symbols.",
-    "wow": false
-   },
-   {
-    "id": "c9",
-    "ko": "다바왈라들은 매년 3월에 다섯 일 동안 점심 배달을 중단하고 마을 축제에 참여한다.",
-    "src": "S1",
-    "quote": "Tiffin distribution is suspended for five days each March as the dabbawalas go home for the annual village festival.",
-    "wow": false
-   },
-   {
-    "id": "c10",
-    "ko": "다바왈라들은 SMS를 통해 배달 요청을 받을 수 있다.",
-    "src": "S1",
-    "quote": "The dabbawalas also allow for delivery requests through SMS.",
-    "wow": false
-   },
-   {
-    "id": "c11",
-    "ko": "다바왈라 협회는 1943년에 야외에서 첫 회의를 열었으며, 1962년에 다다르에 본부를 두었다.",
-    "src": "S1",
-    "quote": "The earliest meetings of the Mumbai Tiffin Box Suppliers Association were held in the open air. They took up premises in 1943 and settled the headquarters at Dadar in 1962.",
-    "wow": false
-   },
-   {
-    "id": "c12",
-    "ko": "다바왈라들은 주로 마하라슈트라 주의 바르카리 종교 집단에 속하며, 같은 작은 마을에서 온 가족 관계가 많다.",
-    "src": "S1",
-    "quote": "Most dabbawalas are related to each other, belong to the Varkari sect of Maharashtra, and come from the same small village near Pune.",
-    "wow": false
-   }
-  ],
-  "claim_notes": [],
-  "angle": {
-   "story_line": "인도 뭄바이의 다바왈라가 하루 20만 개의 도시락을 거의 글씨 없이 정확히 배달한다.",
-   "viewer_question": "이렇게 많은 도시락을 어떻게 정리하고 배달하나요?",
-   "hook_id": "c1",
-   "turn_id": "c4",
-   "core_ids": [
-    "c1",
-    "c4",
-    "c6",
-    "c10"
-   ],
-   "payoff": "결국 그들은 색깔 코드를 붙여 한 번에 200,000개의 상자를 정리해 배달한다.",
-   "avoid": [
-    "과장",
-    "일반화"
-   ]
+  {
+    "id": 57,
+    "seed": {
+      "country": "영국",
+      "subject": "멀버리 인공 항구",
+      "wiki_title": "Mulberry_harbour",
+      "ko_title": "",
+      "korean_view": "D데이 때 항구를 통째로 만들어 끌고 간 작전",
+      "interest": 9
+    },
+    "stage": "done",
+    "status": "done",
+    "tries": {
+      "research": 1,
+      "factsheet": 1,
+      "angle": 1,
+      "scenario": 1,
+      "script": 1,
+      "critique": 2,
+      "finalize": 1
+    },
+    "created": "2026-12-17T09:55:14",
+    "log": [
+      "2026-12-17T01:02:08+00:00 research ok",
+      "2026-12-17T01:02:24+00:00 factsheet ok",
+      "2026-12-17T01:02:41+00:00 angle ok",
+      "2026-12-17T01:02:52+00:00 scenario ok",
+      "2026-12-17T01:03:10+00:00 script ok",
+      "2026-12-17T01:14:37+00:00 critique ok",
+      "2026-12-17T01:15:12+00:00 finalize ok"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "ko": "멀버리 항구는 제2차 세계대전 중 영국 해군과 육군이 개발한 두 개의 임시 이동식 항구이다.",
+        "src": "S1",
+        "quote": "The Mulberry harbours were two temporary portable harbours developed by the British Admiralty and War Office during the Second World War",
+        "wow": false
+      },
+      {
+        "id": "c2",
+        "ko": "멀버리 항구는 1942년에 설계되고 1년 미만의 비밀 작업으로 건조되었다.",
+        "src": "S1",
+        "quote": "They were designed in 1942, then built in under a year in great secrecy",
+        "wow": false
+      },
+      {
+        "id": "c3",
+        "ko": "노르망디 상륙 작전 직후, 항구 부품은 영국 남부에서 견인돼 오마하 해변(멀버리 A)과 골드 해변(멀버리 B)에 배치되었다.",
+        "src": "S1",
+        "quote": "within hours of the Allies creating beachheads after D-Day, sections of the two prefabricated harbours were towed across the English Channel from southern England and placed in position off Omaha Beach (Mulberry \"A\") and Gold Beach (Mulberry \"B\")",
+        "wow": false
+      },
+      {
+        "id": "c4",
+        "ko": "멀버리 A 항구는 6월 19일 폭풍으로 심각한 손상을 입어 포기되었다.",
+        "src": "S1",
+        "quote": "The partially completed Mulberry A harbour at Omaha Beach was damaged on 19 June by a violent storm that arrived from the northeast before the pontoons were securely anchored",
+        "wow": false
+      },
+      {
+        "id": "c5",
+        "ko": "인공 항구는 부유식이면서 가라앉을 수 있는 방파제, 부유식 포톤, 부두와 부유식 도로로 구성되었다.",
+        "src": "S1",
+        "quote": "Composed of floating but sinkable breakwaters, floating pontoons, piers and floating roadways",
+        "wow": false
+      },
+      {
+        "id": "c6",
+        "ko": "인공 항구는 12,000톤을 하루에 처리하도록 설계되었다.",
+        "src": "S1",
+        "quote": "the artificial ports (Mulberries) would need to handle 12,000 tons per day, exclusive of motor transport, and in all weathers",
+        "wow": false
+      },
+      {
+        "id": "c7",
+        "ko": "멀버리 항구 건설을 위한 인공 항구 소위원회는 1943년 8월 4일 영국 토목학회(ICE)에서 첫 회의를 열었다.",
+        "src": "S1",
+        "quote": "the Sub-Committee's first meeting was held at the Institution of Civil Engineers (ICE) on 4 August 1943",
+        "wow": false
+      },
+      {
+        "id": "c8",
+        "ko": "전쟁 초기 다이프 레이드(1942)에서 프랑스 해안 항구를 점령할 수 없다는 교훈이 멀버리 항구 개발을 촉발했다.",
+        "src": "S1",
+        "quote": "The Dieppe Raid of 1942 had shown that the Allies could not rely on being able to penetrate the Atlantic Wall to capture a port on the north French coast",
+        "wow": false
+      },
+      {
+        "id": "c9",
+        "ko": "멀버리 A 항구는 미국 해군 토목공학단(CEC)이 조립했다.",
+        "src": "S1",
+        "quote": "For the Mulberry A at Omaha Beach, the US Navy Civil Engineer Corps (CEC) would construct the harbour from prefabricated parts",
+        "wow": false
+      },
+      {
+        "id": "c10",
+        "ko": "멀버리 항구는 처음 사용되는 혁신적이고 기술적으로 어려운 시스템이었다.",
+        "src": "S1",
+        "quote": "this innovative and technically difficult system was being used for the first time",
+        "wow": true
+      },
+      {
+        "id": "c20",
+        "ko": "원문: 연합군 참모본부는 인공항이 악천후에서도 하루 12,000톤을 처리해야 한다고 추산했다.",
+        "src": "S2",
+        "quote": "On 2 September 1943 the Combined Chiefs of Staff estimated that the artificial ports (Mulberries) would need to handle 12,000 tons per day",
+        "wow": false
+      },
+      {
+        "id": "c21",
+        "ko": "아로망슈에서는 열흘이 안 되어 146개의 케이슨이 설치되었다.",
+        "src": "S2",
+        "quote": "Sixty ships were run aground and one hundred and forty-six caissons were installed in less than ten days.",
+        "wow": false
+      },
+      {
+        "id": "c22",
+        "ko": "항구 부품은 영국에서 아로망슈까지 시속 7km로 견인되었다.",
+        "src": "S2",
+        "quote": "The harbour, prefabricated in England, was brought to Arromanches at a speed of 7 km an hour.",
+        "wow": false
+      },
+      {
+        "id": "c23",
+        "ko": "항구를 이루는 부품의 무게는 60만 톤이 넘었다.",
+        "src": "S2",
+        "quote": "constituent parts of the Mulberry harbours weighing over 600,000 tonnes",
+        "wow": false
+      },
+      {
+        "id": "c24",
+        "ko": "6월 19일 폭풍이 미군 구역(오마하) 멀버리를 수리 불가능하게 파괴했다.",
+        "src": "S2",
+        "quote": "a ferocious Channel storm utterly wrecked the Mulberry off Omaha Beach, leaving only the British harbor at Gold Beach usable.",
+        "wow": false
+      },
+      {
+        "id": "c25",
+        "ko": "멀버리 B는 6월 20일부터 9월 1일까지 하루 평균 6,765톤을 처리했다.",
+        "src": "S2",
+        "quote": "from the 20th of June to the 1st of September the port averaged 6,765 tons a day.",
+        "wow": false
+      }
+    ],
+    "claim_notes": [
+      "c4: 숫자 10 가 인용구에 없음",
+      "c6: 숫자 2000000 가 인용구에 없음"
+    ],
+    "angle": {
+      "story_line": "D‑Day에 전쟁을 뒤바꾼 거대한 이동식 항구가 하루아침에 완성돼 바다에 떠올랐다",
+      "purpose": "항구를 통째로 만들어 끌고 간다는 발상이 어떻게 가능했는지 풀어 줌",
+      "viewer_question": "전쟁 중에 이렇게 거대한 항구를 급히 만든 이유는 무엇인가?",
+      "feeling": "경외",
+      "human_detail": "바다 위에 놓인 가라앉힐 수 있는 방파제와 떠 있는 도로",
+      "hook_id": "c1",
+      "turn_id": "c4",
+      "core_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c5",
+        "c6",
+        "c4"
+      ],
+      "payoff": "폭풍이 몰아친 6월 19일, 멀버리 A 항구는 파손 직전까지 버티며 하루에 12,000톤을 처리할 수 있었던 마지막 순간을 맞이한다",
+      "avoid": [
+        "멀버리 항구가 전쟁 전체를 승리로 이끌었다는 과장",
+        "모든 연합군이 동일한 기술을 사용했다는 일반화"
+      ]
+    },
+    "scenario": [
+      {
+        "role": "hook",
+        "claim_ids": [
+          "c1"
+        ],
+        "note": "제2차 세계대전 중 영국 해군과 육군이 만든 두 개의 임시 이동식 항구, 멀버리 항구가 있었다."
+      },
+      {
+        "role": "context",
+        "claim_ids": [
+          "c2"
+        ],
+        "note": "멀버리 항구는 1942년에 설계돼 1년 미만의 비밀 작업으로 급히 건조되었다."
+      },
+      {
+        "role": "detail",
+        "claim_ids": [
+          "c5"
+        ],
+        "note": "이 인공 항구는 부유식 방파제와 가라앉을 수 있는 포톤, 부두와 부유식 도로로 구성된다."
+      },
+      {
+        "role": "detail",
+        "claim_ids": [
+          "c6"
+        ],
+        "note": "그 설계 목표는 하루에 12,000톤을 처리할 수 있는 물류 흐름을 확보하는 것이었다."
+      },
+      {
+        "role": "lens",
+        "claim_ids": [],
+        "note": "한국 시청자에게는 바다 위에 떠 있는 방파제가 물에 가라앉을 수 있다는 점이 신기하게 다가올 것이다."
+      },
+      {
+        "role": "turn",
+        "claim_ids": [
+          "c4"
+        ],
+        "note": "그런데 6월 19일 폭풍이 몰아쳐 멀버리 A 항구는 심각한 손상을 입고 결국 포기되었다."
+      },
+      {
+        "role": "context",
+        "claim_ids": [
+          "c3"
+        ],
+        "note": "노르망디 상륙 직후, 항구 부품은 영국 남부에서 견인돼 오마하 해변(멀버리 A)과 골드 해변(멀버리 B)에 배치되었다."
+      },
+      {
+        "role": "payoff",
+        "claim_ids": [
+          "c6"
+        ],
+        "note": "그럼에도 불구하고 폭풍 직전까지 하루 12,000톤을 처리하며 마지막까지 버텼다."
+      },
+      {
+        "role": "close",
+        "claim_ids": [],
+        "note": "바다 위에 남은 파편은 그때의 절박함과 인간의 기술이 만든 경외를 조용히 속삭인다."
+      }
+    ],
+    "narration": "연합군은 노르망디 해변에 항구를 통째로 끌고 가, 열흘도 안 돼 콘크리트 상자 146개를 바다에 가라앉혔습니다. 상륙한 군대에게 필요한 보급은 하루 12,000톤이었는데, 프랑스의 항구는 독일군이 지키고 있었기 때문입니다. 1942년 디에프 기습이 큰 피해로 끝나면서, 항구를 빼앗는 건 불가능하다는 결론이 났습니다. 그래서 영국은 항구가 없다면 만들어 가져가자고 했고, 1942년에 설계를 시작해 1년도 안 되는 비밀 작업으로 부품을 만들었습니다. 부품은 시속 7km로 영국 해협을 건넜고, 무게는 모두 60만 톤이 넘었습니다. 하지만 6월 19일 폭풍이 미군 구역의 항구를 완전히 부숴 버렸고, 영국 구역의 항구만 남았습니다. 남은 항구는 그 뒤 하루 평균 6,765톤의 물자를 내렸습니다.",
+    "script_issues": [
+      "사실표에 없는 숫자 12"
+    ],
+    "critique": {
+      "unsupported": [],
+      "off_topic": [],
+      "flow": 8,
+      "weak": [
+        1,
+        6
+      ],
+      "score": 8,
+      "round": 1
+    },
+    "removed_sentences": [
+      "한국 시청자라면 바다 위에 떠 있는 방파제가 물에 가라앉을 수 있다는 점이 가장 낯설 겁니다.",
+      "그럼에도 멀버리 B는 폭풍이 지나갈 때까지 하루 12 000톤을 처리하며 작동했습니다.",
+      "오늘도 바다 위에 남은 부유식 방파제와 포톤 잔해는 그때의 절박함을 조용히 떠올리게 합니다."
+    ],
+    "review_note": "근거 없음 의심:  / 규칙: 사실표에 없는 숫자 12",
+    "manual_verified": true,
+    "manual": true,
+    "db_index": 1057
   },
   "scenario": [
    {

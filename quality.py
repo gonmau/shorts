@@ -410,7 +410,80 @@ def check_script(it, text):
         issues.append(f"존댓말이 아닌 문장 끝(~한다/~했다) {len(plain)}개: '{plain[0][-14:]}' → ~습니다/~입니다로")
     if re.search(r"구독|좋아요|알림", text):
         issues.append("구독·좋아요 요청")
+    m = re.search(r"한국 시청자|시청자라면|한국인이라면|눈앞에 생생|소름 끼치|상상하기 어려|믿기 힘들|놀랍게도", text)
+    if m:
+        issues.append(f"빈말·시청자 호칭 표현 '{m.group(0)}' (구체적 사실이나 장면으로 대체)")
     return issues
+
+
+def comprehension(it, llm, text):
+    """사실표 없이 '처음 보는 시청자'로 읽었을 때 이해되는지 점검. 결과 dict(없으면 None)"""
+    sents = gs._split_sents(text)
+    numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(sents, 1))
+    title = " ".join(filter(None, [it.get("title_line1"), it.get("title_line2")]))
+    prompt = f"""당신은 이 주제를 전혀 모르는 40~60대 한국인 시청자입니다. 영상 소리만 한 번 듣고 이해해야 합니다. 아래 대본만 보고 답하세요(외부 지식으로 메우지 말 것).
+
+[제목] {title or '(없음)'}
+[대본]
+{numbered}
+
+1) topic: 이 영상이 무엇을 말하려는지 한 문장 (대본만으로 못 쓰면 빈 문자열)
+2) why: 왜 이 일이 필요했거나 벌어졌는지 대본에 설명돼 있는가 (true/false)
+3) undefined: 처음 나오는데 설명 없이 쓰인 용어·이름·약어 목록
+4) confusing_actor: 주체(나라·부대·인물)가 중간에 바뀌어 누가 한 일인지 헷갈리는 곳 문장 번호 목록
+5) scale: 숫자가 '그래서 얼마나 큰 일인지' 느끼게 맥락과 함께 쓰였는가 (true/false)
+6) resolved: 마지막 문장이 첫 문장의 궁금증(왜/어떻게)을 풀어 주거나 여운을 주는가 (true/false)
+7) filler: 의미 없는 빈말·감탄 문장 번호 목록
+8) score: 처음 듣는 사람의 이해도 1~10
+JSON만 출력: {{"topic": "", "why": true, "undefined": [], "confusing_actor": [], "scale": true, "resolved": true, "filler": [], "score": 8}}"""
+    res = llm.ask("당신은 대본을 처음 듣는 일반 시청자입니다. JSON만 출력합니다.", prompt, 900, lambda t: jparse(t), temperature=0.1)
+    if not res:
+        return None
+    probs = []
+    if not str(res.get("topic") or "").strip():
+        probs.append("대본만 들어서는 무엇을 말하려는지 한 문장으로 정리되지 않음 → 첫 두 문장에 주제와 '왜 이 이야기인지'를 분명히")
+    if res.get("why") is False:
+        probs.append("이 일이 왜 필요했는지/벌어졌는지 설명이 없음 → 배경·이유 문장 추가")
+    if res.get("undefined"):
+        probs.append("설명 없이 나온 용어: " + ", ".join(str(x) for x in res["undefined"][:4]) + " → 처음 나올 때 한마디로 풀어 쓰기")
+    if res.get("confusing_actor"):
+        probs.append(f"주체가 헷갈리는 문장 {res['confusing_actor'][:4]} → 누가 한 일인지 명시")
+    if res.get("scale") is False:
+        probs.append("숫자의 규모가 와닿지 않음 → 비교 대상이나 당시 기준을 붙이기")
+    if res.get("resolved") is False:
+        probs.append("마지막이 첫 문장의 궁금증과 이어지지 않음")
+    if res.get("filler"):
+        probs.append(f"빈말 문장 {res['filler'][:4]} → 구체적 사실로 바꾸거나 삭제")
+    try:
+        sc = int(res.get("score") or 0)
+    except Exception:
+        sc = 0
+    if sc < 8:
+        probs.append(f"이해도 {sc}/10")
+    return {"topic": res.get("topic"), "score": sc, "problems": probs}
+
+
+def stage_comprehension(it, llm):
+    """critique 끝에서 호출: 이해도 문제가 있으면 한 번 다시 쓰고, 그래도 남으면 review. 직접 검증(manual)본은 기록만."""
+    for rnd in range(2):
+        r = comprehension(it, llm, it["narration"])
+        if r is None:
+            return
+        it["comprehension"] = {**r, "round": rnd + 1}
+        print(f"    이해도 {rnd + 1}차: {r['score']}/10, 문제 {len(r['problems'])}개 {r['problems'][:2] if r['problems'] else ''}")
+        if not r["problems"] or it.get("manual"):
+            break
+        if rnd == 1:
+            break
+        text = llm.ask("당신은 사실에 충실한 한국어 쇼츠 작가입니다.", _script_prompt(it, r["problems"], it["narration"]), 1500, lambda t: gs.clean_narration(t) or None, temperature=0.4)
+        if text:
+            iss = check_script(it, text)
+            if len(iss) <= len(it.get("script_issues") or []):
+                it["narration"], it["script_issues"] = text, iss
+    c = it.get("comprehension") or {}
+    if c.get("problems") and not it.get("manual_verified") and it.get("status") != "review":
+        it["status"] = "review"
+        it["review_note"] = "이해도 점검 미통과: " + "; ".join(c["problems"][:3])
 
 
 def style_examples(n=3):
@@ -507,6 +580,7 @@ JSON만 출력: {{"unsupported": [{{"n": 1, "why": ""}}], "off_topic": [3], "flo
         issues = check_script(it, text)
         if len(issues) <= len(it.get("script_issues") or []) + 1:
             it["narration"], it["script_issues"] = text, issues
+    stage_comprehension(it, llm)
     c = it.get("critique") or {}
     if it.get("manual_verified"):      # Claude 가 원문 인용구와 직접 대조한 대본: 자동 검수는 기록만 하고 문장을 지우거나 보류하지 않는다 (작은 모델의 오탐 방지)
         print(f"    직접 검증된 대본 → 자동 검수 결과는 기록만 (점수 {c.get('score')}, 흐름 {c.get('flow')}, 의심 {len(c.get('unsupported') or [])}개)")
