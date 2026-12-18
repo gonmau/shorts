@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18 03:03",
- "channel_videos": 289,
- "normal": 229,
+ "updated": "2026-12-19 02:53",
+ "channel_videos": 293,
+ "normal": 233,
  "rap": 27,
  "both": 23,
  "privacy": {
-  "public": 251,
+  "public": 255,
   "private": 2,
   "?": 4
  },
@@ -823,7 +823,7 @@
     "privacy": "public",
     "date": "2026-10-19",
     "views": 1,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2989,11 +2989,58 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1057,
+   "title": "보급 때문에 만든 12,000톤 임시 항구",
+   "normal": {
+    "idx": 1057,
+    "id": "Wg4Qx00vtI8",
+    "privacy": "public",
+    "date": "2026-12-18",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1058,
+   "title": "보병에게 준 핵무기 치명 반경 400미터",
+   "normal": {
+    "idx": 1058,
+    "id": "ACi4mrOKgAQ",
+    "privacy": "public",
+    "date": "2026-12-18",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1060,
+   "title": "118명이 숨진 쿠르스크 닷새 늦은 구조 수락",
+   "normal": {
+    "idx": 1060,
+    "id": "bZqbHeKRaf4",
+    "privacy": "public",
+    "date": "2026-12-18",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1061,
+   "title": "34초 남기고 뒤집은 캐나다 대 소련 하키",
+   "normal": {
+    "idx": 1061,
+    "id": "ZwWGTJFVrTc",
+    "privacy": "public",
+    "date": "2026-12-18",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   247,
    550,
    919,
    1022,
