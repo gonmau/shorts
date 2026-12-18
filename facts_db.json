@@ -19513,7 +19513,8 @@
       "Scotland regional season",
       "historic highland celebration"
     ],
-    "reject_reason": "UI에서 폐기sfd"
+    "reject_reason": "UI에서 폐기sfd",
+    "dup_of": 286
   },
   {
     "topic": "전 세계 인구 60%, 임신 초기 낙태 자유",
@@ -39153,7 +39154,8 @@
         "rejected_ids": []
       }
     ],
-    "reject_reason": "중복 소재"
+    "reject_reason": "중복 소재",
+    "dup_of": 322
   },
   {
     "topic": "사우디아라비아( Saudi Arabia )의 법체계는 성경과 전통에 근거한 무코드 샤리아 적용",
@@ -39755,7 +39757,8 @@
     ],
     "scene_count": 12,
     "country_before_fix": "싱가포르",
-    "reject_reason": "365와 중복"
+    "reject_reason": "365와 중복",
+    "dup_of": 322
   },
   {
     "topic": "사우디아라비아( Saudi Arabia )의 법체계는 성경과 전통에 근거한 무코드 샤리아 적용",
@@ -47579,7 +47582,8 @@
         "rejected_ids": []
       }
     ],
-    "reject_reason": "UI에서 폐기 이미지 찾기 실패"
+    "reject_reason": "UI에서 폐기 이미지 찾기 실패",
+    "dup_of": 439
   },
   {
     "topic": "베트남 설, 1월 말부터 2월 중순까지",
@@ -58838,7 +58842,8 @@
       "historic title insignia"
     ],
     "scene_count": 8,
-    "reject_reason": "중복 소재"
+    "reject_reason": "중복 소재",
+    "dup_of": 431
   },
   {
     "topic": "헝가리식 스파에츨레 조리법",
@@ -70833,7 +70838,8 @@
     "confidence": "source",
     "created_at": "2026-11-07T00:19:52.870909+00:00",
     "status": "rejected",
-    "reject_reason": "UI에서 제외"
+    "reject_reason": "UI에서 제외",
+    "dup_of": 563
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -71125,7 +71131,8 @@
       "legal principle island"
     ],
     "scene_count": 10,
-    "reject_reason": "나라와 주제 불일치(이집트 / YE,ER)"
+    "reject_reason": "나라와 주제 불일치(이집트 / YE,ER)",
+    "dup_of": 556
   },
   {
     "topic": "왕립 해군(Royal Navy)의 ‘시니어 서비스’ 별명",
@@ -71174,7 +71181,8 @@
       "senior service historic seal"
     ],
     "scene_count": 10,
-    "reject_reason": "UI에서 폐기"
+    "reject_reason": "UI에서 폐기",
+    "dup_of": 562
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -78344,7 +78352,8 @@
     },
     "review_needed": true,
     "rap_score": 5,
-    "reject_reason": "나라와 주제 불일치(남아프리카공화국 / IQ,IR,SY,EG)"
+    "reject_reason": "나라와 주제 불일치(남아프리카공화국 / IQ,IR,SY,EG)",
+    "dup_of": 593
   },
   {
     "topic": "이오지마 상륙 작전, 18km 터널 네트워크",
@@ -79580,7 +79589,8 @@
         "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
       ]
     },
-    "reject_reason": "중복 소재"
+    "reject_reason": "중복 소재",
+    "dup_of": 622
   },
   {
     "topic": "복어, 3년 훈련 없이 절대 만들 수 없는 이유",
@@ -83965,7 +83975,8 @@
     "narration_before_fix": "1903년, 눈 깜짝할 사이에 알래스카와 캐나다의 경계선이 바뀐 사실, 궁금하지 않으신가요? 19세기 말, 미국과 대영제국은 알래스카와 캐나다 사이의 정확한 경계를 두고 격렬히 다투었습니다. 그때 클론다이크 금광 열풍이 일어나면서 양측의 이익이 급증했고, 갈등은 더욱 격화되었습니다. \n\n그런데 이 분쟁은 단순히 금광 때문이 아니라, 1825년 러시아와 영국 사이에 있었던 영토 갈등에서 이어진 연장선이었습니다. 러시아가 알래스카를 미국에 매각한 뒤에도, 영국은 여전히 북서부 해안의 경계 해석을 두고 입장을 고수했죠. \n\n결국 1903년, 영국이 미국과 직접 협상에 나서 중재를 진행했고, 캐나다는 협상 과정에 직접 참여하지 않았습니다. 이 중재를 통해 현재 우리가 알고 있는 알래스카‑캐나다 경계선이 확정되었습니다. 눈 깜짝할 사이에 바뀐 선이, 실은 80년 전 갈등의 잔재였다는 점, 생각해 보시면 흥미롭지 않나요?",
     "review_ok": true,
     "rap_score": 5,
-    "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)"
+    "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)",
+    "dup_of": 953
   },
   {
     "topic": "에세키보 지역 영토 분쟁",
@@ -85389,7 +85400,8 @@
     "curate_score": 7,
     "curate_why": "돼지 한 마리로 국제 갈등, 구체적 사건·위험",
     "curate_top": false,
-    "reject_reason": "나라와 주제 불일치(그리스 / US,GB)"
+    "reject_reason": "나라와 주제 불일치(그리스 / US,GB)",
+    "dup_of": 649
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -85884,7 +85896,8 @@
         "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
       ]
     },
-    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)",
+    "dup_of": 622
   },
   {
     "topic": "몽골은 내륙 국가이면서도 1,564,116 km²의 광활한 영토를 가지고 있다",
@@ -87376,7 +87389,8 @@
         "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
       ]
     },
-    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)",
+    "dup_of": 622
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -87871,7 +87885,8 @@
         "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
       ]
     },
-    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)",
+    "dup_of": 622
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -88366,7 +88381,8 @@
         "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
       ]
     },
-    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+    "reject_reason": "근거 부실(자동): distinct 4/concrete 5/supported 5 (평균 4.7) 2번과 동일 내용, 중복이지만 근거는 충분히 존재함 · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)",
+    "dup_of": 622
   },
   {
     "topic": "윤석열 대통령의 자기 쿠데타 선언",
@@ -88894,7 +88910,8 @@
         "근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
       ]
     },
-    "reject_reason": "근거 부실(자동): distinct 2/concrete 4/supported 3 (평균 3.0) 싱가포르와 연관성이 없고, 이오지마 전투는 일반적인 역사 사실이며 18km 터널 규모는 정확히 입증된 자료가 부족해 구체성과 신뢰성이 낮다. · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)"
+    "reject_reason": "근거 부실(자동): distinct 2/concrete 4/supported 3 (평균 3.0) 싱가포르와 연관성이 없고, 이오지마 전투는 일반적인 역사 사실이며 18km 터널 규모는 정확히 입증된 자료가 부족해 구체성과 신뢰성이 낮다. · 규칙: 근거 문서 제목에 나라 없음(일반 문서일 수 있음)",
+    "dup_of": 622
   },
   {
     "topic": "푸껫에서 열리는 구황제신축제(Nine Emperor Gods Festival)",
@@ -95461,7 +95478,8 @@
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 505) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 505) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 505
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -95678,7 +95696,8 @@
       "flags": []
     },
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 649
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -95891,7 +95910,8 @@
       "flags": []
     },
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 649
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -96108,7 +96128,8 @@
       "flags": []
     },
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 649
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -96325,7 +96346,8 @@
       "flags": []
     },
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 649
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -96538,7 +96560,8 @@
       "flags": []
     },
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 649
   },
   {
     "topic": "돼지 한 마리 때문에 일어난 국제 갈등",
@@ -96755,7 +96778,8 @@
       "flags": []
     },
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 649) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 649
   },
   {
     "topic": "모로코에 스페인 영토가 있다",
@@ -106041,7 +106065,8 @@
       "United States people"
     ],
     "prev_status": "scripted",
-    "reject_reason": "자동 정리: 랩 초안 중복(원본 852) — 다시 만들려면 culture-rap 을 새로 실행"
+    "reject_reason": "자동 정리: 랩 초안 중복(원본 852) — 다시 만들려면 culture-rap 을 새로 실행",
+    "dup_of": 852
   },
   {
     "topic": "USS 코드( USS Cod)는 1943년 잠수함으로 취역했으며, 현재 클리블랜드( Cleveland, Ohio) 호수 위 박물관으로 운영된다",
@@ -108804,7 +108829,8 @@
     },
     "redo_ts": 1796564975.7564697,
     "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)",
-    "curate_top": false
+    "curate_top": false,
+    "dup_of": 954
   },
   {
     "topic": "알폰소 1세는 이탈리아 반도에서 가장 진보된 총기 공장을 직접 소유했다",
@@ -109478,7 +109504,8 @@
       ]
     },
     "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)",
-    "curate_top": false
+    "curate_top": false,
+    "dup_of": 955
   },
   {
     "topic": "1921년 서명·1923년 발효된, 제2차 세계대전 발발 전까지 이어진 폴란드와 프랑스의 군사 동맹",
@@ -110066,7 +110093,8 @@
     "youtube_privacy": "public",
     "youtube_publish_at": null,
     "yt_title": "프랑스 소므 전투, 100만 사 기계화 전쟁의 파괴",
-    "yt_missing": false
+    "yt_missing": false,
+    "dup_of": 828
   },
   {
     "topic": "1천만 명이 넘는 인원이 참여한 소므 전투, 사상자 100만 명 이상",
@@ -112106,7 +112134,8 @@
     "created_at": "2026-12-07T13:34:08.103787+00:00",
     "status": "rejected",
     "reject_reason": "duplicate: 이미 업로드됨(PC 동기화로 되살아난 중복본)",
-    "curate_top": false
+    "curate_top": false,
+    "dup_of": 956
   },
   {
     "topic": "핀란드가 3개 이웃 나라와 맞닿은 총 2,563km 육상 경계",
@@ -115258,7 +115287,19 @@
     "verify_note": "Battle of Agincourt",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:32.535197+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 7,
+      "concrete": 6,
+      "supported": 8,
+      "reason": "아진쿠르 전투는 영국·프랑스 특유의 사건이며 날짜·장소·전과 결과 등 구체적 수치가 있으나 사망자·규모 등 상세 데이터가 부족해 점수를 약간 낮춤.",
+      "avg": 7.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1939년 소련이 3방향 동시 공격으로 승리한 할힌골 전투",
@@ -115274,7 +115315,19 @@
     "verify_note": "Battles of Khalkhin Gol",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:59.383817+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 8,
+      "concrete": 5,
+      "supported": 7,
+      "reason": "할힌골 전투는 소련·몽골·일본·만주국이 얽힌 지역적·시기적 특수성은 높지만 ‘3방향 동시 공격’이라는 전술 설명이 과장될 수 있어 구체성·지원성이 다소 제한적.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1917년 캐나다군이 4개 사단으로 독일 3개 사단을 격파한 비미 고개 전투",
@@ -115290,7 +115343,19 @@
     "verify_note": "Battle of Vimy Ridge",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:59.383817+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 7,
+      "concrete": 7,
+      "supported": 8,
+      "reason": "비미 고개 전투는 캐나다군 4사단 vs 독일 3사단이라는 구체적 전력 구성이 명확하고 문서와 일치하지만 전술적 독창성에 대한 근거가 약해 약간 감점.",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "1942년 미 해군이 2개의 항공모함으로 일본 함대를 격파한 미드웨이 해전",
@@ -115306,7 +115371,19 @@
     "verify_note": "Battle of Midway",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:59.383817+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 6,
+      "concrete": 7,
+      "supported": 9,
+      "reason": "미드웨이 해전은 미국·일본 양측이 2대 항공모함으로 맞섰다는 사실이 명확히 기록돼 지원성이 높지만 ‘항공모함만으로 전함을 격파’라는 표현이 다소 일반화돼 구체성 점수를 약간 낮춤.",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "전함이 아닌 항공모함만으로 승부를 가른 코랄 해 전투",
@@ -115322,7 +115399,19 @@
     "verify_note": "Battle of the Coral Sea",
     "confidence": "source",
     "created_at": "2026-12-09T05:11:21.487582+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 9,
+      "reason": "코랄 해 전투는 전함이 아닌 항공모함만으로 전투가 진행된 최초 사례로 매우 특수하고 구체적인 수치·전술이 문서와 일치해 높은 점수를 줌.",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "topic": "이프르(Ypres) 전투는 4년 내내 매일 전투가 이어졌지만 ‘조용한 날’에도 수천 명이 사망",
@@ -115338,7 +115427,17 @@
     "verify_note": "Battle of Ypres",
     "confidence": "source",
     "created_at": "2026-12-09T05:11:38.089703+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 8,
+      "concrete": 6,
+      "supported": 7,
+      "reason": "이프르 전투는 벨기에·서부전선 특유의 장기 전투이며 ‘조용한 날’에도 수천 명 사망했다는 구체적 수치가 제시되지만 정확한 통계가 추정에 의존해 점수를 다소 낮춤.",
+      "avg": 7.0,
+      "flags": []
+    }
   },
   {
     "country": "페루",
@@ -116316,7 +116415,17 @@
       "pomegranate",
       "watermelon",
       "Achaemenid"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 7,
+      "concrete": 6,
+      "supported": 4,
+      "reason": "Yalda Night은 이란·쿠르드 등 특정 지역에만 존재하지만 본문에 기독교와 연결된 내용은 근거 문서에 없고 과장돼 점수가 낮음.",
+      "avg": 5.7,
+      "flags": []
+    }
   },
   {
     "country": "영국",
@@ -116391,7 +116500,19 @@
       "토미매티슨",
       "헨리3세",
       "치아제거"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 8,
+      "concrete": 7,
+      "supported": 5,
+      "reason": "gurn 대회와 Tommy Mattinson의 19회 우승은 구체적이지만 MDMA와 연결된 설명은 근거 문서에 없으며 과장된 부분이 있다.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    }
   },
   {
     "country": "인도",
@@ -116462,7 +116583,17 @@
       "카라치",
       "자전거",
       "기차"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 7,
+      "reason": "다바왈라 시스템은 인도·파키스탄에 한정된 고유 현상이며, 연도·신탁명·색상코드 등 구체적 사실이 풍부하고 문서와 일치한다.",
+      "avg": 8.0,
+      "flags": []
+    }
   },
   {
     "country": "이탈리아",
@@ -122194,8 +122325,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 10개 / 자료 Mulberry harbours",
     "confidence": "source",
     "created_at": "2026-12-17T01:14:37+00:00",
-    "narration": "연합군은 노르망디 해변에 항구를 통째로 끌고 가, 열흘도 안 돼 콘크리트 상자 146개를 바다에 가라앉혔습니다. 상륙한 군대에게 필요한 보급은 하루 12,000톤이었는데, 프랑스의 항구는 독일군이 지키고 있었기 때문입니다. 1942년 디에프 기습이 큰 피해로 끝나면서, 항구를 빼앗는 건 불가능하다는 결론이 났습니다. 그래서 영국은 항구가 없다면 만들어 가져가자고 했고, 1942년에 설계를 시작해 1년도 안 되는 비밀 작업으로 부품을 만들었습니다. 부품은 시속 7km로 영국 해협을 건넜고, 무게는 모두 60만 톤이 넘었습니다. 하지만 6월 19일 폭풍이 미군 구역의 항구를 완전히 부숴 버렸고, 영국 구역의 항구만 남았습니다. 남은 항구는 그 뒤 하루 평균 6,765톤의 물자를 내렸습니다.",
-    "status": "scripted",
+    "narration": "연합군은 노르망디 해변에 항구를 통째로 끌고 가, 열흘도 안 돼 콘크리트 상자 146개를 바다에 가라앉혔습니다. 상륙한 군대에게 필요한 보급은 하루 12,000톤이었는데, 프랑스의 항구는 독일군이 지키고 있었기 때문입니다. 1942년 디에프 기습이 큰 피해로 끝나면서, 항구를 빼앗는 건 불가능하다는 결론이 났습니다. 그래서 영국은 항구가 없다면 만들어 가져가자고 했고, 1942년에 설계를 시작해 1년도 안 되는 비밀 작업으로 부품을 만들었습니다. 부품은 시속 7km로 영국 해협을 건넜고, 무게는 모두 60만 톤이 넘었습니다. 하지만 6월 19일 폭풍이 미군 구역의 항구를 완전히 부숴 버렸고, 영국 구역의 항구만 남았습니다. 남은 항구는 그 뒤 하루 평균 6,765톤의 물자를 내렸습니다. 저는 이 이야기를 보며, 전쟁에서 보급로가 얼마나 중요한지 다시 생각하게 되었습니다. 사건 파일, 다섯 번째 기록이었습니다. 다음 기록은 “보병에게 준 핵무기 치명 반경 400미터”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "항구를 못 빼앗으니 만들어 끌고 간 발상이 왜 필요했고 얼마나 큰 일이었는지 이해시킴",
     "feeling": "경외",
@@ -122223,10 +122354,197 @@
       "영국토목학회",
       "오마하해변"
     ],
-    "author_note": "저는 이 이야기를 보며, 전쟁에서 보급로가 얼마나 중요한지 다시 생각하게 되었습니다."
+    "author_note": "저는 이 이야기를 보며, 전쟁에서 보급로가 얼마나 중요한지 다시 생각하게 되었습니다.",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "멀버리 항구는 영국 고유의 제2차 세계대전 기술이며, 설계 연도·처리량·폭풍 피해 등 구체적 수치와 사실이 문서와 일치한다.",
+      "avg": 8.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "highlights": [
+      {
+        "s": 1,
+        "text": "항구를 *끌어* 가다"
+      },
+      {
+        "s": 2,
+        "text": "하루 *12천톤* 보급"
+      },
+      {
+        "s": 4,
+        "text": "1년 *비밀* 설계"
+      },
+      {
+        "s": 5,
+        "text": "*60만톤* 이동"
+      }
+    ],
+    "image_queries": [
+      "towed Mulberry harbour",
+      "12,000 ton supply ships",
+      "damaged Mulberry harbour remains",
+      "secret harbour design blueprint",
+      "large concrete caissons being towed",
+      "storm wrecked artificial harbour",
+      "Mulberry harbour unloading supplies",
+      "품질 파이프라인: 위키 인용구",
+      "United Kingdom landmark",
+      "United Kingdom culture"
+    ],
+    "scene_count": 10,
+    "series_no": 5,
+    "series_base": "연합군은 노르망디 해변에 항구를 통째로 끌고 가, 열흘도 안 돼 콘크리트 상자 146개를 바다에 가라앉혔습니다. 상륙한 군대에게 필요한 보급은 하루 12,000톤이었는데, 프랑스의 항구는 독일군이 지키고 있었기 때문입니다. 1942년 디에프 기습이 큰 피해로 끝나면서, 항구를 빼앗는 건 불가능하다는 결론이 났습니다. 그래서 영국은 항구가 없다면 만들어 가져가자고 했고, 1942년에 설계를 시작해 1년도 안 되는 비밀 작업으로 부품을 만들었습니다. 부품은 시속 7km로 영국 해협을 건넜고, 무게는 모두 60만 톤이 넘었습니다. 하지만 6월 19일 폭풍이 미군 구역의 항구를 완전히 부숴 버렸고, 영국 구역의 항구만 남았습니다. 남은 항구는 그 뒤 하루 평균 6,765톤의 물자를 내렸습니다.",
+    "series_next": "보병에게 준 핵무기 치명 반경 400미터",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1057_영국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1057_영국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of the Normandy coast showing massive concrete caissons being towed by tugboats toward the shoreline, the sea dotted with dozens of floating boxes under a cloudy sky.",
+      "A distant perspective of a bustling Allied supply convoy unloading thousands of tons of material onto a makeshift beach dock, while distant German coastal artillery silhouettes loom on the horizon.",
+      "An overhead shot of the ruined French harbor after the 1942 Dieppe raid, with smoke plumes and shattered piers indicating the impossibility of capturing the port.",
+      "A secretive British engineering bay in 1942, engineers gathered around large blueprints and scale models of modular floating harbors, illuminated by dim lantern light.",
+      "A low-angle view of sleek, streamlined harbor sections being loaded onto transport ships, the vessels cutting through the English Channel at a steady pace.",
+      "A dramatic stormy scene on a U.S. sector beach where massive waves crash against a half‑built artificial pier, scattering debris as the structure collapses.",
+      "A panoramic sunrise over the remaining British artificial harbor, with endless rows of supply trucks and cargo being off‑loaded onto waiting ships.",
+      "A reflective silhouette of a lone veteran standing on a hill overlooking the harbor at dusk, contemplating the crucial lifeline of wartime logistics.",
+      "An old, weathered wooden filing cabinet opened to reveal a labeled folder marked ‘Record Five’ among scattered military documents and maps.",
+      "A dimly lit archive room showing a stacked pile of classified files, the top one labeled ‘Infantry Nuclear Weapon – 400 m lethal radius’ under a single hanging lamp."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of the Normandy coast showing massive concrete caissons being towed by tugboats toward the shoreline, the sea dotted with dozens of floating boxes under a cloudy sky.",
+      "A distant perspective of a bustling Allied supply convoy unloading thousands of tons of material onto a makeshift beach dock, while distant German coastal artillery silhouettes loom on the horizon.",
+      "An overhead shot of the ruined French harbor after the 1942 Dieppe raid, with smoke plumes and shattered piers indicating the impossibility of capturing the port.",
+      "A secretive British engineering bay in 1942, engineers gathered around large blueprints and scale models of modular floating harbors, illuminated by dim lantern light.",
+      "A low-angle view of sleek, streamlined harbor sections being loaded onto transport ships, the vessels cutting through the English Channel at a steady pace.",
+      "A dramatic stormy scene on a U.S. sector beach where massive waves crash against a half‑built artificial pier, scattering debris as the structure collapses.",
+      "A panoramic sunrise over the remaining British artificial harbor, with endless rows of supply trucks and cargo being off‑loaded onto waiting ships.",
+      "A reflective silhouette of a lone veteran standing on a hill overlooking the harbor at dusk, contemplating the crucial lifeline of wartime logistics.",
+      "An old, weathered wooden filing cabinet opened to reveal a labeled folder marked ‘Record Five’ among scattered military documents and maps.",
+      "A dimly lit archive room showing a stacked pile of classified files, the top one labeled ‘Infantry Nuclear Weapon – 400 m lethal radius’ under a single hanging lamp."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the Normandy coast showing massive concrete caissons being"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective of a bustling Allied supply convoy unloading thousands of "
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead shot of the ruined French harbor after the 1942 Dieppe raid, with sm"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A secretive British engineering bay in 1942, engineers gathered around large blu"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle view of sleek, streamlined harbor sections being loaded onto transpo"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic stormy scene on a U.S. sector beach where massive waves crash against"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic sunrise over the remaining British artificial harbor, with endless r"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A reflective silhouette of a lone veteran standing on a hill overlooking the har"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An old, weathered wooden filing cabinet opened to reveal a labeled folder marked"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit archive room showing a stacked pile of classified files, the top one"
+      }
+    ],
+    "image_queries_done": [
+      "towed Mulberry harbour",
+      "12,000 ton supply ships",
+      "damaged Mulberry harbour remains",
+      "secret harbour design blueprint",
+      "large concrete caissons being towed",
+      "storm wrecked artificial harbour",
+      "Mulberry harbour unloading supplies",
+      "품질 파이프라인: 위키 인용구",
+      "United Kingdom landmark",
+      "United Kingdom culture"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Harrison (Sgt), No 5 Army Film & Photographic Unit",
+        "license": "Public domain",
+        "title": "The Mulberry artificial harbour off Arromanches in Normandy, September 1944. BU1024.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Mulberry_artificial_harbour_off_Arromanches_in_Normandy,_September_1944._BU1024.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "No 5 Army Film & Photographic Unit, Harrison (Sgt)",
+        "license": "Public domain",
+        "title": "A line of Phoenix caisson units, part of the 'Mulberry' artificial harbour at Arromanches,",
+        "page": "https://commons.wikimedia.org/wiki/File:A_line_of_Phoenix_caisson_units,_part_of_the_%27Mulberry%27_artificial_harbour_at_Arromanches,_12_June_1944._B5726.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Хрюша",
+        "license": "CC BY-SA 3.0",
+        "title": "Arromanches Mulberry-Harbour Phoenix-Elements 1 90.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Arromanches_Mulberry-Harbour_Phoenix-Elements_1_90.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1057_영국.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1057_영국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "Wg4Qx00vtI8",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-18T11:32:37.901732+09:00"
   },
   {
-    "country": "미국",
+    "country": "대만",
     "topic": "데이비 크로켓 (휴대용 핵무기)",
     "theme": "문화",
     "hook": "총 2,100대만 생산된 데이비 크로켓, 그 숫자는 상상하기 어려울 정도로 적습니다.",
@@ -122239,8 +122557,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 17개 / 자료 Davy Crockett (nuclear device)",
     "confidence": "source",
     "created_at": "2026-12-17T06:17:44+00:00",
-    "narration": "미군은 데이비 크로켓이라는 이름의 핵포를 만들어, 23.1kg짜리 핵탄두를 1961년부터 일반 보병 부대에 배치했습니다. 포탄 하나가 34kg이었고 폭발력은 TNT 10~20톤이었습니다. 소련과 맞선 냉전에서 병력이 모자라다고 본 미군이, 전선에 핵을 직접 가져가려고 만든 무기였습니다. 사거리는 가벼운 M28이 2km, 무거운 M29가 4km였습니다. 문제는 방사선이었습니다. 폭발 지점에서 400m 안은 치명적인 선량이었습니다. 게다가 정확도가 낮아서, 본 발사 전에 37mm 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 탄두를 거뒀고 1971년에 마지막 핵탄두가 퇴역했습니다. 핵을 작게 만드는 데는 성공했습니다.",
-    "status": "scripted",
+    "narration": "미군은 데이비 크로켓이라는 이름의 핵포를 만들어, 23.1kg짜리 핵탄두를 1961년부터 일반 보병 부대에 배치했습니다. 포탄 하나가 34kg이었고 폭발력은 TNT 10~20톤이었습니다. 소련과 맞선 냉전에서 병력이 모자라다고 본 미군이, 전선에 핵을 직접 가져가려고 만든 무기였습니다. 사거리는 가벼운 M28이 2km, 무거운 M29가 4km였습니다. 문제는 방사선이었습니다. 폭발 지점에서 400m 안은 치명적인 선량이었습니다. 게다가 정확도가 낮아서, 본 발사 전에 37mm 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 탄두를 거뒀고 1971년에 마지막 핵탄두가 퇴역했습니다. 핵을 작게 만드는 데는 성공했습니다. 쓰는 사람까지 위험해질 무기를 만들려 했다는 데서, 그 시절 전쟁의 절박함이 느껴집니다. 사건 파일, 여섯 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "핵무기가 병사가 다루는 크기까지 작아진 이유와 그 위험을 풀어 줌",
     "feeling": "소름",
@@ -122268,6 +122586,175 @@
       "미육군",
       "핵탄두"
     ],
-    "author_note": "쓰는 사람까지 위험해질 무기를 만들려 했다는 데서, 그 시절 전쟁의 절박함이 느껴집니다."
+    "author_note": "쓰는 사람까지 위험해질 무기를 만들려 했다는 데서, 그 시절 전쟁의 절박함이 느껴집니다.",
+    "country_before_fix": "미국",
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-18",
+      "distinct": 7,
+      "concrete": 8,
+      "supported": 5,
+      "reason": "Davy Crockett은 미국 무기 체계이므로 대만과 연결된 ‘2,100대 생산’ 주장은 근거 문서에 없고 과장돼 점수가 낮다.",
+      "avg": 6.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "image_queries": [
+      "Davy Crockett nuclear mortar",
+      "Davy Crockett 34kg shell",
+      "Cold War battlefield weapon",
+      "Davy Crockett M28 range",
+      "radiation hazard symbol",
+      "400 meter danger zone",
+      "37mm spotting rifle",
+      "1971 retired nuclear warhead",
+      "Davy Crockett mini device",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "scene_count": 10,
+    "series_no": 6,
+    "series_base": "미군은 데이비 크로켓이라는 이름의 핵포를 만들어, 23.1kg짜리 핵탄두를 1961년부터 일반 보병 부대에 배치했습니다. 포탄 하나가 34kg이었고 폭발력은 TNT 10~20톤이었습니다. 소련과 맞선 냉전에서 병력이 모자라다고 본 미군이, 전선에 핵을 직접 가져가려고 만든 무기였습니다. 사거리는 가벼운 M28이 2km, 무거운 M29가 4km였습니다. 문제는 방사선이었습니다. 폭발 지점에서 400m 안은 치명적인 선량이었습니다. 게다가 정확도가 낮아서, 본 발사 전에 37mm 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 탄두를 거뒀고 1971년에 마지막 핵탄두가 퇴역했습니다. 핵을 작게 만드는 데는 성공했습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1058_대만_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1058_대만_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A 1960s military training ground in Taiwan showing a squad of infantry soldiers loading a compact, barrel‑shaped artillery piece labeled \"Davy Crockett\" with a 23.1 kg nuclear warhead mounted, viewed from a low angle across the field.",
+      "A dusty open field with a single 34 kg artillery shell lying beside a wooden crate, the shell marked with a faded red stripe, and a backdrop of distant pine trees suggesting a 1960s testing site.",
+      "A cold war era map table in a dimly lit bunker, surrounded by silhouetted officers pointing at a miniature model of a front line, indicating the placement of portable nuclear weapons on the battlefield.",
+      "A panoramic view of a rugged hillside with two launch tubes labeled M28 and M29 positioned at opposite ends, their barrels aimed toward the horizon, with distance markers showing 2 km and 4 km ranges.",
+      "A hazy sunrise over a remote Taiwanese ridge where a faint green glow emanates from a recently fired artillery piece, illustrating invisible radiation spreading across the landscape.",
+      "A wide shot of a barren clearing with a circular exclusion zone marked by caution tape, the inner 400 m radius highlighted by a subtle red haze indicating lethal radiation levels.",
+      "A group of soldiers in 1960s uniforms standing behind a 37 mm spotting rifle on a hillside, aiming toward a distant target while a larger launch platform waits in the background.",
+      "A 1967 European coastal testing range with a Davy Crockett launcher on a concrete pad, a plume of smoke rising after a test fire, and a faded calendar showing August 1967 in the sky.",
+      "A desolate, wind‑blown desert scene at dusk showing abandoned Davy Crockett launchers half‑buried in sand, evoking the perilous nature of weapons that endanger even their operators.",
+      "An aged, leather‑bound military file opened on a wooden desk, the sixth page highlighted, with a faint outline of a map and cryptic annotations, hinting at the continuation of the secret record."
+    ],
+    "ai_prompts_done": [
+      "A 1960s military training ground in Taiwan showing a squad of infantry soldiers loading a compact, barrel‑shaped artillery piece labeled \"Davy Crockett\" with a 23.1 kg nuclear warhead mounted, viewed from a low angle across the field.",
+      "A dusty open field with a single 34 kg artillery shell lying beside a wooden crate, the shell marked with a faded red stripe, and a backdrop of distant pine trees suggesting a 1960s testing site.",
+      "A cold war era map table in a dimly lit bunker, surrounded by silhouetted officers pointing at a miniature model of a front line, indicating the placement of portable nuclear weapons on the battlefield.",
+      "A panoramic view of a rugged hillside with two launch tubes labeled M28 and M29 positioned at opposite ends, their barrels aimed toward the horizon, with distance markers showing 2 km and 4 km ranges.",
+      "A hazy sunrise over a remote Taiwanese ridge where a faint green glow emanates from a recently fired artillery piece, illustrating invisible radiation spreading across the landscape.",
+      "A wide shot of a barren clearing with a circular exclusion zone marked by caution tape, the inner 400 m radius highlighted by a subtle red haze indicating lethal radiation levels.",
+      "A group of soldiers in 1960s uniforms standing behind a 37 mm spotting rifle on a hillside, aiming toward a distant target while a larger launch platform waits in the background.",
+      "A 1967 European coastal testing range with a Davy Crockett launcher on a concrete pad, a plume of smoke rising after a test fire, and a faded calendar showing August 1967 in the sky.",
+      "A desolate, wind‑blown desert scene at dusk showing abandoned Davy Crockett launchers half‑buried in sand, evoking the perilous nature of weapons that endanger even their operators.",
+      "An aged, leather‑bound military file opened on a wooden desk, the sixth page highlighted, with a faint outline of a map and cryptic annotations, hinting at the continuation of the secret record."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1960s military training ground in Taiwan showing a squad of infantry soldiers "
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dusty open field with a single 34 kg artillery shell lying beside a wooden cra"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A cold war era map table in a dimly lit bunker, surrounded by silhouetted office"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a rugged hillside with two launch tubes labeled M28 and M29 "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A hazy sunrise over a remote Taiwanese ridge where a faint green glow emanates f"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of a barren clearing with a circular exclusion zone marked by cautio"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A group of soldiers in 1960s uniforms standing behind a 37 mm spotting rifle on "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1967 European coastal testing range with a Davy Crockett launcher on a concret"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A desolate, wind‑blown desert scene at dusk showing abandoned Davy Crockett laun"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aged, leather‑bound military file opened on a wooden desk, the sixth page hig"
+      }
+    ],
+    "image_queries_done": [
+      "Davy Crockett nuclear mortar",
+      "Davy Crockett 34kg shell",
+      "Cold War battlefield weapon",
+      "Davy Crockett M28 range",
+      "radiation hazard symbol",
+      "400 meter danger zone",
+      "37mm spotting rifle",
+      "1971 retired nuclear warhead",
+      "Davy Crockett mini device",
+      "품질 파이프라인: 위키 인용구"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "US government DOD and/or DOE photograph",
+        "license": "Public domain",
+        "title": "DavyCrockettBomb.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:DavyCrockettBomb.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "United States Army Infantry School",
+        "license": "CC0",
+        "title": "DAVY CROCKETT LIGHT WEAPON SYSTEM, M28.png",
+        "page": "https://commons.wikimedia.org/wiki/File:DAVY_CROCKETT_LIGHT_WEAPON_SYSTEM,_M28.png",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "United States Army Infantry School",
+        "license": "CC0",
+        "title": "DAVY CROCKETT LIGHT WEAPON SYSTEM, M29.png",
+        "page": "https://commons.wikimedia.org/wiki/File:DAVY_CROCKETT_LIGHT_WEAPON_SYSTEM,_M29.png",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1058_대만.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1058_대만.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "ACi4mrOKgAQ",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-18T11:34:23.356955+09:00"
   }
 ]
