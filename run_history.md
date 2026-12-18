@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-17 10:46:06 (KST) · 기록 2869건 · 소재 1058개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-18 11:34:35 (KST) · 기록 2870건 · 소재 1059개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 93 | 24 | 10시간 15분 |
-| 쇼츠 | 179 | 12 | 12시간 17분 |
+| 쇼츠 | 180 | 12 | 12시간 17분 |
 | 코드업데이트 | 170 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-18
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 11:34 | Actions | 쇼츠 | culture-shorts-pipeline #192 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/50206960134 |
 
 ### 2026-12-17
 
@@ -1076,39 +1082,3 @@
 | 08:28 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
 | 08:15 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
 | 07:52 | PC | 코드업데이트 | gonmau/shorts: 3개 (common.py, generate_script.py, local_ui.py) | ✅ |  |  |
-
-### 2026-11-18
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 20:29 | PC | upload_to_youtube | upload_to_youtube.py --indexes 505 --daily-max 20 | ✅ | 20초 |  |
-| 20:29 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 505 | ✅ | 1초 |  |
-| 20:11 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 0 | ✅ | 1초 |  |
-| 20:11 | PC | build_video | build_video.py --limit 1 --start 0 --channel gonmauY --handle @gonmauY | ✅ | 11분 5초 |  |
-| 20:00 | PC | generate_tts | generate_tts.py --limit 1 --start 0 | ✅ | 19초 |  |
-| 19:59 | PC | fetch_images | fetch_images.py --limit 1 --start 0 --any | ✅ | 1분 16초 |  |
-| 19:58 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 0 | ✅ | 4초 |  |
-| 19:58 | PC | export_review | export_review.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 19:58 | PC | generate_script | generate_script.py --limit 1 --start 0 | ✅ | 1분 51초 |  |
-| 19:56 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 19:56 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 19:56 | PC | approve | approve.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 19:09 | PC | upload_to_youtube | upload_to_youtube.py --indexes 495 --daily-max 20 | ✅ | 20초 |  |
-| 19:08 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 495 | ✅ | 1초 |  |
-| 19:05 | PC | 코드업데이트 | gonmau/shorts: 1개 (apply_review.py) | ✅ |  |  |
-| 18:48 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 0 | ✅ | 1초 |  |
-| 18:48 | PC | build_video | build_video.py --limit 1 --start 0 --channel gonmauY --handle @gonmauY | ✅ | 8분 50초 |  |
-| 18:39 | PC | generate_tts | generate_tts.py --limit 1 --start 0 | ✅ | 5초 |  |
-| 18:39 | PC | fetch_images | fetch_images.py --limit 1 --start 0 --any | ✅ | 39초 |  |
-| 18:38 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 0 | ✅ | 1초 |  |
-| 18:38 | PC | generate_script | generate_script.py --limit 1 --start 0 | ✅ | 25초 |  |
-| 18:38 | PC | export_review | export_review.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 18:38 | PC | approve | approve.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 18:38 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 18:38 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 18:28 | PC | 코드업데이트 | gonmau/shorts: 7개 (approve.py, build_video.py, common.py, curate.py, generate_script.py, generate_tts.py) | ✅ |  |  |
-| 17:57 | Actions | 쇼츠 | culture-shorts-pipeline #128 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44268525544 |
-| 13:00 | Actions | 쇼츠 | culture-shorts-pipeline #127 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44233418992 |
-| 11:14 | Actions | 쇼츠 | culture-shorts-pipeline #126 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44219429627 |
-| 08:23 | Actions | 쇼츠 | culture-shorts-pipeline #125 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44197724753 |
-| 06:59 | Actions | 쇼츠 | culture-shorts-pipeline #124 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44181808863 |
