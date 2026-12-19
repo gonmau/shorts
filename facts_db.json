@@ -125076,5 +125076,302 @@
     "youtube_id": "Ov9hScMgX_M",
     "thumb_ok": true,
     "uploaded_at": "2026-12-19T21:01:14.540179+09:00"
+  },
+  {
+    "country": "영국·독일",
+    "topic": "1914년 크리스마스 휴전",
+    "theme": "문화",
+    "hook": "1914년 12월 24일, 서부전선에서 영국군과 독일군 약 10만 명이 총을 내려놓고 크리스마스를 보냈습니다.",
+    "twist": "독일군은 촛불과 크리스마스 트리를 놓고 캐럴을 불렀고, 영국군이 쏘지 않으면 쏘지 않겠다고 약속했다.",
+    "body": "1914년 12월 24~26일 서부전선에서 영국군과 독일군 약 10만 명이 비공식 휴전에 참여했다. 교황 베네딕토 15세가 12월 7일 휴전을 호소했지만 받아들여지지 않았다. 전쟁이 시작된 지 4개월 3주가 지난 때였고 병사들은 동상을 겪었다. 독일군은 촛불과 크리스마스 트리를 놓고 캐럴을 불렀고, 영국군이 쏘지 않으면 쏘지 않겠다고 약속했다. 병사들은 무인지대에서 선물을 나누었고 전사자를 함께 묻는 공동 예배도 있었다. 병사들 사이의 축구 경기를 전하는 기록이 있다.",
+    "caveat": "",
+    "wiki_title": "Christmas_truce",
+    "source_url": "https://en.wikipedia.org/wiki/Christmas_truce",
+    "source_excerpt": "The Christmas truce was a series of widespread, unofficial ceasefires that took place between 24 and 26 December 1914. About 100,000 British and German troops were involved. Pope Benedict XV, on 7 December 1914, had begged for an ... the other nations in the war did not [agree] The war had been ragi",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 7개 / 자료 Christmas_truce",
+    "confidence": "source",
+    "created_at": "2026-12-19T00:05:52+00:00",
+    "narration": "1914년 12월 24일, 서부전선에선 크리스마스.\n영국·독일 10만, 총을 내려놓고 크리스마스.\n몇 주 전, 교황 베네딕트 15세가 제안.\n휴전 제안했지만 각국은 안 받아들인 제안.\n전쟁 넉 달, 병사들 진흙.\n참호 속 진흙, 동상에 시달린 진흙.\n독일 참호, 촛불·트리·캐럴, 약속.\n쏘지 않으면 안 쏘겠다는 약속.\n아침이 밝아, 병사들 나와 선물.\n무인지대서 선물 주고 전사자 묻는 선물.\n그날 기록엔 축구, 축구.\n공 차며 웃음꽃 피운 축구.\n지휘관은 그 일 반기.\n하지만 휴전은 금세 깨진 반기.\n전쟁 멈출 힘 없어도, 하루.\n적도 인간, 그걸 깨달은 하루.\n파일 속 아홉 번째 기록.\n그게 바로 아홉 번째 기록.\n다음은 스키 탄 아홉, 파괴.\n중수 공장 파괴한 그들, 파괴.",
+    "status": "video_done",
+    "purpose": "적끼리 총을 내려놓았던 하루",
+    "feeling": "",
+    "human_detail": "",
+    "curate_top": true,
+    "quality": true,
+    "quality_id": 64,
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "적끼리 총 내려놓은",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*10만명* 휴전"
+      },
+      {
+        "s": 7,
+        "text": "*촛불* 트리"
+      },
+      {
+        "s": 9,
+        "text": "*선물* 나눠진 아침"
+      },
+      {
+        "s": 11,
+        "text": "*축구*도 했던 하루"
+      },
+      {
+        "s": 15,
+        "text": "적도 *사람*"
+      }
+    ],
+    "image_queries": [
+      "British and German soldiers Christmas truce",
+      "Vatican peace proposal",
+      "muddy trench soldiers freezing",
+      "German trench candle Christmas tree",
+      "soldiers exchanging gifts morning",
+      "soldiers playing football trench",
+      "military commanders disapproving truce",
+      "enemy soldiers sharing humanity",
+      "품질 파이프라인: 위키 인용구",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people",
+      "Germany skyline",
+      "Germany nature",
+      "Germany tradition"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "크리스마스휴전",
+      "서부전선",
+      "교황베네딕트",
+      "진흙전투",
+      "촛불트리"
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-19",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "영국·독일 양국 병사의 구체적 숫자(10만 명), 날짜·장소·교황 호소 등 상세 사실이 제시돼 있어 지역·시대 특수성이 높고, 고유명사·수치·절차가 풍부하지만 교황 호소가 실제 휴전과 직접 연결됐는지는 문서와 다소 ",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 9,
+    "series_base": "1914년 12월 24일, 서부전선에서 영국군과 독일군 약 10만 명이 총을 내려놓고 크리스마스를 보냈습니다. 몇 주 전 교황 베네딕토 15세가 휴전을 제안했지만 각국 정부는 받아들이지 않았습니다. 전쟁이 시작된 지 넉 달, 병사들은 진흙탕 참호에서 동상에 시달리고 있었습니다. 독일 참호에서 촛불과 크리스마스 트리, 캐럴이 흘러나왔고, 독일군은 쏘지 않으면 쏘지 않겠다고 약속했습니다. 아침이 되자 병사들은 참호에서 나와 무인지대에서 선물을 나누고 전사자를 함께 묻었습니다. 축구를 했다는 기록도 남아 있습니다. 하지만 군 지휘부는 이 일을 반기지 않았고, 휴전은 오래가지 못했습니다. 전쟁을 멈출 힘은 없었어도, 병사들은 적도 같은 사람이라는 걸 확인한 하루였습니다.",
+    "series_next": "스키 탄 아홉 명이 중수 공장 파괴",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "ai_prompts": [
+      "A wide view of a snowy Western Front trench line at dusk, with British and German soldiers emerging from opposite sides, laying down rifles and sharing a modest Christmas feast among the ruins.",
+      "A panoramic scene of the same trench network from a higher angle, showing soldiers of both armies lighting lanterns and decorating a makeshift Christmas tree together.",
+      "An aerial perspective over the battlefield, highlighting the contrast of dark mud and bright candlelight as thousands of troops mingle peacefully under a grey winter sky.",
+      "A solemn interior of a Vatican hall, Pope Benedict XV standing before a large map, gesturing a cease‑fire proposal while distant war leaders in dark suits look away.",
+      "A dimly lit diplomatic conference room, with empty chairs around a long table and a solitary parchment marked 'Cease‑fire' left untouched, symbolizing rejected papal appeal.",
+      "A muddy trench cross‑section showing exhausted soldiers huddled in cold, their faces hidden, surrounded by rain‑filled shells and stagnant water after four months of fighting.",
+      "A German trench illuminated by flickering candles, a small pine tree adorned with tinsel, and soldiers singing carols while holding a handwritten promise of non‑engagement.",
+      "A close‑up of a candle‑lit German trench from behind, showing the silhouette of a soldier placing a wreath on a makeshift tree, with other troops listening to a distant carol.",
+      "A side view of the same German trench, focusing on a wooden sign reading 'No fire unless fired upon' beside a glowing Christmas tree, with snow lightly falling.",
+      "Morning light over a no‑man’s‑land where soldiers from both sides emerge from trenches, exchanging wrapped parcels and jointly covering fallen comrades in shallow graves.",
+      "A wide‑angle of the same dawn scene, now showing a improvised football match between British and German troops using a battered leather ball amidst the snow‑covered battlefield.",
+      "A dim command bunker interior where stern officers stare at a map, their faces grim as they receive reports of the unauthorized truce, conveying disapproval.",
+      "A stark war office with a large, unlit candle on a desk, officers turning away from a photograph of the Christmas truce, indicating the cease‑fire’s brief duration.",
+      "A reflective scene of a quiet trench at sunset, soldiers from opposing sides sitting back‑to‑back, recognizing their shared humanity, with soft light filtering through barbed wire.",
+      "A rear‑view of the same trench gathering, focusing on the backs of soldiers holding hands across the divide, a faint glow of a distant explosion behind them, emphasizing unity.",
+      "A stylized illustration of a snowy industrial complex, nine skiers in winter gear racing toward a partially destroyed mid‑war factory, hinting at the next recorded event."
+    ],
+    "ai_prompts_done": [
+      "A wide view of a snowy Western Front trench line at dusk, with British and German soldiers emerging from opposite sides, laying down rifles and sharing a modest Christmas feast among the ruins.",
+      "A panoramic scene of the same trench network from a higher angle, showing soldiers of both armies lighting lanterns and decorating a makeshift Christmas tree together.",
+      "An aerial perspective over the battlefield, highlighting the contrast of dark mud and bright candlelight as thousands of troops mingle peacefully under a grey winter sky.",
+      "A solemn interior of a Vatican hall, Pope Benedict XV standing before a large map, gesturing a cease‑fire proposal while distant war leaders in dark suits look away.",
+      "A dimly lit diplomatic conference room, with empty chairs around a long table and a solitary parchment marked 'Cease‑fire' left untouched, symbolizing rejected papal appeal.",
+      "A muddy trench cross‑section showing exhausted soldiers huddled in cold, their faces hidden, surrounded by rain‑filled shells and stagnant water after four months of fighting.",
+      "A German trench illuminated by flickering candles, a small pine tree adorned with tinsel, and soldiers singing carols while holding a handwritten promise of non‑engagement.",
+      "A close‑up of a candle‑lit German trench from behind, showing the silhouette of a soldier placing a wreath on a makeshift tree, with other troops listening to a distant carol.",
+      "A side view of the same German trench, focusing on a wooden sign reading 'No fire unless fired upon' beside a glowing Christmas tree, with snow lightly falling.",
+      "Morning light over a no‑man’s‑land where soldiers from both sides emerge from trenches, exchanging wrapped parcels and jointly covering fallen comrades in shallow graves.",
+      "A wide‑angle of the same dawn scene, now showing a improvised football match between British and German troops using a battered leather ball amidst the snow‑covered battlefield.",
+      "A dim command bunker interior where stern officers stare at a map, their faces grim as they receive reports of the unauthorized truce, conveying disapproval.",
+      "A stark war office with a large, unlit candle on a desk, officers turning away from a photograph of the Christmas truce, indicating the cease‑fire’s brief duration.",
+      "A reflective scene of a quiet trench at sunset, soldiers from opposing sides sitting back‑to‑back, recognizing their shared humanity, with soft light filtering through barbed wire.",
+      "A rear‑view of the same trench gathering, focusing on the backs of soldiers holding hands across the divide, a faint glow of a distant explosion behind them, emphasizing unity.",
+      "A stylized illustration of a snowy industrial complex, nine skiers in winter gear racing toward a partially destroyed mid‑war factory, hinting at the next recorded event."
+    ],
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Harold Burge Robson",
+        "license": "Public domain",
+        "title": "Christmas Truce 1914 IWM Q 50719.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "DeFacto",
+        "license": "CC BY-SA 4.0",
+        "title": "Christmas Truce 1914 Memorial.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_Memorial.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Ariel Varges",
+        "license": "Public domain",
+        "title": "Christmas day football WWI 1915.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christmas_day_football_WWI_1915.jpg",
+        "note": "key photo"
+      }
+    ],
+    "bgm_mood_used": "tension_high",
+    "narration_original": "1914년 12월 24일, 서부전선에서 영국군과 독일군 약 10만 명이 총을 내려놓고 크리스마스를 보냈습니다. 몇 주 전 교황 베네딕토 15세가 휴전을 제안했지만 각국 정부는 받아들이지 않았습니다. 전쟁이 시작된 지 넉 달, 병사들은 진흙탕 참호에서 동상에 시달리고 있었습니다. 독일 참호에서 촛불과 크리스마스 트리, 캐럴이 흘러나왔고, 독일군은 쏘지 않으면 쏘지 않겠다고 약속했습니다. 아침이 되자 병사들은 참호에서 나와 무인지대에서 선물을 나누고 전사자를 함께 묻었습니다. 축구를 했다는 기록도 남아 있습니다. 하지만 군 지휘부는 이 일을 반기지 않았고, 휴전은 오래가지 못했습니다. 전쟁을 멈출 힘은 없었어도, 병사들은 적도 같은 사람이라는 걸 확인한 하루였습니다. 사건 파일, 아홉 번째 기록이었습니다. 다음 기록은 “스키 탄 아홉 명이 중수 공장 파괴”입니다.",
+    "rap": true,
+    "rap_of": 1063,
+    "review_ok": true,
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of a snowy Western Front trench line at dusk, with British and Germa"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic scene of the same trench network from a higher angle, showing soldie"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial perspective over the battlefield, highlighting the contrast of dark mu"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn interior of a Vatican hall, Pope Benedict XV standing before a large ma"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit diplomatic conference room, with empty chairs around a long table an"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A muddy trench cross‑section showing exhausted soldiers huddled in cold, their f"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A German trench illuminated by flickering candles, a small pine tree adorned wit"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of a candle‑lit German trench from behind, showing the silhouette of "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of the same German trench, focusing on a wooden sign reading 'No fir"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Morning light over a no‑man’s‑land where soldiers from both sides emerge from tr"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide‑angle of the same dawn scene, now showing a improvised football match bet"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dim command bunker interior where stern officers stare at a map, their faces g"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stark war office with a large, unlit candle on a desk, officers turning away f"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A reflective scene of a quiet trench at sunset, soldiers from opposing sides sit"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rear‑view of the same trench gathering, focusing on the backs of soldiers hold"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized illustration of a snowy industrial complex, nine skiers in winter gea"
+      }
+    ],
+    "image_queries_done": [
+      "British and German soldiers Christmas truce",
+      "Vatican peace proposal",
+      "muddy trench soldiers freezing",
+      "German trench candle Christmas tree",
+      "soldiers exchanging gifts morning",
+      "soldiers playing football trench",
+      "military commanders disapproving truce",
+      "enemy soldiers sharing humanity",
+      "품질 파이프라인: 위키 인용구",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people",
+      "Germany skyline",
+      "Germany nature",
+      "Germany tradition"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio/1069_rap_v2.mp3",
+    "timing_path_v2": "audio/1069_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1069_영국·독일.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1069_영국·독일_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/1069_영국·독일.mp4",
+    "youtube_id": "5Nj3mX3ZTXI",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-19T21:18:06.596464+09:00"
   }
 ]
