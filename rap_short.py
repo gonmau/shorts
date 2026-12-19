@@ -539,7 +539,9 @@ def flow(a):
     _duet = [v.strip() for v in (_os.environ.get("RAP_DUET") or "").split(",") if v.strip()]
     if len(_duet) >= 2: print(f"혼성 랩: 줄마다 {_duet[0]}(남) / {_duet[1]}(여) 번갈아")
     for li, line in enumerate(lines):
-        if len(_duet) >= 2: _os.environ["SUPERTONIC_VOICE_KO"] = _duet[li % 2]
+        _rv_ = it.get("rap_voices")
+        if isinstance(_rv_, list) and li < len(_rv_) and _rv_[li]: _os.environ["SUPERTONIC_VOICE_KO"] = str(_rv_[li])      # 줄마다 지정한 목소리(후크=여성, 벌스=남성)
+        elif len(_duet) >= 2: _os.environ["SUPERTONIC_VOICE_KO"] = _duet[li % 2]
         if mix and _line_style(li, len(lines), line):            # 문장 흐름 줄: 문장 전체를 한 번에 읽혀 자연스럽게, 마디에 맞춰 속도만 조절
             x = word_audio(tts_text(line)); nat = len(x) / sr
             k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))
