@@ -350,13 +350,16 @@ HL_DEFAULT_STYLE = {"effect": "페이드", "scale": 1.0, "x": 50, "y": None, "co
                     "stroke": "#000000", "font": ""}
 
 
+CAP_TOP = False
+
+
 def hl_style(item, mode=None):
     """핵심 문구 모양: item['highlight_style'] 이 기본값 위에 덮어씀. y 가 없으면 방식에 따라 기본 위치(아래쪽 / 둘 다일 땐 이미지 위쪽)."""
     st = dict(HL_DEFAULT_STYLE)
     st.update({k: v for k, v in (item.get("highlight_style") or {}).items() if v not in (None, "")})
     if st.get("y") is None:
         mode = mode or subtitles.caption_mode()
-        st["y"] = round((IMG_BOX[1] + 110) / H * 100, 1) if mode == "script_hl" else round((IMG_BOX[3] - 105) / H * 100, 1)
+        st["y"] = round((IMG_BOX[1] + 110) / H * 100, 1) if (mode == "script_hl" and not CAP_TOP) else round((IMG_BOX[3] - 105) / H * 100, 1)
     return st
 
 
@@ -1022,6 +1025,9 @@ def build_one(idx, item):
     layers = [bg_clip] + scene_clips + ([] if caption_mode == "srt" else [scrim]) + [corner]
     base = CompositeVideoClip(layers, size=(W, H)).set_duration(audio_duration)
 
+    _kp_ov = key_photo_overlay(idx, item, audio_duration)      # 실사 팝업이 있으면 자막을 맨 위로(실사 카드가 아래쪽에 뜨므로 안 가리게)
+    global CAP_TOP
+    CAP_TOP = bool(_kp_ov) and os.environ.get("CAP_TOP_ON_PHOTO", "1") != "0"
     caption_clips = []
     all_cues = subtitles.make_cues(timings, audio_duration)   # 대본 자막 조각 (SRT는 어떤 방식이든 같이 만든다)
     srt_text = subtitles.to_srt(all_cues)
@@ -1053,6 +1059,8 @@ def build_one(idx, item):
         # 대본 자막: 음성 속도에 맞춰 2줄 이내 조각으로 나눠 보여주고, 사진 밝기에 따라 패널 진하기를 조절
         stats = [subtitles.region_stats(im) for im in srcs]
         cap_y = IMG_BOX[3] - subtitles.CAP_H - 18
+        if CAP_TOP:
+            cap_y = IMG_BOX[1] - 12          # 패널은 상자 아래 기준 정렬: 2줄 패널의 윗선이 이미지 상단 안쪽에 오도록
         for start, end, text in (all_cues if subtitles.burn_in(caption_mode) else []):
             idxs = [k for k in range(n_scenes)
                     if starts[k] < end and (k == n_scenes - 1 or starts[k + 1] > start)] or [0]
@@ -1083,7 +1091,6 @@ def build_one(idx, item):
                          "x": 50, "y": 81, "size": 66, "color": "#FFFFFF", "stroke": "#000000", "bold": True, "effect": "팝", "bg": "#E02020"})   # 끝 3초 화면 문구 구독 안내(구독자 0 대응 실험)
     overlay_clips = overlays.make_clips(_ov_list, audio_duration)
     _ig_ov = infographic_overlay(idx, item, script, timings, audio_duration)
-    _kp_ov = key_photo_overlay(idx, item, audio_duration)
     _img_clips = overlays.make_image_clips(list(item.get("image_overlays") or []) + ([_ig_ov] if _ig_ov else []) + list(_kp_ov or []), audio_duration)   # 이미지 얹기(+인포그래픽): 문구보다 아래층
     if _img_clips:
         print(f"이미지 얹기 {len(_img_clips)}개 적용")
