@@ -113,6 +113,12 @@ jobs:
           if [ -n "${{ github.event.inputs.existing }}" ]; then
             echo "기존 랩 소재 ${{ github.event.inputs.existing }} 를 다시 만듭니다 (가사 유지)"
             echo "랩 소재 생성: ${{ github.event.inputs.existing }}" > rap_make.log
+            python - <<'PY'
+          import rap_short, common
+          db = common.load_db(); n = int("${{ github.event.inputs.existing }}")
+          src = db[n].get("rap_of")
+          if src is not None: rap_short.reuse_images(db, int(src), n)
+          PY
           else
             python rap_short.py make --index "$SRC" | tee rap_make.log
           fi
