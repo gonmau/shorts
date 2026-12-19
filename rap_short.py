@@ -514,6 +514,23 @@ def _line_style(i, n, line):
     if re.search(r"\d", line) or i == 0 or i == n - 1: return False
     return i % 2 == 1
 
+def _fx_line(buf, sr, bt, hook, nm):
+    """RAP_FX=on: 후크 줄은 더블링(1.5% 다른 속도로 한 번 더 깔기)+박자 절반 에코, 벌스 줄은 약한 에코. 마지막에 낮은 추임새는 flow()에서 넣는다."""
+    import numpy as np, subprocess
+    def ff(x, af):
+        return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", af, "-f", "f32le", "-"],
+                                            input=x.astype(np.float32).tobytes(), capture_output=True, check=True).stdout, dtype=np.float32).copy()
+    n = len(buf); out = buf.copy()
+    if hook:
+        d = ff(buf, "atempo=1.015,highpass=f=180")
+        out[:min(n, len(d))] += 0.42 * d[:n]
+        e = ff(out, f"aecho=0.8:0.5:{int(bt * 500)}:0.28")
+    else:
+        e = ff(out, f"aecho=0.85:0.4:{int(bt * 500)}:0.14")
+    e = e[:n] if len(e) >= n else np.pad(e, (0, n - len(e)))
+    return e
+
+
 def flow(a):
     """단어(어절)별로 따로 읽은 음성을 16분음표 격자 위에 하나씩 얹어 끊어 읽는 랩 플로우를 만든다. 음성 파일과 timing json 을 덮어쓴다."""
     import numpy as np, shutil
@@ -534,6 +551,8 @@ def flow(a):
         x = np.frombuffer(pcm, dtype=np.float32).copy()
         if len(x) < 0.09 * sr: print(f"  ⚠ 단어 음성이 거의 비었음(무음 처리됨): {w!r} {len(x)/sr:.2f}초")
         cache[(w, acc, _vk)] = x; return x
+    _fx = _os.environ.get("RAP_FX", "").lower() in ("on", "1", "true")
+    if _fx: print("보컬 처리(RAP_FX): 박자 흔들기·후크 더블링·에코·추임새")
     mix = bool(getattr(a, "mix", False))
     if mix: print("랩 방식: 섞기(숫자 있는 줄·첫 줄·끝 줄은 단어별, 나머지는 한 줄씩 문장 흐름으로 번갈아)")
     _duet = [v.strip() for v in (_os.environ.get("RAP_DUET") or "").split(",") if v.strip()]
@@ -573,7 +592,19 @@ def flow(a):
             if len(y) > keep:                                                                       # 잘라야 할 때는 뚝 끊지 않고 짧게 페이드
                 y = y[:keep]; nf = int(0.03 * sr); y[-nf:] *= np.linspace(1, 0, nf, dtype=np.float32)
             y = y * (1.25 if g0 % 4 == 0 else 1.0) * (1.3 if isn else 1.0)                                                 # 박(1,2,3,4박) 머리의 단어는 조금 세게
-            i0 = int(g0 * S * sr); buf[i0:i0 + len(y)] += y[:len(buf) - i0]
+            i0 = int(g0 * S * sr)
+            if _fx:                                  # 사람처럼 박자 앞뒤로 살짝 흔들기(±18ms), 줄 끝 단어는 조금 더 늦게 눕힘
+                i0 = max(0, i0 + int(((sum(map(ord, w)) + g0) % 7 - 3) * 0.006 * sr) + (int(0.02 * sr) if w is words[-1] else 0))
+            buf[i0:i0 + len(y)] += y[:max(0, len(buf) - i0)]
+        if _fx:
+            _hook = isinstance(_rv_, list) and li < len(_rv_) and str(_rv_[li] or "").upper().startswith("F")
+            buf = _fx_line(buf, sr, bt, _hook, len(buf))
+            if _hook:                                # 후크 줄 끝에 낮은 추임새
+                try:
+                    _ad = word_audio("예"); _p = int(max(0, k * bar * 0.93 - len(_ad) / sr * 0.9) * sr)
+                    buf[_p:_p + len(_ad)] += 0.35 * _ad[:max(0, len(buf) - _p)]
+                except Exception as _e:
+                    print("  추임새 건너뜀:", str(_e)[:60])
         out_lines.append(buf[:int(k * bar * sr)]); toks = line.split(); timing.append({"start": round(pos, 3), "end": round(pos + span, 3), "text": line, **({"words": [{"start": t0} for t0 in wstarts]} if len(toks) == len(wstarts) else {})}); pos += k * bar
     y = np.concatenate(out_lines); y = y / max(1.0, float(np.abs(y).max()) / 0.92)
     y = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", "acompressor=threshold=-20dB:ratio=3:attack=4:release=50,aecho=0.8:0.5:80:0.15", "-f", "f32le", "-"],
