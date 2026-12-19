@@ -125092,7 +125092,7 @@
     "confidence": "source",
     "created_at": "2026-12-19T00:05:52+00:00",
     "narration": "십이월 이십사일, 십만 명이 총을 놓았어.\n전쟁 넉 달 만에, 참호엔 진흙만 남았어.\n교황이 말렸지만, 각국은 듣지 않았어.\n그런데 그날 밤, 총소리가 멈췄어.\n하루만, 총을 내려놔.\n하루만, 노래가 건너와.\n촛불이 켜진 독일 참호.\n쏘지 않으면, 우리도 안 쏴.\n아침이 밝자, 병사들이 걸어나왔어.\n무인지대에서, 선물을 주고받았어.\n전사자를 함께 묻고, 공도 같이 찼어.\n축구 한 판에, 적이라는 말이 흐려졌어.\n하루만, 총을 내려놔.\n하루만, 노래가 건너와.\n적도 사람이었다는 걸.\n하루가 가르쳐 줬어.\n지휘관은 반기지 않았고, 휴전은 금세 깨졌어.\n전쟁을 멈출 힘은 없어도, 그 하루는 남았어.\n사건 파일, 아홉 번째 기록.\n다음 기록은, 스키 탄 아홉 명의 중수 공장.",
-    "status": "scripted",
+    "status": "video_done",
     "purpose": "적끼리 총을 내려놓았던 하루",
     "feeling": "",
     "human_detail": "",
@@ -125266,6 +125266,133 @@
       "M3",
       "F2",
       "F2"
-    ]
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of a snowy Western Front trench line at dusk, with British and Germa"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic scene of the same trench network from a higher angle, showing soldie"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial perspective over the battlefield, highlighting the contrast of dark mu"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn interior of a Vatican hall, Pope Benedict XV standing before a large ma"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit diplomatic conference room, with empty chairs around a long table an"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A muddy trench cross‑section showing exhausted soldiers huddled in cold, their f"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A German trench illuminated by flickering candles, a small pine tree adorned wit"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of a candle‑lit German trench from behind, showing the silhouette of "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of the same German trench, focusing on a wooden sign reading 'No fir"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Morning light over a no‑man’s‑land where soldiers from both sides emerge from tr"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide‑angle of the same dawn scene, now showing a improvised football match bet"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dim command bunker interior where stern officers stare at a map, their faces g"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stark war office with a large, unlit candle on a desk, officers turning away f"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A reflective scene of a quiet trench at sunset, soldiers from opposing sides sit"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rear‑view of the same trench gathering, focusing on the backs of soldiers hold"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized illustration of a snowy industrial complex, nine skiers in winter gea"
+      }
+    ],
+    "image_queries_done": [
+      "British and German soldiers Christmas truce",
+      "Vatican peace proposal",
+      "muddy trench soldiers freezing",
+      "German trench candle Christmas tree",
+      "soldiers exchanging gifts morning",
+      "soldiers playing football trench",
+      "military commanders disapproving truce",
+      "enemy soldiers sharing humanity",
+      "품질 파이프라인: 위키 인용구",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people",
+      "Germany skyline",
+      "Germany nature",
+      "Germany tradition"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio/1069_rap_v2.mp3",
+    "timing_path_v2": "audio/1069_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1069_영국·독일.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1069_영국·독일_rap.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "J-yd-T__W0U",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-19T21:45:31.658520+09:00"
   }
 ]
