@@ -123426,7 +123426,7 @@
     "confidence": "source",
     "created_at": "2026-12-19T00:05:47+00:00",
     "narration": "아폴로 13호는 발사 56시간 만에 산소탱크가 폭발했지만, 우주비행사 세 명은 6일 만에 모두 살아 돌아왔습니다. 폭발 한 시간 뒤 관제센터는 승무원들을 달 착륙선으로 옮겨 그 안의 산소를 쓰게 했습니다. 착륙선을 구명보트로 쓴 것입니다. 그런데 사람이 내쉬는 이산화탄소를 걸러 내는 수산화리튬 필터가 사령선의 네모난 모양이라 착륙선의 둥근 구멍에 맞지 않았습니다. 휴스턴의 엔지니어들은 네모난 못을 둥근 구멍에 끼우는 방법을 짜냈습니다. 비행사들은 그대로 필터를 이어 붙여 공기를 지켰습니다. 우주선은 달에서 254km까지 다가갔지만 착륙은 포기했습니다. 4월 17일 승무원들은 태평양에 내렸습니다. 원인은 사고 전 시험에서 탱크를 밤새 가열하다 전선 절연이 손상된 것이었습니다. NASA는 이 임무를 성공한 실패라고 부릅니다.",
-    "status": "scripted",
+    "status": "rejected",
     "review_ok": true,
     "purpose": "달로 가던 우주선이 망가졌을 때 지상팀이 살려 낸 6일",
     "feeling": "",
@@ -123480,7 +123480,8 @@
       "달착륙선",
       "수산화리튬",
       "NASA"
-    ]
+    ],
+    "reject_reason": "나라와 주제 불일치(미국 / )"
   },
   {
     "country": "영국·독일",
@@ -123496,8 +123497,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 7개 / 자료 Christmas_truce",
     "confidence": "source",
     "created_at": "2026-12-19T00:05:52+00:00",
-    "narration": "1914년 12월 24일, 서부전선에서 영국군과 독일군 약 10만 명이 총을 내려놓고 크리스마스를 보냈습니다. 몇 주 전 교황 베네딕토 15세가 휴전을 제안했지만 각국 정부는 받아들이지 않았습니다. 전쟁이 시작된 지 넉 달, 병사들은 진흙탕 참호에서 동상에 시달리고 있었습니다. 독일 참호에서 촛불과 크리스마스 트리, 캐럴이 흘러나왔고, 독일군은 쏘지 않으면 쏘지 않겠다고 약속했습니다. 아침이 되자 병사들은 참호에서 나와 무인지대에서 선물을 나누고 전사자를 함께 묻었습니다. 축구를 했다는 기록도 남아 있습니다. 하지만 군 지휘부는 이 일을 반기지 않았고, 휴전은 오래가지 못했습니다. 전쟁을 멈출 힘은 없었어도, 병사들은 적도 같은 사람이라는 걸 확인한 하루였습니다.",
-    "status": "scripted",
+    "narration": "1914년 12월 24일, 서부전선에서 영국군과 독일군 약 10만 명이 총을 내려놓고 크리스마스를 보냈습니다. 몇 주 전 교황 베네딕토 15세가 휴전을 제안했지만 각국 정부는 받아들이지 않았습니다. 전쟁이 시작된 지 넉 달, 병사들은 진흙탕 참호에서 동상에 시달리고 있었습니다. 독일 참호에서 촛불과 크리스마스 트리, 캐럴이 흘러나왔고, 독일군은 쏘지 않으면 쏘지 않겠다고 약속했습니다. 아침이 되자 병사들은 참호에서 나와 무인지대에서 선물을 나누고 전사자를 함께 묻었습니다. 축구를 했다는 기록도 남아 있습니다. 하지만 군 지휘부는 이 일을 반기지 않았고, 휴전은 오래가지 못했습니다. 전쟁을 멈출 힘은 없었어도, 병사들은 적도 같은 사람이라는 걸 확인한 하루였습니다. 사건 파일, 아홉 번째 기록이었습니다. 다음 기록은 “스키 탄 아홉 명이 중수 공장 파괴”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "적끼리 총을 내려놓았던 하루",
     "feeling": "",
@@ -123548,7 +123549,15 @@
       "soldiers exchanging gifts morning",
       "soldiers playing football trench",
       "military commanders disapproving truce",
-      "enemy soldiers sharing humanity"
+      "enemy soldiers sharing humanity",
+      "품질 파이프라인: 위키 인용구",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people",
+      "Germany skyline",
+      "Germany nature",
+      "Germany tradition"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -123557,7 +123566,217 @@
       "교황베네딕트",
       "진흙전투",
       "촛불트리"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-19",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "영국·독일 양국 병사의 구체적 숫자(10만 명), 날짜·장소·교황 호소 등 상세 사실이 제시돼 있어 지역·시대 특수성이 높고, 고유명사·수치·절차가 풍부하지만 교황 호소가 실제 휴전과 직접 연결됐는지는 문서와 다소 ",
+      "avg": 8.7,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 9,
+    "series_base": "1914년 12월 24일, 서부전선에서 영국군과 독일군 약 10만 명이 총을 내려놓고 크리스마스를 보냈습니다. 몇 주 전 교황 베네딕토 15세가 휴전을 제안했지만 각국 정부는 받아들이지 않았습니다. 전쟁이 시작된 지 넉 달, 병사들은 진흙탕 참호에서 동상에 시달리고 있었습니다. 독일 참호에서 촛불과 크리스마스 트리, 캐럴이 흘러나왔고, 독일군은 쏘지 않으면 쏘지 않겠다고 약속했습니다. 아침이 되자 병사들은 참호에서 나와 무인지대에서 선물을 나누고 전사자를 함께 묻었습니다. 축구를 했다는 기록도 남아 있습니다. 하지만 군 지휘부는 이 일을 반기지 않았고, 휴전은 오래가지 못했습니다. 전쟁을 멈출 힘은 없었어도, 병사들은 적도 같은 사람이라는 걸 확인한 하루였습니다.",
+    "series_next": "스키 탄 아홉 명이 중수 공장 파괴",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1063_영국·독일_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1063_영국·독일_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide view of a snowy Western Front trench line at dusk, with British and German soldiers emerging from opposite sides, laying down rifles and sharing a modest Christmas feast among the ruins.",
+      "A panoramic scene of the same trench network from a higher angle, showing soldiers of both armies lighting lanterns and decorating a makeshift Christmas tree together.",
+      "An aerial perspective over the battlefield, highlighting the contrast of dark mud and bright candlelight as thousands of troops mingle peacefully under a grey winter sky.",
+      "A solemn interior of a Vatican hall, Pope Benedict XV standing before a large map, gesturing a cease‑fire proposal while distant war leaders in dark suits look away.",
+      "A dimly lit diplomatic conference room, with empty chairs around a long table and a solitary parchment marked 'Cease‑fire' left untouched, symbolizing rejected papal appeal.",
+      "A muddy trench cross‑section showing exhausted soldiers huddled in cold, their faces hidden, surrounded by rain‑filled shells and stagnant water after four months of fighting.",
+      "A German trench illuminated by flickering candles, a small pine tree adorned with tinsel, and soldiers singing carols while holding a handwritten promise of non‑engagement.",
+      "A close‑up of a candle‑lit German trench from behind, showing the silhouette of a soldier placing a wreath on a makeshift tree, with other troops listening to a distant carol.",
+      "A side view of the same German trench, focusing on a wooden sign reading 'No fire unless fired upon' beside a glowing Christmas tree, with snow lightly falling.",
+      "Morning light over a no‑man’s‑land where soldiers from both sides emerge from trenches, exchanging wrapped parcels and jointly covering fallen comrades in shallow graves.",
+      "A wide‑angle of the same dawn scene, now showing a improvised football match between British and German troops using a battered leather ball amidst the snow‑covered battlefield.",
+      "A dim command bunker interior where stern officers stare at a map, their faces grim as they receive reports of the unauthorized truce, conveying disapproval.",
+      "A stark war office with a large, unlit candle on a desk, officers turning away from a photograph of the Christmas truce, indicating the cease‑fire’s brief duration.",
+      "A reflective scene of a quiet trench at sunset, soldiers from opposing sides sitting back‑to‑back, recognizing their shared humanity, with soft light filtering through barbed wire.",
+      "A rear‑view of the same trench gathering, focusing on the backs of soldiers holding hands across the divide, a faint glow of a distant explosion behind them, emphasizing unity.",
+      "A stylized illustration of a snowy industrial complex, nine skiers in winter gear racing toward a partially destroyed mid‑war factory, hinting at the next recorded event."
+    ],
+    "ai_prompts_done": [
+      "A wide view of a snowy Western Front trench line at dusk, with British and German soldiers emerging from opposite sides, laying down rifles and sharing a modest Christmas feast among the ruins.",
+      "A panoramic scene of the same trench network from a higher angle, showing soldiers of both armies lighting lanterns and decorating a makeshift Christmas tree together.",
+      "An aerial perspective over the battlefield, highlighting the contrast of dark mud and bright candlelight as thousands of troops mingle peacefully under a grey winter sky.",
+      "A solemn interior of a Vatican hall, Pope Benedict XV standing before a large map, gesturing a cease‑fire proposal while distant war leaders in dark suits look away.",
+      "A dimly lit diplomatic conference room, with empty chairs around a long table and a solitary parchment marked 'Cease‑fire' left untouched, symbolizing rejected papal appeal.",
+      "A muddy trench cross‑section showing exhausted soldiers huddled in cold, their faces hidden, surrounded by rain‑filled shells and stagnant water after four months of fighting.",
+      "A German trench illuminated by flickering candles, a small pine tree adorned with tinsel, and soldiers singing carols while holding a handwritten promise of non‑engagement.",
+      "A close‑up of a candle‑lit German trench from behind, showing the silhouette of a soldier placing a wreath on a makeshift tree, with other troops listening to a distant carol.",
+      "A side view of the same German trench, focusing on a wooden sign reading 'No fire unless fired upon' beside a glowing Christmas tree, with snow lightly falling.",
+      "Morning light over a no‑man’s‑land where soldiers from both sides emerge from trenches, exchanging wrapped parcels and jointly covering fallen comrades in shallow graves.",
+      "A wide‑angle of the same dawn scene, now showing a improvised football match between British and German troops using a battered leather ball amidst the snow‑covered battlefield.",
+      "A dim command bunker interior where stern officers stare at a map, their faces grim as they receive reports of the unauthorized truce, conveying disapproval.",
+      "A stark war office with a large, unlit candle on a desk, officers turning away from a photograph of the Christmas truce, indicating the cease‑fire’s brief duration.",
+      "A reflective scene of a quiet trench at sunset, soldiers from opposing sides sitting back‑to‑back, recognizing their shared humanity, with soft light filtering through barbed wire.",
+      "A rear‑view of the same trench gathering, focusing on the backs of soldiers holding hands across the divide, a faint glow of a distant explosion behind them, emphasizing unity.",
+      "A stylized illustration of a snowy industrial complex, nine skiers in winter gear racing toward a partially destroyed mid‑war factory, hinting at the next recorded event."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of a snowy Western Front trench line at dusk, with British and Germa"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic scene of the same trench network from a higher angle, showing soldie"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial perspective over the battlefield, highlighting the contrast of dark mu"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn interior of a Vatican hall, Pope Benedict XV standing before a large ma"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit diplomatic conference room, with empty chairs around a long table an"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A muddy trench cross‑section showing exhausted soldiers huddled in cold, their f"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A German trench illuminated by flickering candles, a small pine tree adorned wit"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of a candle‑lit German trench from behind, showing the silhouette of "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of the same German trench, focusing on a wooden sign reading 'No fir"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Morning light over a no‑man’s‑land where soldiers from both sides emerge from tr"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide‑angle of the same dawn scene, now showing a improvised football match bet"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dim command bunker interior where stern officers stare at a map, their faces g"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stark war office with a large, unlit candle on a desk, officers turning away f"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A reflective scene of a quiet trench at sunset, soldiers from opposing sides sit"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rear‑view of the same trench gathering, focusing on the backs of soldiers hold"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stylized illustration of a snowy industrial complex, nine skiers in winter gea"
+      }
+    ],
+    "image_queries_done": [
+      "British and German soldiers Christmas truce",
+      "Vatican peace proposal",
+      "muddy trench soldiers freezing",
+      "German trench candle Christmas tree",
+      "soldiers exchanging gifts morning",
+      "soldiers playing football trench",
+      "military commanders disapproving truce",
+      "enemy soldiers sharing humanity",
+      "품질 파이프라인: 위키 인용구",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people",
+      "Germany skyline",
+      "Germany nature",
+      "Germany tradition"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Harold Burge Robson",
+        "license": "Public domain",
+        "title": "Christmas Truce 1914 IWM Q 50719.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "DeFacto",
+        "license": "CC BY-SA 4.0",
+        "title": "Christmas Truce 1914 Memorial.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_Memorial.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Ariel Varges",
+        "license": "Public domain",
+        "title": "Christmas day football WWI 1915.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christmas_day_football_WWI_1915.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1063_영국·독일.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1063_영국·독일.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "NwGDyo1GC48",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-19T09:26:09.456859+09:00"
   },
   {
     "country": "노르웨이",
@@ -123573,7 +123792,7 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 9개 / 자료 Norwegian_heavy_water_sabotage",
     "confidence": "source",
     "created_at": "2026-12-19T00:06:17+00:00",
-    "narration": "1943년 2월 27일 밤, 노르웨이 특공대원 아홉 명이 독일이 점령한 발전소에 숨어들어 중수 생산 설비를 부쉈습니다. 중수는 핵반응 속도를 조절하는 물질인데, 이 공장은 유럽에서 중수를 대량으로 만드는 유일한 곳이었습니다. 독일은 1940년 노르웨이를 점령한 뒤 이 공장의 생산을 늘리게 했습니다. 연합군은 독일이 핵폭탄 개발에서 앞설까 걱정했습니다. 첫 시도는 참담했습니다. 1942년 11월 영국 특공대 34명을 태운 글라이더 작전은 전원이 붙잡히거나 숨졌습니다. 그래서 이번에는 스키를 타는 노르웨이인들이 몰래 들어가기로 했습니다. 그들은 반쯤 언 강을 건너 150m 가까운 절벽을 올라 협곡으로 공장에 들어갔고, 총 한 발 쏘지 않고 폭약을 설치했습니다. 그 일이 독일의 핵 개발을 늦췄다는 걸 대원들은 훗날에야 알았습니다.",
+    "narration": "1943년 2월 27일 밤, 노르웨이 특공대원 아홉 명이 독일이 점령한 발전소에 숨어들어 중수 생산 설비를 부쉈습니다. 중수는 핵반응 속도를 조절하는 물질인데, 이 공장은 유럽에서 중수를 대량으로 만드는 유일한 곳이었습니다. 독일은 1940년 노르웨이를 점령한 뒤 이 공장의 생산을 늘리게 했습니다. 연합군은 독일이 핵폭탄 개발에서 앞설까 걱정했습니다. 첫 시도는 참담했습니다. 1942년 11월 영국 특공대 34명을 태운 글라이더 작전은 전원이 붙잡히거나 숨졌습니다. 그래서 이번에는 스키를 타는 노르웨이인들이 몰래 들어가기로 했습니다. 그들은 반쯤 언 강을 건너 150m 가까운 절벽을 올라 협곡으로 공장에 들어갔고, 총 한 발 쏘지 않고 폭약을 설치했습니다. 그 일이 독일의 핵 개발을 늦췄다는 걸 대원들은 훗날에야 알았습니다. 사건 파일, 열 번째 기록이었습니다. 다음 기록도 이어집니다.",
     "status": "scripted",
     "review_ok": true,
     "purpose": "핵폭탄 재료를 막은 스키 특공대",
@@ -123622,7 +123841,14 @@
       "glider raid 1942",
       "Norwegian ski commandos",
       "explosives placed without gun",
-      "delayed German nuclear program"
+      "delayed German nuclear program",
+      "품질 파이프라인: 위키 인용구",
+      "Norway landmark",
+      "Norway culture",
+      "Norway street",
+      "Norway people",
+      "Norway skyline",
+      "Norway nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -123630,6 +123856,119 @@
       "중수공장",
       "핵개발방해",
       "스키작전"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-19",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "노르웨이 특공대 9명, 베모르크 공장, 날짜·작전명·중수의 역할 등 구체적 정보가 풍부하고, 해당 사건이 노르웨이·독일 전쟁 상황에 특화돼 있어 독창성이 높으며, 위키피디아·역사 문서와 일치해 신뢰성이 높다.",
+      "avg": 9.0,
+      "flags": []
+    },
+    "series_no": 10,
+    "series_base": "1943년 2월 27일 밤, 노르웨이 특공대원 아홉 명이 독일이 점령한 발전소에 숨어들어 중수 생산 설비를 부쉈습니다. 중수는 핵반응 속도를 조절하는 물질인데, 이 공장은 유럽에서 중수를 대량으로 만드는 유일한 곳이었습니다. 독일은 1940년 노르웨이를 점령한 뒤 이 공장의 생산을 늘리게 했습니다. 연합군은 독일이 핵폭탄 개발에서 앞설까 걱정했습니다. 첫 시도는 참담했습니다. 1942년 11월 영국 특공대 34명을 태운 글라이더 작전은 전원이 붙잡히거나 숨졌습니다. 그래서 이번에는 스키를 타는 노르웨이인들이 몰래 들어가기로 했습니다. 그들은 반쯤 언 강을 건너 150m 가까운 절벽을 올라 협곡으로 공장에 들어갔고, 총 한 발 쏘지 않고 폭약을 설치했습니다. 그 일이 독일의 핵 개발을 늦췄다는 걸 대원들은 훗날에야 알았습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1064_노르웨이_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1064_노르웨이_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A moonlit Norwegian mountain ridge in February 1943, nine shadowy saboteurs in winter uniforms crawling through a snow‑covered forest toward a dimly lit German‑occupied hydroelectric power plant entrance.",
+      "A low angle view of the same power plant courtyard, illuminated by faint lanterns, with nine Norwegian commandos slipping behind a rusted fence under a starry sky.",
+      "From above, a night aerial perspective shows nine figures moving stealthily along the riverbank toward the industrial complex, their breath visible in the cold air.",
+      "An interior shot of the massive heavy‑water production hall, rows of large cylindrical reactors glowing faintly, highlighting its unique status as Europe's sole large‑scale deuterium plant in 1943.",
+      "A wide view of the plant's towering concrete structures and massive pipes, with a single German guard patrolling the perimeter, emphasizing the facility's strategic importance.",
+      "A 1940s German military convoy driving through fjord‑lined valleys toward the power plant, soldiers unloading equipment as snow begins to fall.",
+      "A German engineer in a gray uniform overseeing the expansion of the plant, pointing at schematics beside a massive turbine under overcast skies.",
+      "A dimly lit Allied command room in London, officers gathered around a map of Norway, their faces tense as they discuss the fear of German atomic progress.",
+      "A 1942 British glider descending silently over a snow‑covered valley, with thirty‑four airborne commandos visible inside, their silhouettes against the frosted windows.",
+      "A grim scene of captured British commandos in German prison cells, frost on the bars, illustrating the failed glider operation.",
+      "A group of Norwegian ski troops in dark woolen gear, poised at the edge of a frozen river, preparing to glide silently toward the target.",
+      "A dramatic shot of skiers climbing a steep, icy cliff beside a half‑frozen river, their ropes and crampons barely visible as they approach a hidden factory entrance.",
+      "From behind the skiers, a view of the narrow gorge leading to the plant, with snow swirling and a faint glow from interior windows.",
+      "A close‑up (but not of faces) of a hand‑free explosive charge being placed on a massive pipe, the surrounding metal gleaming under a weak lantern light.",
+      "A wide night scene of the plant after the sabotage, smoke billowing from damaged reactors, German alarms flashing, while the Norwegian saboteurs retreat into the darkness.",
+      "An archival‑style document table with aged paper, a faded photograph of the power plant, and a handwritten note indicating \"Record 10\" beside a candle flickering in a dimly lit room."
+    ],
+    "ai_prompts_done": [
+      "A moonlit Norwegian mountain ridge in February 1943, nine shadowy saboteurs in winter uniforms crawling through a snow‑covered forest toward a dimly lit German‑occupied hydroelectric power plant entrance.",
+      "A low angle view of the same power plant courtyard, illuminated by faint lanterns, with nine Norwegian commandos slipping behind a rusted fence under a starry sky.",
+      "From above, a night aerial perspective shows nine figures moving stealthily along the riverbank toward the industrial complex, their breath visible in the cold air.",
+      "An interior shot of the massive heavy‑water production hall, rows of large cylindrical reactors glowing faintly, highlighting its unique status as Europe's sole large‑scale deuterium plant in 1943.",
+      "A wide view of the plant's towering concrete structures and massive pipes, with a single German guard patrolling the perimeter, emphasizing the facility's strategic importance.",
+      "A 1940s German military convoy driving through fjord‑lined valleys toward the power plant, soldiers unloading equipment as snow begins to fall.",
+      "A German engineer in a gray uniform overseeing the expansion of the plant, pointing at schematics beside a massive turbine under overcast skies.",
+      "A dimly lit Allied command room in London, officers gathered around a map of Norway, their faces tense as they discuss the fear of German atomic progress.",
+      "A 1942 British glider descending silently over a snow‑covered valley, with thirty‑four airborne commandos visible inside, their silhouettes against the frosted windows."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A moonlit Norwegian mountain ridge in February 1943, nine shadowy saboteurs in w"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low angle view of the same power plant courtyard, illuminated by faint lantern"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From above, a night aerial perspective shows nine figures moving stealthily alon"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An interior shot of the massive heavy‑water production hall, rows of large cylin"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of the plant's towering concrete structures and massive pipes, with "
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1940s German military convoy driving through fjord‑lined valleys toward the po"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A German engineer in a gray uniform overseeing the expansion of the plant, point"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit Allied command room in London, officers gathered around a map of Nor"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 1942 British glider descending silently over a snow‑covered valley, with thirt"
+      }
+    ],
+    "image_wait": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [10, 11] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEHOLDER=1)"
   }
 ]
