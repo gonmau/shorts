@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19 02:53",
- "channel_videos": 293,
- "normal": 233,
- "rap": 27,
- "both": 23,
+ "updated": "2026-12-20 02:16",
+ "channel_videos": 301,
+ "normal": 236,
+ "rap": 30,
+ "both": 26,
  "privacy": {
-  "public": 255,
-  "private": 2,
+  "public": 260,
+  "private": 4,
   "?": 4
  },
  "rows": [
@@ -2651,7 +2651,7 @@
     "privacy": "public",
     "date": "2026-12-08",
     "views": null,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2856,6 +2856,14 @@
     "date": "2026-12-12",
     "views": null,
     "missing": false
+   },
+   "rap": {
+    "idx": 1066,
+    "id": "aLHmUibUyxE",
+    "privacy": "public",
+    "date": "2026-12-19",
+    "views": null,
+    "missing": false
    }
   },
   {
@@ -2976,6 +2984,14 @@
     "date": "2026-12-17",
     "views": null,
     "missing": false
+   },
+   "rap": {
+    "idx": 1068,
+    "id": "Ov9hScMgX_M",
+    "privacy": "private",
+    "date": "2026-12-19",
+    "views": null,
+    "missing": false
    }
   },
   {
@@ -3037,17 +3053,67 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1062,
+   "title": "56시간 만에 터졌지만 세 명 모두 귀환",
+   "normal": {
+    "idx": 1062,
+    "id": "mWyDlnoLfX8",
+    "privacy": "public",
+    "date": "2026-12-19",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1063,
+   "title": "적끼리 총 내려놓은 10만 명의 크리스마스",
+   "normal": {
+    "idx": 1063,
+    "id": "NwGDyo1GC48",
+    "privacy": "private",
+    "date": "2026-12-19",
+    "views": null,
+    "missing": false
+   },
+   "rap": {
+    "idx": 1069,
+    "id": "J-yd-T__W0U",
+    "privacy": "public",
+    "date": "2026-12-19",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1064,
+   "title": "스키 탄 아홉 명이 중수 공장 파괴",
+   "normal": {
+    "idx": 1064,
+    "id": "nTxsQxdiXZU",
+    "privacy": "public",
+    "date": "2026-12-19",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
    550,
    919,
+   960,
    1022,
    1026
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "5Nj3mX3ZTXI",
+    "title": "영국·독일 적끼리 총 내려놓은 랩으로 듣는 이야기",
+    "privacy": "private"
+   },
    {
     "id": "YTsDJWZskQs",
     "title": "김리 글라이더 — 연료 없이 날아간 여객기 | 그 뒤에 숨은 이야기",
