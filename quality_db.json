@@ -11243,7 +11243,7 @@
       "korean_view": "달로 가던 우주선이 망가졌을 때 지상팀이 살려 낸 6일",
       "interest": 9
     },
-    "stage": "critique",
+    "stage": "finalize",
     "status": "active",
     "tries": {},
     "created": "2026-12-19T09:03:50",
@@ -11318,13 +11318,32 @@
       "purpose": "달로 가던 우주선이 망가졌을 때 지상팀이 살려 낸 6일",
       "viewer_question": "",
       "feeling": "",
-      "human_detail": ""
+      "human_detail": "",
+      "hook_id": "c40",
+      "turn_id": "c43",
+      "core_ids": [
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
+      ],
+      "avoid": []
     },
     "scenario": [],
     "narration": "아폴로 13호는 발사 56시간 만에 산소탱크가 폭발했지만, 우주비행사 세 명은 6일 만에 모두 살아 돌아왔습니다. 폭발 한 시간 뒤 관제센터는 승무원들을 달 착륙선으로 옮겨 그 안의 산소를 쓰게 했습니다. 착륙선을 구명보트로 쓴 것입니다. 그런데 사람이 내쉬는 이산화탄소를 걸러 내는 수산화리튬 필터가 사령선의 네모난 모양이라 착륙선의 둥근 구멍에 맞지 않았습니다. 휴스턴의 엔지니어들은 네모난 못을 둥근 구멍에 끼우는 방법을 짜냈습니다. 비행사들은 그대로 필터를 이어 붙여 공기를 지켰습니다. 우주선은 달에서 254km까지 다가갔지만 착륙은 포기했습니다. 4월 17일 승무원들은 태평양에 내렸습니다. 원인은 사고 전 시험에서 탱크를 밤새 가열하다 전선 절연이 손상된 것이었습니다. NASA는 이 임무를 성공한 실패라고 부릅니다.",
     "script_issues": [],
     "manual_verified": true,
-    "manual": true
+    "manual": true,
+    "sources": [
+      {
+        "lang": "en",
+        "title": "Apollo_13",
+        "url": "https://en.wikipedia.org/wiki/Apollo_13",
+        "text": "an oxygen tank explosion almost 56 hours into the flight forced the crew to abandon all thoughts of reaching the moon safely splashed down ... on April 17, 1970 ... bringing a six-day mission One hour after the explosion, mission control instructed the crew to move to the LM, which had sufficient oxygen, and use it as a lifeboat. The square lithium hydroxide canisters from the CM were not compatible with the round openings in the LM environmental system support staff in Houston devised a method for fitting a 'square peg in a round hole.' Closest approach 254 kilometers (137 nmi) On April 17, t"
+      }
+    ]
   },
   {
     "id": 64,
@@ -11336,7 +11355,7 @@
       "korean_view": "적끼리 총을 내려놓았던 하루",
       "interest": 9
     },
-    "stage": "critique",
+    "stage": "finalize",
     "status": "active",
     "tries": {},
     "created": "2026-12-19T09:03:50",
@@ -11397,13 +11416,32 @@
       "purpose": "적끼리 총을 내려놓았던 하루",
       "viewer_question": "",
       "feeling": "",
-      "human_detail": ""
+      "human_detail": "",
+      "hook_id": "c40",
+      "turn_id": "c43",
+      "core_ids": [
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
+      ],
+      "avoid": []
     },
     "scenario": [],
     "narration": "1914년 12월 24일, 서부전선에서 영국군과 독일군 약 10만 명이 총을 내려놓고 크리스마스를 보냈습니다. 몇 주 전 교황 베네딕토 15세가 휴전을 제안했지만 각국 정부는 받아들이지 않았습니다. 전쟁이 시작된 지 넉 달, 병사들은 진흙탕 참호에서 동상에 시달리고 있었습니다. 독일 참호에서 촛불과 크리스마스 트리, 캐럴이 흘러나왔고, 독일군은 쏘지 않으면 쏘지 않겠다고 약속했습니다. 아침이 되자 병사들은 참호에서 나와 무인지대에서 선물을 나누고 전사자를 함께 묻었습니다. 축구를 했다는 기록도 남아 있습니다. 하지만 군 지휘부는 이 일을 반기지 않았고, 휴전은 오래가지 못했습니다. 전쟁을 멈출 힘은 없었어도, 병사들은 적도 같은 사람이라는 걸 확인한 하루였습니다.",
     "script_issues": [],
     "manual_verified": true,
-    "manual": true
+    "manual": true,
+    "sources": [
+      {
+        "lang": "en",
+        "title": "Christmas_truce",
+        "url": "https://en.wikipedia.org/wiki/Christmas_truce",
+        "text": "The Christmas truce was a series of widespread, unofficial ceasefires that took place between 24 and 26 December 1914. About 100,000 British and German troops were involved. Pope Benedict XV, on 7 December 1914, had begged for an ... the other nations in the war did not [agree] The war had been raging for 4 months and 3 weeks ... endured frostbite The Germans placed candles on their trenches and on Christmas trees ... The Germans promised that if the British did not fire on them, they would not fire back. soldiers meeting in no man's land, exchanging gifts ... Germans and British holding joint"
+      }
+    ]
   },
   {
     "id": 65,
@@ -11415,7 +11453,7 @@
       "korean_view": "핵폭탄 재료를 막은 스키 특공대",
       "interest": 9
     },
-    "stage": "critique",
+    "stage": "finalize",
     "status": "active",
     "tries": {},
     "created": "2026-12-19T09:03:50",
@@ -11490,12 +11528,31 @@
       "purpose": "핵폭탄 재료를 막은 스키 특공대",
       "viewer_question": "",
       "feeling": "",
-      "human_detail": ""
+      "human_detail": "",
+      "hook_id": "c40",
+      "turn_id": "c43",
+      "core_ids": [
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
+      ],
+      "avoid": []
     },
     "scenario": [],
     "narration": "1943년 2월 27일 밤, 노르웨이 특공대원 아홉 명이 독일이 점령한 발전소에 숨어들어 중수 생산 설비를 부쉈습니다. 중수는 핵반응 속도를 조절하는 물질인데, 이 공장은 유럽에서 중수를 대량으로 만드는 유일한 곳이었습니다. 독일은 1940년 노르웨이를 점령한 뒤 이 공장의 생산을 늘리게 했습니다. 연합군은 독일이 핵폭탄 개발에서 앞설까 걱정했습니다. 첫 시도는 참담했습니다. 1942년 11월 영국 특공대 34명을 태운 글라이더 작전은 전원이 붙잡히거나 숨졌습니다. 그래서 이번에는 스키를 타는 노르웨이인들이 몰래 들어가기로 했습니다. 그들은 반쯤 언 강을 건너 150m 가까운 절벽을 올라 협곡으로 공장에 들어갔고, 총 한 발 쏘지 않고 폭약을 설치했습니다. 그 일이 독일의 핵 개발을 늦췄다는 걸 대원들은 훗날에야 알았습니다.",
     "script_issues": [],
     "manual_verified": true,
-    "manual": true
+    "manual": true,
+    "sources": [
+      {
+        "lang": "en",
+        "title": "Norwegian_heavy_water_sabotage",
+        "url": "https://en.wikipedia.org/wiki/Norwegian_heavy_water_sabotage",
+        "text": "On the evening of February 27, 1943, nine Norwegian commandos infiltrated the German-held Vemork plant the only facility in Europe producing heavy water ... a 'neutron moderator' that enhances nuclear reactions Following Germany's invasion of Norway in April 1940, the Germans took control ... forced the plant workers to increase the production of heavy water The Allies ... were increasingly worried that Germany may be ahead in the race. Operation Freshman in November 1942 ... a 34-man team of British commandos ... every single glider-borne paratrooper was either captured or killed The lightly "
+      }
+    ]
   }
 ]
