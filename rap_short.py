@@ -526,16 +526,20 @@ def flow(a):
     import os as _os; _USED.clear()
     print(f"음성 설정: 엔진={_os.environ.get('RAP_TTS') or 'supertonic'} · Supertonic 목소리={_os.environ.get('SUPERTONIC_VOICE_KO') or '기본'} · Edge 목소리={_os.environ.get('TTS_EDGE_VOICE') or '기본'}")
     def word_audio(w, acc=(0, 0, 0)):
-        if (w, acc) in cache: return cache[(w, acc)]
+        _vk = _os.environ.get("SUPERTONIC_VOICE_KO") or ""
+        if (w, acc, _vk) in cache: return cache[(w, acc, _vk)]
         raw = work / f"w{len(cache):03d}.wav"; synth_word(w, raw, *acc)
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-62dB,areverse,apad=pad_dur=0.05,aresample=%d" % sr,
                               "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
         x = np.frombuffer(pcm, dtype=np.float32).copy()
         if len(x) < 0.09 * sr: print(f"  ⚠ 단어 음성이 거의 비었음(무음 처리됨): {w!r} {len(x)/sr:.2f}초")
-        cache[(w, acc)] = x; return x
+        cache[(w, acc, _vk)] = x; return x
     mix = bool(getattr(a, "mix", False))
     if mix: print("랩 방식: 섞기(숫자 있는 줄·첫 줄·끝 줄은 단어별, 나머지는 한 줄씩 문장 흐름으로 번갈아)")
+    _duet = [v.strip() for v in (_os.environ.get("RAP_DUET") or "").split(",") if v.strip()]
+    if len(_duet) >= 2: print(f"혼성 랩: 줄마다 {_duet[0]}(남) / {_duet[1]}(여) 번갈아")
     for li, line in enumerate(lines):
+        if len(_duet) >= 2: _os.environ["SUPERTONIC_VOICE_KO"] = _duet[li % 2]
         if mix and _line_style(li, len(lines), line):            # 문장 흐름 줄: 문장 전체를 한 번에 읽혀 자연스럽게, 마디에 맞춰 속도만 조절
             x = word_audio(tts_text(line)); nat = len(x) / sr
             k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))
