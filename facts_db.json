@@ -124526,7 +124526,7 @@
     "confidence": "source",
     "created_at": "2026-12-17T01:13:09+00:00",
     "narration": "1961년 1월 24일, 하늘에서 B-52가 돌았다.\n3.8메가톤 수소폭탄 두 개, 배 속에 싣고 있었다.\n고도 10,000피트에서 스핀, 기체가 뒤집혔다.\n9,000피트에서 조종사가 탈출을 명령했다.\n스위치 하나, 딱 하나 남았다.\n스위치 하나, 터지기 직전이었다.\n스위치 하나가 마을을 지켰다.\n스위치 하나, 딱 하나 남았다.\n연료는 3분 만에 37,000파운드가 새어 나갔고,\n두 폭탄은 분리되며 발사 순서를 시작했다.\n안전장치는 제대로 작동하지 않았다.\n그중 하나는 안전 스위치 단 하나만 남았다.\n스위치 하나, 딱 하나 남았다.\n스위치 하나, 터지기 직전이었다.\n스위치 하나가 마을을 지켰다.\n스위치 하나, 딱 하나 남았다.\n담배와 목화밭 5.2제곱킬로미터에 폭탄이 흩어졌다.\n처리팀은 닿기 쉬운 것부터 하나씩 풀었다.\n스위치 하나, 딱 하나 남았다.",
-    "status": "scripted",
+    "status": "video_done",
     "purpose": "수소폭탄이 정말 터질 뻔했는지 궁금한 마음을 스위치 하나라는 사실로 풀어 줌",
     "feeling": "아찔함",
     "human_detail": "폭발까지 안전 스위치 하나만 남은 폭탄",
@@ -124634,6 +124634,163 @@
       "F2"
     ],
     "no_series": true,
-    "rap_hook_mode": true
+    "rap_hook_mode": true,
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the rural outskirts of Goldsboro, North Carolina on a clea"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective of the B-52 bomber trailing smoke as it crashes into a woo"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead shot of the wreckage plume rising from the B-52 crash site, illumina"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Two massive Mark 39 hydrogen bombs, each the size of a small car, positioned on "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up (but not facial) view of the bomb bays of a B-52, showing the two Mar"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The B-52 spiraling in a tight spin at 10,000 feet, captured from a side angle wi"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A view from behind the pilot's seat looking out over the instrument panel as the"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic side view of the B-52's tail section descending rapidly, smoke traili"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A ground-level scene of fuel hoses rupturing, with a torrent of dark liquid gush"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Two Mark 39 bombs separating mid‑air, each with a faint plume of vapor as safety"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An angled view of the bomb separation sequence, showing the bombs tumbling away "
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective of the two bombs descending toward the countryside, their "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "One of the bombs descending with a single safety switch still engaged, highlight"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a 5.2‑square‑kilometer patch of tobacco and cotton fields do"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An elevated shot of the bomb‑squad moving methodically through the fields, setti"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle scene of the bomb‑squad using remote robots to disarm a bomb near a"
+      }
+    ],
+    "image_queries_done": [
+      "Goldsboro North Carolina crash site",
+      "Mark 39 hydrogen bomb",
+      "B-52 bomber cockpit",
+      "aircraft fuel leak",
+      "bomb safety mechanism failure",
+      "single safety switch",
+      "explosive ordnance disposal team",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature",
+      "United States tradition",
+      "United States travel"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio/1067_rap_v2.mp3",
+    "timing_path_v2": "audio/1067_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Pithon314",
+        "license": "CC0",
+        "title": "1961 Goldsboro B-52 Crash Easement.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:1961_Goldsboro_B-52_Crash_Easement.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "RJHaas",
+        "license": "CC BY-SA 3.0",
+        "title": "1961 Goldsboro B-52 crash sign - \"Nuclear Mishap\" marker in Eureka, NC (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:1961_Goldsboro_B-52_crash_sign_-_%22Nuclear_Mishap%22_marker_in_Eureka,_NC_(cropped).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "United States Air Force",
+        "license": "Public domain",
+        "title": "Goldsboro-B-52 buried bomb.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Goldsboro-B-52_buried_bomb.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1067_미국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1067_미국_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/1067_미국.mp4",
+    "youtube_id": "2NzvVYy67aA",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-19T16:11:20.644008+09:00"
   }
 ]
