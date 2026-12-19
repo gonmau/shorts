@@ -123425,8 +123425,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 9개 / 자료 Apollo_13",
     "confidence": "source",
     "created_at": "2026-12-19T00:05:47+00:00",
-    "narration": "아폴로 13호는 발사 56시간 만에 산소탱크가 폭발했지만, 우주비행사 세 명은 6일 만에 모두 살아 돌아왔습니다. 폭발 한 시간 뒤 관제센터는 승무원들을 달 착륙선으로 옮겨 그 안의 산소를 쓰게 했습니다. 착륙선을 구명보트로 쓴 것입니다. 그런데 사람이 내쉬는 이산화탄소를 걸러 내는 수산화리튬 필터가 사령선의 네모난 모양이라 착륙선의 둥근 구멍에 맞지 않았습니다. 휴스턴의 엔지니어들은 네모난 못을 둥근 구멍에 끼우는 방법을 짜냈습니다. 비행사들은 그대로 필터를 이어 붙여 공기를 지켰습니다. 우주선은 달에서 254km까지 다가갔지만 착륙은 포기했습니다. 4월 17일 승무원들은 태평양에 내렸습니다. 원인은 사고 전 시험에서 탱크를 밤새 가열하다 전선 절연이 손상된 것이었습니다. NASA는 이 임무를 성공한 실패라고 부릅니다. 사건 파일, 열한 번째 기록이었습니다. 다음 기록도 이어집니다.",
-    "status": "scripted",
+    "narration": "아폴로 13호는 발사 56시간 만에 산소탱크가 폭발했지만, 우주비행사 세 명은 6일 만에 모두 살아 돌아왔습니다. 폭발 한 시간 뒤 관제센터는 승무원들을 달 착륙선으로 옮겨 그 안의 산소를 쓰게 했습니다. 착륙선을 구명보트로 쓴 것입니다. 그런데 사람이 내쉬는 이산화탄소를 걸러 내는 수산화리튬 필터가 사령선의 네모난 모양이라 착륙선의 둥근 구멍에 맞지 않았습니다. 휴스턴의 엔지니어들은 네모난 못을 둥근 구멍에 끼우는 방법을 짜냈습니다. 비행사들은 그대로 필터를 이어 붙여 공기를 지켰습니다. 우주선은 달에서 254km까지 다가갔지만 착륙은 포기했습니다. 4월 17일 승무원들은 태평양에 내렸습니다. 원인은 사고 전 시험에서 탱크를 밤새 가열하다 전선 절연이 손상된 것이었습니다. NASA는 이 임무를 성공한 실패라고 부릅니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "달로 가던 우주선이 망가졌을 때 지상팀이 살려 낸 6일",
     "feeling": "",
@@ -123503,10 +123503,6 @@
     "series_base": "아폴로 13호는 발사 56시간 만에 산소탱크가 폭발했지만, 우주비행사 세 명은 6일 만에 모두 살아 돌아왔습니다. 폭발 한 시간 뒤 관제센터는 승무원들을 달 착륙선으로 옮겨 그 안의 산소를 쓰게 했습니다. 착륙선을 구명보트로 쓴 것입니다. 그런데 사람이 내쉬는 이산화탄소를 걸러 내는 수산화리튬 필터가 사령선의 네모난 모양이라 착륙선의 둥근 구멍에 맞지 않았습니다. 휴스턴의 엔지니어들은 네모난 못을 둥근 구멍에 끼우는 방법을 짜냈습니다. 비행사들은 그대로 필터를 이어 붙여 공기를 지켰습니다. 우주선은 달에서 254km까지 다가갔지만 착륙은 포기했습니다. 4월 17일 승무원들은 태평양에 내렸습니다. 원인은 사고 전 시험에서 탱크를 밤새 가열하다 전선 절연이 손상된 것이었습니다. NASA는 이 임무를 성공한 실패라고 부릅니다.",
     "series_stamped": true,
     "cta_text": "다음 사건 기록도 이어집니다",
-    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1062_미국_v2.mp3",
-    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1062_미국_v2_timing.json",
-    "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done",
     "ai_prompts": [
       "A wide view of the Apollo 13 spacecraft silhouetted against the blackness of space, with a faint orange explosion plume near its service module, seen from a distance as the three astronauts float inside, 56 hours after launch.",
       "The same Apollo 13 command module drifting in orbit, illuminated by Earthlight, showing the damaged service module with a glowing crack, the crew visible through the windows, six days before splashdown.",
@@ -123525,25 +123521,185 @@
       "A NASA briefing room with a large screen displaying the Apollo 13 mission timeline, officials nodding as they label the mission a \"successful failure\" in a report.",
       "A dimly lit archive room with a stack of classified folders labeled \"Mission 13\" and a single file marked \"Record 11\", the camera pulling back to reveal more files awaiting review."
     ],
-    "image_wait": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
+    "narration_original": "아폴로 13호는 발사 56시간 만에 산소탱크가 폭발했지만, 우주비행사 세 명은 6일 만에 모두 살아 돌아왔습니다. 폭발 한 시간 뒤 관제센터는 승무원들을 달 착륙선으로 옮겨 그 안의 산소를 쓰게 했습니다. 착륙선을 구명보트로 쓴 것입니다. 그런데 사람이 내쉬는 이산화탄소를 걸러 내는 수산화리튬 필터가 사령선의 네모난 모양이라 착륙선의 둥근 구멍에 맞지 않았습니다. 휴스턴의 엔지니어들은 네모난 못을 둥근 구멍에 끼우는 방법을 짜냈습니다. 비행사들은 그대로 필터를 이어 붙여 공기를 지켰습니다. 우주선은 달에서 254km까지 다가갔지만 착륙은 포기했습니다. 4월 17일 승무원들은 태평양에 내렸습니다. 원인은 사고 전 시험에서 탱크를 밤새 가열하다 전선 절연이 손상된 것이었습니다. NASA는 이 임무를 성공한 실패라고 부릅니다. 사건 파일, 열한 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "fact_verifiability": "user",
+    "fact_risk": "user-reviewed",
+    "fact_applied": true,
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1062_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1062_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts_done": [
+      "A wide view of the Apollo 13 spacecraft silhouetted against the blackness of space, with a faint orange explosion plume near its service module, seen from a distance as the three astronauts float inside, 56 hours after launch.",
+      "The same Apollo 13 command module drifting in orbit, illuminated by Earthlight, showing the damaged service module with a glowing crack, the crew visible through the windows, six days before splashdown.",
+      "A distant shot of the Apollo 13 capsule re-entering Earth's atmosphere, fiery streak trailing behind, the three astronauts inside braced for landing after their harrowing mission.",
+      "Mission control room in Houston at night, large screens showing the lunar module interior, engineers directing the crew to transfer into the LM, with a faint view of the LM's open hatch and oxygen lines.",
+      "The lunar module repurposed as a lifeboat, floating in microgravity with its descent stage attached, cables and hoses connecting to the command module, seen from a side angle.",
+      "Close-up of a square lithium hydroxide canister from the command module placed awkwardly against the round opening of the lunar module's environmental system, highlighted by floating tools.",
+      "Engineers in the control center sketching a makeshift adapter, a 3D model of a square filter being fitted into a circular port, with schematics projected on a wall.",
+      "A view of the lunar module's circular air vent with a custom-fabricated adapter attaching the square filter, illuminated by cabin lights, showing the improvised solution in action.",
+      "Houston engineers gathered around a large table, building a wooden wedge and duct tape solution to fit the square filter into the round hole, with coffee cups and schematics scattered.",
+      "Astronauts inside the lunar module, backs to the camera, attaching the improvised filter assembly to the air circulation system, their silhouettes highlighted by the module's interior lights.",
+      "The Apollo 13 spacecraft flying past the moon, a distance marker indicating 254 km from the lunar surface, with the moon's craters visible in the background and the LM detached.",
+      "A distant view of the Apollo 13 command module orbiting the moon at 254 km altitude, the lunar surface below, with the crew looking out, having decided to abort landing.",
+      "A wide ocean scene at sunrise, the Apollo 13 command module splashing down in the Pacific, a recovery ship approaching, with a flare lighting the water and crew emerging safely.",
+      "Engineers examining a damaged oxygen tank in a dimly lit test facility, showing heat-warped metal and frayed wiring, indicating the pre‑flight heating that caused insulation failure.",
+      "A NASA briefing room with a large screen displaying the Apollo 13 mission timeline, officials nodding as they label the mission a \"successful failure\" in a report.",
+      "A dimly lit archive room with a stack of classified folders labeled \"Mission 13\" and a single file marked \"Record 11\", the camera pulling back to reveal more files awaiting review."
     ],
-    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면"
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of the Apollo 13 spacecraft silhouetted against the blackness of spa"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same Apollo 13 command module drifting in orbit, illuminated by Earthlight, "
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant shot of the Apollo 13 capsule re-entering Earth's atmosphere, fiery st"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Mission control room in Houston at night, large screens showing the lunar module"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The lunar module repurposed as a lifeboat, floating in microgravity with its des"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close-up of a square lithium hydroxide canister from the command module placed a"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Engineers in the control center sketching a makeshift adapter, a 3D model of a s"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A view of the lunar module's circular air vent with a custom-fabricated adapter "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Houston engineers gathered around a large table, building a wooden wedge and duc"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Astronauts inside the lunar module, backs to the camera, attaching the improvise"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The Apollo 13 spacecraft flying past the moon, a distance marker indicating 254 "
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of the Apollo 13 command module orbiting the moon at 254 km altit"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide ocean scene at sunrise, the Apollo 13 command module splashing down in th"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Engineers examining a damaged oxygen tank in a dimly lit test facility, showing "
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A NASA briefing room with a large screen displaying the Apollo 13 mission timeli"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit archive room with a stack of classified folders labeled \"Mission 13\""
+      }
+    ],
+    "image_queries_done": [
+      "oxygen tank explosion",
+      "spacecraft control center",
+      "lunar module lifeboat",
+      "lithium hydroxide filter",
+      "square hole fitting",
+      "astronauts connecting filter",
+      "spacecraft near moon",
+      "April 17 return",
+      "heated oxygen tank test",
+      "Apollo 13 mission",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NASA",
+        "license": "Public domain",
+        "title": "Apollo 13-insignia.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Apollo_13-insignia.png",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NASA",
+        "license": "Public domain",
+        "title": "1970 Mission Control Apollo 13.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NASA",
+        "license": "Public domain",
+        "title": "ALSEP Ap13-70-HC-77.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ALSEP_Ap13-70-HC-77.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1062_미국.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1062_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "mWyDlnoLfX8",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-19T14:56:40.028833+09:00"
   },
   {
     "country": "영국·독일",
