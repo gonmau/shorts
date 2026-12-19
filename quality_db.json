@@ -11545,5 +11545,460 @@
   "manual_verified": true,
   "manual": true,
   "db_index": 1064
+ },
+ {
+  "id": 66,
+  "seed": {
+   "country": "미국",
+   "subject": "‘핵폭탄 낙하’ 사건, 1966년 팔로마레스 사건",
+   "wiki_title": "Palomares incident",
+   "ko_title": "팔로마레스 사고",
+   "korean_view": "스페인 해변에 핵탄두가 떨어졌다는 사실이 믿기 힘듭니다.",
+   "interest": 9
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-19T22:56:45+00:00",
+  "log": [
+   "2026-12-19T22:56:45+00:00 research ok",
+   "2026-12-19T22:56:47+00:00 factsheet ok",
+   "2026-12-19T22:57:07+00:00 angle ok",
+   "2026-12-19T22:57:16+00:00 scenario ok",
+   "2026-12-19T22:57:51+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "1966 Palomares accident",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/1966_Palomares_accident",
+    "text": "The Palomares accident occurred on 17 January 1966, when a United States Air Force B-52G bomber collided with a KC-135 tanker during mid-air refueling at 31,000 feet (9,450 m) over the Mediterranean Sea, near the Spanish village of Palomares in Almería province. The collision destroyed the tanker, killing all four crew members, and caused the bomber to break apart, resulting in the deaths of three of its seven crew members. The B-52G was participating in Operation Chrome Dome, a Cold War airborne alert mission involving continuous flights of nuclear-armed bombers. \nAt the time of the accident, the B-52G was carrying four B28FI Mod 2 Y1 thermonuclear bombs. Three of these bombs fell on land near Palomares; the conventional explosives in two detonated upon impact (there was no nuclear explosion triggered), dispersing plutonium and contaminating approximately 2 square kilometers (0.77 sq mi) of terrain. The fourth bomb fell into the Mediterranean Sea and was recovered intact after an extensive 80-day search involving the U.S. Navy and including the use of submersibles such as DSV Alvin. A local fisherman, Francisco Simó Orts, witnessed the bomb's descent into the sea and assisted in its recovery. \nIn response to the contamination, the U.S. and Spanish authorities conducted cleanup operations, removing approximately 1,750 tons of radioactive soil, which was shipped to the United States for disposal. Despite these efforts, residual contamination persisted, leading to ongoing monitoring and a 2015 agreement between Spain and the U.S. to further remediate the area. As of 2025, some contaminated land remains, and the cleanup has not been fully completed.   \nPolitically, the accident prompted Spain to ban U.S. flights carrying nuclear weapons over its territory. The Palomares accident, along with the similar 1968 Thule Air Base B-52 crash, contributed to the termination of Operation Chrome Dome. Despite its significance, the town of Palomares has no official monument commemorating the event, although a street named \"17 January 1966\" serves as a reminder.\n== Accident ==\nThe B-52G began its mission from Seymour Johnson Air Force Base, North Carolina, carrying four B28FI Mod 2 Y1 thermonuclear bombs on a Cold War airborne alert mission named Operation Chrome Dome. The flight plan took the aircraft east across the Atlantic Ocean and Mediterranean Sea towards the European borders of the Soviet Union before returning home. The lengthy flight required two mid-air refuelings over Spain.\nAt about 10:30 am on 17 January 1966, while flying at 31,000 feet (9,450 m), the bomber commenced its second aerial refueling with a KC-135 out of Morón Air Base in southern Spain. The B-52 pilot, Major Larry G. Messinger, later recalled,\nWe came in behind the tanker, and we were a little bit fast, and we started to overrun him a little bit. There is a procedure they have in refueling where if the boom operator feels that you're getting too close and it's a dangerous situation, he will call, \"Break away, break away, break away.\" There was no call for a break away, so we didn't see anything dangerous about the situation. But all of a sudden, all hell seemed to break loose.\nThe planes collided, with the nozzle of the refueling boom striking the top of the B-52 fuselage, breaking a longeron and snapping off the left wing, which resulted in an explosion that was witnessed by a second B-52 about a mile (1.6 km) away. All four men on the KC-135 and three of the seven men on the bomber were killed.\nThose killed in the tanker were boom operator Master Sergeant Lloyd Potolicchio, pilot Major Emil J. Chapla, co-pilot Captain Paul R. Lane, and navigator Captain Leo E. Simmons.\nOn board the bomber, navigator First Lieutenant Steven G. Montanus, electronic warfare officer First Lieutenant George J. Glessner, and gunner Technical Sergeant Ronald P. Snyder were killed. Montanus was seated on the lower deck of the main cockpit and was able to eject from the plane, but his parachute never opened. Glessner and Snyder were on the upper deck, near the point where the refueling boom struck the fuselage, and were not able to eject.\nFour of the seven crew members of the bomber managed to parachute to safety: in addition to pilot Major Messinger, aircraft commander Captain Charles F. Wendorf, copilot First Lieutenant Michael J. Rooney, and radar-navigator Captain Ivens Buchanan successfully bailed out. Buchanan received burns from the explosion and was unable to separate himself from his ejection seat, but he was nevertheless able to open his parachute, and survived the impact with the ground. The other three surviving crew members landed safely several miles out to sea.\nThe Palomares residents carried Buchanan to a local clinic, while Wendorf and Rooney were picked up at sea by the fishing boat Dorita. The last to be rescued was Messinger, who spent 45 minutes in the water before he was brought aboard the fishing boat Agustin y Rosa by Francisco Simó. All three me",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "1966년 1월 17일, 미국 공군 B‑52G 폭격기가 KC‑135 급유기와 충돌했다.",
+    "src": "S1",
+    "quote": "The Palomares accident occurred on 17 January 1966, when a United States Air Force B-52G bomber collided with a KC-135 tanker during mid-air refueling at 31,000 feet (9,450 m) over the Mediterranean Sea, near the Spanish village of Palomares.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "B‑52G는 작전명 ‘Chrome Dome’에 참여 중이었다.",
+    "src": "S1",
+    "quote": "The B-52G was participating in Operation Chrome Dome, a Cold War airborne alert mission involving continuous flights of nuclear-armed bombers.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "폭격기에는 B28FI Mod 2 Y1 열핵폭탄 4기가 탑재돼 있었다.",
+    "src": "S1",
+    "quote": "At the time of the accident, the B-52G was carrying four B28FI Mod 2 Y1 thermonuclear bombs.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "그 중 3기의 폭탄은 지상에 떨어졌으며, 2기의 일반 폭약이 폭발해 플루토늄이 2km²에 퍼졌다.",
+    "src": "S1",
+    "quote": "Three of these bombs fell on land near Palomares; the conventional explosives in two detonated upon impact (there was no nuclear explosion triggered), dispersing plutonium and contaminating approximately 2 square kilometers (0.77 sq mi) of terrain.",
+    "wow": true
+   },
+   {
+    "id": "c5",
+    "ko": "네 번째 폭탄은 지중해에 떨어졌고 80일 뒤 회수되었다.",
+    "src": "S1",
+    "quote": "The fourth bomb fell into the Mediterranean Sea and was recovered intact after an extensive 80-day search involving the U.S. Navy and including the use of submersibles such as DSV Alvin.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "현지 어부 프란시스코 시모 오르츠가 폭탄 낙하를 목격하고 회수에 도움을 줬다.",
+    "src": "S1",
+    "quote": "A local fisherman, Francisco Simó Orts, witnessed the bomb's descent into the sea and assisted in its recovery.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "미국과 스페인은 약 1,750톤의 오염 토양을 미국으로 수송해 처리했다.",
+    "src": "S1",
+    "quote": "In response to the contamination, the U.S. and Spanish authorities conducted cleanup operations, removing approximately 1,750 tons of radioactive soil, which was shipped to the United States for disposal.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "사고 후 스페인은 핵무장 비행기의 자국 영공 통과를 금지했다.",
+    "src": "S1",
+    "quote": "Politically, the accident prompted Spain to ban U.S. flights carrying nuclear weapons over its territory.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "Palomares 사고와 1968년 Thule 추락 사고가 Operation Chrome Dome 종료에 기여했다.",
+    "src": "S1",
+    "quote": "The Palomares accident, along with the similar 1968 Thule Air Base B-52 crash, contributed to the termination of Operation Chrome Dome.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "2025년 현재에도 일부 오염된 토지가 남아 있어 정화 작업이 완전하지 않다.",
+    "src": "S1",
+    "quote": "As of 2025, some contaminated land remains, and the cleanup has not been fully completed.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "Palomares 마을에는 사건을 기념하는 공식 기념비가 없으며, ‘17 January 1966’이라는 거리명만 남아 있다.",
+    "src": "S1",
+    "quote": "Despite its significance, the town of Palomares has no official monument commemorating the event, although a street named \"17 January 1966\" serves as a reminder.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c2: 숫자 135 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "미국 핵폭탄이 스페인 해변에 떨어진 사건은 작은 실수가 대륙을 뒤흔든 비극이었다.",
+   "purpose": "핵무기 운반 중 발생한 사고가 얼마나 큰 환경·정치적 파장을 일으켰는지 궁금해 하는 시청자에게, 실제 낙하·오염·회수 과정을 보여줌으로써 그 심각성을 전달한다.",
+   "viewer_question": "왜 미국은 핵폭탄을 바다와 해변 위로 날려야 했을까?",
+   "feeling": "소름",
+   "human_detail": "현지 어부 프란시스코 시모 오르츠가 바다에서 폭탄 파편을 발견하고 회수 작업을 도운 모습",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c5",
+    "c7",
+    "c10"
+   ],
+   "payoff": "80일 뒤 회수된 핵탄두가 스페인 해변에 남은 방사능 토양과 함께 아직도 일부 지역에서 정화 작업이 진행 중이라는 사실",
+   "avoid": [
+    "핵폭탄 낙하가 스페인 전역에 영향을 미쳤다고 일반화",
+    "미국이 이번 사고를 완전히 책임졌다고 단정",
+    "현재 스페인 전역이 안전하다고 평가"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "1966년 1월 17일, 미국 공군 B‑52G 폭격기가 KC‑135 급유기와 충돌했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 그 충돌로 3기의 핵탄두가 지상에 떨어져 플루토늄이 2km²에 퍼졌다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "네 번째 핵탄두는 지중해에 낙하했으며, 80일 뒤 스페인 해변에서 회수되었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "미국과 스페인은 오염된 토양 1,750톤을 미국으로 운반해 처리했다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 바다 위에서 핵탄두가 떨어진다는 상황 자체가 상상하기 어려운 충격이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "2025년 현재에도 일부 오염된 토지가 남아 정화 작업이 완전하지 않다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "현지 어부 프란시스코 시모 오르츠는 바다에서 파편을 발견하고 회수 작업을 도왔다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "그가 돕던 회수 작업 덕분에 핵탄두는 결국 안전하게 회수될 수 있었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "80일 뒤 회수된 핵탄두와 남은 방사능 토양은 아직도 스페인 해변에서 정화 작업을 이어가고 있다."
+   }
+  ],
+  "narration": "1966년 1월 17일, 미국 공군 B‑52G 폭격기가 급유기 KC‑135와 충돌했습니다. 그런데 그 충돌로 핵탄두 3기가 지상에 떨어져, 2기의 일반 폭약이 터지면서 플루토늄이 2 km²에 퍼졌습니다. 네 번째 핵탄두는 지중해에 떨어졌고, 80 일 뒤 스페인 해변에서 회수되었습니다. 미국과 스페인은 오염된 토양 1,750톤을 미국으로 운반해 처리했습니다. 한국 시청자라면 바다 위에서 핵탄두가 떨어진다는 상황이 가장 낯설 겁니다. 2025년 현재에도 일부 오염된 토지가 남아 정화 작업이 완전하지 않습니다. 현지 어부 프란시스코 시모 오르츠는 바다에서 파편을 발견하고 회수 작업을 도왔습니다. 그의 도움 덕분에 핵탄두는 안전하게 회수될 수 있었습니다. 오늘도 스페인 해변에서는 회수된 핵탄두와 남은 방사능 토양을 정화하는 장비가 바람에 흔들리고 있습니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 5,
+     "why": "한국 시청자에 대한 언급은 사실표에 근거가 없음"
+    },
+    {
+     "n": 8,
+     "why": "그의 도움으로 핵탄두가 안전하게 회수됐다는 구체적 근거가 사실표에 없음"
+    },
+    {
+     "n": 9,
+     "why": "현재 스페인 해변에서 장비가 바람에 흔들린다는 현황은 사실표에 언급되지 않음"
+    }
+   ],
+   "off_topic": [
+    5,
+    9
+   ],
+   "flow": 7,
+   "weak": [
+    5,
+    8,
+    9
+   ],
+   "score": 7,
+   "round": 2
+  },
+  "comprehension": {
+   "topic": "1966년 미국 공군 폭격기와 급유기 충돌로 떨어진 핵탄두와 그 후의 회수 및 정화 작업에 대한 이야기",
+   "score": 6,
+   "problems": [
+    "이 일이 왜 필요했는지/벌어졌는지 설명이 없음 → 배경·이유 문장 추가",
+    "설명 없이 나온 용어: B‑52G, KC‑135, 플루토늄, 프란시스코 시모 오르츠 → 처음 나올 때 한마디로 풀어 쓰기",
+    "마지막이 첫 문장의 궁금증과 이어지지 않음",
+    "이해도 6/10"
+   ],
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 5번 한국 시청자에 대한 언급은 사실표에 근거가 없음; 8번 그의 도움으로 핵탄두가 안전하게 회수됐다는 구체적 근거가 사실표에 없음; 9번 현재 스페인 해변에서 장비가 바람에 흔들린다는 현황은 사실표에 언급되지 않음 / 규칙: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 67,
+  "seed": {
+   "country": "영국",
+   "subject": "‘시계탑을 무너뜨린’ 1666년 대화재와 ‘그레이트 파이어’",
+   "wiki_title": "Great Fire of London",
+   "ko_title": "런던 대화재",
+   "korean_view": "한밤중에 불길이 도시 전체를 삼킨 이야기는 언제 들어도 놀라워요.",
+   "interest": 8
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-19T22:56:45+00:00",
+  "log": [
+   "2026-12-19T22:58:37+00:00 research ok",
+   "2026-12-19T22:58:51+00:00 factsheet ok",
+   "2026-12-19T22:59:10+00:00 angle ok",
+   "2026-12-19T22:59:21+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Great Fire of London",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+    "text": "The Great Fire of London occurred from Sunday 2 September to Wednesday 5 September 1666, gutting the medieval City of London inside the old Roman city wall, while also extending past the wall to the west. The death toll is generally thought to have been relatively small, although some historians have challenged this belief.\nThe fire started in a bakery in Pudding Lane shortly after midnight on Sunday 2 September and spread rapidly. The main firefighting technique of the time was the creation of firebreaks by means of removing structures in the fire's path. The Lord Mayor, Sir Thomas Bloodworth, hesitated in giving the order to employ this method. By the time large-scale demolitions were ordered on Sunday night, the wind had already fanned the bakery fire into a firestorm which defeated such measures. The fire pushed north on Monday into the heart of the City. Order in the streets broke down as rumours arose of suspicious foreigners setting fires. The fears of the homeless focused on the French and Dutch, England's enemies in the ongoing Second Anglo-Dutch War; these substantial immigrant groups became victims of street violence. On Tuesday, the fire spread over nearly the whole city, destroying Old St Paul's Cathedral and leaping the River Fleet to threaten Charles II's court at Whitehall Palace. Coordinated firefighting efforts were simultaneously getting underway. The battle to put out the fire is considered to have been won by two key factors: the strong east wind dropped, and the Tower of London garrison used gunpowder to create effective firebreaks, halting further spread eastward.\nThe social and economic problems created by the disaster were overwhelming. Flight from London and settlement elsewhere were strongly encouraged by Charles II, who feared a London rebellion amongst the dispossessed refugees. Various schemes for rebuilding the city were proposed, some of them radical. After the fire, London was reconstructed on essentially the same medieval street plan, which still exists today.\n== London in the 1660s ==\nBy the 1660s, London was by far the largest city in Britain and the third largest in the Western world, estimated at 300,000 to 400,000 inhabitants. John Evelyn, contrasting London to the Baroque magnificence of Paris in 1659, called it a \"wooden, northern, and inartificial congestion of Houses\". By \"inartificial\", Evelyn meant unplanned and makeshift, the result of organic growth and unregulated urban sprawl. London had become progressively more crowded inside its defensive city wall which dated to Roman times. It had also pushed outwards beyond the wall into extramural settlements such as Shoreditch, Holborn, Cripplegate, Clerkenwell and Southwark, and the Inns of Court. To the West it reached along Strand to the Royal Palace and Abbey at Westminster.\nBy the late 17th century, the City proper—the area bounded by the city wall and the River Thames—was only a part of London, covering some 700 acres (2.8 km2; 1.1 sq mi), and home to about 80,000 people, or one quarter of London's inhabitants. The City was surrounded by a ring of inner suburbs where most Londoners lived. The City was then, as now, the commercial heart of the capital, and was the largest market and busiest port in England, dominated by the trading and manufacturing classes. The City was traffic-clogged, polluted, and unhealthy, especially after it was hit by a devastating outbreak of bubonic plague in the Plague Year of 1665.\nThe relationship between the City and the Crown was often tense. The City of London had been a stronghold of republicanism during the English Civil Wars (1642–1651), and the wealthy and economically dynamic capital still had the potential to be a threat to Charles II, as had been demonstrated by several republican uprisings in London in the early 1660s. The City magistrates were of the generation that had fought in the Civil War, and could remember how Charles I's grab for absolute power had led to that national trauma. They were determined to thwart any similar tendencies in his son, and when the Great Fire threatened the City, they refused the offers that Charles made of soldiers and other resources. Even in such an emergency, the idea of having the unpopular royal troops ordered into the City was political dynamite. By the time that Charles took over command from the ineffectual Lord Mayor, the fire was already out of control.\n=== Fire hazards in the city ===\nThe city was essentially medieval in its street plan, an overcrowded warren of narrow, winding, cobbled alleys. It had experienced several major fires before 1666, the most recent in 1633. Building with wood and roofing with thatch had been prohibited for centuries, but these cheap materials continued to be used. The only major area built with brick or stone was the wealthy centre of the city, where the mansions of the merchants and brokers stood on spacious plots, surrounded by an inner ring of overcrowded poorer parishes, in which all available bu",
+    "id": "S1"
+   },
+   {
+    "title": "런던 대화재",
+    "lang": "ko",
+    "url": "https://ko.wikipedia.org/wiki/런던_대화재",
+    "text": "런던 대화재( - 大火災, 영어: Great Fire of London)은 1666년 9월 2일 일요일부터 9월 6일 목요일까지 런던을 휩쓴 화재이다. 화재는 시티오브런던의 내부에 있는 런던 월을 대부분 태웠으며, 시티오브웨스터민스터의 귀족 지구와, 찰스 2세의 화이트홀궁 또는 많은 슬럼들까지 위협했으나 도달하지는 못했다. 화재로 인한 피해는 13,200채의 가옥과 87채의 교구 교회, 세인트폴대성당, 그리고 대부분의 건물들을 파괴해 버렸다. 이는 도시의 8만 명의 주민들 중에서 약 7만 명의 집을 파괴한 것으로 추정된다.\n사망자 수는 정확히 알려진 바가 없으나, 사망이 정확히 확인이 되었던 사망자가 6명이었기에, 6명 혹은 그 이상이지만 많은 숫자라고 생각되지는 않았다. 하지만 이 추측은 가난한 사람들이나 중산층 사람들의 죽음이 세어지지 않았고, 화재의 열기가 많은 사망자들의 흔적을 녹였을 가능성이 높아서 최근에 이 의견이 뒤집히고 있다. 불이 시작되었던 푸딩 레인에서 고고학자들이 발견한 녹은 도자기 조각은 온도가 1,250 ℃ (2,280 ℉; 1,520 K)도까지 올라갔다는 것이 밝혀졌다.\n== 화재의 원인과 결과 ==\n런던 대화재의 시작은 9월 2일 일요일 자정이 지난 직후에 푸딩 레인의 토마스 패리너가 운영하던 제과점에서 불이 시작되었다. 불은 동풍으로 인해 서쪽으로 번지며 시티오브런던을 덮치게 됐다. 당시의 주요 화재 진압 방법은 건물을 철거하며, 그곳에 방화벽을 설치하여 소화를 하는 방식이었다. 하지만 방화벽 설치는 당시 런던 시장경이었던 토마스 블러드워스의 우유부단함으로 인해 지연이 되었고, 일요일 밤에 대규모 철거의 명령이 내려졌을 때에는 이미 바람이 제과점의 불을 더욱 거세게 키워버려서 계획이 흐지부지됐다. 불은 월요일이 됐을 때, 시내의 중심부로 파고 들었다.\n길거리는 질서가 무너지고, 혼란에 가득찼다. 수상하고 이상한 외국인들이 불을 질렀다는 소문이 그 원인이었는데, 당시 영국은 제 2차 영국-네덜란드 전쟁이 한창이었고, 적국이었던 프랑스",
+    "id": "S2"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "대화재는 1666년 9월 2일 일요일부터 9월 5일 수요일까지 발생했다.",
+    "src": "S1",
+    "quote": "The Great Fire of London occurred from Sunday 2 September to Wednesday 5 September 1666",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "불은 푸딩 레인의 제과점에서 9월 2일 일요일 자정 직후에 시작되었다.",
+    "src": "S1",
+    "quote": "The fire started in a bakery in Pudding Lane shortly after midnight on Sunday 2 September",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "당시 주요 진압 방법은 건물을 철거해 방화벽을 만드는 것이었다.",
+    "src": "S1",
+    "quote": "The main firefighting technique of the time was the creation of firebreaks by means of removing structures in the fire's path",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "시청인 토마스 블러드워스 경은 방화벽 명령을 내리는 데 주저했다.",
+    "src": "S1",
+    "quote": "The Lord Mayor, Sir Thomas Bloodworth, hesitated in giving the order to employ this method",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "런던 타워 주둔군은 화약을 사용해 방화벽을 만들며 동쪽 확산을 막았다.",
+    "src": "S1",
+    "quote": "the Tower of London garrison used gunpowder to create effective firebreaks, halting further spread eastward",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "사망자 수는 적은 편이라고 여겨졌지만 일부 역사가들은 이를 반박한다.",
+    "src": "S1",
+    "quote": "The death toll is generally thought to have been relatively small, although some historians have challenged this belief",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "불은 화요일에 구세 폴 대성당을 파괴했다.",
+    "src": "S1",
+    "quote": "destroying Old St Paul's Cathedral",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "1660년대 런던 인구는 30만에서 40만 명으로 추정된다.",
+    "src": "S1",
+    "quote": "By the 1660s, London was by far the largest city in Britain and the third largest in the Western world, estimated at 300,000 to 400,000 inhabitants",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "목재와 초가지붕 사용은 수세기 동안 금지됐지만 여전히 쓰였다.",
+    "src": "S1",
+    "quote": "Building with wood and roofing with thatch had been prohibited for centuries, but these cheap materials continued to be used",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "대화재 후 런던은 본질적으로 같은 중세 거리 배치로 재건되었다.",
+    "src": "S1",
+    "quote": "After the fire, London was reconstructed on essentially the same medieval street plan, which still exists today",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "대화재는 동풍으로 인해 서쪽으로 급속히 번졌다.",
+    "src": "S2",
+    "quote": "불은 동풍으로 인해 서쪽으로 번지며 시티오브런던을 덮치게 됐다",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c9: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "한밤중 푸딩 레인의 불꽃이 시계탑을 무너뜨리고, 한 사람의 주저함이 런던 전체를 삼킨다",
+   "purpose": "시청자는 ‘왜 작은 제과점 불이 도시 전체를 집어삼켰을까?’라는 궁금증을 가지고 클릭하고, 불이 시작된 순간부터 방화벽을 둘러싼 결정과 그 결과를 차례로 보여줌으로써 답을 얻는다",
+   "viewer_question": "한 작은 제과점의 불이 어떻게 런던 전체를 뒤덮게 되었을까?",
+   "feeling": "소름",
+   "human_detail": "방화벽 명령을 내리기 전, 토마스 블러드워스 경이 망설이며 손을 떼는 순간",
+   "hook_id": "c2",
+   "turn_id": "c4",
+   "core_ids": [
+    "c2",
+    "c4",
+    "c5",
+    "c7",
+    "c11"
+   ],
+   "payoff": "동쪽 진군을 막기 위해 런던 타워 주둔군이 화약을 터뜨려 만든 불꽃 장벽이 불을 멈추게 한다",
+   "avoid": [
+    "불이 전적으로 건축 자재만 때문에 일어났다고 일반화",
+    "인구 규모가 화재 규모를 결정했다고 단정"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "푸딩 레인의 작은 제과점에서 불이 터져 1666년 9월 2일 자정을 넘어 번졌다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c11"
+    ],
+    "note": "동풍이 불을 서쪽으로 몰아가며 화재는 순식간에 시계탑까지 확산되었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "런던 타워 주둔군은 화약을 폭발시켜 불꽃 장벽을 만들고 동쪽 확산을 저지했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "하지만 토마스 블러드워스 경은 방화벽 명령을 내리기 전 망설이며 손을 떼었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국에서는 화약을 이용한 방화벽이 거의 들어본 적 없는 전략이라 놀라운 장면이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "불은 화요일에 구세 폴 대성당을 삼켜 그 웅장함마저 사라졌다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c11"
+    ],
+    "note": "동풍 덕분에 불길은 서쪽으로 급속히 번지며 도시 전체를 휩쓸었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "그 순간, 불꽃 장벽이 서서히 타오르며 사라지는 도시 위에 차가운 침묵이 남았다."
+   }
+  ],
+  "narration": "1666년 9월 2일 자정, 푸딩 레인의 작은 제과점에서 불이 터져 순식간에 번졌습니다.  \n동풍이 불을 서쪽으로 몰아가면서 화재는 금세 시계탑까지 확산되었습니다.  \n런던 타워 주둔군은 화약을 폭발시켜 불꽃 장벽을 만들고 동쪽 확산을 막았습니다.  \n그런데 시청인 토마스 블러드워스 경은 방화벽 명령을 내리기 전 망설이며 손을 떼었습니다.  \n한국 시청자라면 화약을 이용한 방화벽이 가장 낯설 겁니다.  \n불은 화요일에 구세 폴 대성당을 삼켜 그 웅장함마저 사라졌습니다.  \n동풍 덕분에 불길은 서쪽으로 급속히 번지며 도시 전체를 휩쓸었습니다.  \n불꽃 장벽이 서서히 타오르며 사라진 뒤, 차가운 침묵이 남은 런던의 하늘은 잿빛으로 물들었습니다.",
+  "script_issues": [
+   "길이 267자 (목표 270~410자)",
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 길이 267자 (목표 270~410자); 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
  }
 ]
