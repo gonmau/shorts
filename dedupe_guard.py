@@ -26,7 +26,7 @@ def uploaded_map(db):
 def dup_of(db, idx):
     """idx 소재와 같은 문서로 이미 올라간 다른 소재 번호 (없으면 None)."""
     f = db[idx]
-    if f.get("allow_dup") or _live(f):
+    if f.get("allow_dup") or f.get("rap") or _live(f):      # 랩 버전은 원본과 같은 문서라도 별도 영상
         return None
     w = norm(f.get("wiki_title"))
     if not w:
