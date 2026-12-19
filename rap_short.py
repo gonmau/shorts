@@ -523,10 +523,10 @@ def _fx_line(buf, sr, bt, hook, nm):
     n = len(buf); out = buf.copy()
     if hook:
         d = ff(buf, "atempo=1.015,highpass=f=180")
-        out[:min(n, len(d))] += 0.42 * d[:n]
-        e = ff(out, f"aecho=0.8:0.5:{int(bt * 500)}:0.28")
+        out[:min(n, len(d))] += 0.32 * d[:n]
+        e = ff(out, f"aecho=0.92:0.6:{int(bt * 750)}:0.10")
     else:
-        e = ff(out, f"aecho=0.85:0.4:{int(bt * 500)}:0.14")
+        e = out          # 벌스는 에코 없음(타이밍 흔들기만)
     e = e[:n] if len(e) >= n else np.pad(e, (0, n - len(e)))
     return e
 
