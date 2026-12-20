@@ -126564,8 +126564,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 9개 / 자료 Imperial Trans-Antarctic Expedition",
     "confidence": "source",
     "created_at": "2026-12-20T22:55:16+00:00",
-    "narration": "1916년 4월, 섀클턴과 다섯 명이 길이 7미터짜리 보트로 1,300킬로미터 바다를 건너려 떠났습니다. 그들의 배 인듀어런스호는 얼음에 부서져 가라앉았고, 28명이 얼음 위에 남겨졌습니다. 구명보트 세 척으로 무인도 엘리펀트섬에 닿았지만, 그곳은 구조선이 다니는 항로에서 한참 벗어난 곳이었습니다. 그래서 섀클턴은 가장 큰 보트 제임스 카드호를 골라 사우스조지아섬으로 향했습니다. 17일 동안 바다를 건너 섬에 닿았지만, 사람이 없는 쪽에 상륙했습니다. 결국 세 명이 빙하로 덮인 산을 약 35킬로미터 걸어 넘어 포경 기지에 닿았습니다. 구조선이 세 번 실패한 끝에, 1916년 8월 30일 엘리펀트섬의 남은 사람들이 구조됐습니다. 28명은 전원 살아 돌아왔고, 대원들은 그 이유를 그의 리더십이라고 믿었습니다. 계획이 완벽해서가 아니라 포기하지 않아서 가능했다는 점이 이 이야기의 핵심입니다.",
-    "status": "scripted",
+    "narration": "1916년 4월, 섀클턴과 다섯 명이 길이 7미터짜리 보트로 1,300킬로미터 바다를 건너려 떠났습니다. 그들의 배 인듀어런스호는 얼음에 부서져 가라앉았고, 28명이 얼음 위에 남겨졌습니다. 구명보트 세 척으로 무인도 엘리펀트섬에 닿았지만, 그곳은 구조선이 다니는 항로에서 한참 벗어난 곳이었습니다. 그래서 섀클턴은 가장 큰 보트 제임스 카드호를 골라 사우스조지아섬으로 향했습니다. 17일 동안 바다를 건너 섬에 닿았지만, 사람이 없는 쪽에 상륙했습니다. 결국 세 명이 빙하로 덮인 산을 약 35킬로미터 걸어 넘어 포경 기지에 닿았습니다. 구조선이 세 번 실패한 끝에, 1916년 8월 30일 엘리펀트섬의 남은 사람들이 구조됐습니다. 28명은 전원 살아 돌아왔고, 대원들은 그 이유를 그의 리더십이라고 믿었습니다. 계획이 완벽해서가 아니라 포기하지 않아서 가능했다는 점이 이 이야기의 핵심입니다. 사건 파일, 열여섯 번째 기록이었습니다. 다음 기록은 “107킬로미터를 달려 705명을 건진 배”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "28명 전원을 살린 7미터 보트",
     "feeling": "",
@@ -126629,7 +126629,238 @@
       "제임스카드호",
       "엘리펀트섬",
       "남극탐험"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-20",
+      "distinct": 8,
+      "concrete": 9,
+      "supported": 8,
+      "reason": "섀클턴의 인듀어런스호 사건은 영국 탐험사에서 독특하고, 보트 길이·거리·인원 등 구체적 수치와 절차가 명시돼 있으며, 발췌문과 역사 기록이 일치한다.",
+      "avg": 8.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 16,
+    "series_base": "1916년 4월, 섀클턴과 다섯 명이 길이 7미터짜리 보트로 1,300킬로미터 바다를 건너려 떠났습니다. 그들의 배 인듀어런스호는 얼음에 부서져 가라앉았고, 28명이 얼음 위에 남겨졌습니다. 구명보트 세 척으로 무인도 엘리펀트섬에 닿았지만, 그곳은 구조선이 다니는 항로에서 한참 벗어난 곳이었습니다. 그래서 섀클턴은 가장 큰 보트 제임스 카드호를 골라 사우스조지아섬으로 향했습니다. 17일 동안 바다를 건너 섬에 닿았지만, 사람이 없는 쪽에 상륙했습니다. 결국 세 명이 빙하로 덮인 산을 약 35킬로미터 걸어 넘어 포경 기지에 닿았습니다. 구조선이 세 번 실패한 끝에, 1916년 8월 30일 엘리펀트섬의 남은 사람들이 구조됐습니다. 28명은 전원 살아 돌아왔고, 대원들은 그 이유를 그의 리더십이라고 믿었습니다. 계획이 완벽해서가 아니라 포기하지 않아서 가능했다는 점이 이 이야기의 핵심입니다.",
+    "series_next": "107킬로미터를 달려 705명을 건진 배",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1074_영국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1074_영국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A 7‑meter wooden lifeboat with a weather‑worn canvas sail cutting through icy Antarctic waters in April 1916, seen from a low horizon angle with towering ice floes surrounding it.",
+      "The same lifeboat from a high aerial view, its small silhouette dwarfed by a vast sea of floating ice and distant snow‑capped mountains under a pale winter sky.",
+      "The shattered hull of the Endurance lying broken on a thick sheet of sea ice, broken timbers scattered, with a crowd of 28 explorers in heavy fur coats standing on the ice, viewed from a wide side perspective.",
+      "A distant view of the ice‑encased wreck of the Endurance, its broken mast jutting out like a broken tooth, while the 28 men form a line of shadows on the bright white surface.",
+      "Three small lifeboats bobbing near the rocky shoreline of Elephant Island, the island’s jagged cliffs looming, with no rescue ships in sight, captured from a shoreline perspective looking out to sea.",
+      "A panoramic view of Elephant Island's desolate coast, the three lifeboats beached among scattered seaweed, the horizon empty of any distant ships, under a gray, overcast sky.",
+      "The James Caird, the largest lifeboat, being hoisted onto a makeshift sled on the ice, with crew members in heavy coats pulling, seen from a side angle with the icy landscape stretching behind.",
+      "The James Caird sailing alone across a stormy sea, its crew huddled inside, with the distant silhouette of South Georgia's rugged peaks appearing on the far horizon.",
+      "A view from the bow of the James Caird as it approaches the barren western shore of South Georgia, the ice‑slick beach empty and windswept, under a low winter sun.",
+      "Three exhausted men trekking across a snow‑covered, glacier‑capped mountain range, their footprints marking a 35‑kilometer path toward a distant whaling station, seen from a high mountain viewpoint.",
+      "The rescued party on Elephant Island gathered around a small, makeshift shelter as a rescue ship finally appears on the horizon on August 30, 1916, viewed from a distant sea level perspective.",
+      "A wide shot of the rescue ship anchoring near Elephant Island, with the survivors waving from the icy shore, the ship's smoke contrasting against the stark white landscape.",
+      "All 28 crew members standing together on the deck of a ship, faces turned away, silhouetted against a sunrise, symbolizing their collective survival and leadership, captured from a rear angle.",
+      "A symbolic scene of a lone, weathered compass lying on a snow‑covered deck, with a faint sunrise illuminating it, representing perseverance over perfect planning.",
+      "An open journal page on a wooden table beside a flickering lantern, the 16th entry highlighted, with a background of Antarctic maps and a distant iceberg, evoking the recorded determination.",
+      "A rugged wooden boat cutting through icy waters, its crew rowing fiercely, with a distant banner reading ‘107 km – 705 rescued’ imagined as a ghostly overlay on the horizon, viewed from a dynamic low angle."
+    ],
+    "ai_prompts_done": [
+      "A 7‑meter wooden lifeboat with a weather‑worn canvas sail cutting through icy Antarctic waters in April 1916, seen from a low horizon angle with towering ice floes surrounding it.",
+      "",
+      "",
+      "",
+      "",
+      "A panoramic view of Elephant Island's desolate coast, the three lifeboats beached among scattered seaweed, the horizon empty of any distant ships, under a gray, overcast sky.",
+      "",
+      "",
+      "",
+      "",
+      "The rescued party on Elephant Island gathered around a small, makeshift shelter as a rescue ship finally appears on the horizon on August 30, 1916, viewed from a distant sea level perspective.",
+      "",
+      "",
+      "",
+      "An open journal page on a wooden table beside a flickering lantern, the 16th entry highlighted, with a background of Antarctic maps and a distant iceberg, evoking the recorded determination."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A 7‑meter wooden lifeboat with a weather‑worn canvas sail cutting through icy An"
+      },
+      {
+        "scene": 2,
+        "source": "openverse",
+        "user": "saudekjan",
+        "license": "Public Domain",
+        "title": "Ernest Shackleton",
+        "page": "https://www.flickr.com/photos/156515782@N02/54161320200",
+        "id": "o:08756dd3-ce84-4aba-b49e-c6f9328ada3a"
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/alcohol-beverage-cocktail-cold-1853327/",
+        "id": 1853327
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "Andy_Bay",
+        "page": "https://pixabay.com/photos/elephant-sea-bathing-animal-2135307/",
+        "id": 2135307
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "Frank Hurley",
+        "license": "Public domain",
+        "title": "Ernest Shackleton during the Imperial Trans-Antarctic Expedition, 1914 to 1917.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_during_the_Imperial_Trans-Antarctic_Expedition,_1914_to_1917.jpg",
+        "id": "c:176202498"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of Elephant Island's desolate coast, the three lifeboats beache"
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "EclipseChasers",
+        "page": "https://pixabay.com/photos/aoraki-nature-mountains-landscape-10180083/",
+        "id": 10180083
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "Frank Hurley",
+        "license": "Public domain",
+        "title": "Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+        "id": "c:63821193"
+      },
+      {
+        "scene": 9,
+        "source": "commons",
+        "user": "Underwood & Underwood, copyright claimant",
+        "license": "Public domain",
+        "title": "Shackleton's expedition to the Antarctic ocean camp. LCCN2013646114.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Shackleton%27s_expedition_to_the_Antarctic_ocean_camp._LCCN2013646114.jpg",
+        "id": "c:67975238"
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "ignartonosbg",
+        "page": "https://pixabay.com/photos/rowing-quartet-water-sport-leisure-8135184/",
+        "id": 8135184
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The rescued party on Elephant Island gathered around a small, makeshift shelter "
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "fiquetdidier1",
+        "page": "https://pixabay.com/photos/storm-ocean-waves-storm-clouds-sea-7018311/",
+        "id": 7018311
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "vasya21",
+        "page": "https://pixabay.com/photos/mountains-snow-sea-ship-sky-8136054/",
+        "id": 8136054
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "Angelotti_Creative",
+        "page": "https://pixabay.com/photos/ice-winter-lake-erie-snow-sky-7758193/",
+        "id": 7758193
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An open journal page on a wooden table beside a flickering lantern, the 16th ent"
+      },
+      {
+        "scene": 16,
+        "source": "commons",
+        "user": "George Charles Beresford / Adam Cuerden",
+        "license": "Public domain",
+        "title": "Ernest Shackleton before 1909.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg",
+        "id": "c:34357788"
+      }
+    ],
+    "image_queries_done": [
+      "Endurance ship Antarctica Frank Hurley",
+      "Ernest Shackleton",
+      "Endurance crushed by ice 1915",
+      "Elephant Island Antarctica",
+      "James Caird lifeboat",
+      "Shackleton men Elephant Island 1916",
+      "South Georgia island mountains glacier",
+      "Shackleton Crean Worsley",
+      "Yelcho rescue Elephant Island 1916",
+      "Endurance expedition crew Hurley",
+      "Antarctica ice landscape",
+      "sea waves storm",
+      "polar expedition 1910s",
+      "ice floe",
+      "Antarctic explorers",
+      "Shackleton"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Frank Hurley",
+        "license": "Public domain",
+        "title": "Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Journalist working for The Times (London, 1916)",
+        "license": "Public domain",
+        "title": "19160602 Sir E. Shackleton Safe - The Times (London).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:19160602_Sir_E._Shackleton_Safe_-_The_Times_(London).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Frank Hurley",
+        "license": "Public domain",
+        "title": "AllSafeAllWell.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1074_영국.srt",
+    "bgm_mood_used": "suspense",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1074_영국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "8aYIAHSweOw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-21T08:17:35.444979+09:00"
   },
   {
     "country": "영국",
@@ -126645,8 +126876,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 8개 / 자료 RMS Carpathia",
     "confidence": "source",
     "created_at": "2026-12-20T22:55:31+00:00",
-    "narration": "1912년 4월 15일, 카르파티아호는 107킬로미터를 달려 타이타닉 생존자 705명을 구했습니다. 조난 신호를 받은 선장 로스트론은 확인만 하고 곧바로 뱃머리를 돌렸습니다. 최고 속도 14노트로 달려도 약 네 시간이 걸린다고 계산했습니다. 배는 빙산이 떠다니는 바다를 한 시간 반 넘게 헤치고 나아갔습니다. 도착했을 때 타이타닉은 이미 두 시간 전에 가라앉은 뒤였습니다. 남아 있던 건 구명보트 20척이었고, 카르파티아호는 네 시간 반 동안 705명을 태웠습니다. 타이타닉에 탄 2,228명 가운데 살아남은 사람이 바로 그 705명이었습니다. 로스트론은 이 일로 미국 의회 금메달을 받았습니다. 한 번의 빠른 결정이 705명의 남은 인생을 이어 줬다는 점이 이 일의 핵심입니다.",
-    "status": "scripted",
+    "narration": "1912년 4월 15일, 카르파티아호는 107킬로미터를 달려 타이타닉 생존자 705명을 구했습니다. 조난 신호를 받은 선장 로스트론은 확인만 하고 곧바로 뱃머리를 돌렸습니다. 최고 속도 14노트로 달려도 약 네 시간이 걸린다고 계산했습니다. 배는 빙산이 떠다니는 바다를 한 시간 반 넘게 헤치고 나아갔습니다. 도착했을 때 타이타닉은 이미 두 시간 전에 가라앉은 뒤였습니다. 남아 있던 건 구명보트 20척이었고, 카르파티아호는 네 시간 반 동안 705명을 태웠습니다. 타이타닉에 탄 2,228명 가운데 살아남은 사람이 바로 그 705명이었습니다. 로스트론은 이 일로 미국 의회 금메달을 받았습니다. 한 번의 빠른 결정이 705명의 남은 인생을 이어 줬다는 점이 이 일의 핵심입니다. 사건 파일, 열일곱 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "가장 빨리 뱃머리를 돌린 배",
     "feeling": "",
@@ -126714,6 +126945,236 @@
       "로스트론",
       "구명보트",
       "미국의회"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-20",
+      "distinct": 6,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "카르파티아호의 타이타닉 구조는 유명하지만 영국 선박에 한정된 사건이며, 거리·생존자 수·속도 등 구체적 데이터가 풍부하고, 기록된 사실과 부합한다.",
+      "avg": 7.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 17,
+    "series_base": "1912년 4월 15일, 카르파티아호는 107킬로미터를 달려 타이타닉 생존자 705명을 구했습니다. 조난 신호를 받은 선장 로스트론은 확인만 하고 곧바로 뱃머리를 돌렸습니다. 최고 속도 14노트로 달려도 약 네 시간이 걸린다고 계산했습니다. 배는 빙산이 떠다니는 바다를 한 시간 반 넘게 헤치고 나아갔습니다. 도착했을 때 타이타닉은 이미 두 시간 전에 가라앉은 뒤였습니다. 남아 있던 건 구명보트 20척이었고, 카르파티아호는 네 시간 반 동안 705명을 태웠습니다. 타이타닉에 탄 2,228명 가운데 살아남은 사람이 바로 그 705명이었습니다. 로스트론은 이 일로 미국 의회 금메달을 받았습니다. 한 번의 빠른 결정이 705명의 남은 인생을 이어 줬다는 점이 이 일의 핵심입니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1075_영국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1075_영국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A distant view of the RMS Carpathia steaming through icy North Atlantic waters at night, its lanterns glowing, with a faint silhouette of the sinking Titanic in the background, 1912 style.",
+      "The Carpathia's deck seen from above, crew members loading dozens of lifeboats onto the ship's side under a starry sky, the sea rough and icy.",
+      "A wide-angle scene of the Carpathia approaching the floating lifeboats, with rows of survivors huddled inside, the ship's bow cutting through frothy waves.",
+      "Captain Rostron standing on the bridge, his back to the camera, turning the ship's wheel sharply toward the distress signal direction, foggy horizon ahead.",
+      "A vintage navigation chart on a wooden table showing a plotted course, with a brass compass and a logbook indicating a four‑hour journey at 14 knots.",
+      "The Carpathia's engine room, massive pistons and steam gauges illuminated, crew monitoring dials as the ship maintains a steady 14‑knot speed.",
+      "The ship forging through a sea dotted with looming icebergs, the horizon a cold blue, with the Carpathia's hull cutting through the icy water for over an hour and a half.",
+      "A solemn sunrise over the calm Atlantic where the wreck of the Titanic lies beneath the surface, the Carpathia arriving too late, clouds tinged orange.",
+      "The Carpathia anchored near the floating wreckage, rescue boats drifting nearby, with the dark silhouette of the sunken Titanic faintly visible in the distance.",
+      "Twenty lifeboats bobbing in the cold sea, survivors being ushered aboard the Carpathia, the ship's deck crowded with people wrapped in blankets.",
+      "A panoramic view of the Carpathia's deck filled with rescued passengers, the ship's smokestack billowing, as it sails away from the disaster site.",
+      "A memorial plaque on the Carpathia's hull listing 705 rescued souls, with a soft glow of sunrise highlighting the engraved numbers.",
+      "A grand hall in the U.S. Capitol, a bronze medal displayed on a pedestal with a portrait of Captain Rostron in the background, honoring his heroism.",
+      "A symbolic scene of a single compass needle pointing forward, superimposed over a calm sea, representing the decisive turn that saved 705 lives.",
+      "A quiet lighthouse at dusk, its beam sweeping over the ocean, symbolizing the lasting impact of the quick decision that preserved many lives.",
+      "An old wooden filing cabinet opened to reveal a faded, numbered file labeled 'Record 17' with a quill beside it, hinting at the continuation of the story."
+    ],
+    "ai_prompts_done": [
+      "A distant view of the RMS Carpathia steaming through icy North Atlantic waters at night, its lanterns glowing, with a faint silhouette of the sinking Titanic in the background, 1912 style.",
+      "",
+      "",
+      "",
+      "",
+      "The Carpathia's engine room, massive pistons and steam gauges illuminated, crew monitoring dials as the ship maintains a steady 14‑knot speed.",
+      "",
+      "",
+      "",
+      "",
+      "A panoramic view of the Carpathia's deck filled with rescued passengers, the ship's smokestack billowing, as it sails away from the disaster site.",
+      "",
+      "",
+      "",
+      "A quiet lighthouse at dusk, its beam sweeping over the ocean, symbolizing the lasting impact of the quick decision that preserved many lives."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of the RMS Carpathia steaming through icy North Atlantic waters a"
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "RMS Carpathia.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS_Carpathia.jpg",
+        "id": "c:18976829"
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "attributed to William J. Parker, carpenter onboard CS Minia",
+        "license": "Public domain",
+        "title": "Body of RMS Titanic victim aboard rescue vessel CS Minia, April or May 1912.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Body_of_RMS_Titanic_victim_aboard_rescue_vessel_CS_Minia,_April_or_May_1912.jpg",
+        "id": "c:25250405"
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/earth-globe-planet-world-space-11015/",
+        "id": 11015
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "aitoff",
+        "page": "https://pixabay.com/photos/titanic-lifeboat-rescue-boat-4392524/",
+        "id": 4392524
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The Carpathia's engine room, massive pistons and steam gauges illuminated, crew "
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Mark Gasoline",
+        "license": "CC BY-SA 4.0",
+        "title": "RMS Carpathia drawing.png",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS_Carpathia_drawing.png",
+        "id": "c:58252399"
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "Robert Welch",
+        "license": "Public domain",
+        "title": "RMS Titanic ready for launch, 1911.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_ready_for_launch,_1911.jpg",
+        "id": "c:4458573"
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "michalnavrat",
+        "page": "https://pixabay.com/photos/tournament-victory-match-target-3529744/",
+        "id": 3529744
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/pedestrians-crossing-traffic-1853552/",
+        "id": 1853552
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of the Carpathia's deck filled with rescued passengers, the shi"
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "mammela",
+        "page": "https://pixabay.com/photos/port-ship-boat-sweden-sea-6910972/",
+        "id": 6910972
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "Mohayg",
+        "page": "https://pixabay.com/photos/body-of-water-travel-sky-no-person-3194881/",
+        "id": 3194881
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "ed2456",
+        "page": "https://pixabay.com/photos/ferry-boat-ship-ocean-ferry-123059/",
+        "id": 123059
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A quiet lighthouse at dusk, its beam sweeping over the ocean, symbolizing the la"
+      },
+      {
+        "scene": 16,
+        "source": "commons",
+        "user": "Canley",
+        "license": "CC BY-SA 3.0",
+        "title": "RMS Carpathia Medal.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS_Carpathia_Medal.jpg",
+        "id": "c:21900683"
+      }
+    ],
+    "image_queries_done": [
+      "RMS Carpathia ship",
+      "Arthur Rostron captain",
+      "Carpathia 1912 liner",
+      "iceberg North Atlantic",
+      "Titanic lifeboat survivors Carpathia",
+      "Titanic survivors lifeboat 1912",
+      "Carpathia deck survivors 1912",
+      "RMS Titanic",
+      "Arthur Rostron Congressional Gold Medal",
+      "RMS Carpathia New York 1912",
+      "ocean liner at sea",
+      "ship at night sea",
+      "Cunard Line ship",
+      "lifeboat at sea",
+      "1912 steamship",
+      "Carpathia"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "RMS-Carpathia.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS-Carpathia.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "Capt. Arthur H. Rostron, R.D., R.N.R.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Capt._Arthur_H._Rostron,_R.D.,_R.N.R.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "American Press Association",
+        "license": "Public domain",
+        "title": "Carpathia-54.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carpathia-54.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1075_영국.srt",
+    "bgm_mood_used": "relief",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1075_영국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "3sg5CZWJIkw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-21T08:19:13.570639+09:00"
   }
 ]
