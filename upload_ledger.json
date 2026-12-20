@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20 02:16",
- "channel_videos": 301,
- "normal": 236,
+ "updated": "2026-12-21 02:29",
+ "channel_videos": 302,
+ "normal": 240,
  "rap": 30,
  "both": 26,
  "privacy": {
-  "public": 260,
+  "public": 264,
   "private": 4,
   "?": 4
  },
@@ -2991,7 +2991,7 @@
     "privacy": "private",
     "date": "2026-12-19",
     "views": null,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -3075,7 +3075,7 @@
     "privacy": "private",
     "date": "2026-12-19",
     "views": null,
-    "missing": false
+    "missing": true
    },
    "rap": {
     "idx": 1069,
@@ -3097,6 +3097,54 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1070,
+   "title": "두 명은 쏘자고 했지만 한 명이 막은 핵어뢰",
+   "normal": {
+    "idx": 1070,
+    "id": "3b7uJOOLji4",
+    "privacy": "public",
+    "date": "2026-12-20",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1071,
+   "title": "76명이 빠져나간 땅굴 안전에 닿은 건 세 명뿐",
+   "normal": {
+    "idx": 1071,
+    "id": "EyQ9GGsdHpA",
+    "privacy": "public",
+    "date": "2026-12-20",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1072,
+   "title": "세 시간 만에 사라진 루이지애나의 호수",
+   "normal": {
+    "idx": 1072,
+    "id": "B0pmBg0JXwI",
+    "privacy": "public",
+    "date": "2026-12-20",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1073,
+   "title": "종전 29년 뒤에야 정글에서 나온 소위",
+   "normal": {
+    "idx": 1073,
+    "id": "186BltytshI",
+    "privacy": "public",
+    "date": "2026-12-20",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
@@ -3105,15 +3153,12 @@
    919,
    960,
    1022,
-   1026
+   1026,
+   1063,
+   1068
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
-   {
-    "id": "5Nj3mX3ZTXI",
-    "title": "영국·독일 적끼리 총 내려놓은 랩으로 듣는 이야기",
-    "privacy": "private"
-   },
    {
     "id": "YTsDJWZskQs",
     "title": "김리 글라이더 — 연료 없이 날아간 여객기 | 그 뒤에 숨은 이야기",
@@ -3285,8 +3330,8 @@
     "privacy": "private"
    },
    {
-    "id": "dvsj8gAMnpg",
-    "title": "어린이 입맛 떡복이 먹방",
+    "id": "K3ghBqoTezE",
+    "title": "애니멀포스 조립 가즈아의 하이라이트(2:20 ~ 7:20)/Highlig",
     "privacy": "private"
    },
    {
