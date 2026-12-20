@@ -12556,5 +12556,222 @@
       "round": 1
     },
     "db_index": 1073
+  },
+  {
+    "id": 94,
+    "seed": {
+      "country": "영국",
+      "subject": "섀클턴의 인듀어런스호 탐험과 제임스 카드호 항해",
+      "wiki_title": "Imperial_Trans-Antarctic_Expedition",
+      "korean_view": "28명 전원을 살린 7미터 보트",
+      "ko_title": "",
+      "interest": 9
+    },
+    "stage": "critique",
+    "status": "active",
+    "tries": {},
+    "created": "2026-12-21T08:10:00",
+    "log": [],
+    "claims": [
+      {
+        "id": "c40",
+        "ko": "1916년 4월 섀클턴과 다섯 명은 길이 약 7미터(22.5피트)의 구명보트 제임스 카드호를 타고 약 1,300킬로미터(800마일) 떨어진 사우스조지아섬으로 향했다.",
+        "src": "S1",
+        "quote": "he and five volunteers took to the sea again in the 22.5-foot James Caird ... a journey of 1,300 kilometres (800 mi) from Elephant Island",
+        "wow": false
+      },
+      {
+        "id": "c41",
+        "ko": "인듀어런스호는 얼음에 부서져 가라앉았고 28명이 얼음 위에 남겨졌다.",
+        "src": "S1",
+        "quote": "Eventually the ice crushed the ship, and it sank, stranding its complement of 28 men on the ice.",
+        "wow": false
+      },
+      {
+        "id": "c42",
+        "ko": "대원들은 구명보트 세 척으로 무인도 엘리펀트섬에 닿았다.",
+        "src": "S1",
+        "quote": "they jumped into three lifeboats and sailed for the nearest land—an uninhabited speck called Elephant Island",
+        "wow": false
+      },
+      {
+        "id": "c43",
+        "ko": "엘리펀트섬은 일반 항로에서 훨씬 벗어난 외딴 섬이었다.",
+        "src": "S1",
+        "quote": "Elephant Island ... was remote from anywhere that the expedition had planned to go, and far beyond normal shipping routes.",
+        "wow": false
+      },
+      {
+        "id": "c44",
+        "ko": "제임스 카드호는 17일 동안 항해한 끝에 사우스조지아섬에 닿았다.",
+        "src": "S1",
+        "quote": "After 17 days at sea, the James Caird landed on the southern coast of South Georgia",
+        "wow": false
+      },
+      {
+        "id": "c45",
+        "ko": "상륙한 쪽에는 사람이 없어서 섀클턴 등 세 명이 지도에 없는 빙하 산을 약 22마일(약 35킬로미터) 걸어 넘어 포경 기지에 닿았다.",
+        "src": "S1",
+        "quote": "the James Caird landed on the wrong side of South Georgia ... trek 22 miles over the unmapped, glacier-draped mountains of South Georgia to reach the whaling port.",
+        "wow": false
+      },
+      {
+        "id": "c46",
+        "ko": "구조 시도가 세 번 실패한 끝에 1916년 8월 30일 엘리펀트섬에 남은 사람들이 구조됐다.",
+        "src": "S1",
+        "quote": "it would take three failed attempts and more than three months to finally rescue the men left behind on Elephant Island. Finally, on August 30, 1916, the trawler Yelcho made it to Elephant Island",
+        "wow": false
+      },
+      {
+        "id": "c47",
+        "ko": "28명 전원이 22개월의 고난에서 살아 돌아왔다.",
+        "src": "S1",
+        "quote": "All 28 men had survived the grueling 22-month odyssey.",
+        "wow": false
+      },
+      {
+        "id": "c48",
+        "ko": "대원들은 자신들이 산 것이 대체로 그의 리더십 덕이라고 믿었다.",
+        "src": "S1",
+        "quote": "All the men believed that their survival was due largely to his tremendous leadership.",
+        "wow": false
+      }
+    ],
+    "sources": [
+      {
+        "lang": "en",
+        "title": "Imperial Trans-Antarctic Expedition",
+        "url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+        "text": "he and five volunteers took to the sea again in the 22.5-foot James Caird ... a journey of 1,300 kilometres (800 mi) from Elephant Island Eventually the ice crushed the ship, and it sank, stranding its complement of 28 men on the ice. they jumped into three lifeboats and sailed for the nearest land—an uninhabited speck called Elephant Island Elephant Island ... was remote from anywhere that the expedition had planned to go, and far beyond normal shipping routes. After 17 days at sea, the James Caird landed on the southern coast of South Georgia the James Caird landed on the wrong side of South Georgia ... trek 22 miles over the unmapped, glacier-draped mountains of South Georgia to reach the whaling port. it would take three failed attempts and more than three months to finally rescue the men left behind on Elephant Island. Finally, on August 30, 1916, the trawler Yelcho made it to Elephant Island All 28 men had survived the grueling 22-month odyssey. All the men believed that their survival was due largely to his tremendous leadership."
+      }
+    ],
+    "angle": {
+      "story_line": "28명 전원을 살린 7미터 보트",
+      "purpose": "28명 전원을 살린 7미터 보트",
+      "viewer_question": "",
+      "feeling": "",
+      "human_detail": "",
+      "hook_id": "c40",
+      "turn_id": "c45",
+      "core_ids": [
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
+      ],
+      "avoid": []
+    },
+    "scenario": [],
+    "narration": "1916년 4월, 섀클턴과 다섯 명이 길이 7미터짜리 보트로 1,300킬로미터 바다를 건너려 떠났습니다. 그들의 배 인듀어런스호는 얼음에 부서져 가라앉았고, 28명이 얼음 위에 남겨졌습니다. 구명보트 세 척으로 무인도 엘리펀트섬에 닿았지만, 그곳은 구조선이 다니는 항로에서 한참 벗어난 곳이었습니다. 그래서 섀클턴은 가장 큰 보트 제임스 카드호를 골라 사우스조지아섬으로 향했습니다. 17일 동안 바다를 건너 섬에 닿았지만, 사람이 없는 쪽에 상륙했습니다. 결국 세 명이 빙하로 덮인 산을 약 35킬로미터 걸어 넘어 포경 기지에 닿았습니다. 구조선이 세 번 실패한 끝에, 1916년 8월 30일 엘리펀트섬의 남은 사람들이 구조됐습니다. 28명은 전원 살아 돌아왔고, 대원들은 그 이유를 그의 리더십이라고 믿었습니다. 계획이 완벽해서가 아니라 포기하지 않아서 가능했다는 점이 이 이야기의 핵심입니다.",
+    "script_issues": [],
+    "manual_verified": true,
+    "manual": true
+  },
+  {
+    "id": 95,
+    "seed": {
+      "country": "영국",
+      "subject": "카르파티아호의 타이타닉 생존자 구조",
+      "wiki_title": "RMS_Carpathia",
+      "korean_view": "가장 빨리 뱃머리를 돌린 배",
+      "ko_title": "",
+      "interest": 9
+    },
+    "stage": "critique",
+    "status": "active",
+    "tries": {},
+    "created": "2026-12-21T08:10:00",
+    "log": [],
+    "claims": [
+      {
+        "id": "c40",
+        "ko": "1912년 4월 15일 카르파티아호는 약 107킬로미터(58해리) 떨어진 타이타닉을 향해 달려 생존자 705명을 구했다.",
+        "src": "S1",
+        "quote": "About 58 nmi (67 mi; 107 km) separated Carpathia from Titanic's position. ... Carpathia would end up rescuing 705 survivors",
+        "wow": false
+      },
+      {
+        "id": "c41",
+        "ko": "선장 로스트론은 신호를 확인한 뒤 곧바로 뱃머리를 돌렸다.",
+        "src": "S1",
+        "quote": "After a brief moment of disbelief in which he quizzed Cottam about the certainty of his seemingly preposterous claim that Titanic was in distress, Rostron immediately ordered a change of course.",
+        "wow": false
+      },
+      {
+        "id": "c42",
+        "ko": "로스트론은 최고 속도 14노트로 약 네 시간이 걸릴 것이라고 계산했다.",
+        "src": "S1",
+        "quote": "At a top speed of 14 knots Rostron calculated it would take them approximately four hours to reach her.",
+        "wow": false
+      },
+      {
+        "id": "c43",
+        "ko": "카르파티아호는 빙산이 떠 있는 바다를 한 시간 반 넘게 항해했다.",
+        "src": "S1",
+        "quote": "Carpathia navigated this ice field for over an hour and a half before reaching Titanic's last known coordinates at 4:00am.",
+        "wow": false
+      },
+      {
+        "id": "c44",
+        "ko": "카르파티아호가 도착한 것은 타이타닉이 가라앉고 두 시간 뒤였다.",
+        "src": "S1",
+        "quote": "The Carpathia navigated the ice fields to arrive two hours after the Titanic had sunk, and the crew rescued 705 survivors from the ship's lifeboats.",
+        "wow": false
+      },
+      {
+        "id": "c45",
+        "ko": "카르파티아호는 네 시간 반 동안 구명보트 20척에서 705명을 태웠다.",
+        "src": "S1",
+        "quote": "For the next four and a half hours, the ship took on the 705 survivors of the disaster from Titanic's 20 lifeboats.",
+        "wow": false
+      },
+      {
+        "id": "c46",
+        "ko": "타이타닉에 탄 2,228명 가운데 705명이 구조됐다.",
+        "src": "S1",
+        "quote": "rescuing 705 survivors out of the 2,228 passengers and crew on board Titanic",
+        "wow": false
+      },
+      {
+        "id": "c47",
+        "ko": "로스트론은 이 구조로 미국 의회 금메달을 받았다.",
+        "src": "S1",
+        "quote": "For his rescue efforts, Rostron received a US Congressional Gold Medal.",
+        "wow": false
+      }
+    ],
+    "sources": [
+      {
+        "lang": "en",
+        "title": "RMS Carpathia",
+        "url": "https://en.wikipedia.org/wiki/RMS_Carpathia",
+        "text": "About 58 nmi (67 mi; 107 km) separated Carpathia from Titanic's position. ... Carpathia would end up rescuing 705 survivors After a brief moment of disbelief in which he quizzed Cottam about the certainty of his seemingly preposterous claim that Titanic was in distress, Rostron immediately ordered a change of course. At a top speed of 14 knots Rostron calculated it would take them approximately four hours to reach her. Carpathia navigated this ice field for over an hour and a half before reaching Titanic's last known coordinates at 4:00am. The Carpathia navigated the ice fields to arrive two hours after the Titanic had sunk, and the crew rescued 705 survivors from the ship's lifeboats. For the next four and a half hours, the ship took on the 705 survivors of the disaster from Titanic's 20 lifeboats. rescuing 705 survivors out of the 2,228 passengers and crew on board Titanic For his rescue efforts, Rostron received a US Congressional Gold Medal."
+      }
+    ],
+    "angle": {
+      "story_line": "가장 빨리 뱃머리를 돌린 배",
+      "purpose": "가장 빨리 뱃머리를 돌린 배",
+      "viewer_question": "",
+      "feeling": "",
+      "human_detail": "",
+      "hook_id": "c40",
+      "turn_id": "c44",
+      "core_ids": [
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
+      ],
+      "avoid": []
+    },
+    "scenario": [],
+    "narration": "1912년 4월 15일, 카르파티아호는 107킬로미터를 달려 타이타닉 생존자 705명을 구했습니다. 조난 신호를 받은 선장 로스트론은 확인만 하고 곧바로 뱃머리를 돌렸습니다. 최고 속도 14노트로 달려도 약 네 시간이 걸린다고 계산했습니다. 배는 빙산이 떠다니는 바다를 한 시간 반 넘게 헤치고 나아갔습니다. 도착했을 때 타이타닉은 이미 두 시간 전에 가라앉은 뒤였습니다. 남아 있던 건 구명보트 20척이었고, 카르파티아호는 네 시간 반 동안 705명을 태웠습니다. 타이타닉에 탄 2,228명 가운데 살아남은 사람이 바로 그 705명이었습니다. 로스트론은 이 일로 미국 의회 금메달을 받았습니다. 한 번의 빠른 결정이 705명의 남은 인생을 이어 줬다는 점이 이 일의 핵심입니다.",
+    "script_issues": [],
+    "manual_verified": true,
+    "manual": true
   }
 ]
