@@ -125441,8 +125441,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 8개 / 자료 Vasily Arkhipov",
     "confidence": "source",
     "created_at": "2026-12-20T01:25:56+00:00",
-    "narration": "1962년 10월 27일, 쿠바 앞바다에서 소련 잠수함 B-59가 미국 구축함 11척에 에워싸였습니다. 이 잠수함에는 10킬로톤급 핵탄두를 단 어뢰가 실려 있었습니다. 며칠째 모스크바와 교신이 끊긴 승조원들은 이미 전쟁이 시작됐다고 믿었습니다. 어뢰를 쏘려면 장교 세 명이 모두 동의해야 했는데, 두 명은 쏘자는 쪽이었습니다. 남은 한 명이 함대 참모장 아르히포프였습니다. 그는 이건 공격이 아니라며 끝내 동의하지 않았습니다. 결국 B-59는 떠올라 귀환했고 어뢰는 발사되지 않았습니다. 이 일은 수십 년간 소수만 알았고, 2002년에야 그는 세계를 구한 사람이라 불렸습니다. 두 표가 찬성이어도 한 표가 반대하면 멈추는 구조였다는 점이 이 사건의 핵심입니다.",
-    "status": "scripted",
+    "narration": "1962년 10월 27일, 쿠바 앞바다에서 소련 잠수함 B-59가 미국 구축함 11척에 에워싸였습니다. 이 잠수함에는 10킬로톤급 핵탄두를 단 어뢰가 실려 있었습니다. 며칠째 모스크바와 교신이 끊긴 승조원들은 이미 전쟁이 시작됐다고 믿었습니다. 어뢰를 쏘려면 장교 세 명이 모두 동의해야 했는데, 두 명은 쏘자는 쪽이었습니다. 남은 한 명이 함대 참모장 아르히포프였습니다. 그는 이건 공격이 아니라며 끝내 동의하지 않았습니다. 결국 B-59는 떠올라 귀환했고 어뢰는 발사되지 않았습니다. 이 일은 수십 년간 소수만 알았고, 2002년에야 그는 세계를 구한 사람이라 불렸습니다. 두 표가 찬성이어도 한 표가 반대하면 멈추는 구조였다는 점이 이 사건의 핵심입니다. 사건 파일, 열두 번째 기록이었습니다. 다음 기록은 “76명이 빠져나간 땅굴 안전에 닿은 건 세 명뿐”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "찬성 두 표를 막은 반대 한 표",
     "feeling": "",
@@ -125490,7 +125490,14 @@
       "Arkhipov refusal",
       "submarine surfacing return",
       "heroic world savior",
-      "single dissenting vote"
+      "single dissenting vote",
+      "품질 파이프라인: 위키 인용구",
+      "소련 landmark",
+      "소련 culture",
+      "소련 street",
+      "소련 people",
+      "소련 skyline",
+      "소련 nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -125498,7 +125505,217 @@
       "B59",
       "핵어뢰",
       "쿠바"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-20",
+      "distinct": 9,
+      "concrete": 9,
+      "supported": 9,
+      "reason": "소련·쿠바 위기라는 특정 상황에 한정된 사건이며, 10킬로톤 핵탄두, 3명 동의제, 아르히포프의 역할 등 구체적 수치와 절차가 명확히 기록돼 있어 사실 확인이 용이합니다.",
+      "avg": 9.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 12,
+    "series_base": "1962년 10월 27일, 쿠바 앞바다에서 소련 잠수함 B-59가 미국 구축함 11척에 에워싸였습니다. 이 잠수함에는 10킬로톤급 핵탄두를 단 어뢰가 실려 있었습니다. 며칠째 모스크바와 교신이 끊긴 승조원들은 이미 전쟁이 시작됐다고 믿었습니다. 어뢰를 쏘려면 장교 세 명이 모두 동의해야 했는데, 두 명은 쏘자는 쪽이었습니다. 남은 한 명이 함대 참모장 아르히포프였습니다. 그는 이건 공격이 아니라며 끝내 동의하지 않았습니다. 결국 B-59는 떠올라 귀환했고 어뢰는 발사되지 않았습니다. 이 일은 수십 년간 소수만 알았고, 2002년에야 그는 세계를 구한 사람이라 불렸습니다. 두 표가 찬성이어도 한 표가 반대하면 멈추는 구조였다는 점이 이 사건의 핵심입니다.",
+    "series_next": "76명이 빠져나간 땅굴 안전에 닿은 건 세 명뿐",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1070_소련_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1070_소련_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of the Caribbean Sea near Cuba in October 1962, showing a Soviet submarine B-59 surrounded by eleven US destroyers forming a loose circle, early morning light.",
+      "A distant perspective from the water's surface looking up at the Soviet B-59 submarine with US destroyers' silhouettes looming overhead, turquoise water reflecting the tense atmosphere.",
+      "A panoramic shot from a nearby island cliff showing the Soviet B-59 partially submerged while eleven US destroyers patrol around it, clouds casting shadows over the scene.",
+      "An interior view of a cramped Soviet submarine control room, illuminated by red emergency lights, with a massive 10‑kiloton nuclear torpedo secured on a rack.",
+      "A dimly lit Soviet submarine hallway where crew members stare at static radios, their faces unseen, conveying isolation after days without contact with Moscow.",
+      "A shadowy view of the submarine's mess area, empty plates and a flickering lamp, emphasizing the crew's belief that war has already begun.",
+      "A tense conference table inside the submarine where three officers sit opposite each other, two leaning forward in agreement while the third remains rigid, the torpedo launch panel glowing.",
+      "A rear‑view of a stern corridor where a solitary officer, Vasily Arkhipov, stands apart from his comrades, his uniform marked with a senior staff insignia.",
+      "A close‑up of Arkhipov’s hand hovering over a red “Launch” button, his finger hesitating, while the surrounding console blinks with warning lights.",
+      "The B-59 surfacing at sunrise, breaking through calm Caribbean waves, crew members emerging onto the deck and looking relieved as the submarine ascends.",
+      "A wide shot of the submarine returning to port under a clear sky, with distant silhouettes of US destroyers fading in the background, symbolizing the aborted launch.",
+      "A muted archival office scene in 2002, with a lone photograph of Arkhipov on a wall, surrounded by newspapers titled “Man Who Saved the World”.",
+      "A quiet museum exhibit displaying a single plaque honoring Arkhipov, with soft lighting and visitors viewing the exhibit from a respectful distance.",
+      "A diagrammatic illustration of a three‑person voting panel, showing two green check marks and one red X, highlighting the veto power of a single dissenting vote.",
+      "An aged, leather‑bound Soviet file opened to a page numbered twelve, the text blurred but the file’s edges stained, suggesting a secretive record.",
+      "A dimly lit underground tunnel entrance with a faint glow, where only three silhouettes are visible among a larger group of scattered figures, hinting at a narrow escape."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of the Caribbean Sea near Cuba in October 1962, showing a Soviet submarine B-59 surrounded by eleven US destroyers forming a loose circle, early morning light.",
+      "A distant perspective from the water's surface looking up at the Soviet B-59 submarine with US destroyers' silhouettes looming overhead, turquoise water reflecting the tense atmosphere.",
+      "A panoramic shot from a nearby island cliff showing the Soviet B-59 partially submerged while eleven US destroyers patrol around it, clouds casting shadows over the scene.",
+      "An interior view of a cramped Soviet submarine control room, illuminated by red emergency lights, with a massive 10‑kiloton nuclear torpedo secured on a rack.",
+      "A dimly lit Soviet submarine hallway where crew members stare at static radios, their faces unseen, conveying isolation after days without contact with Moscow.",
+      "A shadowy view of the submarine's mess area, empty plates and a flickering lamp, emphasizing the crew's belief that war has already begun.",
+      "A tense conference table inside the submarine where three officers sit opposite each other, two leaning forward in agreement while the third remains rigid, the torpedo launch panel glowing.",
+      "A rear‑view of a stern corridor where a solitary officer, Vasily Arkhipov, stands apart from his comrades, his uniform marked with a senior staff insignia.",
+      "A close‑up of Arkhipov’s hand hovering over a red “Launch” button, his finger hesitating, while the surrounding console blinks with warning lights.",
+      "The B-59 surfacing at sunrise, breaking through calm Caribbean waves, crew members emerging onto the deck and looking relieved as the submarine ascends.",
+      "A wide shot of the submarine returning to port under a clear sky, with distant silhouettes of US destroyers fading in the background, symbolizing the aborted launch.",
+      "A muted archival office scene in 2002, with a lone photograph of Arkhipov on a wall, surrounded by newspapers titled “Man Who Saved the World”.",
+      "A quiet museum exhibit displaying a single plaque honoring Arkhipov, with soft lighting and visitors viewing the exhibit from a respectful distance.",
+      "A diagrammatic illustration of a three‑person voting panel, showing two green check marks and one red X, highlighting the veto power of a single dissenting vote.",
+      "An aged, leather‑bound Soviet file opened to a page numbered twelve, the text blurred but the file’s edges stained, suggesting a secretive record.",
+      "A dimly lit underground tunnel entrance with a faint glow, where only three silhouettes are visible among a larger group of scattered figures, hinting at a narrow escape."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the Caribbean Sea near Cuba in October 1962, showing a Sov"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant perspective from the water's surface looking up at the Soviet B-59 sub"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic shot from a nearby island cliff showing the Soviet B-59 partially su"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An interior view of a cramped Soviet submarine control room, illuminated by red "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit Soviet submarine hallway where crew members stare at static radios, "
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A shadowy view of the submarine's mess area, empty plates and a flickering lamp,"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A tense conference table inside the submarine where three officers sit opposite "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rear‑view of a stern corridor where a solitary officer, Vasily Arkhipov, stand"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of Arkhipov’s hand hovering over a red “Launch” button, his finger he"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The B-59 surfacing at sunrise, breaking through calm Caribbean waves, crew membe"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of the submarine returning to port under a clear sky, with distant s"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A muted archival office scene in 2002, with a lone photograph of Arkhipov on a w"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A quiet museum exhibit displaying a single plaque honoring Arkhipov, with soft l"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A diagrammatic illustration of a three‑person voting panel, showing two green ch"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aged, leather‑bound Soviet file opened to a page numbered twelve, the text bl"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit underground tunnel entrance with a faint glow, where only three silh"
+      }
+    ],
+    "image_queries_done": [
+      "Cuban coast Soviet submarine",
+      "10 kiloton nuclear torpedo",
+      "isolated submarine crew",
+      "submarine launch control panel",
+      "submarine officer decision",
+      "Arkhipov refusal",
+      "submarine surfacing return",
+      "heroic world savior",
+      "single dissenting vote",
+      "품질 파이프라인: 위키 인용구",
+      "소련 landmark",
+      "소련 culture",
+      "소련 street",
+      "소련 people",
+      "소련 skyline",
+      "소련 nature"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Image courtesy by Olga Arkhipova",
+        "license": "CC BY-SA 4.0",
+        "title": "Vasili Arkhipov (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Vasili_Arkhipov_(cropped).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "U.S. Navy photographer",
+        "license": "Public domain",
+        "title": "Soviet b-59 submarine.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Image courtesy by Olga Arkhipova",
+        "license": "CC BY-SA 4.0",
+        "title": "Vasili Arkhipov (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Vasili_Arkhipov_(cropped).jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1070_소련.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1070_소련.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "3b7uJOOLji4",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-20T10:46:36.106542+09:00"
   },
   {
     "country": "독일",
@@ -125514,8 +125731,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 10개 / 자료 The Great Escape from Stalag Luft III",
     "confidence": "source",
     "created_at": "2026-12-20T01:26:48+00:00",
-    "narration": "1944년 3월 24일 밤, 독일 포로수용소에서 연합군 포로 76명이 땅굴로 탈출했습니다. 스탈라크 루프트 III는 탈출하기 최대한 어렵게 지은 수용소였습니다. 포로들은 톰, 딕, 해리라는 터널 세 개를 팠고, 1943년 4월부터 600명이 넘게 매달렸습니다. 계획은 200명이 한꺼번에 나가 독일군의 추적을 혼란에 빠뜨리는 것이었습니다. 하지만 실제로 빠져나간 사람은 76명이었습니다. 그중 73명이 붙잡혔고, 50명이 게슈타포에게 총살당했습니다. 끝까지 안전한 곳에 닿은 사람은 세 명뿐이었습니다. 그래도 이 탈출은 몇 주 동안 독일 보안 병력을 흔들어 놓았습니다. 성공보다 대가가 훨씬 컸는데도 이 이야기가 오래 남은 건, 그들이 끝까지 탈출을 포기하지 않았기 때문입니다.",
-    "status": "scripted",
+    "narration": "1944년 3월 24일 밤, 독일 포로수용소에서 연합군 포로 76명이 땅굴로 탈출했습니다. 스탈라크 루프트 III는 탈출하기 최대한 어렵게 지은 수용소였습니다. 포로들은 톰, 딕, 해리라는 터널 세 개를 팠고, 1943년 4월부터 600명이 넘게 매달렸습니다. 계획은 200명이 한꺼번에 나가 독일군의 추적을 혼란에 빠뜨리는 것이었습니다. 하지만 실제로 빠져나간 사람은 76명이었습니다. 그중 73명이 붙잡혔고, 50명이 게슈타포에게 총살당했습니다. 끝까지 안전한 곳에 닿은 사람은 세 명뿐이었습니다. 그래도 이 탈출은 몇 주 동안 독일 보안 병력을 흔들어 놓았습니다. 성공보다 대가가 훨씬 컸는데도 이 이야기가 오래 남은 건, 그들이 끝까지 탈출을 포기하지 않았기 때문입니다. 사건 파일, 열세 번째 기록이었습니다. 다음 기록은 “세 시간 만에 사라진 루이지애나의 호수”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "탈출은 76명, 안전에 닿은 건 세 명",
     "feeling": "",
@@ -125559,7 +125776,14 @@
       "73 prisoners captured",
       "three prisoners safe",
       "German guard patrol confused",
-      "prisoners perseverance story"
+      "prisoners perseverance story",
+      "품질 파이프라인: 위키 인용구",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people",
+      "Germany skyline",
+      "Germany nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -125567,7 +125791,199 @@
       "포로수용소",
       "게슈타포",
       "탈출"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-20",
+      "distinct": 8,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "스탈라크 루프트 III라는 특정 포로수용소와 76명 탈출, 3개의 터널 등 상세한 숫자와 인물명이 제시돼 있지만, 전쟁 전반의 탈출 사건과 겹치는 부분이 있어 약간 낮게 평가했습니다.",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 13,
+    "series_base": "1944년 3월 24일 밤, 독일 포로수용소에서 연합군 포로 76명이 땅굴로 탈출했습니다. 스탈라크 루프트 III는 탈출하기 최대한 어렵게 지은 수용소였습니다. 포로들은 톰, 딕, 해리라는 터널 세 개를 팠고, 1943년 4월부터 600명이 넘게 매달렸습니다. 계획은 200명이 한꺼번에 나가 독일군의 추적을 혼란에 빠뜨리는 것이었습니다. 하지만 실제로 빠져나간 사람은 76명이었습니다. 그중 73명이 붙잡혔고, 50명이 게슈타포에게 총살당했습니다. 끝까지 안전한 곳에 닿은 사람은 세 명뿐이었습니다. 그래도 이 탈출은 몇 주 동안 독일 보안 병력을 흔들어 놓았습니다. 성공보다 대가가 훨씬 컸는데도 이 이야기가 오래 남은 건, 그들이 끝까지 탈출을 포기하지 않았기 때문입니다.",
+    "series_next": "세 시간 만에 사라진 루이지애나의 호수",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1071_독일_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1071_독일_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A moonlit night over a sprawling WWII German POW camp, with a faint silhouette of a tunnel entrance hidden behind barbed wire and guard towers.",
+      "A wide aerial view of the same camp showing rows of barracks and a subtle disturbance in the ground where the tunnel exits near a fence.",
+      "A stark, high‑angle shot of the heavily fortified Stalag Luft III perimeter, emphasizing thick concrete walls, guard towers, and razor wire.",
+      "A ground‑level perspective looking down a narrow, reinforced corridor inside the camp, showing the meticulous layout designed to prevent escapes.",
+      "A dimly lit underground chamber where three separate tunnel mouths—named Tom, Dick, and Harry—are marked by wooden planks and lanterns, with dozens of prisoners gathering tools.",
+      "A side view of the three tunnel entrances converging beneath a concrete slab, with shadows of prisoners moving supplies in the early morning gloom.",
+      "A massive underground hallway crowded with 200 prisoners in uniform, ready to sprint toward the exit, captured from a low angle looking up the tunnel.",
+      "An overhead view of the tunnel opening onto the camp yard, showing a sea of prisoners poised to burst out, creating a chaotic swirl of movement.",
+      "A somber night scene showing only 76 exhausted prisoners emerging from the tunnel into a misty forest, their silhouettes barely visible against the trees.",
+      "A bleak forest clearing where captured prisoners lie motionless, with distant silhouettes of armed Gestapo troops and a hint of gunfire smoke.",
+      "A quiet sunrise over a dense forest where three lone figures walk away from the camp, their backs turned, disappearing into the mist.",
+      "A panoramic view of German guard patrols searching the surrounding countryside, their searchlights sweeping over hills and fields for weeks.",
+      "A dramatic composition of a lone prisoner clutching a makeshift map, determined expression seen from behind, standing at a crossroads in the forest.",
+      "A close‑up of a weathered diary page (no legible text) lying on a wooden table beside a flickering lantern, symbolizing the enduring story.",
+      "A dimly lit archive room with stacked metal file cabinets, the thirteenth file slightly ajar, casting a thin beam of light onto dust particles.",
+      "An atmospheric shot of a tranquil lake in Louisiana at dusk, with ripples suggesting recent disturbance, hinting at the next mysterious record."
+    ],
+    "ai_prompts_done": [
+      "A moonlit night over a sprawling WWII German POW camp, with a faint silhouette of a tunnel entrance hidden behind barbed wire and guard towers.",
+      "A wide aerial view of the same camp showing rows of barracks and a subtle disturbance in the ground where the tunnel exits near a fence.",
+      "A stark, high‑angle shot of the heavily fortified Stalag Luft III perimeter, emphasizing thick concrete walls, guard towers, and razor wire.",
+      "A ground‑level perspective looking down a narrow, reinforced corridor inside the camp, showing the meticulous layout designed to prevent escapes.",
+      "A dimly lit underground chamber where three separate tunnel mouths—named Tom, Dick, and Harry—are marked by wooden planks and lanterns, with dozens of prisoners gathering tools.",
+      "A side view of the three tunnel entrances converging beneath a concrete slab, with shadows of prisoners moving supplies in the early morning gloom.",
+      "A massive underground hallway crowded with 200 prisoners in uniform, ready to sprint toward the exit, captured from a low angle looking up the tunnel.",
+      "An overhead view of the tunnel opening onto the camp yard, showing a sea of prisoners poised to burst out, creating a chaotic swirl of movement.",
+      "A somber night scene showing only 76 exhausted prisoners emerging from the tunnel into a misty forest, their silhouettes barely visible against the trees.",
+      "A bleak forest clearing where captured prisoners lie motionless, with distant silhouettes of armed Gestapo troops and a hint of gunfire smoke.",
+      "A quiet sunrise over a dense forest where three lone figures walk away from the camp, their backs turned, disappearing into the mist.",
+      "A panoramic view of German guard patrols searching the surrounding countryside, their searchlights sweeping over hills and fields for weeks.",
+      "A dramatic composition of a lone prisoner clutching a makeshift map, determined expression seen from behind, standing at a crossroads in the forest.",
+      "A close‑up of a weathered diary page (no legible text) lying on a wooden table beside a flickering lantern, symbolizing the enduring story.",
+      "A dimly lit archive room with stacked metal file cabinets, the thirteenth file slightly ajar, casting a thin beam of light onto dust particles.",
+      "An atmospheric shot of a tranquil lake in Louisiana at dusk, with ripples suggesting recent disturbance, hinting at the next mysterious record."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A moonlit night over a sprawling WWII German POW camp, with a faint silhouette o"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the same camp showing rows of barracks and a subtle distur"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A stark, high‑angle shot of the heavily fortified Stalag Luft III perimeter, emp"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A ground‑level perspective looking down a narrow, reinforced corridor inside the"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit underground chamber where three separate tunnel mouths—named Tom, Di"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of the three tunnel entrances converging beneath a concrete slab, wi"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A massive underground hallway crowded with 200 prisoners in uniform, ready to sp"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead view of the tunnel opening onto the camp yard, showing a sea of pris"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber night scene showing only 76 exhausted prisoners emerging from the tunne"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bleak forest clearing where captured prisoners lie motionless, with distant si"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A quiet sunrise over a dense forest where three lone figures walk away from the "
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of German guard patrols searching the surrounding countryside, "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic composition of a lone prisoner clutching a makeshift map, determined "
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up of a weathered diary page (no legible text) lying on a wooden table b"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit archive room with stacked metal file cabinets, the thirteenth file s"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An atmospheric shot of a tranquil lake in Louisiana at dusk, with ripples sugges"
+      }
+    ],
+    "image_queries_done": [
+      "76 prisoners escaping tunnel",
+      "Stalag Luft III camp",
+      "prisoner tunnel construction",
+      "mass escape plan diagram",
+      "escaped prisoners count 76",
+      "73 prisoners captured",
+      "three prisoners safe",
+      "German guard patrol confused",
+      "prisoners perseverance story",
+      "품질 파이프라인: 위키 인용구",
+      "Germany landmark",
+      "Germany culture",
+      "Germany street",
+      "Germany people",
+      "Germany skyline",
+      "Germany nature"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "U.S. Army National Guard photo by Spc. Hassani Ribera Soto",
+        "license": "Public domain",
+        "title": "Allies and Partners Commemorate the 78th Anniversary of the Great Escape (7112097).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Allies_and_Partners_Commemorate_the_78th_Anniversary_of_the_Great_Escape_(7112097).jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1071_독일.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1071_독일.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "EyQ9GGsdHpA",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-20T10:48:20.151569+09:00"
   },
   {
     "country": "미국",
@@ -125583,8 +125999,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 10개 / 자료 Lake Peigneur",
     "confidence": "source",
     "created_at": "2026-12-20T01:27:37+00:00",
-    "narration": "1980년 11월 20일, 미국 루이지애나의 호수 하나가 세 시간 만에 통째로 사라졌습니다. 깊이 3미터쯤의 얕은 호수였고, 그 460미터 아래에는 소금 광산이 있었습니다. 그날 텍사코가 계약한 시추 장비가 호수 바닥을 뚫다가 광산 갱도까지 뚫고 들어갔습니다. 작업자 12명은 장비가 무너지는 것 같자 서둘러 대피했습니다. 호수 물은 구멍으로 쏟아져 소용돌이가 됐고, 시추 장비와 바지선 11척, 예인선 한 척, 섬의 땅 65에이커를 삼켰습니다. 운하의 물은 거꾸로 흘러 호수는 소금물로 다시 찼습니다. 다행히 사망자는 없었습니다. 광산은 쓸모를 잃었고, 소유주는 4,500만 달러 배상을 받고 소금 사업에서 손을 뗐습니다. 구멍 하나가 호수를 얕은 담수호에서 깊은 소금물 호수로 영원히 바꿔 놓았습니다.",
-    "status": "scripted",
+    "narration": "1980년 11월 20일, 미국 루이지애나의 호수 하나가 세 시간 만에 통째로 사라졌습니다. 깊이 3미터쯤의 얕은 호수였고, 그 460미터 아래에는 소금 광산이 있었습니다. 그날 텍사코가 계약한 시추 장비가 호수 바닥을 뚫다가 광산 갱도까지 뚫고 들어갔습니다. 작업자 12명은 장비가 무너지는 것 같자 서둘러 대피했습니다. 호수 물은 구멍으로 쏟아져 소용돌이가 됐고, 시추 장비와 바지선 11척, 예인선 한 척, 섬의 땅 65에이커를 삼켰습니다. 운하의 물은 거꾸로 흘러 호수는 소금물로 다시 찼습니다. 다행히 사망자는 없었습니다. 광산은 쓸모를 잃었고, 소유주는 4,500만 달러 배상을 받고 소금 사업에서 손을 뗐습니다. 구멍 하나가 호수를 얕은 담수호에서 깊은 소금물 호수로 영원히 바꿔 놓았습니다. 사건 파일, 열네 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "구멍 하나로 세 시간 만에 사라진 호수",
     "feeling": "",
@@ -125632,7 +126048,14 @@
       "canal water flowing backward",
       "no casualties after disaster",
       "abandoned salt mine settlement",
-      "hole transforming lake"
+      "hole transforming lake",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -125640,6 +126063,186 @@
       "소금광산",
       "루이지애나",
       "배상금"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-20",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 8,
+      "reason": "미국 루이지애나의 페이그너 호수 사건은 지역적으로 매우 구체적이며, 호수 깊이·소금광산·시추 장비 파손 등 구체적 수치와 과정이 제시돼 사실 확인이 가능하지만, 일부 세부 수치는 추가 검증이 필요합니다.",
+      "avg": 8.3,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 14,
+    "series_base": "1980년 11월 20일, 미국 루이지애나의 호수 하나가 세 시간 만에 통째로 사라졌습니다. 깊이 3미터쯤의 얕은 호수였고, 그 460미터 아래에는 소금 광산이 있었습니다. 그날 텍사코가 계약한 시추 장비가 호수 바닥을 뚫다가 광산 갱도까지 뚫고 들어갔습니다. 작업자 12명은 장비가 무너지는 것 같자 서둘러 대피했습니다. 호수 물은 구멍으로 쏟아져 소용돌이가 됐고, 시추 장비와 바지선 11척, 예인선 한 척, 섬의 땅 65에이커를 삼켰습니다. 운하의 물은 거꾸로 흘러 호수는 소금물로 다시 찼습니다. 다행히 사망자는 없었습니다. 광산은 쓸모를 잃었고, 소유주는 4,500만 달러 배상을 받고 소금 사업에서 손을 뗐습니다. 구멍 하나가 호수를 얕은 담수호에서 깊은 소금물 호수로 영원히 바꿔 놓았습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1072_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1072_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "Aerial view of a tranquil Louisiana lake at sunrise on November 20, 1980, with mist rising as the water level abruptly drops, showing dry lakebed and surrounding pine forest.",
+      "Wide shot from the north shore of the same lake moments later, revealing a massive, yawning crater where the water vanished, with distant swamp trees silhouetted against a gray sky.",
+      "Panoramic scene of the shallow three‑meter lake showing a thin blue surface and, far below, a grid of white salt‑mine tunnels extending 460 meters underground, visible as faint outlines in the earth.",
+      "Side perspective of the lake’s edge with a cross‑section cutaway illustration showing the shallow water above and the deep salt mine shafts beneath, highlighted by geological layers.",
+      "Dramatic view of a large drilling rig on a floating barge piercing the lake surface, its drill bit descending through water toward the lakebed, with a faint glow indicating contact with the mine tunnel.",
+      "Low angle from behind the drilling barge, showing the drill pipe emerging from the water and disappearing into the dark opening of the salt‑mine tunnel below.",
+      "Wide shot of twelve workers in orange safety gear on a dock, turning away hurriedly as the drilling platform trembles, with a plume of dust rising from the lakebed.",
+      "Bird's‑eye view of a massive whirlpool forming at the lake center, engulfing eleven small barges, a tugboat, and a swath of island land, all spiraling into a dark abyss.",
+      "Dramatic side view of the same whirlpool, capturing the swirling water and debris as the barges are pulled under, with the surrounding shoreline illuminated by emergency lights.",
+      "Close‑up from a distance of the vortex's edge, showing fragments of the barge hulls and the tugboat being sucked into the hole, with spray casting rainbows in the twilight.",
+      "Wide landscape of the canal network reversing flow, water rushing backward toward the lake, turning the basin into a bright, shimmering salt‑water lake under a cloudy sky.",
+      "Peaceful scene of the empty shoreline at dusk, with rescue crews standing calmly, showing no casualties and a sense of relief among the gathered workers.",
+      "Panoramic view of the abandoned salt mine entrance now sealed, with a “Closed” sign and a distant corporate building where a check for $45 million is being handed over.",
+      "Dramatic contrast of the former freshwater lake now a deep, turquoise salt lake, with a single jagged hole marking the permanent transformation, framed by barren shoreline.",
+      "Sunset over the altered lake, the hole now a permanent feature, with reflections of the orange sky on the salty surface and distant silhouettes of trees.",
+      "Vintage style archival desk with an open file folder labeled \"Record 14\" beside a flickering desk lamp, hinting at the continuation of the incident log."
+    ],
+    "ai_prompts_done": [
+      "Aerial view of a tranquil Louisiana lake at sunrise on November 20, 1980, with mist rising as the water level abruptly drops, showing dry lakebed and surrounding pine forest.",
+      "Wide shot from the north shore of the same lake moments later, revealing a massive, yawning crater where the water vanished, with distant swamp trees silhouetted against a gray sky.",
+      "Panoramic scene of the shallow three‑meter lake showing a thin blue surface and, far below, a grid of white salt‑mine tunnels extending 460 meters underground, visible as faint outlines in the earth.",
+      "Side perspective of the lake’s edge with a cross‑section cutaway illustration showing the shallow water above and the deep salt mine shafts beneath, highlighted by geological layers.",
+      "Dramatic view of a large drilling rig on a floating barge piercing the lake surface, its drill bit descending through water toward the lakebed, with a faint glow indicating contact with the mine tunnel.",
+      "Low angle from behind the drilling barge, showing the drill pipe emerging from the water and disappearing into the dark opening of the salt‑mine tunnel below.",
+      "Wide shot of twelve workers in orange safety gear on a dock, turning away hurriedly as the drilling platform trembles, with a plume of dust rising from the lakebed.",
+      "Bird's‑eye view of a massive whirlpool forming at the lake center, engulfing eleven small barges, a tugboat, and a swath of island land, all spiraling into a dark abyss.",
+      "Dramatic side view of the same whirlpool, capturing the swirling water and debris as the barges are pulled under, with the surrounding shoreline illuminated by emergency lights.",
+      "Close‑up from a distance of the vortex's edge, showing fragments of the barge hulls and the tugboat being sucked into the hole, with spray casting rainbows in the twilight.",
+      "Wide landscape of the canal network reversing flow, water rushing backward toward the lake, turning the basin into a bright, shimmering salt‑water lake under a cloudy sky.",
+      "Peaceful scene of the empty shoreline at dusk, with rescue crews standing calmly, showing no casualties and a sense of relief among the gathered workers.",
+      "Panoramic view of the abandoned salt mine entrance now sealed, with a “Closed” sign and a distant corporate building where a check for $45 million is being handed over.",
+      "Dramatic contrast of the former freshwater lake now a deep, turquoise salt lake, with a single jagged hole marking the permanent transformation, framed by barren shoreline.",
+      "Sunset over the altered lake, the hole now a permanent feature, with reflections of the orange sky on the salty surface and distant silhouettes of trees.",
+      "Vintage style archival desk with an open file folder labeled \"Record 14\" beside a flickering desk lamp, hinting at the continuation of the incident log."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Aerial view of a tranquil Louisiana lake at sunrise on November 20, 1980, with m"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide shot from the north shore of the same lake moments later, revealing a massi"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Panoramic scene of the shallow three‑meter lake showing a thin blue surface and,"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Side perspective of the lake’s edge with a cross‑section cutaway illustration sh"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dramatic view of a large drilling rig on a floating barge piercing the lake surf"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Low angle from behind the drilling barge, showing the drill pipe emerging from t"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide shot of twelve workers in orange safety gear on a dock, turning away hurrie"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Bird's‑eye view of a massive whirlpool forming at the lake center, engulfing ele"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dramatic side view of the same whirlpool, capturing the swirling water and debri"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Close‑up from a distance of the vortex's edge, showing fragments of the barge hu"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Wide landscape of the canal network reversing flow, water rushing backward towar"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Peaceful scene of the empty shoreline at dusk, with rescue crews standing calmly"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Panoramic view of the abandoned salt mine entrance now sealed, with a “Closed” s"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Dramatic contrast of the former freshwater lake now a deep, turquoise salt lake,"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sunset over the altered lake, the hole now a permanent feature, with reflections"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Vintage style archival desk with an open file folder labeled \"Record 14\" beside "
+      }
+    ],
+    "image_queries_done": [
+      "Lake Peigneur disappearing",
+      "shallow lake with salt mine",
+      "drilling rig breaking mine",
+      "workers evacuating drilling site",
+      "water vortex swallowing boats",
+      "canal water flowing backward",
+      "no casualties after disaster",
+      "abandoned salt mine settlement",
+      "hole transforming lake",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
+    ],
+    "image_source": "commons",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1072_미국.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1072_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "B0pmBg0JXwI",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-20T10:50:00.082066+09:00"
   }
 ]
