@@ -12822,5 +12822,24 @@
    "round": 1
   },
   "db_index": 1075
+ },
+ {
+  "id": 96,
+  "seed": {
+   "country": "브라질",
+   "subject": "1979년 마라카낭 항공기 낙하산 고장 사고",
+   "wiki_title": "1979 Air Canada Flight 143",
+   "ko_title": "",
+   "korean_view": "연료 부족으로 비행기가 공중에서 추락 직전, 승객들이 손수 비상 착륙에 성공한 실화라 믿기 힘든 이야기",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-20T23:23:05+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 '1979 Air Canada Flight 143' 문서가 없음 (지어낸 소재일 수 있음)"
  }
 ]
