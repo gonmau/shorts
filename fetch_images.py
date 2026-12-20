@@ -131,13 +131,21 @@ def _country_en(item):
 _GENERIC = ("landmark", "culture", "street", "people", "skyline", "nature", "tradition", "travel")
 
 
+def _anchor_src(item):
+    """검색어 앵커로 쓸 문구: 품질 파이프라인의 verify_note("품질 파이프라인: 위키 인용구…")는 검색어로 쓸모없어 주제(영문 위키 제목)로 대체"""
+    v = str(item.get("verify_note") or "")
+    if v.startswith("품질 파이프라인"):
+        return str(item.get("wiki_title") or "").replace("_", " ")
+    return v
+
+
 def _pad_queries(queries, n_slots, item):
     """장면 수보다 검색어가 모자라면(AI가 덜 만든 경우) 빠진 장면용 검색어를 채운다: 근거 문서 제목 -> 나라 + 일반 단어. 이미 있는 검색어와는 겹치지 않게."""
     queries = list(queries)
     if len(queries) >= n_slots:
         return queries
     cn = _country_en(item)
-    anchor = " ".join(str(item.get("verify_note") or "").split()[:4])
+    anchor = " ".join(_anchor_src(item).split()[:4])
     pool = ([anchor] if anchor else []) + [f"{cn} {g}".strip() for g in _GENERIC]
     have = {q.lower() for q in queries}
     for q in pool:
@@ -235,7 +243,7 @@ def fetch_item(session, key, idx, item, force):
             _isc = bool(_cc(country))
         except Exception:
             _isc = True
-        queries = [f"{country} travel" if _isc else (str(item.get("verify_note") or item.get("topic") or country))] * n_slots
+        queries = [f"{country} travel" if _isc else ((_anchor_src(item) or str(item.get("topic") or country)))] * n_slots
     if queries and len(queries) < n_slots:
         print(f"    검색어 {len(queries)}개 < 장면 {n_slots}개: 빠진 장면의 검색어를 채웁니다")
         queries = _pad_queries(queries, n_slots, item)
@@ -252,7 +260,7 @@ def fetch_item(session, key, idx, item, force):
     if done is not None and list(done) != list(queries):
         changed_scenes = {n for n, q in enumerate(queries, start=1) if n > len(done) or done[n - 1] != q}
         print(f"    이미지 검색어가 바뀐 장면만 새로 받습니다: {sorted(changed_scenes)}")
-    anchor = " ".join(str(item.get("verify_note") or "").split()[:3])
+    anchor = " ".join(_anchor_src(item).split()[:3])
     try:    # AI 이미지 모드: 대본 장면별 프롬프트로 먼저 생성하고, 못 만든 장면만 아래 검색으로 채운다
         import ai_images as _ai
         if _ai.enabled(item):
@@ -368,7 +376,7 @@ def refetch_scene(session, key, idx, item, n, source):
     cur = next((c for c in (item.get("image_credits") or []) if c.get("scene") == n), {})
     used = {cur["id"]} if cur.get("id") else set()
     if source == "commons":
-        anchor = " ".join(str(item.get("verify_note") or "").split()[:3])
+        anchor = " ".join(_anchor_src(item).split()[:3])
         c = None
         for q in (query, anchor):
             if not q:
