@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-20 11:46:54 (KST) · 기록 2878건 · 소재 1074개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-21 08:19:23 (KST) · 기록 2879건 · 소재 1076개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 93 | 24 | 10시간 15분 |
-| 쇼츠 | 188 | 12 | 12시간 17분 |
+| 쇼츠 | 189 | 12 | 12시간 17분 |
 | 코드업데이트 | 170 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-21
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 08:19 | Actions | 쇼츠 | culture-shorts-pipeline #201 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/50691541773 |
 
 ### 2026-12-20
 
@@ -1035,22 +1041,3 @@
 | 19:35 | PC | approve | approve.py --limit 1 --start 704 | ✅ | 0초 |  |
 | 19:35 | PC | promote_ready | promote_ready.py --start 704 | ✅ | 0초 |  |
 | 19:35 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-
-### 2026-11-21
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 20:49 | Actions | 쇼츠 | culture-shorts-pipeline #133 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/44897937178 |
-| 09:01 | PC | upload_to_youtube | upload_to_youtube.py --indexes 710 --daily-max 20 | ✅ | 2분 26초 |  |
-| 08:58 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 710 | ✅ | 1초 |  |
-| 08:58 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 710 | ✅ | 1초 |  |
-| 08:26 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 710 | ✅ | 2초 |  |
-| 08:25 | PC | build_video | build_video.py --limit 1 --start 710 --channel gonmauY --handle @gonmauY | ✅ | 8분 25초 |  |
-| 08:17 | PC | generate_tts | generate_tts.py --limit 1 --start 710 | ✅ | 6초 |  |
-| 08:17 | PC | fetch_images | fetch_images.py --limit 1 --start 710 --any | ✅ | 38초 |  |
-| 08:16 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 710 | ✅ | 1초 |  |
-| 08:16 | PC | generate_script | generate_script.py --limit 1 --start 710 | ✅ | 30초 |  |
-| 08:16 | PC | export_review | export_review.py --limit 1 --start 710 | ✅ | 0초 |  |
-| 08:16 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 08:16 | PC | approve | approve.py --limit 1 --start 710 | ✅ | 0초 |  |
-| 08:16 | PC | promote_ready | promote_ready.py --start 710 | ✅ | 0초 |  |
