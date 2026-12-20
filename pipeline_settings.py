@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 FILE = Path("pipeline_settings.json")
-KEYS = ("voice", "rate", "edge", "caption", "engine", "scenes", "target_sec", "yt_thumb", "tv_fx", "font_sub", "font_title", "font_ovl", "font_thumb", "font_thumb_rap", "info_off", "credit_off", "ai_img")
+KEYS = ("voice", "rate", "edge", "caption", "engine", "scenes", "target_sec", "yt_thumb", "tv_fx", "ai_key_scenes", "font_sub", "font_title", "font_ovl", "font_thumb", "font_thumb_rap", "info_off", "credit_off", "ai_img")
 ENGINE_ORDER = {"auto": "supertonic,edge,google,gtts", "edge": "edge,supertonic,google,gtts", "supertonic": "supertonic", "edge_only": "edge"}
 IS_EN = Path("generate_topics.py").exists()
 
@@ -59,6 +59,11 @@ def env_from(s, is_en=IS_EN):
         e["INFOGRAPHIC"] = "0"
     if s.get("ai_img"):
         e["AI_IMAGES"] = "1"
+    try:
+        if int(s.get("ai_key_scenes") or 0) > 0:
+            e["AI_KEY_SCENES"] = str(int(s["ai_key_scenes"]))
+    except (TypeError, ValueError):
+        pass
     if s.get("credit_off"):
         e["SCREEN_CREDIT"] = "0"
     for k, ev in (("font_sub", "FONT_SUB"), ("font_title", "FONT_TITLE"), ("font_ovl", "FONT_OVL"), ("font_thumb", "FONT_THUMB"), ("font_thumb_rap", "FONT_THUMB_RAP")):

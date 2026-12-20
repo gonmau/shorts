@@ -256,10 +256,16 @@ def fetch_item(session, key, idx, item, force):
     try:    # AI 이미지 모드: 대본 장면별 프롬프트로 먼저 생성하고, 못 만든 장면만 아래 검색으로 채운다
         import ai_images as _ai
         if _ai.enabled(item):
-            _ai.fill(item, folder, force=force)
+            _key = _ai.key_scenes(item)          # AI_KEY_SCENES=N: 훅·전환·마무리 등 핵심 장면 N장만 AI, 나머지는 실사(검색 사진)
+            _ai.fill(item, folder, force=force, scenes=_key)
             force = False
             if _ai.provider():
-                _miss = _ai.missing_scenes(item, folder)
+                _miss = [k for k in _ai.missing_scenes(item, folder) if not _key or k in _key]
+                if _miss and os.environ.get("AI_STOCK_FALLBACK", "1") != "0":
+                    # 한도 초과 등으로 AI 장면이 모자라면 대기시키지 않고 실사 사진으로 채운다 (AI 이미지는 핵심 장면 위주로만 남음)
+                    print(f"    [AI이미지] {len(_miss)}장 못 만듦 (장면 {_miss}) → 검색 사진으로 채웁니다")
+                    item.pop("image_wait", None)
+                    _miss = []
                 if _miss:       # 한도 초과 등으로 못 만든 장면: 엉뚱한 검색 사진·대체 카드로 채우지 않고, 보관해 두었다가 다음 실행에서 이어서 만든다
                     item["image_wait"] = _miss
                     print(f"    [AI이미지] {len(_miss)}장 대기 (장면 {_miss}) → 영상 제작 보류, 다음 실행에서 이어서 만듭니다")

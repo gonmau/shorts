@@ -28,6 +28,26 @@ def enabled(item=None):
     return os.environ.get("AI_IMAGES", "0") == "1" or bool(item and item.get("ai_images"))
 
 
+def key_scenes(item):
+    """AI_KEY_SCENES=N(>0)이면 AI로 만들 핵심 장면 번호 집합(훅=1, 전환·중반·후반, 마무리 직전). 0/미설정이면 None(전체)."""
+    try:
+        k = int(os.environ.get("AI_KEY_SCENES", "0") or 0)
+    except ValueError:
+        k = 0
+    n = len(make_prompts(item))
+    if k <= 0 or k >= n:
+        return None
+    pos = [1, round(n * 0.4), round(n * 0.7), n - 1, round(n * 0.55), round(n * 0.85), 2, n]
+    out = []
+    for p in pos:
+        p = max(1, min(n, int(p)))
+        if p not in out:
+            out.append(p)
+        if len(out) >= k:
+            break
+    return set(out)
+
+
 def cf_missing():
     return [k for k in ("CF_ACCOUNT_ID", "CF_API_TOKEN") if not os.environ.get(k, "").strip()]
 
