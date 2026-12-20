@@ -126271,7 +126271,7 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 10개 / 자료 Hiroo Onoda",
     "confidence": "source",
     "created_at": "2026-12-20T02:14:55+00:00",
-    "narration": "1974년 3월, 필리핀 루방섬 정글에서 일본군 소위 한 명이 종전 29년 만에 걸어 나왔습니다. 오노다 히로는 1944년 12월 이 섬에 파견됐고, 상관에게 항복도 자결도 하지 말라는 명령을 받았습니다. 상관은 3년이 걸릴지 5년이 걸릴지 몰라도 반드시 데리러 오겠다고 약속했습니다. 그는 그 명령을 문자 그대로 지켰고, 함께 버티던 동료는 1950년 투항하거나 1954년과 1972년에 숨졌습니다. 1959년 일본에서는 그가 이미 사망한 것으로 선언됐습니다. 1974년 2월 청년 스즈키 노리오가 그를 찾아냈지만, 오노다는 명령이 없다며 귀국을 거부했습니다. 결국 스즈키는 서점 주인이 된 옛 상관 다니구치를 데리고 섬으로 돌아왔습니다. 다니구치가 임무 해제 명령을 내리자, 오노다는 그제야 이게 속임수가 아니라는 걸 깨달았다고 합니다. 그는 그 긴 시간 오직 임무를 다하는 것만 생각했다고 말했습니다. 전쟁이 끝났다는 소식보다 끝났다는 명령이 닿아야 끝나는 전쟁도 있다는 걸 이 이야기는 보여 줍니다.",
+    "narration": "1974년 3월, 필리핀 루방섬 정글에서 일본군 소위 한 명이 종전 29년 만에 걸어 나왔습니다. 오노다 히로는 1944년 12월 이 섬에 파견됐고, 상관에게 항복도 자결도 하지 말라는 명령을 받았습니다. 상관은 3년이 걸릴지 5년이 걸릴지 몰라도 반드시 데리러 오겠다고 약속했습니다. 그는 그 명령을 문자 그대로 지켰고, 함께 버티던 동료는 1950년 투항하거나 1954년과 1972년에 숨졌습니다. 1959년 일본에서는 그가 이미 사망한 것으로 선언됐습니다. 1974년 2월 청년 스즈키 노리오가 그를 찾아냈지만, 오노다는 명령이 없다며 귀국을 거부했습니다. 결국 스즈키는 서점 주인이 된 옛 상관 다니구치를 데리고 섬으로 돌아왔습니다. 다니구치가 임무 해제 명령을 내리자, 오노다는 그제야 이게 속임수가 아니라는 걸 깨달았다고 합니다. 그는 그 긴 시간 오직 임무를 다하는 것만 생각했다고 말했습니다. 전쟁이 끝났다는 소식보다 끝났다는 명령이 닿아야 끝나는 전쟁도 있다는 걸 이 이야기는 보여 줍니다. 사건 파일, 열다섯 번째 기록이었습니다. 다음 기록도 이어집니다.",
     "status": "scripted",
     "review_ok": true,
     "purpose": "끝났다는 명령이 닿지 않은 29년",
@@ -126321,7 +126321,13 @@
       "Bookstore interior Philippines",
       "Military command document",
       "Soldier solitary reflection",
-      "War ending command"
+      "War ending command",
+      "품질 파이프라인: 위키 인용구",
+      "Japan landmark",
+      "Japan culture",
+      "Japan street",
+      "Japan people",
+      "Japan skyline"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -126329,6 +126335,172 @@
       "일본군",
       "전쟁명령",
       "스즈키노리오"
-    ]
+    ],
+    "grounding": {
+      "v": 1,
+      "at": "2026-12-20",
+      "distinct": 9,
+      "concrete": 8,
+      "supported": 7,
+      "reason": "일본군 오노다 히로의 29년 게릴라 활동은 일본·필리핀에 한정된 구체적 사건이며, 날짜·인물·전개 과정 등 상세 정보가 풍부하지만 일부 세부 내용은 확인이 어려워 약간 감점",
+      "avg": 8.0,
+      "flags": [
+        "근거 문서에 나라 언급 없음"
+      ]
+    },
+    "series_no": 15,
+    "series_base": "1974년 3월, 필리핀 루방섬 정글에서 일본군 소위 한 명이 종전 29년 만에 걸어 나왔습니다. 오노다 히로는 1944년 12월 이 섬에 파견됐고, 상관에게 항복도 자결도 하지 말라는 명령을 받았습니다. 상관은 3년이 걸릴지 5년이 걸릴지 몰라도 반드시 데리러 오겠다고 약속했습니다. 그는 그 명령을 문자 그대로 지켰고, 함께 버티던 동료는 1950년 투항하거나 1954년과 1972년에 숨졌습니다. 1959년 일본에서는 그가 이미 사망한 것으로 선언됐습니다. 1974년 2월 청년 스즈키 노리오가 그를 찾아냈지만, 오노다는 명령이 없다며 귀국을 거부했습니다. 결국 스즈키는 서점 주인이 된 옛 상관 다니구치를 데리고 섬으로 돌아왔습니다. 다니구치가 임무 해제 명령을 내리자, 오노다는 그제야 이게 속임수가 아니라는 걸 깨달았다고 합니다. 그는 그 긴 시간 오직 임무를 다하는 것만 생각했다고 말했습니다. 전쟁이 끝났다는 소식보다 끝났다는 명령이 닿아야 끝나는 전쟁도 있다는 걸 이 이야기는 보여 줍니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1073_일본_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1073_일본_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A misty jungle clearing on Lubang Island in March 1974, with a lone Japanese lieutenant in faded WWII uniform emerging from dense foliage, seen from a low-angle wide shot.",
+      "A panoramic view of Lubang Island jungle at sunrise, showing a solitary figure in a tattered Japanese soldier's coat walking along a narrow path, distant mountains beyond.",
+      "A dimly lit 1944 Japanese military camp on the island, showing a young officer receiving a stern order from a superior, both silhouettes against a lantern-lit tent.",
+      "Inside a cramped wartime bunker, a Japanese officer stands rigid as an older commander points to a map, the scene illuminated by a single oil lamp.",
+      "A rugged jungle ridge under a cloudy sky, with a distant silhouette of a Japanese officer holding a wooden staff, symbolizing a promise to return, viewed from above.",
+      "A remote jungle outpost in the 1950s, showing a weathered Japanese soldier standing alone beside a rusted radio, the surrounding trees dense and silent.",
+      "An overgrown jungle clearing at dusk, with a solitary figure in a faded uniform leaning against a broken wooden fence, the faint outline of another hidden soldier nearby.",
+      "A 1959 Japanese newspaper office, empty desks and stacked papers, with a notice pinned on a bulletin board declaring a missing soldier dead, viewed from a wide angle.",
+      "A tropical beach at dusk in February 1974, a young Japanese man in 1970s clothing approaches a hidden figure in a WWII uniform, the scene captured from behind both figures.",
+      "A quiet shoreline at night, the young seeker in a light jacket holding a lantern, the hidden soldier standing still, both framed from a side view with waves lapping the sand.",
+      "A modest island bookstore interior, an elderly former commander in a suit handing a weathered map to a young man, shelves filled with books, seen from a corner angle.",
+      "A small island clearing with a makeshift wooden podium, the former commander dramatically presenting a handwritten release order to the soldier, sunlight filtering through trees.",
+      "A close-up of a weathered hand placing a folded paper onto a stone altar in the jungle, the release order visible only to the viewer, surrounded by vines.",
+      "A solitary figure seated on a fallen log in deep jungle, eyes closed, contemplating, with the faint glow of sunrise behind, conveying a lifetime of duty.",
+      "A vast battlefield landscape transitioning into peaceful jungle, a ghostly overlay of war orders fading away, illustrating the concept of war ending only with orders.",
+      "An old wooden filing cabinet opened to reveal a yellowed folder labeled 'Record 15', with a faint glow suggesting continuation, captured from a top-down perspective."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "sasint",
+        "page": "https://pixabay.com/photos/jungle-pathway-steps-way-sunlight-1807476/",
+        "id": 1807476
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "ThePixelman",
+        "page": "https://pixabay.com/photos/war-soldiers-parachutes-469503/",
+        "id": 469503
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "ArmyAmber",
+        "page": "https://pixabay.com/photos/soldier-military-uniform-armed-60762/",
+        "id": 60762
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "4657743",
+        "page": "https://pixabay.com/photos/bunker-graffiti-door-decay-old-2112435/",
+        "id": 2112435
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "fas",
+        "page": "https://pixabay.com/photos/newspaper-column-editorial-598906/",
+        "id": 598906
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "Printeboek",
+        "page": "https://pixabay.com/photos/japanese-spitz-dog-puppy-pet-5735829/",
+        "id": 5735829
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "StockSnap",
+        "page": "https://pixabay.com/photos/books-library-room-school-study-2596809/",
+        "id": 2596809
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "Canadian-Nature-Visions",
+        "page": "https://pixabay.com/photos/uss-dwight-d-eisenhower-7043478/",
+        "id": 7043478
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "photoeightyeight",
+        "page": "https://pixabay.com/photos/tree-reflection-fog-water-nature-7403295/",
+        "id": 7403295
+      },
+      {
+        "scene": 11,
+        "source": "pixabay",
+        "user": "tookapic",
+        "page": "https://pixabay.com/photos/scrabble-dream-big-note-message-931988/",
+        "id": 931988
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "Kanenori",
+        "page": "https://pixabay.com/photos/mt-fuji-volcano-silhouettes-clouds-2232246/",
+        "id": 2232246
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "qgadrian",
+        "page": "https://pixabay.com/photos/torii-japan-sanctuary-temple-kyoto-8254663/",
+        "id": 8254663
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "MasashiWakui",
+        "page": "https://pixabay.com/photos/japan-street-night-osaka-asia-2014618/",
+        "id": 2014618
+      },
+      {
+        "scene": 15,
+        "source": "pixabay",
+        "user": "B_Me",
+        "page": "https://pixabay.com/photos/pedestrians-people-busy-movement-400811/",
+        "id": 400811
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "xegxef",
+        "page": "https://pixabay.com/photos/city-bridge-evening-twilight-bay-6220689/",
+        "id": 6220689
+      }
+    ],
+    "image_queries_done": [
+      "Philippines jungle trail",
+      "Japanese soldier uniform",
+      "Military radio antenna",
+      "Abandoned wartime bunker",
+      "Japanese newspaper obituary",
+      "Young Japanese explorer",
+      "Bookstore interior Philippines",
+      "Military command document",
+      "Soldier solitary reflection",
+      "War ending command",
+      "품질 파이프라인: 위키 인용구",
+      "Japan landmark",
+      "Japan culture",
+      "Japan street",
+      "Japan people",
+      "Japan skyline"
+    ],
+    "image_source": "pixabay",
+    "render_fail_why": "RuntimeError: 이미지 누락: 장면 [10] -> 영상을 만들지 않습니다. 이미지 탭에서 '빠진 이미지 받기' 또는 사진 올리기 후 다시 하세요 (색 카드로라도 만들려면 환경변수 ALLOW_PLACEHOLDER=1)"
   }
 ]
