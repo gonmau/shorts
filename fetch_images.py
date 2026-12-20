@@ -295,7 +295,13 @@ def fetch_item(session, key, idx, item, force):
         try:
             for q_try in _candidates(query, n, item, anchor):      # 결과가 없으면 검색어를 줄이거나 나라·주제 단어로 바꿔 다시 찾는다
                 for attempt in range(4):      # 이미 쓴 사진과 같은 사진이면 버리고 다른 후보를 다시 찾는다
-                    credit = _fetch_scene(session, key, n, q_try, dest, used, anchor)
+                    try:
+                        credit = _fetch_scene(session, key, n, q_try, dest, used, anchor)
+                    except Exception as _e:      # 한 사진이 403/다운로드 실패면 포기하지 말고 다음 후보로
+                        print(f"    scene_{n:02d}: 사진 받기 실패 ({type(_e).__name__}) -> 다른 후보 시도 ({attempt + 1}/4)")
+                        dest.unlink(missing_ok=True)
+                        credit = None
+                        continue
                     if credit is None:
                         break
                     h = _dhash(dest)
