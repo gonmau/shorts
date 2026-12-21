@@ -1,1752 +1,1752 @@
 {
-  "296": {
-    "manual": true,
-    "intro_text": "매년 봄, 불가리아의 작은 도시 카잔라크에는 세계 각지에서 사람들이 찾아옵니다. 도시를 가득 채운 장미와 화려한 퍼레이드, 그리고 장미 여왕까지. 그런데 이 축제는 어떻게 120년 넘는 전통이 되었을까요? 꽃 한 송이가 도시의 운명을 바꾼 이야기를 시작합니다.",
-    "outro_text": "카잔라크의 장미 축제는 단순히 꽃을 구경하는 행사가 아닙니다. 1903년 자선 행사에서 출발해 지역의 장미 재배와 증류 기술, 그리고 장미 오일 산업을 세계에 알리는 축제로 성장했습니다. 한 송이의 장미가 도시의 역사와 사람들의 삶을 이어온 것입니다.",
-    "thumb": {
-      "banner": "장미 하나로",
-      "big": "세계를 사로잡은 도시",
-      "count": "불가리아 카잔라크의 비밀",
-      "mode": "image",
-      "image": "my_thumb\\deep_296.jpg",
-      "title": "장미 하나로 세계를 사로잡은 도시"
-    },
-    "style": "story",
-    "n": 5,
-    "minutes": 8.0,
-    "created": "2026-11-15 17:45",
-    "instruction": "",
-    "sections": [
-      {
-        "title": "장미 향기 도시",
-        "narration": "불가리아의 한 도시는 매년 6월이면 장미로 유명해집니다. 바로 카잔라크입니다. 이곳에서는 장미가 단순한 관상용 꽃이 아닙니다. 향수의 원료가 되는 귀한 장미 오일을 생산하기 때문이죠. 수확철이 되면 주민들은 이른 아침부터 장미밭으로 향합니다. 꽃잎을 하나씩 따서 증류소로 보내고, 그곳에서 귀한 오일을 추출합니다. 그리고 수확철의 절정에는 도시 전체가 축제의 무대로 바뀝니다. 거리 퍼레이드와 장미 여왕의 대관식까지 열리죠. 그런데 이 축제는 처음부터 관광객을 위한 행사가 아니었습니다. 1903년, 전혀 다른 목적으로 시작됐습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "장미 향"
-          },
-          {
-            "sentence": 7,
-            "text": "장미 여왕"
-          },
-          {
-            "sentence": 11,
-            "text": "다음 전통"
-          }
-        ],
-        "recap": "불가리아의 작은 도시가 장미 하나로 세계적인 축제의 무대가 됐다.",
-        "image_queries": [
-          "Bulgaria rose valley sunrise",
-          "people picking roses field",
-          "rose oil distillation equipment",
-          "colorful rose festival parade",
-          "crowd cheering rose queen coronation",
-          "close up of rose petals dew",
-          "street lined with rose bushes",
-          "traditional Bulgarian costumes roses",
-          "night lights over rose festival",
-          "locals smelling roses together",
-          "historic town square rose decorations",
-          "tourists enjoying rose scented air"
-        ],
-        "angle": "장면과 궁금증",
-        "locked": true
-      },
-      {
-        "title": "시작의 향",
-        "narration": "1903년, 카잔라크 주민들은 첫 장미 축제를 열었습니다. 그런데 당시 축제의 목적은 오늘날과 달랐습니다. 장미와 꽃을 전시하고 엽서 등을 판매해 어려운 이웃을 돕기 위한 자선 행사였죠. 고아와 빈곤층, 결핵 환자들을 지원하는 데 모금액이 쓰였습니다. 장미는 아름다움을 자랑하는 꽃인 동시에 지역 주민들을 하나로 모으는 수단이었습니다. 이 작은 행사는 점차 사람들의 관심을 끌기 시작합니다. 특히 1930년대에는 장미 수확철에 맞춰 특별 열차까지 운행하면서 다른 지역 사람들을 불러들였습니다. 지역의 자선 행사가 점차 전국적인 관광 행사로 성장하기 시작한 것입니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "장미 향이 퍼지다"
-          },
-          {
-            "sentence": 3,
-            "text": "장미 여왕 시상"
-          }
-        ],
-        "recap": "1903년, 장미 축제는 가난한 이웃을 돕기 위한 자선 행사였다.",
-        "image_queries": [
-          "early 1900s Bulgarian village",
-          "Bulgarian farmers harvesting roses",
-          "traditional rose distillation process",
-          "old Bulgarian town square",
-          "rose queen coronation ceremony",
-          "historic Bulgarian parade",
-          "rose festival crowd",
-          "Bulgarian rose valley",
-          "rose oil production",
-          "early 20th century Bulgarian festival",
-          "rose market scene",
-          "Bulgarian cultural celebration"
-        ],
-        "angle": "그 시작",
-        "locked": true
-      },
-      {
-        "title": "축제의 위기",
-        "narration": "카잔라크의 장미 축제는 1930년대에 새로운 전기를 맞았습니다. 특별 열차까지 운행되면서 다른 지역 관광객들이 장미밭을 찾아왔죠. 하지만 축제의 성장세가 계속 이어진 것은 아닙니다. 제2차 세계대전 이후 불가리아의 정치적 변화 속에서 축제는 한동안 중단됐습니다. 그러나 지역의 장미 재배와 전통까지 사라진 것은 아니었습니다. 1966년 축제 부활을 위한 준비위원회가 구성됐고, 이듬해에는 전국 규모의 장미 축제가 다시 열렸습니다. 한때 중단됐던 행사가 다시 살아난 것입니다. 이후 축제는 단순한 꽃 행사를 넘어 불가리아를 대표하는 문화 행사로 발전합니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "장미 사기"
-          },
-          {
-            "sentence": 3,
-            "text": "오일 소음"
-          },
-          {
-            "sentence": 5,
-            "text": "부정부패"
-          }
-        ],
-        "recap": "전국적인 행사로 성장한 축제도 전쟁 이후 한때 중단됐다.",
-        "image_queries": [
-          "crowded rose fields",
-          "thieves in rural Bulgaria",
-          "industrial distillery noise",
-          "politician debate",
-          "city street parade",
-          "people watching",
-          "rose oil production",
-          "tension in crowd",
-          "festive yet tense",
-          "local protest",
-          "economic struggle",
-          "nighttime market"
-        ],
-        "angle": "엇갈림과 긴장",
-        "locked": true
-      },
-      {
-        "title": "장미의 진짜 가치",
-        "narration": "카잔라크의 장미가 특별한 이유는 꽃의 아름다움만이 아닙니다. 이곳에서 재배하는 다마스크 장미는 세계적으로 유명한 장미 오일의 원료입니다. 꽃은 하나씩 손으로 따서 바구니에 담고, 곧바로 증류소로 옮겨집니다. 이렇게 수확한 꽃잎에서 추출한 오일은 향수와 화장품 산업에 사용됩니다. 이 과정에는 상당한 양의 꽃잎과 많은 노동력이 필요합니다. 그래서 장미 수확철은 지역 농가에 중요한 시기이기도 합니다. 축제에서 장미 따기와 증류 과정을 직접 보여주는 이유도 여기에 있습니다. 화려한 퍼레이드 뒤에는 오랜 시간 이어진 지역 산업이 자리하고 있습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "장미 향수"
-          },
-          {
-            "sentence": 3,
-            "text": "오일 전파"
-          },
-          {
-            "sentence": 5,
-            "text": "장미 여왕 가운"
-          }
-        ],
-        "recap": "장미 한 송이에서 얻는 오일은 꽃을 대량으로 수확해야 할 만큼 귀하다.",
-        "image_queries": [
-          "city street smelling roses",
-          "hand harvesting rose petals",
-          "rose oil distillation process",
-          "crowd wearing rose leaf dress",
-          "traditional rose festival parade",
-          "local farmers exchanging roses",
-          "rose garden in early spring",
-          "people smelling rose perfume",
-          "rose petals on cobblestone",
-          "rose festival crowd cheering",
-          "rose oil bottle close-up",
-          "rose festival night lights"
-        ],
-        "angle": "뜻밖의 전환",
-        "locked": true
-      },
-      {
-        "title": "장미 여왕의 의미",
-        "narration": "오늘날 카잔라크 장미 축제의 하이라이트 중 하나는 장미 여왕의 대관식입니다. 지역의 젊은 여성이 축제를 대표하는 상징으로 선정되고, 화려한 대관식과 퍼레이드가 이어집니다. 여기에 전통 의상과 민속 공연, 장미 수확 체험까지 더해지죠. 1903년 어려운 이웃을 돕기 위해 시작된 행사가 100년이 넘는 시간 동안 이렇게 발전한 것입니다. 장미 재배와 오일 생산이라는 지역의 생업이 관광과 문화로 연결된 셈이죠. 마지막으로 정리해볼게요. 카잔라크의 장미 축제는 꽃을 기념하는 행사를 넘어, 지역의 산업과 공동체의 역사를 함께 이어가는 전통입니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "장미 향이 퍼지다"
-          },
-          {
-            "sentence": 3,
-            "text": "장미 여왕"
-          }
-        ],
-        "recap": "자선 행사에서 출발한 축제는 이제 지역의 역사와 산업을 알리는 세계적인 행사가 됐다.",
-        "image_queries": [
-          "city street with rose petals",
-          "people picking roses in field",
-          "rose oil distillation process",
-          "royal coronation ceremony",
-          "colorful parade with roses",
-          "crowd watching parade",
-          "rosy sunrise over town",
-          "smell of roses in air",
-          "traditional Bulgarian festival",
-          "rose festival crowd",
-          "roses in bouquet",
-          "people dancing with roses"
-        ],
-        "angle": "여운",
-        "locked": true
-      }
-    ]
+ "296": {
+  "manual": true,
+  "intro_text": "매년 봄, 불가리아의 작은 도시 카잔라크에는 세계 각지에서 사람들이 찾아옵니다. 도시를 가득 채운 장미와 화려한 퍼레이드, 그리고 장미 여왕까지. 그런데 이 축제는 어떻게 120년 넘는 전통이 되었을까요? 꽃 한 송이가 도시의 운명을 바꾼 이야기를 시작합니다.",
+  "outro_text": "카잔라크의 장미 축제는 단순히 꽃을 구경하는 행사가 아닙니다. 1903년 자선 행사에서 출발해 지역의 장미 재배와 증류 기술, 그리고 장미 오일 산업을 세계에 알리는 축제로 성장했습니다. 한 송이의 장미가 도시의 역사와 사람들의 삶을 이어온 것입니다.",
+  "thumb": {
+   "banner": "장미 하나로",
+   "big": "세계를 사로잡은 도시",
+   "count": "불가리아 카잔라크의 비밀",
+   "mode": "image",
+   "image": "my_thumb\\deep_296.jpg",
+   "title": "장미 하나로 세계를 사로잡은 도시"
   },
-  "269": {
-    "style": "story",
-    "n": 5,
-    "minutes": 8.0,
-    "created": "2026-11-15 15:57",
-    "instruction": "",
-    "sections": [
-      {
-        "title": "인구 집중의 비밀",
-        "narration": "푸른 바다 위에 흩어진 330개의 섬, 그 중 두 섬에만 사람들의 발걸음이 모인다면 어떤 이야기가 숨어 있을까요? 비행기가 내려앉은 Viti Levu의 해변가, 석양이 물결에 물들 때마다 시장의 활기가 눈에 보입니다. 반대편 Vanua Levu에서는 고층 건물이 아닌 전통 가옥이 늘어서지만, 그 안엔 행정과 무역의 중심이 숨겨져 있죠. 두 섬은 자연의 방패처럼 산과 해안이 어우러져 외부 침입을 막아왔고, 그 덕에 인프라가 집중되었습니다. 반면, 바다 깊숙한 곳에 자리한 Ono‑i‑Lau는 바람에 흔들리는 야자수만이 살아있는 듯 보이지만, 그곳이 피기의 지리적 다양성을 증명합니다. 왜 사람들은 이 작은 고지대와 평야를 포기하고 대도시로 몰려들었을까, 그 해답은 바로 ‘연결’에 있습니다. 항구와 공항, 전력망이 한곳에 모이면 생활이 편리해지고, 기회도 따라오니까요. 하지만 그 편리함 뒤엔 섬마다 다른 문화와 역사가 숨 쉬고 있다는 사실을 기억해야 합니다. 이제 우리는 이 두 섬이 피기의 심장을 어떻게 뛰게 하는지 살펴볼 차례입니다. 다음 장에서는 그 심장이 뿜어내는 경제의 흐름을 파헤쳐 보겠습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "330개의 섬"
-          },
-          {
-            "sentence": 5,
-            "text": "Ono‑i‑Lau"
-          },
-          {
-            "sentence": 9,
-            "text": "연결"
-          }
-        ],
-        "recap": "두 섬에 인구가 몰린 이유, 연결과 편리함이 핵심이다.",
-        "image_queries": [
-          "Pacific island archipelago aerial view",
-          "Viti Levu coastal city sunset",
-          "Vanua Levu traditional village houses",
-          "mountainous terrain Fiji island",
-          "Ono i Lau remote island landscape",
-          "Fiji harbor with ships",
-          "Fiji airport runway tropical",
-          "electric power lines on island",
-          "local market stalls Fiji",
-          "Fijian cultural dance outdoors",
-          "dense jungle trail Fiji",
-          "city skyline night Fiji"
-        ],
-        "angle": "장면과 궁금증",
-        "locked": false
-      },
-      {
-        "title": "두 섬에 모인 사람들",
-        "narration": "그때는 아직 작은 어선이 바다를 누비던 시절이었어요. 무수히 많은 섬 중에서도 식량과 물을 구하기가 가장 쉬운 곳은 자연스럽게 두 큰 섬이었죠. Viti Levu는 비옥한 평야와 풍부한 강이 흐르고, Vanua Levu는 산악 지대가지만 해안가에 좋은 항구가 있었어요. 원주민들은 바다를 건너며 무역과 교류를 시도했지만, 작은 섬들은 자주 가뭄에 시달리고, 외부와의 연결이 끊기곤 했습니다. 그래서 점점 더 많은 가족이 두 섬으로 이주했고, 시장과 행정 중심이 자리 잡으면서 인구는 급증했어요. 결국 오늘날, 전체 인구의 대다수가 이 두 섬에 모여 살게 된 이유는, 바로 생존과 교류의 편리함을 찾던 선조들의 선택이었기 때문이죠. 이제 그 선택이 현대 피지의 경제와 문화에 어떤 영향을 미쳤는지 살펴볼 차례입니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "Viti Levu"
-          },
-          {
-            "sentence": 3,
-            "text": "Vanua Levu"
-          },
-          {
-            "sentence": 6,
-            "text": "인구 집중"
-          }
-        ],
-        "recap": "생존과 교류의 편리함이 두 섬에 인구를 집중시켰다.",
-        "image_queries": [
-          "Fiji traditional fishing boat",
-          "fertile valley Viti Levu",
-          "river flowing through Viti Levu",
-          "Vanua Levu coastal harbor",
-          "mountainous terrain Vanua Levu",
-          "historical Fijian village market",
-          "family migrating by boat Fiji",
-          "colonial era administration building Fiji",
-          "modern Suva skyline",
-          "Fiji coral reef near main islands",
-          "Fijian people gathering at port",
-          "map showing two main islands Fiji"
-        ],
-        "angle": "그 시작",
-        "locked": false
-      },
-      {
-        "title": "인구 집중의 갈등",
-        "narration": "그때부터 두 섬에 사람들은 몰려들었지만, 그 과정엔 갈등이 숨어 있었습니다. 식량이 풍부한 Viti Levu는 이민자들의 발길을 끌었고, 토지 소유권 분쟁이 격화되었습니다. 한편 Vanua Levu는 전통 마을을 지키려는 원주민과 외부 투자자의 충돌이 일었습니다. 정부는 두 섬에만 도로와 전력을 집중했지만, 외딴 섬 주민들은 소외감을 느꼈습니다. 특히 Ono‑i‑Lau의 어민들은 시장 접근이 차단돼 삶이 위협받았습니다. 그들은 항구 건설을 요구했지만, 예산 부족과 환경 보호 논란이 발목을 잡았습니다. 섬 간 교통이 제한되자, 의료 서비스도 두 섬에만 집중돼 외곽 주민들의 불만이 폭발했습니다. 결국, 인구가 몰린 두 섬은 번영과 동시에 불평등의 온상이 되었습니다. 이 긴장은 오늘도 피지 사회를 뒤흔들고 있습니다. 다음에는 그 갈등이 어떻게 풀려가는지 살펴보겠습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "인구 집중 갈등"
-          },
-          {
-            "sentence": 5,
-            "text": "Ono‑i‑Lau 어민"
-          },
-          {
-            "sentence": 9,
-            "text": "불평등 온상"
-          }
-        ],
-        "recap": "두 섬 집중이 불평등과 갈등을 낳았다.",
-        "image_queries": [
-          "Fiji Viti Levu crowded market",
-          "Vanua Levu traditional village",
-          "Fiji land dispute protest",
-          "Ono i Lau fishermen boat",
-          "Fiji remote island harbor construction",
-          "Fiji government road project",
-          "Pacific island medical clinic",
-          "Fiji island transportation limitation",
-          "Fiji environmental protest",
-          "Fiji urban skyline Suva night",
-          "Fiji rural community gathering",
-          "Fiji island inequality illustration"
-        ],
-        "angle": "엇갈림과 긴장",
-        "locked": false
-      },
-      {
-        "title": "숨은 이유",
-        "narration": "그렇다면 왜 두 섬에만 인구가 모였는지 다시 살펴볼까요? Viti Levu와 Vanua Levu는 자연스럽게 비옥한 토양과 풍부한 담수를 품고 있었습니다. 옛날에 작은 어선들이 정착지를 찾을 때, 가장 먼저 눈에 띈 것이 바로 이 두 섬이었죠. 항구가 발달하면서 무역이 활발해졌고, 식량과 물자를 쉽게 구할 수 있는 곳이 곧 행정 중심이 되었습니다. 수도 수바와 나디는 그 흐름을 타고 성장했으며, 오늘날에도 대부분의 기업과 학교가 이곳에 자리 잡고 있습니다. 반면, 바다 건너 먼 섬들, 예를 들어 Ono‑i‑Lau는 아름다운 산호초와 고요한 해변을 자랑하지만, 물과 농경지가 부족해 정착이 어려웠습니다. 그래서 인구는 거의 없지만, 피지의 자연다양성을 보여주는 중요한 존재로 남아 있습니다. 결국 두 섬이 인구와 경제의 심장 역할을 하게 된 것은 자연조건과 역사의 우연한 교차점이 만든 결과였습니다. 이제 그 교차점이 피지 문화에 어떤 흔적을 남겼는지 살펴보겠습니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "비옥한 토양"
-          },
-          {
-            "sentence": 4,
-            "text": "항구 발달"
-          },
-          {
-            "sentence": 7,
-            "text": "자연조건"
-          }
-        ],
-        "recap": "두 섬이 인구와 경제의 중심이 된 이유를 밝혀냈다.",
-        "image_queries": [
-          "Fiji Viti Levu coastline sunrise",
-          "Vanua Levu rice fields aerial view",
-          "Suva city market bustling",
-          "Nadi airport runway tropical",
-          "Ono-i-Lau coral reef underwater",
-          "Fiji traditional canoe on sea",
-          "Fiji rural village water well",
-          "Fiji mountain forest mist",
-          "Fiji fishermen at dawn",
-          "Fiji school children playing",
-          "Fiji tropical fruit market",
-          "Fiji volcanic island landscape"
-        ],
-        "angle": "뜻밖의 전환",
-        "locked": false
-      },
-      {
-        "title": "두 섬에 모인 이유",
-        "narration": "앞서 보신 바와 같이 피지는 수백 개의 섬이 흩어져 있지만, 사람들의 발걸음은 결국 두 곳에 머뭅니다. Viti Levu의 해안가에 서면, 바다를 가르는 바람에 실려 온 어선들의 흔적이 눈에 띕니다. 그곳엔 수도 수바와 나디가 자리 잡아 행정과 무역의 중심이 되고, 비옥한 토양과 풍부한 담수가 농업을 가능하게 합니다. 반대편 Vanua Levu 역시 비슷한 자연 조건을 갖추고 있어, 섬 전체 인구의 대부분이 이 두 섬에 모이게 됩니다. 반면, 바깥쪽에 흩어진 Ono‑i‑Lau 군도는 인구가 거의 없지만, 울창한 열대림과 청명한 바다로 피지의 다양성을 보여줍니다. 이렇게 두 섬이 차지하는 비중은 지리적 이점과 역사의 흐름이 만든 결과라 할 수 있습니다. 이제 여러분은 왜 피지의 인구가 두 섬에 집중되는지, 그 배경에 숨은 자연과 인간의 이야기를 떠올릴 수 있을 것입니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "Viti Levu"
-          },
-          {
-            "sentence": 3,
-            "text": "Vanua Levu"
-          },
-          {
-            "sentence": 5,
-            "text": "Ono‑i‑Lau"
-          }
-        ],
-        "recap": "두 섬의 자연과 역사가 인구 집중을 만든 이유",
-        "image_queries": [
-          "Fiji Viti Levu coastline sunrise",
-          "Suva city street market",
-          "Nadi airport runway tropical",
-          "Vanua Levu rice fields",
-          "Fiji river with irrigation",
-          "Ono i Lau islands aerial view",
-          "Fijian rainforest canopy",
-          "Traditional Fijian canoe on sea",
-          "Pacific island volcanic landscape",
-          "Fiji coral reef snorkeling",
-          "Fijian village wooden houses",
-          "Sunset over Fiji islands"
-        ],
-        "angle": "여운",
-        "locked": false
-      }
-    ]
-  },
-  "52": {
-    "manual": true,
-    "intro_text": "벨기에 브뤼셀에는 세계에서 가장 유명한 작은 동상이 하나 있습니다. 그런데 이 동상에는 무려 1,200벌의 옷이 있고, 프랑스의 왕이 직접 사과하며 훈장까지 선물했습니다. 도대체 오줌싸는 소년 하나가 어떻게 왕과 세계 각국의 관심을 받게 된 걸까요?",
-    "outro_text": "작은 동상 하나에 담긴 이야기는 생각보다 거대했습니다. 처음에는 도시의 분수였지만, 수백 년의 역사를 거치며 왕실의 사과를 받고 세계 각국의 문화를 입는 브뤼셀의 상징이 된 것이죠. 어쩌면 이 작은 소년의 옷장에는 브뤼셀이라는 도시의 역사가 고스란히 담겨 있는지도 모릅니다.",
-    "thumb": {
-      "banner": "프랑스 왕이 사과하고",
-      "big": "훈장까지 바친",
-      "count": "브뤼셀의 작은 소년 동상",
-      "mode": "image",
-      "image": "my_thumb\\deep_52.jpg",
-      "title": "프랑스 왕이 사과하고 훈장까지 선물한 브뤼셀의 작은 소년 동상"
-    },
-    "style": "story",
-    "n": 5,
-    "minutes": 8.0,
-    "created": "2026-11-15 21:20",
-    "instruction": "",
-    "sections": [
-      {
-        "title": "마넨 피스 의상 비밀",
-        "narration": "브뤼셀의 한 골목에는 세계적으로 유명한 작은 청동 소년이 있습니다. 바로 오줌싸개 동상, 마네켄 피스입니다. 그런데 이 동상에는 조금 특별한 옷장이 있습니다. 무려 1,200벌에 달하는 의상이 보관되어 있죠. 전통 의상부터 직업 유니폼, 각국에서 선물한 옷까지 종류도 다양합니다. 심지어 옷을 입히는 날짜도 공식 일정으로 관리합니다. 단순한 장난처럼 보이지만, 이 전통에는 수백 년의 역사가 숨어 있습니다. 그런데 이 작은 동상에게 프랑스 왕이 직접 사과하며 옷을 선물한 적도 있다는 사실, 알고 계셨나요?",
-        "keywords": [
-          {
-            "sentence": 4,
-            "text": "1,200벌의 특별한 옷장"
-          }
-        ],
-        "recap": "작은 청동 소년에게 1,200벌의 옷장이 생긴 이유는 무엇일까요?",
-        "image_queries": [
-          "Manneken Pis Brussels costume",
-          "Manneken Pis wardrobe museum",
-          "Manneken Pis colorful costumes"
-        ],
-        "angle": "장면과 궁금증",
-        "locked": true,
-        "kw_manual": true,
-        "clip_queries": [
-          "Manneken Pis Brussels fountain",
-          "Manneken Pis costume close up",
-          "Brussels old town tourist street"
-        ],
-        "clips": [
-          {
-            "query": "Manneken Pis Brussels fountain",
-            "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\1\\clip_1_267.mp4",
-            "source": "pixabay",
-            "user": "NickyPe",
-            "page": "https://pixabay.com/videos/id-113748/",
-            "id": "pixabay113748",
-            "check": "ok",
-            "use": false
-          },
-          {
-            "query": "Brussels old town tourist street",
-            "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\1\\clip_3_4804.mp4",
-            "source": "pixabay",
-            "user": "caelan",
-            "page": "https://pixabay.com/videos/id-28302/",
-            "id": "pixabay28302",
-            "check": "ok",
-            "use": true
-          }
-        ]
-      },
-      {
-        "title": "400년 넘은 전통의 시작",
-        "narration": "마네켄 피스가 처음부터 옷을 입었던 것은 아닙니다. 이 동상은 15세기부터 브뤼셀의 식수 공급에 사용되던 분수 시설과 관련이 있었습니다. 그런데 17세기 초, 사람들은 이 작은 소년에게 특별한 의미를 부여하기 시작합니다. 1615년 그림에는 이미 의상을 입은 모습이 등장하고, 1616년에는 옷을 입혔다는 기록도 확인됩니다. 이후 축제나 특별한 행사 때마다 옷을 입히는 풍습이 자리 잡았습니다. 1698년에는 바이에른의 선제후 막시밀리안 에마누엘이 군복 형태의 의상을 선물했다는 기록도 남아 있습니다. 처음에는 특별한 행사에 등장하는 의상이었지만, 시간이 흐르면서 세계 각국의 문화가 모이는 독특한 전통으로 발전했습니다. 그런데 이 동상의 옷장에는 프랑스 왕실과 얽힌 더욱 놀라운 이야기가 있습니다.",
-        "keywords": [
-          {
-            "sentence": 4,
-            "text": "400년 넘은 의상 전통"
-          }
-        ],
-        "recap": "동상에 옷을 입히는 풍습은 이미 17세기에 존재했습니다.",
-        "image_queries": [
-          "Manneken Pis 17th century historical painting",
-          "Manneken Pis 1615 painting",
-          "Maximilian Emmanuel Bavaria historical portrait"
-        ],
-        "angle": "그 시작",
-        "locked": true,
-        "kw_manual": true,
-        "clip_queries": [
-          "Brussels historic square festival crowd",
-          "bronze boy statue close up",
-          "17th century brewer costume illustration"
-        ],
-        "clips": [
-          {
-            "query": "Brussels historic square festival crowd",
-            "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\2\\clip_1_9249.mp4",
-            "source": "pixabay",
-            "user": "tmeier1964",
-            "page": "https://pixabay.com/videos/id-2402/",
-            "id": "pixabay2402",
-            "check": "ok",
-            "use": true
-          }
-        ]
-      },
-      {
-        "title": "프랑스 왕의 뜻밖의 사과",
-        "narration": "1747년, 브뤼셀에 주둔하던 프랑스 병사들이 마네켄 피스를 훔치려는 사건이 벌어집니다. 작은 분수 조각 하나를 둘러싸고 도시의 자존심이 흔들린 것이죠. 이 소식을 접한 프랑스 국왕 루이 15세는 뜻밖의 조치를 취합니다. 병사들의 행동에 대한 사과의 의미로 마네켄 피스에게 특별한 의상과 훈장을 선물한 것입니다. 바로 성 루이 기사단 훈장이었습니다. 이 훈장은 원래 용맹한 장교들에게 수여하던 명예로운 훈장이었습니다. 작은 청동 소년이 왕으로부터 기사 작위를 받은 셈이죠. 이때 선물한 의상은 오늘날까지 보존된 가장 오래된 의상으로 알려져 있습니다. 단순한 장난거리였던 동상이 도시의 상징이자 외교적인 존재로까지 격상된 순간이었습니다.",
-        "keywords": [
-          {
-            "sentence": 4,
-            "text": "프랑스 왕의 사과와 훈장"
-          }
-        ],
-        "recap": "병사들의 동상 절도 시도에 프랑스 왕이 직접 사과했습니다.",
-        "image_queries": [
-          "Louis XV portrait",
-          "Manneken Pis 1747 costume",
-          "Order of Saint Louis medal",
-          "18th century French military uniform"
-        ],
-        "angle": "엇갈림과 긴장",
-        "locked": true,
-        "kw_manual": true,
-        "clip_queries": [
-          "Louis XV Palace of Versailles",
-          "18th century French royal court reenactment",
-          "1. Antique French military medal close up"
-        ],
-        "clips": [
-          {
-            "query": "Louis XV Palace of Versailles",
-            "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\3\\clip_1_8954.mp4",
-            "source": "pixabay",
-            "user": "Kingbueno2020",
-            "page": "https://pixabay.com/videos/id-45157/",
-            "id": "pixabay45157",
-            "check": "ok",
-            "use": true
-          }
-        ]
-      },
-      {
-        "title": "세계 각국이 보내는 옷",
-        "narration": "이후 마네켄 피스의 옷장은 세계 각국의 문화가 모이는 공간으로 성장했습니다. 각국 대사관과 단체, 직업 협회 등이 전통 의상이나 특별한 유니폼을 기증하기 시작했죠. 실제로 한국 정부도 1957년 전통 의상을 선물했습니다. 그런데 원하는 옷을 마음대로 선물할 수 있는 것은 아닙니다. 먼저 브뤼셀 시 당국에 공식 신청을 해야 하고, 관련 위원회의 심사를 통과해야 합니다. 광고나 상업적 목적은 물론 정치적·종교적 메시지를 담은 의상도 허용되지 않습니다. 기증이 승인되면 공식 전달식까지 진행됩니다. 이렇게 추가되는 의상은 매년 약 20~30벌에 달합니다. 결국 이 옷장은 단순한 기념품 수집장이 아니라 세계 여러 나라와 브뤼셀을 연결하는 문화 교류의 공간이 된 것입니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "세계 각국의 의상 기증"
-          }
-        ],
-        "recap": "의상 한 벌을 기증하는 데에도 공식적인 심사와 절차가 필요합니다.",
-        "image_queries": [
-          "Manneken Pis Korean traditional costume",
-          "Manneken Pis international costumes",
-          "Manneken Pis costume donation ceremony"
-        ],
-        "angle": "뜻밖의 전환",
-        "locked": true,
-        "kw_manual": true,
-        "clip_queries": [
-          "Traditional national costumes parade",
-          "International cultural costume exhibition",
-          "1. Manneken Pis dressing ceremony Brussels"
-        ],
-        "clips": [
-          {
-            "query": "International cultural costume exhibition",
-            "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\4\\clip_2_3049.mp4",
-            "source": "pixabay",
-            "user": "Joko_Narimo",
-            "page": "https://pixabay.com/videos/id-148230/",
-            "id": "pixabay148230",
-            "check": "ok",
-            "use": true
-          }
-        ]
-      },
-      {
-        "title": "1,200벌의 옷장에 담긴 의미",
-        "narration": "그렇다면 이렇게 많은 옷은 어떻게 관리할까요? 브뤼셀에는 마네켄 피스의 의상만을 전시하는 별도의 박물관도 있습니다. 이름은 가드로브 마네켄 피스, 말 그대로 마네켄 피스의 옷장입니다. 이곳에는 약 1,200벌의 의상이 보관되어 있고, 의상 하나하나를 역사적 유물처럼 목록화해 관리합니다. 실제 동상은 시청 직원이 공식 일정에 따라 옷을 갈아입히며, 의상은 몸에 맞도록 단추와 벨크로 등을 사용해 고정합니다. 동상은 1년 중 약 절반을 의상을 입은 채 보내기도 합니다. 작은 청동 소년 하나를 위해 별도의 옷장과 박물관, 관리 체계까지 만들어진 셈이죠. 오늘날 마네켄 피스의 옷은 단순한 장식이 아닙니다. 브뤼셀의 유머와 역사, 그리고 세계 각국의 문화가 한곳에 모인 살아 있는 기록입니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "동상 하나를 위한 박물관"
-          }
-        ],
-        "recap": "작은 동상의 의상은 이제 브뤼셀의 역사문화유산이 되었습니다.",
-        "image_queries": [
-          "GardeRobe MannekenPis museum interior",
-          "Manneken Pis costume collection",
-          "Manneken Pis dressing ceremony"
-        ],
-        "angle": "여운",
-        "locked": true,
-        "kw_manual": true,
-        "clip_queries": [
-          "Museum costume exhibition",
-          "Historical clothing collection museum",
-          "Museum curator handling antique clothing"
-        ],
-        "clips": [
-          {
-            "query": "Historical clothing collection museum",
-            "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\5\\clip_2_3803.mp4",
-            "source": "pixabay",
-            "user": "Vimeo-Free-Videos",
-            "page": "https://pixabay.com/videos/id-1331/",
-            "id": "pixabay1331",
-            "check": "ok",
-            "use": false
-          },
-          {
-            "query": "Museum curator handling antique clothing",
-            "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\5\\clip_3_9818.mp4",
-            "source": "pixabay",
-            "user": "AttilaPergel",
-            "page": "https://pixabay.com/videos/id-111279/",
-            "id": "pixabay111279",
-            "check": "ok",
-            "use": true
-          }
-        ]
-      }
-    ]
-  },
-  "1037": {
-    "manual": true,
-    "intro_text": "연료가 절반뿐인 여객기가 41,000피트에서 엔진 두 개를 모두 잃었습니다. 조종사들은 어떻게 17분을 더 날았고, 어디에 내려앉았을까요? 이 영상은 사고의 씨앗이 된 연료 계산, 엔진이 멈춘 순간의 조종실, 글라이더 조종사의 판단, 그리고 그 뒤에 벌어진 일을 순서대로 따라갑니다.",
-    "outro_text": "연료 계산에서 파운드를 킬로그램으로 잘못 읽은 순간부터, 17분의 활공과 경주장 착륙까지. 69명은 한 사람의 영웅이 아니라, 서로 다른 경험을 가진 두 조종사의 판단 덕분에 살아남았습니다. 다음에도 놓치지 않을 만한 사건 이야기로 돌아오겠습니다.",
-    "thumb": {
-      "banner": "엔진 두 개가 멈췄다",
-      "big": "연료 절반뿐인 767",
-      "count": "17분 활공 · 69명 전원 생존"
-    },
-    "style": "story",
-    "n": 8,
-    "minutes": 7.0,
-    "created": "2026-12-16 03:28",
-    "instruction": "",
-    "sections": [
-      {
-        "title": "엔진이 멈춘 신형 여객기",
-        "narration": "1983년 7월 23일, 캐나다 상공 41,000피트에서 여객기의 엔진 두 개가 모두 멈췄습니다. 에어 캐나다 143편, 보잉 767이었고 승객 61명과 승무원 8명이 타고 있었습니다. 이 기체는 767 중 47번째로 만들어져 인도된 지 넉 달도 되지 않은 새 비행기였습니다. 노선은 몬트리올에서 오타와를 거쳐 에드먼턴으로 가는 정기편이었습니다. 고장 난 엔진은 없었습니다. 연료가 모자랐을 뿐입니다. 조종사들은 연료가 충분하다고 믿고 이륙했습니다. 그 믿음은 단위 하나를 잘못 읽은 계산에서 시작됐습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "엔진 두 개 정지",
-            "en": "Both engines out"
-          },
-          {
-            "sentence": 3,
-            "text": "47번째 767",
-            "en": "The 47th Boeing 767"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "새 767이 단위 하나를 잘못 읽은 연료 계산 때문에 하늘에서 멈췄다.",
-        "image_queries": [
-          "Air Canada Boeing 767 C-GAUN Gimli Glider",
-          "Boeing 767-200 Air Canada 1980s",
-          "Boeing 767 on runway takeoff",
-          "Montreal Dorval airport 1980s",
-          "airliner cruising at high altitude above clouds",
-          "Boeing 767 cockpit glass cockpit",
-          "Air Canada passengers boarding airliner 1980s",
-          "Boeing 767 first flight 1981",
-          "Canada map flight route Montreal Edmonton",
-          "jet airliner engine closeup"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "counter",
-            "s": 1,
-            "e": 1,
-            "title": "엔진이 멈춘 고도",
-            "rows": [
-              {
-                "label": "캐나다 상공",
-                "value": 41000,
-                "unit": "피트"
-              }
-            ]
-          }
-        ],
-        "mood": "mystery",
-        "title_en": "A new jet with both engines dead"
-      },
-      {
-        "title": "고장 난 연료계",
-        "narration": "사건의 씨앗은 하루 전 에드먼턴에서 뿌려졌습니다. 이 767의 연료량 지시 장치에서 결함이 발견됐고, 정비사는 회로 차단기를 뽑아 고장 난 채널을 꺼 두었습니다. 그날의 기장들은 계기를 믿는 대신 연료 탱크에 막대를 넣어 재는 방식으로 연료를 확인했습니다. 7월 23일 몬트리올에서 조종을 넘겨받은 사람은 밥 피어슨 기장과 모리스 퀸탈 부기장이었습니다. 한 정비사가 꺼 둔 채널을 다시 켰지만 자체 점검이 실패했고, 그는 그대로 켜 둔 채 자리를 떠났습니다. 그 결과 연료 계기판은 완전히 비어 버렸습니다. 피어슨은 오타와에 들르지 않고 에드먼턴까지 한 번에 갈 연료를 싣기로 했습니다. 이제 연료가 얼마나 들었는지는 막대로 잰 눈금과 계산에만 달려 있었습니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "연료계 결함",
-            "en": "Faulty fuel gauge"
-          },
-          {
-            "sentence": 6,
-            "text": "계기판 먹통",
-            "en": "Dead cockpit display"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "고장 난 연료계 탓에 연료는 막대로 재서 직접 계산해야 했다.",
-        "image_queries": [
-          "Boeing 767 cockpit fuel gauges instruments",
-          "aircraft maintenance technician circuit breaker panel",
-          "airline mechanic inspecting jet at night",
-          "fuel quantity indicator aircraft panel",
-          "dipstick measuring fuel tank aircraft wing",
-          "Edmonton International Airport 1980s",
-          "airline captain and first officer in cockpit 1980s",
-          "aircraft refueling truck airport",
-          "blank cockpit display screen",
-          "Montreal Mirabel Dorval airport terminal 1983"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "tension",
-        "terms": [
-          {
-            "sentence": 2,
-            "term": "연료량 지시 장치",
-            "desc": "탱크에 연료가 얼마나 남았는지 계기판에 보여 주는 장치",
-            "term_en": "Fuel quantity indicator",
-            "desc_en": "Shows how much fuel is left in each tank"
-          },
-          {
-            "sentence": 2,
-            "term": "회로 차단기",
-            "desc": "스위치를 뽑아 특정 장치의 전기를 끊는 안전 부품",
-            "term_en": "Circuit breaker",
-            "desc_en": "A safety switch that cuts power to a system"
-          }
-        ],
-        "title_en": "The broken fuel gauge"
-      },
-      {
-        "title": "킬로그램과 파운드의 함정",
-        "narration": "비행 계획서가 요구한 연료는 22,300킬로그램이었습니다. 막대로 재 보니 탱크에는 7,682리터가 남아 있었습니다. 리터를 킬로그램으로 바꾸려면 연료 밀도를 곱해야 합니다. 올바른 밀도는 리터당 0.803킬로그램인데, 급유 서류에는 리터당 1.77파운드라고 적혀 있었습니다. 정비 팀은 이 1.77을 파운드가 아니라 킬로그램으로 읽고 계산했습니다. 그래서 약 20,088리터를 더 실어야 하는데 4,917리터만 실었습니다. 이렇게 실린 연료는 약 10,100킬로그램으로, 필요한 양의 절반에도 못 미쳤습니다. 이 767은 캐나다에서 처음으로 날게 된 미터법 비행기였고, 지상 직원들은 오랫동안 파운드로 일해 왔습니다. 게다가 비행기관사가 없는 2인 승무로 바뀌면서, 연료 계산의 책임이 누구에게 있는지도 정해져 있지 않았습니다.",
-        "keywords": [
-          {
-            "sentence": 4,
-            "text": "0.803 대 1.77",
-            "en": "0.803 vs 1.77"
-          },
-          {
-            "sentence": 7,
-            "text": "필요량의 절반",
-            "en": "Half the fuel needed"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "리터당 1.77파운드를 킬로그램으로 읽는 바람에 연료가 절반도 안 실렸다.",
-        "image_queries": [
-          "fuel density conversion kilograms pounds",
-          "calculator and flight plan paperwork",
-          "aircraft fuel truck refueling jet airliner",
-          "metric conversion Canada 1970s signs kilometres",
-          "fuel tank gauge dipstick measuring",
-          "airline dispatch office flight planning 1980s",
-          "Boeing 767 refueling at gate",
-          "pounds and kilograms weighing scale",
-          "mathematics calculation mistake chalkboard",
-          "Air Canada ground crew airport ramp"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "bars",
-            "s": 6,
-            "e": 7,
-            "title": "연료량 비교",
-            "rows": [
-              {
-                "label": "필요한 연료",
-                "value": 22300,
-                "unit": "kg"
-              },
-              {
-                "label": "실제로 실린 연료",
-                "value": 10100,
-                "unit": "kg"
-              }
-            ]
-          }
-        ],
-        "mood": "tension",
-        "terms": [
-          {
-            "sentence": 3,
-            "term": "연료 밀도",
-            "desc": "연료 1리터의 무게. 이 값을 곱해야 리터가 킬로그램이 됩니다",
-            "term_en": "Fuel density",
-            "desc_en": "Weight per liter; needed to convert liters to kilograms"
-          },
-          {
-            "sentence": 9,
-            "term": "비행기관사",
-            "desc": "조종사 옆에서 연료와 엔진을 관리하던 승무원",
-            "term_en": "Flight engineer",
-            "desc_en": "Crew member who once managed fuel and engines"
-          }
-        ],
-        "title_en": "The kilogram and pound trap"
-      },
-      {
-        "title": "오타와에서도 반복된 계산",
-        "narration": "비행기는 몬트리올을 이륙해 오타와에 착륙했습니다. 오타와에서 막대로 잰 연료는 11,430리터였고, 급유원이 알려 준 밀도는 1.78이었습니다. 똑같은 계산이 한 번 더 되풀이됐습니다. 피어슨은 비행 컴퓨터에 20,400킬로그램이 실려 있다고 입력했지만, 실제 연료는 9,250킬로그램이었습니다. 두 배가 넘는 차이였는데 아무도 알아채지 못했습니다. 추가 급유는 하지 않았습니다. 승객 61명을 태운 767은 에드먼턴을 향해 다시 이륙했습니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "11,430리터",
-            "en": "11,430 liters"
-          },
-          {
-            "sentence": 4,
-            "text": "입력 20,400kg",
-            "en": "20,400 kg entered"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "오타와에서도 같은 계산이 되풀이돼 실제 연료는 컴퓨터 입력의 절반이었다.",
-        "image_queries": [
-          "Ottawa airport 1980s terminal",
-          "Boeing 767 landing at airport",
-          "Boeing 767 taking off runway",
-          "flight management computer cockpit",
-          "airport tarmac sunset airliner",
-          "pilot entering data into flight computer",
-          "fuel truck beside airliner wing",
-          "Boeing 767 climbing departure clouds",
-          "Canada prairies from the air",
-          "airliner passengers window seat sky"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "bars",
-            "s": 4,
-            "e": 5,
-            "title": "컴퓨터 입력과 실제 연료",
-            "rows": [
-              {
-                "label": "컴퓨터에 입력한 연료",
-                "value": 20400,
-                "unit": "kg"
-              },
-              {
-                "label": "실제 연료",
-                "value": 9250,
-                "unit": "kg"
-              }
-            ]
-          }
-        ],
-        "mood": "tension_high",
-        "title_en": "The same math, repeated in Ottawa"
-      },
-      {
-        "title": "41,000피트의 경보음",
-        "narration": "비행기가 온타리오주 레드 레이크 상공 41,000피트를 지날 때였습니다. 왼쪽 엔진의 연료 압력 경보가 울렸고, 곧이어 오른쪽 엔진 경보도 울렸습니다. 조종사들은 윈니펙으로 항로를 돌렸습니다. 몇 초 뒤 왼쪽 엔진이 꺼졌고, 승무원 누구도 들어 본 적 없는 모든 엔진 정지 경보가 울렸습니다. 오른쪽 엔진도 곧 멈췄습니다. 전자식 비행 계기가 꺼지고 배터리로 움직이는 예비 계기만 남았는데, 그중에는 승강계가 없었습니다. 엔진이 만들던 전기와 유압이 사라지자 램 에어 터빈이라는 작은 바람개비가 내려와 최소한의 유압만 지탱했습니다. 이런 상황에서 따라 할 절차서는 존재하지 않았습니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "연료 압력 경보",
-            "en": "Fuel pressure alarm"
-          },
-          {
-            "sentence": 4,
-            "text": "모든 엔진 정지",
-            "en": "All engines stopped"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "41,000피트에서 엔진 두 개가 멈췄고 이런 상황의 절차서는 없었다.",
-        "image_queries": [
-          "airliner cockpit warning lights alarm",
-          "Boeing 767 cockpit pilots emergency",
-          "Red Lake Ontario aerial view",
-          "Boeing 767 ram air turbine RAT",
-          "airliner at high altitude sunset clouds",
-          "cockpit instrument panel battery backup altimeter",
-          "engine failure jet engine turbine",
-          "Winnipeg airport aerial 1980s",
-          "airliner descending through clouds",
-          "pilots hands on control yoke cockpit"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "climax",
-        "terms": [
-          {
-            "sentence": 6,
-            "term": "승강계",
-            "desc": "비행기가 얼마나 빨리 오르내리는지 보여 주는 계기",
-            "term_en": "Vertical speed indicator",
-            "desc_en": "Shows how fast the plane climbs or descends"
-          },
-          {
-            "sentence": 7,
-            "term": "램 에어 터빈",
-            "desc": "바람의 힘으로 돌아 비상용 전기와 유압을 만드는 장치",
-            "term_en": "Ram air turbine",
-            "desc_en": "A wind-driven backup source of electric and hydraulic power"
-          }
-        ],
-        "title_en": "The alarm at 41,000 feet"
-      },
-      {
-        "title": "글라이더 조종사의 계산",
-        "narration": "피어슨 기장은 엔진이 없는 비행기, 글라이더를 직접 타던 조종사였습니다. 그는 767이 이제 거대한 글라이더가 되었다고 판단했습니다. 속도는 220노트, 시속 약 410킬로미터로 맞췄습니다. 767의 활공비는 약 12대 1로, 이상적인 값인 약 20대 1에는 못 미쳤습니다. 퀸탈 부기장은 예비 고도계와 윈니펙 관제 레이더가 알려 주는 거리로 도착 가능성을 계산했습니다. 결과는 윈니펙까지 닿지 못한다는 것이었습니다. 그때 퀸탈이 복무 시절 근무했던 김리 공군 기지를 떠올렸습니다. 이미 폐쇄된 옛 캐나다 공군 기지의 활주로가 가까이 있었던 것입니다. 레드 레이크에서 김리까지는 약 225킬로미터였습니다. 피어슨은 기수를 김리로 돌렸습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "글라이더 조종사",
-            "en": "A glider pilot"
-          },
-          {
-            "sentence": 6,
-            "text": "윈니펙 불가",
-            "en": "Winnipeg out of reach"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "글라이더 경험의 피어슨과 옛 기지를 아는 퀸탈이 김리를 택했다.",
-        "image_queries": [
-          "glider sailplane pilot soaring",
-          "Blanik L-13 sailplane",
-          "Gimli Manitoba former RCAF station runway aerial",
-          "Winnipeg aerial view Manitoba",
-          "airliner gliding without engines sky",
-          "pilot calculating distance altitude gauge",
-          "Manitoba prairie landscape Lake Winnipeg",
-          "Royal Canadian Air Force base 1960s",
-          "map of Manitoba Red Lake Gimli",
-          "Lake Winnipeg shoreline Gimli"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "route",
-            "s": 9,
-            "e": 10,
-            "title": "레드 레이크에서 김리까지",
-            "points": [
-              {
-                "name": "레드 레이크",
-                "lat": 51.02,
-                "lon": -93.83
-              },
-              {
-                "name": "김리",
-                "lat": 50.63,
-                "lon": -96.99
-              }
-            ],
-            "label": "약 225킬로미터",
-            "pad": 0.3
-          }
-        ],
-        "mood": "suspense",
-        "terms": [
-          {
-            "sentence": 3,
-            "term": "노트",
-            "desc": "배와 비행기의 속도 단위. 1노트는 시속 약 1.85킬로미터",
-            "term_en": "Knot",
-            "desc_en": "Speed unit; 1 knot is about 1.85 km/h"
-          },
-          {
-            "sentence": 4,
-            "term": "활공비",
-            "desc": "높이 1을 잃는 동안 앞으로 가는 거리. 12대 1이면 12배",
-            "term_en": "Glide ratio",
-            "desc_en": "Distance covered per unit of height lost; 12:1 means 12 times"
-          }
-        ],
-        "title_en": "The glider pilot's calculation"
-      },
-      {
-        "title": "경주 트랙 위의 착륙",
-        "narration": "그런데 김리 활주로의 일부는 이미 자동차 경주 트랙으로 바뀌어 있었습니다. 그날은 윈니펙 스포츠카 클럽의 가족의 날이어서 활주로와 주변에 차와 캠핑객이 가득했습니다. 비행기는 너무 높고 빠르게 접근하고 있었습니다. 피어슨은 일부러 방향타와 조종간을 엇갈리게 밟아 비행기를 옆으로 미끄러뜨리는 포워드 슬립으로 고도를 깎았습니다. 바퀴는 중력으로 내려왔지만 앞바퀴는 완전히 잠기지 않았습니다. 착지하자마자 피어슨이 힘껏 브레이크를 밟아 타이어 두 개가 터졌고, 접힌 앞바퀴가 땅을 긁으며 불꽃이 튀었습니다. 자전거를 타던 소년 두 명이 가까스로 비켜났습니다. 비행기는 가드레일 근처에서 멈췄고, 코 부분의 작은 불은 경주 참가자들이 소화기로 껐습니다. 연료가 떨어진 지 17분 만이었습니다. 승객 61명을 포함한 69명이 전원 살아남았고, 10명이 다쳤는데 일부는 짧은 탈출 슬라이드 때문이었습니다.",
-        "keywords": [
-          {
-            "sentence": 4,
-            "text": "포워드 슬립",
-            "en": "Forward slip"
-          },
-          {
-            "sentence": 9,
-            "text": "17분 만에 착륙",
-            "en": "Landed after 17 minutes"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "너무 높고 빠른 767이 포워드 슬립으로 경주장에 내려 69명이 전원 살았다.",
-        "image_queries": [
-          "Gimli Industrial Park airport runway race track",
-          "Gimli Glider landing site Manitoba",
-          "Boeing 767 nose gear collapsed on runway",
-          "sports car race at airfield 1980s spectators",
-          "forward slip landing aircraft sideslip",
-          "airliner emergency evacuation slides",
-          "firefighters extinguisher aircraft nose",
-          "children riding bicycles runway",
-          "Boeing 767 skidding on runway sparks",
-          "passengers evacuating via inflatable slide"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "counter",
-            "s": 9,
-            "e": 10,
-            "title": "연료가 떨어진 뒤 착륙까지",
-            "rows": [
-              {
-                "label": "활공 시간",
-                "value": 17,
-                "unit": "분"
-              },
-              {
-                "label": "생존자",
-                "value": 69,
-                "unit": "명 전원"
-              }
-            ]
-          }
-        ],
-        "mood": "peak",
-        "terms": [
-          {
-            "sentence": 4,
-            "term": "포워드 슬립",
-            "desc": "비행기를 옆으로 미끄러뜨려 공기 저항을 키우고 고도를 빠르게 낮추는 조종법",
-            "term_en": "Forward slip",
-            "desc_en": "Flying sideways to add drag and lose altitude fast"
-          }
-        ],
-        "title_en": "Landing on a racetrack"
-      },
-      {
-        "title": "영웅과 징계, 그 뒤의 비행기",
-        "narration": "조사 위원회는 에어 캐나다의 조직과 장비 결함을 사고의 원인으로 지목했습니다. 동시에 승무원들의 전문성과 기량은 높이 평가했습니다. 그러나 1983년 10월 에어 캐나다는 피어슨을 6개월 강등하고 퀸탈을 2주 정직시켰으며, 정비 직원 3명도 정직했습니다. 두 사람은 나중에 항소해 다시 비행에 복귀했습니다. 1985년 두 사람은 국제항공연맹이 주는 첫 뛰어난 조종 기량 디플로마를 받았습니다. 밴쿠버 시뮬레이터에서 같은 상황을 시험한 다른 승무원들은 모두 추락했습니다. 비행기는 임시 수리와 정식 수리를 마치고 약 25년을 더 날았습니다. 2008년 1월 1일 마지막 상업 비행을 했고, 같은 달 24일 피어슨과 퀸탈이 탄 채 캘리포니아 모하비 사막의 보관소로 마지막 비행을 했습니다. 단위 하나를 잘못 읽은 계산이 69명의 목숨을 걸었고, 두 조종사의 판단이 그것을 지켜 냈습니다.",
-        "keywords": [
-          {
-            "sentence": 3,
-            "text": "강등과 정직",
-            "en": "Demotion and suspension"
-          },
-          {
-            "sentence": 5,
-            "text": "국제항공연맹 디플로마",
-            "en": "FAI diploma"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "두 조종사는 징계를 받았지만 항소로 복귀했고 비행기는 25년 더 날았다.",
-        "image_queries": [
-          "Air Canada Boeing 767 C-GAUN retired Mojave",
-          "aircraft boneyard Mojave California",
-          "Gimli Glider museum exhibit Manitoba",
-          "aviation safety investigation report documents",
-          "pilot receiving award diploma ceremony",
-          "flight simulator cockpit training",
-          "Air Canada Boeing 767 in flight 2000s",
-          "Gimli Glider mural Manitoba",
-          "Mojave airport aircraft storage desert",
-          "airline pilots uniform portrait 1980s"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "timeline",
-            "s": 3,
-            "e": 5,
-            "title": "사고 이후",
-            "events": [
-              {
-                "when": "1983년 10월",
-                "text": "기장 강등, 부기장 정직"
-              },
-              {
-                "when": "1985년",
-                "text": "국제항공연맹 첫 디플로마"
-              }
-            ]
-          }
-        ],
-        "mood": "relief",
-        "title_en": "Hero, discipline, and the plane afterwards"
-      }
-    ]
-  },
-  "1047": {
-    "manual": true,
-    "intro_text": "1917년 12월 6일 아침, 시속 2킬로미터도 안 되는 느린 충돌이 항구 도시 하나를 지웠습니다. 폭약을 가득 실은 배는 왜 그 수로에 있었고, 불타는 배를 두고 사람들은 무엇을 했을까요? 이 영상은 충돌의 순간, 마지막 전보를 보낸 기사, 핵 이전 최대 폭발, 그리고 책임을 가린 재판까지 순서대로 따라갑니다.",
-    "outro_text": "배 두 척의 서툰 항해, 불타는 배를 구경하던 사람들, 그리고 끝까지 전신기 앞에 남은 한 사람. 1,782명이 숨진 핼리팩스 폭발은 작은 실수가 얼마나 크게 번질 수 있는지 보여 줍니다. 다음에도 놓치지 않을 만한 사건 이야기로 돌아오겠습니다.",
-    "thumb": {
-      "banner": "도시를 지운 20분",
-      "big": "배 두 척의 충돌",
-      "count": "1,782명 사망, 핵 이전 최대 폭발"
-    },
-    "style": "story",
-    "n": 8,
-    "minutes": 7.0,
-    "created": "2026-12-15 22:07",
-    "instruction": "",
-    "sections": [
-      {
-        "title": "폭발 전날의 항구",
-        "narration": "1917년 12월 6일 아침, 캐나다 노바스코샤의 항구 도시 핼리팩스는 평소처럼 하루를 시작했습니다. 핼리팩스와 건너편 다트머스에는 6만 명이 넘는 사람이 살았고, 제1차 세계대전 때문에 항구는 유럽으로 가는 호송선단이 모이는 곳이었습니다. 상선들은 안쪽 베드퍼드 만에 모여 출항을 기다렸고, 입구에는 잠수함을 막는 그물이 두 겹으로 쳐져 있었습니다. 항구를 지나는 물자의 무게는 전쟁 전의 거의 아홉 배로 늘어 있었습니다. 그 항구로 프랑스 화물선 몽블랑호가 들어오고 있었습니다. 프랑스 정부의 명령으로 뉴욕을 떠나 핼리팩스를 거쳐 프랑스 보르도로 가는 길이었습니다. 이 배가 무엇을 싣고 있었는지 아는 사람은 거의 없었습니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "전시 항구",
-            "en": "A wartime port"
-          },
-          {
-            "sentence": 6,
-            "text": "뉴욕 → 보르도",
-            "en": "New York to Bordeaux"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "전쟁 중이던 핼리팩스 항구로 정체를 숨긴 프랑스 화물선이 들어왔다.",
-        "image_queries": [
-          "Halifax Harbour 1917 ships convoy",
-          "Halifax Nova Scotia waterfront 1910s",
-          "Bedford Basin convoy World War I",
-          "SS Mont-Blanc French cargo ship",
-          "Halifax Richmond district 1917 houses",
-          "Halifax Dockyard 1917",
-          "World War I merchant ships harbour Canada",
-          "Halifax Narrows harbour 1917 map",
-          "Dartmouth Halifax ferry 1910s",
-          "Halifax streets 1917 horse carts"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "route",
-            "s": 5,
-            "e": 6,
-            "title": "몽블랑호의 항로",
-            "points": [
-              {
-                "name": "뉴욕",
-                "lat": 40.71,
-                "lon": -74.0
-              },
-              {
-                "name": "핼리팩스",
-                "lat": 44.65,
-                "lon": -63.57
-              },
-              {
-                "name": "보르도",
-                "lat": 44.84,
-                "lon": -0.58
-              }
-            ],
-            "label": "전쟁터로 가던 길",
-            "pad": 0.15
-          }
-        ],
-        "mood": "mystery",
-        "title_en": "The harbour before the blast"
-      },
-      {
-        "title": "폭탄을 실은 배",
-        "narration": "몽블랑호의 화물칸에는 폭약의 재료인 피크르산이 2,300톤 들어 있었습니다. 여기에 TNT 500톤과 면화약 10톤이 더해졌습니다. 갑판 위에는 불이 잘 붙는 증기를 내는 벤졸이 드럼통에 담겨 줄지어 실려 있었습니다. 한 척의 배가 도시 하나를 날릴 만한 화약고였던 셈입니다. 벤졸은 불이 붙으면 순식간에 번지고, 피크르산은 열과 충격에 폭발할 수 있는 물질입니다. 그런 화물이 한 배의 화물칸과 갑판에 함께 실려 있었던 것입니다. 이제 이 배가 좁은 항구 수로로 들어서고 있었습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "피크르산 2,300톤",
-            "en": "2,300 t of picric acid"
-          },
-          {
-            "sentence": 4,
-            "text": "떠다니는 화약고",
-            "en": "A floating powder keg"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "몽블랑호는 폭약 원료 수천 톤과 벤졸 드럼통을 실은 떠다니는 화약고였다.",
-        "image_queries": [
-          "picric acid yellow crystals",
-          "TNT explosive crates World War I",
-          "guncotton explosive",
-          "benzol drums on ship deck",
-          "World War I munitions ship loading",
-          "cargo ship hold crates explosives 1917",
-          "steamship deck barrels cargo",
-          "munitions transport convoy World War I",
-          "Halifax Harbour Narrows ships 1917",
-          "SS Mont-Blanc cargo ship"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "bars",
-            "s": 2,
-            "e": 2,
-            "title": "몽블랑호의 화물",
-            "rows": [
-              {
-                "label": "피크르산",
-                "value": 2300,
-                "unit": "톤"
-              },
-              {
-                "label": "TNT",
-                "value": 500,
-                "unit": "톤"
-              },
-              {
-                "label": "면화약",
-                "value": 10,
-                "unit": "톤"
-              }
-            ]
-          }
-        ],
-        "mood": "tension",
-        "terms": [
-          {
-            "sentence": 1,
-            "term": "피크르산",
-            "desc": "강력한 폭약의 원료가 되는 노란 결정. 충격과 열에 민감합니다",
-            "term_en": "Picric acid",
-            "desc_en": "A yellow crystal used to make powerful explosives; sensitive to shock and heat"
-          },
-          {
-            "sentence": 3,
-            "term": "벤졸",
-            "desc": "불이 잘 붙는 증기를 내는 투명한 액체 연료",
-            "term_en": "Benzol",
-            "desc_en": "A clear liquid fuel whose vapor ignites easily"
-          }
-        ],
-        "title_en": "A ship loaded with explosives"
-      },
-      {
-        "title": "좁은 수로의 충돌",
-        "narration": "같은 시각 노르웨이 화물선 이모호는 도선사의 안내를 받으며 반대 방향으로 항구를 빠져나가고 있었습니다. 이모호는 석탄이 늦게 도착해 출항이 하루 미뤄졌고, 그 시간을 만회하려고 제한 속도를 넘겨 좁은 수로로 들어섰습니다. 수로 한가운데에서 이모호는 맞은편 쪽으로 밀려 몽블랑호의 앞길을 가로막았습니다. 두 배가 거의 나란해졌을 때 이모호가 경적을 세 번 울리며 엔진을 후진시켰습니다. 그러자 프로펠러의 힘으로 뱃머리가 옆으로 돌아 몽블랑호를 향했습니다. 오전 8시 45분, 이모호의 뱃머리가 몽블랑호 1번 화물칸을 들이받았습니다. 충격은 크지 않았지만 몽블랑호 갑판 위에는 벤졸 드럼이 있었습니다. 충돌 속도는 시속 1.9킬로미터, 약 1노트에 불과했습니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "속도 위반",
-            "en": "Speeding"
-          },
-          {
-            "sentence": 4,
-            "text": "경적 세 번",
-            "en": "Three whistle blasts"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "속도를 낸 이모호가 수로를 가로막고 1노트로 몽블랑호를 들이받았다.",
-        "image_queries": [
-          "SS Imo Norwegian steamship",
-          "Halifax Narrows channel ships collision",
-          "ship collision harbour 1917 painting",
-          "ship bow hitting cargo ship hull",
-          "steamship whistle signals pilot bridge",
-          "Halifax Harbour Narrows Dartmouth shore",
-          "Norwegian steamer relief ship 1917",
-          "ship pilot on bridge 1910s",
-          "Halifax Harbour map Narrows Bedford Basin",
-          "ship propeller reverse engines wake"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "tension",
-        "terms": [
-          {
-            "sentence": 1,
-            "term": "도선사",
-            "desc": "항구의 물길을 잘 아는 현지 전문가. 배에 올라 안전하게 안내합니다",
-            "term_en": "Harbour pilot",
-            "desc_en": "A local expert who guides ships through a port"
-          },
-          {
-            "sentence": 8,
-            "term": "노트",
-            "desc": "배의 속도 단위. 1노트는 시속 약 1.85킬로미터",
-            "term_en": "Knot",
-            "desc_en": "Speed unit; 1 knot is about 1.85 km/h"
-          }
-        ],
-        "title_en": "Collision in the Narrows"
-      },
-      {
-        "title": "불타는 배",
-        "narration": "충돌로 갑판 위 벤졸 드럼이 부서지면서 증기가 흘러나왔습니다. 이모호의 엔진이 후진하며 튄 불꽃이 증기에 옮겨붙었고, 불은 배 옆면을 타고 번졌습니다. 선장은 곧 폭발할 것이라고 판단해 선원들에게 배를 버리라고 명령했습니다. 선원들은 구명보트를 타고 반대편 해안으로 필사적으로 노를 저었습니다. 주인을 잃은 몽블랑호는 불길을 단 채 떠내려가 6번 부두에 닿았습니다. 부두 주변에서는 많은 사람들이 불타는 배를 구경하려고 창가와 거리로 모여들었습니다. 오전 8시 45분 충돌에서 9시 4분 35초 폭발까지는 겨우 20분이었습니다.",
-        "keywords": [
-          {
-            "sentence": 3,
-            "text": "배를 버려라",
-            "en": "Abandon ship"
-          },
-          {
-            "sentence": 5,
-            "text": "6번 부두",
-            "en": "Pier 6"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "불붙은 몽블랑호를 선원들이 버리고 떠났고, 배는 6번 부두로 흘러갔다.",
-        "image_queries": [
-          "burning ship harbour fire smoke 1917",
-          "lifeboat rowing crew abandon ship",
-          "ship on fire at pier",
-          "Halifax Pier 6 north end 1917",
-          "crowd watching burning ship harbour",
-          "ship fire black smoke dock",
-          "sailors rowing lifeboat toward shore",
-          "Halifax Richmond waterfront railway yards",
-          "windows crowd watching fire street 1910s",
-          "burning steamship drifting harbour"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "timeline",
-            "s": 7,
-            "e": 7,
-            "title": "폭발까지 20분",
-            "events": [
-              {
-                "when": "8시 45분",
-                "text": "이모호와 충돌"
-              },
-              {
-                "when": "그 뒤",
-                "text": "선원 탈출, 불붙은 채 표류"
-              },
-              {
-                "when": "9시 4분 35초",
-                "text": "대폭발"
-              }
-            ]
-          }
-        ],
-        "mood": "tension_high",
-        "title_en": "The burning ship"
-      },
-      {
-        "title": "마지막 전보",
-        "narration": "배가 불타는 동안 리치먼드 역에는 철도 전신 기사 빈스 코일먼이 있었습니다. 한 선원이 달려와 그 배가 탄약선이라고 알려 주었습니다. 역은 6번 부두 바로 옆이어서 가장 위험한 곳이었습니다. 코일먼은 도망치는 대신 전신기 앞에 남았습니다. 그가 보낸 전문은 이렇습니다. 열차를 세우시오. 탄약선이 불타며 6번 부두로 향하고 있고 곧 폭발할 것입니다. 이 경고를 받은 세인트존발 급행 10호 열차는 로킹엄 역에서 약 15분 멈춰 섰고, 열차에는 300명 가까운 승객이 타고 있었습니다. 코일먼은 45세에 폭발로 숨졌고, 그의 전신 키와 시계는 지금 핼리팩스의 해양 박물관에 전시돼 있습니다. 그의 경고가 얼마나 많은 사람을 살렸는지에 대해서는 역사가들 사이에 논쟁이 있습니다.",
-        "keywords": [
-          {
-            "sentence": 4,
-            "text": "도망치지 않았다",
-            "en": "He did not flee"
-          },
-          {
-            "sentence": 6,
-            "text": "열차를 세우시오",
-            "en": "Hold the train"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "전신 기사 코일먼은 도망치지 않고 열차를 세우라는 마지막 전보를 보냈다.",
-        "image_queries": [
-          "Vince Coleman telegraph operator Halifax",
-          "Richmond railway station Halifax 1917",
-          "telegraph key Morse code operator",
-          "Intercolonial Railway train 1917",
-          "Rockingham station Nova Scotia",
-          "Maritime Museum of the Atlantic Halifax",
-          "telegraph office 1910s operator at desk",
-          "steam locomotive passenger train 1917 Canada",
-          "Halifax railway yards 1917",
-          "Morse telegraph key close up"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "counter",
-            "s": 8,
-            "e": 8,
-            "title": "급행 10호 열차",
-            "rows": [
-              {
-                "label": "탑승 승객 약",
-                "value": 300,
-                "unit": "명"
-              },
-              {
-                "label": "로킹엄 역 정차",
-                "value": 15,
-                "unit": "분"
-              }
-            ]
-          }
-        ],
-        "mood": "suspense",
-        "terms": [
-          {
-            "sentence": 1,
-            "term": "전신",
-            "desc": "전기 신호로 글자를 멀리 보내는 통신. 당시 철도 운행의 핵심이었습니다",
-            "term_en": "Telegraph",
-            "desc_en": "Sends text by electric signals; key to railway operations then"
-          }
-        ],
-        "title_en": "The last telegram"
-      },
-      {
-        "title": "오전 9시 4분 35초",
-        "narration": "오전 9시 4분 35초, 몽블랑호가 폭발했습니다. 위력은 TNT 약 2.9킬로톤으로, 핵무기가 등장하기 전까지 인류가 만든 가장 큰 폭발이었습니다. 반경 800미터 안의 건물은 거의 모두 무너졌고 리치먼드 지구는 지도에서 사라졌습니다. 배의 닻대는 3,200미터 밖에 떨어졌고, 포신은 5,600미터 북쪽까지 날아갔습니다. 폭발이 일으킨 바닷물의 파도는 이모호를 해안 위로 밀어 올렸습니다. 파도는 다트머스 터프츠 코브에 대대로 살던 미크맥족 마을도 쓸어 갔습니다. 부두를 구경하던 수많은 사람들 쪽으로 창문 유리가 한꺼번에 깨져 날아들었고, 수백 명이 시력을 잃었습니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "핵 이전 최대 폭발",
-            "en": "Largest blast before nuclear weapons"
-          },
-          {
-            "sentence": 3,
-            "text": "리치먼드 소멸",
-            "en": "Richmond wiped out"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "TNT 2.9킬로톤의 폭발이 반경 800미터를 지웠고 파편은 수 킬로미터를 날았다.",
-        "image_queries": [
-          "Halifax Explosion mushroom smoke cloud 1917",
-          "Halifax Explosion devastation Richmond ruins",
-          "Halifax Explosion aftermath photograph",
-          "Halifax Explosion Imo washed ashore Dartmouth",
-          "Halifax Explosion anchor shank monument",
-          "Halifax Explosion Mont-Blanc gun barrel",
-          "Halifax Explosion blast damage buildings",
-          "Halifax Explosion tsunami harbour",
-          "Halifax Explosion Richmond district destroyed",
-          "broken glass shattered windows ruins 1917"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "bars",
-            "s": 3,
-            "e": 4,
-            "title": "폭발이 미친 거리",
-            "rows": [
-              {
-                "label": "파괴 반경",
-                "value": 800,
-                "unit": "m"
-              },
-              {
-                "label": "닻대가 떨어진 곳",
-                "value": 3200,
-                "unit": "m"
-              },
-              {
-                "label": "포신이 날아간 곳",
-                "value": 5600,
-                "unit": "m"
-              }
-            ]
-          }
-        ],
-        "mood": "climax",
-        "terms": [
-          {
-            "sentence": 2,
-            "term": "킬로톤",
-            "desc": "폭발의 위력 단위. 1킬로톤은 TNT 1,000톤이 터지는 에너지",
-            "term_en": "Kiloton",
-            "desc_en": "Unit of blast power; 1 kt equals 1,000 t of TNT"
-          }
-        ],
-        "title_en": "9:04:35 a.m."
-      },
-      {
-        "title": "눈보라 속의 구조",
-        "narration": "연기가 걷히자 항구 북쪽은 폐허로 변해 있었습니다. 최소 1,782명이 숨졌고 약 9,000명이 다쳤습니다. 병원은 곧 가득 찼고, 인근 노바스코샤와 뉴브런즈윅에서 구조 열차가 출발했습니다. 그런데 다음 날 눈보라가 몰아쳐 구조를 늦췄고, 무너진 집에 갇힌 생존자들 위로 눈이 쌓였습니다. 미국 보스턴에서도 의료진과 물자를 실은 구호 열차가 눈보라를 뚫고 도착했습니다. 노바스코샤는 그 고마움을 기억해 지금도 해마다 보스턴에 크리스마스 트리를 보냅니다.",
-        "keywords": [
-          {
-            "sentence": 2,
-            "text": "사망 1,782명",
-            "en": "At least 1,782 dead"
-          },
-          {
-            "sentence": 4,
-            "text": "눈보라",
-            "en": "Blizzard"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "1,782명이 숨지고 9,000명이 다쳤으며, 눈보라 속에서도 구호 열차가 달려왔다.",
-        "image_queries": [
-          "Halifax Explosion relief train rescue",
-          "Halifax Explosion blizzard snow ruins",
-          "Halifax Explosion survivors hospital",
-          "Halifax Explosion temporary shelters",
-          "Halifax Explosion rescue workers rubble",
-          "Boston relief train Halifax 1917",
-          "Halifax Explosion injured treated",
-          "Halifax Explosion refugees homeless",
-          "Boston Christmas tree Nova Scotia",
-          "Halifax Explosion cleanup and rebuilding"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "counter",
-            "s": 2,
-            "e": 2,
-            "title": "폭발의 피해",
-            "rows": [
-              {
-                "label": "최소 사망자",
-                "value": 1782,
-                "unit": "명"
-              },
-              {
-                "label": "부상자 약",
-                "value": 9000,
-                "unit": "명"
-              }
-            ]
-          }
-        ],
-        "mood": "suspense",
-        "title_en": "Rescue in a blizzard"
-      },
-      {
-        "title": "책임은 누구에게",
-        "narration": "사고 직후 조사에서는 몽블랑호의 선장과 도선사, 해군 장교가 충돌의 책임을 졌습니다. 1918년 4월 법원도 몽블랑호에게 모든 잘못이 있다고 판결했습니다. 그러나 1919년 캐나다 대법원과 1920년 영국 추밀원은 두 배가 똑같이 항해 실수를 했다고 결론 내렸습니다. 형사 재판에서 유죄를 받은 사람은 끝내 나오지 않았습니다. 이모호의 선장 하콘 프롬과 도선사 윌리엄 헤이스는 폭발로 숨졌습니다. 이모호는 나중에 수리돼 고래 기름 운반선이 됐고, 1921년 포클랜드 제도에서 좌초해 버려졌습니다. 시속 1.9킬로미터의 느린 충돌 하나가 항구 도시 하나를 바꿔 놓은 하루였습니다.",
-        "keywords": [
-          {
-            "sentence": 3,
-            "text": "양쪽 모두 책임",
-            "en": "Both ships at fault"
-          },
-          {
-            "sentence": 4,
-            "text": "무죄 판결",
-            "en": "No one convicted"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "법정은 처음엔 몽블랑호를, 마지막엔 두 배 모두를 탓했고 유죄를 받은 사람은 없었다.",
-        "image_queries": [
-          "Halifax Explosion inquiry court 1918",
-          "Halifax Explosion memorial Fort Needham",
-          "Halifax Explosion Richmond rebuilt Hydrostone",
-          "Halifax Explosion survivors memorial service",
-          "SS Imo Guvernoren Falkland Islands wreck",
-          "Halifax Explosion anchor shank Armdale memorial",
-          "Halifax Explosion commemorative bell tower",
-          "court judges 1918 hearing",
-          "Halifax Hydrostone district houses",
-          "Fort Needham memorial Halifax"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "anim": [
-          {
-            "kind": "timeline",
-            "s": 2,
-            "e": 3,
-            "title": "책임을 가린 재판",
-            "events": [
-              {
-                "when": "1918년 4월",
-                "text": "법원, 몽블랑호 전적 책임"
-              },
-              {
-                "when": "1919년",
-                "text": "캐나다 대법원, 양쪽 책임"
-              },
-              {
-                "when": "1920년",
-                "text": "영국 추밀원, 양쪽 같은 책임"
-              }
-            ]
-          }
-        ],
-        "mood": "relief",
-        "terms": [
-          {
-            "sentence": 3,
-            "term": "추밀원",
-            "desc": "당시 영국 제국에서 식민지 재판의 최종 항소를 맡던 기관",
-            "term_en": "Privy Council",
-            "desc_en": "The final court of appeal for the British Empire at the time"
-          }
-        ],
-        "title_en": "Who was to blame?"
-      }
-    ]
-  },
-  "1065": {
-    "manual": true,
-    "style": "story",
-    "n": 5,
-    "minutes": 7.0,
-    "created": "2026-12-19 13:00",
-    "instruction": "핵·냉전 사건 파일 모음(쇼츠 5건 조합)",
-    "sections": [
-      {
-        "title": "핵으로 나는 미사일",
-        "narration": "냉전이 시작되자 미국은 핵을 더 멀리, 더 빠르게 보낼 방법을 찾았습니다. 그 한 가지가 원자로를 엔진으로 쓰는 미사일이었습니다. 미국은 1964년까지 핵 연료로 달리는 램제트 엔진을 두 번 시험 가동했고, 이것을 순항 미사일에 달려고 했습니다. 1957년 1월 1일 공군과 원자력 위원회가 이 연구를 맡겼고, 시험장은 네바다 주 잭애스 플랫츠에 120만 달러를 들여 지었습니다. 이 미사일은 마하 3, 약 시속 3,700킬로미터로 날아갈 계획이었습니다. 고도 150미터까지 낮게 날아 방공망을 피하도록 설계됐습니다. 1961년 5월 14일 첫 엔진은 46메가와트로 전량 가동했고, 1964년 5월 20일 더 큰 엔진은 461메가와트를 냈습니다. 그런데 대륙간탄도미사일 기술이 예상보다 빨리 발전했고, 대기 중에 방사성 물질을 퍼뜨릴 위험에 대한 우려도 커졌습니다. 프로젝트 플루토는 1964년 7월 1일, 시작 7년 6개월 만에 취소됐습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "핵 램제트",
-            "en": "nuclear ramjet"
-          },
-          {
-            "sentence": 5,
-            "text": "461메가와트",
-            "en": "461 MW"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "핵으로 나는 미사일 플루토는 엔진 시험에 성공하고도 취소됐다.",
-        "image_queries": [
-          "Project Pluto Tory II ramjet",
-          "Jackass Flats Nevada test site",
-          "SLAM supersonic cruise missile concept",
-          "nuclear ramjet engine test 1964",
-          "Cold War missile development",
-          "Nevada desert test facility 1960s"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "mystery",
-        "reuse_from": 1053,
-        "title_en": "Project Pluto: the nuclear-powered missile"
-      },
-      {
-        "title": "보병에게 준 핵무기",
-        "narration": "같은 시기 미군은 반대로 핵을 아주 작게 만들어 땅 위의 병사에게 맡기려 했습니다. 미군은 데이비 크로켓이라는 이름의 핵포를 만들어, 23.1kg짜리 핵탄두를 1961년부터 일반 보병 부대에 배치했습니다. 포탄 하나가 34kg이었고 폭발력은 TNT 10~20톤이었습니다. 소련과 맞선 냉전에서 병력이 모자라다고 본 미군이, 전선에 핵을 직접 가져가려고 만든 무기였습니다. 사거리는 가벼운 M28이 2km, 무거운 M29가 4km였습니다. 문제는 방사선이었습니다. 폭발 지점에서 400m 안은 치명적인 선량이었습니다. 게다가 정확도가 낮아서, 본 발사 전에 37mm 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 탄두를 거뒀고 1971년에 마지막 핵탄두가 퇴역했습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "23.1kg 핵탄두",
-            "en": "23.1 kg warhead"
-          },
-          {
-            "sentence": 6,
-            "text": "치명 반경 400m",
-            "en": "400 m lethal radius"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "핵을 병사가 다루는 크기로 줄였지만 쓰는 쪽도 반경 안에 들 수 있었다.",
-        "image_queries": [
-          "Davy Crockett nuclear weapon M28",
-          "Davy Crockett M388 projectile",
-          "Cold War US Army Europe 1960s",
-          "Davy Crockett recoilless gun jeep",
-          "radiation hazard symbol",
-          "US Army soldiers 1960s nuclear weapon"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "tension",
-        "reuse_from": 1058,
-        "title_en": "The Davy Crockett: a nuclear weapon for infantry"
-      },
-      {
-        "title": "수소폭탄 낙하",
-        "narration": "그러나 핵무기는 쓰기도 전에, 옮기는 도중에 사고를 냈습니다. 1961년 1월 24일, 미국 노스캐롤라이나 주 골즈버러 근처에서 B-52 폭격기가 추락했습니다. 이 폭격기에는 3.8메가톤급 마크 39 수소폭탄 두 개가 실려 있었습니다. 폭격기는 10,000피트 고도에서 스핀에 빠졌고, 조종사는 9,000피트에서 승무원에게 탈출을 명령했습니다. 연료는 3분 만에 37,000파운드가 새어 나갔습니다. 두 폭탄은 모두 분리되면서 발사 순서를 시작했고, 안전장치가 제대로 작동하지 않았습니다. 그중 한 폭탄은 폭발까지 안전 스위치 단 하나만 남은 상태였습니다. 폭탄은 담배와 면 농지 약 5.2제곱킬로미터에 흩어졌고, 현장에 도착한 폭발물 처리팀은 접근하기 쉬운 폭탄부터 해제했습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "1961년 골즈버러",
-            "en": "Goldsboro 1961"
-          },
-          {
-            "sentence": 6,
-            "text": "스위치 하나",
-            "en": "one switch left"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "수소폭탄 두 개가 떨어졌고 하나는 안전 스위치 하나만 남았다.",
-        "image_queries": [
-          "Goldsboro North Carolina 1961 B-52 crash site",
-          "Mark 39 hydrogen bomb",
-          "B-52 Stratofortress bomber",
-          "North Carolina farmland tobacco field",
-          "explosive ordnance disposal team 1961",
-          "Goldsboro bomb parachute"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "tension_high",
-        "reuse_from": 1055,
-        "title_en": "Goldsboro: one switch left"
-      },
-      {
-        "title": "바다에 빠진 수소폭탄",
-        "narration": "5년 뒤에는 같은 종류의 사고가 이번에는 다른 나라 하늘에서 벌어졌습니다. 1966년 1월 17일, 작전 크롬 돔에 참여하던 미국 B-52 폭격기가 스페인 팔로마레스 상공에서 수소폭탄 4개를 떨어뜨렸습니다. 세 개는 육지에 떨어졌습니다. 그중 두 개는 충격으로 일반 폭약이 터져 플루토늄이 2제곱킬로미터에 퍼졌습니다. 네 번째 폭탄은 지중해에 빠졌고, 80일 뒤에야 회수됐습니다. 오염된 토양 약 1,750톤은 미국으로 옮겨 처리했습니다. 스페인은 이 사고 뒤 핵무기를 실은 미국 항공기의 자국 영공 비행을 금지했습니다. 이 사고와 1968년 툴레 추락 사고는 작전 크롬 돔이 끝나는 데 영향을 줬습니다. 하지만 마을에는 이 사건을 기념하는 공식 기념비가 없고, 1966년 1월 17일을 뜻하는 거리 이름만 남아 있습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "스페인 팔로마레스",
-            "en": "Palomares, Spain"
-          },
-          {
-            "sentence": 4,
-            "text": "80일 뒤 회수",
-            "en": "recovered after 80 days"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "스페인 하늘에서 수소폭탄 4개가 떨어졌고 하나는 80일 뒤 바다에서 건졌다.",
-        "image_queries": [
-          "Palomares 1966 B-52 hydrogen bomb",
-          "Palomares Spain village",
-          "Mediterranean Sea search recovery bomb 1966",
-          "Operation Chrome Dome B-52",
-          "plutonium contamination soil Spain",
-          "Palomares street memorial"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "suspense",
-        "reuse_from": 1056,
-        "title_en": "Palomares: the hydrogen bomb lost at sea"
-      },
-      {
-        "title": "미사일 5발 경보",
-        "narration": "그리고 1983년, 이번에는 기계가 아니라 판단이 문제였습니다. 1983년 9월 26일, 소련의 조기경보 시스템 오코는 미국이 쏜 대륙간탄도미사일 1발을 감지했습니다. 곧이어 4발이 더 있다고 보고했습니다. 당시 소련 규정은 경보가 들어오면 즉시 미국에 핵 반격을 하도록 되어 있었습니다. 모스크바 근교 세르푸호프 15 벙커에서 근무하던 스타니슬라프 페트로프 중령은 이 경보를 곧바로 상부에 올리지 않고 추가 증거를 기다리기로 결정했습니다. 조사 결과 경보를 낸 것은 위성 경보 시스템의 오작동이었습니다. 핵 전문가 브루스 블레어는 이 사건을 우연히 핵전쟁에 가장 가까이 다가간 순간이라고 평가했습니다. 그는 당시 소련이 작은 실수와 사고에도 매우 취약한 일촉즉발의 경계 상태였다고 말했습니다.",
-        "keywords": [
-          {
-            "sentence": 1,
-            "text": "오코 경보",
-            "en": "Oko alert"
-          },
-          {
-            "sentence": 4,
-            "text": "기다린 한 장교",
-            "en": "the officer who waited"
-          }
-        ],
-        "kw_manual": true,
-        "recap": "위성 경보 오작동 앞에서 한 장교가 상부 보고를 미루고 기다렸다.",
-        "image_queries": [
-          "Soviet early warning satellite Oko",
-          "Serpukhov-15 bunker",
-          "Soviet nuclear command console",
-          "Stanislav Petrov",
-          "Cold War 1983 tension",
-          "Soviet missile attack warning display"
-        ],
-        "angle": "직접 입력",
-        "locked": true,
-        "mood": "climax",
-        "reuse_from": 1054,
-        "title_en": "Five missiles on the screen: Petrov"
-      }
+  "style": "story",
+  "n": 5,
+  "minutes": 8.0,
+  "created": "2026-11-15 17:45",
+  "instruction": "",
+  "sections": [
+   {
+    "title": "장미 향기 도시",
+    "narration": "불가리아의 한 도시는 매년 6월이면 장미로 유명해집니다. 바로 카잔라크입니다. 이곳에서는 장미가 단순한 관상용 꽃이 아닙니다. 향수의 원료가 되는 귀한 장미 오일을 생산하기 때문이죠. 수확철이 되면 주민들은 이른 아침부터 장미밭으로 향합니다. 꽃잎을 하나씩 따서 증류소로 보내고, 그곳에서 귀한 오일을 추출합니다. 그리고 수확철의 절정에는 도시 전체가 축제의 무대로 바뀝니다. 거리 퍼레이드와 장미 여왕의 대관식까지 열리죠. 그런데 이 축제는 처음부터 관광객을 위한 행사가 아니었습니다. 1903년, 전혀 다른 목적으로 시작됐습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "장미 향"
+     },
+     {
+      "sentence": 7,
+      "text": "장미 여왕"
+     },
+     {
+      "sentence": 11,
+      "text": "다음 전통"
+     }
     ],
-    "intro_text": "1961년 미국 농지에 수소폭탄 두 개가 떨어졌고, 한 개는 폭발까지 안전 스위치가 단 하나 남아 있었습니다. 냉전 시대에 핵무기는 만들어지고, 옮겨지고, 오판될 뻔했습니다. 그 가운데 다섯 장면을 순서대로 따라가 봅니다.",
-    "outro_text": "핵을 달고 나는 미사일은 취소됐고, 병사의 핵포는 퇴역했습니다. 하지만 떨어진 폭탄과 잘못 울린 경보는 규칙이 있어도 사고가 났다는 걸 보여 줍니다. 마지막 장면에서 판단을 미룬 장교 한 사람이 있었다는 사실이 이 다섯 이야기를 이어 줍니다.",
-    "thumb": {
-      "banner": "냉전의 핵 사고",
-      "big": "스위치 하나 남았던 날",
-      "count": "핵·냉전 사건 파일 5건"
-    }
-  }
+    "recap": "불가리아의 작은 도시가 장미 하나로 세계적인 축제의 무대가 됐다.",
+    "image_queries": [
+     "Bulgaria rose valley sunrise",
+     "people picking roses field",
+     "rose oil distillation equipment",
+     "colorful rose festival parade",
+     "crowd cheering rose queen coronation",
+     "close up of rose petals dew",
+     "street lined with rose bushes",
+     "traditional Bulgarian costumes roses",
+     "night lights over rose festival",
+     "locals smelling roses together",
+     "historic town square rose decorations",
+     "tourists enjoying rose scented air"
+    ],
+    "angle": "장면과 궁금증",
+    "locked": true
+   },
+   {
+    "title": "시작의 향",
+    "narration": "1903년, 카잔라크 주민들은 첫 장미 축제를 열었습니다. 그런데 당시 축제의 목적은 오늘날과 달랐습니다. 장미와 꽃을 전시하고 엽서 등을 판매해 어려운 이웃을 돕기 위한 자선 행사였죠. 고아와 빈곤층, 결핵 환자들을 지원하는 데 모금액이 쓰였습니다. 장미는 아름다움을 자랑하는 꽃인 동시에 지역 주민들을 하나로 모으는 수단이었습니다. 이 작은 행사는 점차 사람들의 관심을 끌기 시작합니다. 특히 1930년대에는 장미 수확철에 맞춰 특별 열차까지 운행하면서 다른 지역 사람들을 불러들였습니다. 지역의 자선 행사가 점차 전국적인 관광 행사로 성장하기 시작한 것입니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "장미 향이 퍼지다"
+     },
+     {
+      "sentence": 3,
+      "text": "장미 여왕 시상"
+     }
+    ],
+    "recap": "1903년, 장미 축제는 가난한 이웃을 돕기 위한 자선 행사였다.",
+    "image_queries": [
+     "early 1900s Bulgarian village",
+     "Bulgarian farmers harvesting roses",
+     "traditional rose distillation process",
+     "old Bulgarian town square",
+     "rose queen coronation ceremony",
+     "historic Bulgarian parade",
+     "rose festival crowd",
+     "Bulgarian rose valley",
+     "rose oil production",
+     "early 20th century Bulgarian festival",
+     "rose market scene",
+     "Bulgarian cultural celebration"
+    ],
+    "angle": "그 시작",
+    "locked": true
+   },
+   {
+    "title": "축제의 위기",
+    "narration": "카잔라크의 장미 축제는 1930년대에 새로운 전기를 맞았습니다. 특별 열차까지 운행되면서 다른 지역 관광객들이 장미밭을 찾아왔죠. 하지만 축제의 성장세가 계속 이어진 것은 아닙니다. 제2차 세계대전 이후 불가리아의 정치적 변화 속에서 축제는 한동안 중단됐습니다. 그러나 지역의 장미 재배와 전통까지 사라진 것은 아니었습니다. 1966년 축제 부활을 위한 준비위원회가 구성됐고, 이듬해에는 전국 규모의 장미 축제가 다시 열렸습니다. 한때 중단됐던 행사가 다시 살아난 것입니다. 이후 축제는 단순한 꽃 행사를 넘어 불가리아를 대표하는 문화 행사로 발전합니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "장미 사기"
+     },
+     {
+      "sentence": 3,
+      "text": "오일 소음"
+     },
+     {
+      "sentence": 5,
+      "text": "부정부패"
+     }
+    ],
+    "recap": "전국적인 행사로 성장한 축제도 전쟁 이후 한때 중단됐다.",
+    "image_queries": [
+     "crowded rose fields",
+     "thieves in rural Bulgaria",
+     "industrial distillery noise",
+     "politician debate",
+     "city street parade",
+     "people watching",
+     "rose oil production",
+     "tension in crowd",
+     "festive yet tense",
+     "local protest",
+     "economic struggle",
+     "nighttime market"
+    ],
+    "angle": "엇갈림과 긴장",
+    "locked": true
+   },
+   {
+    "title": "장미의 진짜 가치",
+    "narration": "카잔라크의 장미가 특별한 이유는 꽃의 아름다움만이 아닙니다. 이곳에서 재배하는 다마스크 장미는 세계적으로 유명한 장미 오일의 원료입니다. 꽃은 하나씩 손으로 따서 바구니에 담고, 곧바로 증류소로 옮겨집니다. 이렇게 수확한 꽃잎에서 추출한 오일은 향수와 화장품 산업에 사용됩니다. 이 과정에는 상당한 양의 꽃잎과 많은 노동력이 필요합니다. 그래서 장미 수확철은 지역 농가에 중요한 시기이기도 합니다. 축제에서 장미 따기와 증류 과정을 직접 보여주는 이유도 여기에 있습니다. 화려한 퍼레이드 뒤에는 오랜 시간 이어진 지역 산업이 자리하고 있습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "장미 향수"
+     },
+     {
+      "sentence": 3,
+      "text": "오일 전파"
+     },
+     {
+      "sentence": 5,
+      "text": "장미 여왕 가운"
+     }
+    ],
+    "recap": "장미 한 송이에서 얻는 오일은 꽃을 대량으로 수확해야 할 만큼 귀하다.",
+    "image_queries": [
+     "city street smelling roses",
+     "hand harvesting rose petals",
+     "rose oil distillation process",
+     "crowd wearing rose leaf dress",
+     "traditional rose festival parade",
+     "local farmers exchanging roses",
+     "rose garden in early spring",
+     "people smelling rose perfume",
+     "rose petals on cobblestone",
+     "rose festival crowd cheering",
+     "rose oil bottle close-up",
+     "rose festival night lights"
+    ],
+    "angle": "뜻밖의 전환",
+    "locked": true
+   },
+   {
+    "title": "장미 여왕의 의미",
+    "narration": "오늘날 카잔라크 장미 축제의 하이라이트 중 하나는 장미 여왕의 대관식입니다. 지역의 젊은 여성이 축제를 대표하는 상징으로 선정되고, 화려한 대관식과 퍼레이드가 이어집니다. 여기에 전통 의상과 민속 공연, 장미 수확 체험까지 더해지죠. 1903년 어려운 이웃을 돕기 위해 시작된 행사가 100년이 넘는 시간 동안 이렇게 발전한 것입니다. 장미 재배와 오일 생산이라는 지역의 생업이 관광과 문화로 연결된 셈이죠. 마지막으로 정리해볼게요. 카잔라크의 장미 축제는 꽃을 기념하는 행사를 넘어, 지역의 산업과 공동체의 역사를 함께 이어가는 전통입니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "장미 향이 퍼지다"
+     },
+     {
+      "sentence": 3,
+      "text": "장미 여왕"
+     }
+    ],
+    "recap": "자선 행사에서 출발한 축제는 이제 지역의 역사와 산업을 알리는 세계적인 행사가 됐다.",
+    "image_queries": [
+     "city street with rose petals",
+     "people picking roses in field",
+     "rose oil distillation process",
+     "royal coronation ceremony",
+     "colorful parade with roses",
+     "crowd watching parade",
+     "rosy sunrise over town",
+     "smell of roses in air",
+     "traditional Bulgarian festival",
+     "rose festival crowd",
+     "roses in bouquet",
+     "people dancing with roses"
+    ],
+    "angle": "여운",
+    "locked": true
+   }
+  ]
+ },
+ "269": {
+  "style": "story",
+  "n": 5,
+  "minutes": 8.0,
+  "created": "2026-11-15 15:57",
+  "instruction": "",
+  "sections": [
+   {
+    "title": "인구 집중의 비밀",
+    "narration": "푸른 바다 위에 흩어진 330개의 섬, 그 중 두 섬에만 사람들의 발걸음이 모인다면 어떤 이야기가 숨어 있을까요? 비행기가 내려앉은 Viti Levu의 해변가, 석양이 물결에 물들 때마다 시장의 활기가 눈에 보입니다. 반대편 Vanua Levu에서는 고층 건물이 아닌 전통 가옥이 늘어서지만, 그 안엔 행정과 무역의 중심이 숨겨져 있죠. 두 섬은 자연의 방패처럼 산과 해안이 어우러져 외부 침입을 막아왔고, 그 덕에 인프라가 집중되었습니다. 반면, 바다 깊숙한 곳에 자리한 Ono‑i‑Lau는 바람에 흔들리는 야자수만이 살아있는 듯 보이지만, 그곳이 피기의 지리적 다양성을 증명합니다. 왜 사람들은 이 작은 고지대와 평야를 포기하고 대도시로 몰려들었을까, 그 해답은 바로 ‘연결’에 있습니다. 항구와 공항, 전력망이 한곳에 모이면 생활이 편리해지고, 기회도 따라오니까요. 하지만 그 편리함 뒤엔 섬마다 다른 문화와 역사가 숨 쉬고 있다는 사실을 기억해야 합니다. 이제 우리는 이 두 섬이 피기의 심장을 어떻게 뛰게 하는지 살펴볼 차례입니다. 다음 장에서는 그 심장이 뿜어내는 경제의 흐름을 파헤쳐 보겠습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "330개의 섬"
+     },
+     {
+      "sentence": 5,
+      "text": "Ono‑i‑Lau"
+     },
+     {
+      "sentence": 9,
+      "text": "연결"
+     }
+    ],
+    "recap": "두 섬에 인구가 몰린 이유, 연결과 편리함이 핵심이다.",
+    "image_queries": [
+     "Pacific island archipelago aerial view",
+     "Viti Levu coastal city sunset",
+     "Vanua Levu traditional village houses",
+     "mountainous terrain Fiji island",
+     "Ono i Lau remote island landscape",
+     "Fiji harbor with ships",
+     "Fiji airport runway tropical",
+     "electric power lines on island",
+     "local market stalls Fiji",
+     "Fijian cultural dance outdoors",
+     "dense jungle trail Fiji",
+     "city skyline night Fiji"
+    ],
+    "angle": "장면과 궁금증",
+    "locked": false
+   },
+   {
+    "title": "두 섬에 모인 사람들",
+    "narration": "그때는 아직 작은 어선이 바다를 누비던 시절이었어요. 무수히 많은 섬 중에서도 식량과 물을 구하기가 가장 쉬운 곳은 자연스럽게 두 큰 섬이었죠. Viti Levu는 비옥한 평야와 풍부한 강이 흐르고, Vanua Levu는 산악 지대가지만 해안가에 좋은 항구가 있었어요. 원주민들은 바다를 건너며 무역과 교류를 시도했지만, 작은 섬들은 자주 가뭄에 시달리고, 외부와의 연결이 끊기곤 했습니다. 그래서 점점 더 많은 가족이 두 섬으로 이주했고, 시장과 행정 중심이 자리 잡으면서 인구는 급증했어요. 결국 오늘날, 전체 인구의 대다수가 이 두 섬에 모여 살게 된 이유는, 바로 생존과 교류의 편리함을 찾던 선조들의 선택이었기 때문이죠. 이제 그 선택이 현대 피지의 경제와 문화에 어떤 영향을 미쳤는지 살펴볼 차례입니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "Viti Levu"
+     },
+     {
+      "sentence": 3,
+      "text": "Vanua Levu"
+     },
+     {
+      "sentence": 6,
+      "text": "인구 집중"
+     }
+    ],
+    "recap": "생존과 교류의 편리함이 두 섬에 인구를 집중시켰다.",
+    "image_queries": [
+     "Fiji traditional fishing boat",
+     "fertile valley Viti Levu",
+     "river flowing through Viti Levu",
+     "Vanua Levu coastal harbor",
+     "mountainous terrain Vanua Levu",
+     "historical Fijian village market",
+     "family migrating by boat Fiji",
+     "colonial era administration building Fiji",
+     "modern Suva skyline",
+     "Fiji coral reef near main islands",
+     "Fijian people gathering at port",
+     "map showing two main islands Fiji"
+    ],
+    "angle": "그 시작",
+    "locked": false
+   },
+   {
+    "title": "인구 집중의 갈등",
+    "narration": "그때부터 두 섬에 사람들은 몰려들었지만, 그 과정엔 갈등이 숨어 있었습니다. 식량이 풍부한 Viti Levu는 이민자들의 발길을 끌었고, 토지 소유권 분쟁이 격화되었습니다. 한편 Vanua Levu는 전통 마을을 지키려는 원주민과 외부 투자자의 충돌이 일었습니다. 정부는 두 섬에만 도로와 전력을 집중했지만, 외딴 섬 주민들은 소외감을 느꼈습니다. 특히 Ono‑i‑Lau의 어민들은 시장 접근이 차단돼 삶이 위협받았습니다. 그들은 항구 건설을 요구했지만, 예산 부족과 환경 보호 논란이 발목을 잡았습니다. 섬 간 교통이 제한되자, 의료 서비스도 두 섬에만 집중돼 외곽 주민들의 불만이 폭발했습니다. 결국, 인구가 몰린 두 섬은 번영과 동시에 불평등의 온상이 되었습니다. 이 긴장은 오늘도 피지 사회를 뒤흔들고 있습니다. 다음에는 그 갈등이 어떻게 풀려가는지 살펴보겠습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "인구 집중 갈등"
+     },
+     {
+      "sentence": 5,
+      "text": "Ono‑i‑Lau 어민"
+     },
+     {
+      "sentence": 9,
+      "text": "불평등 온상"
+     }
+    ],
+    "recap": "두 섬 집중이 불평등과 갈등을 낳았다.",
+    "image_queries": [
+     "Fiji Viti Levu crowded market",
+     "Vanua Levu traditional village",
+     "Fiji land dispute protest",
+     "Ono i Lau fishermen boat",
+     "Fiji remote island harbor construction",
+     "Fiji government road project",
+     "Pacific island medical clinic",
+     "Fiji island transportation limitation",
+     "Fiji environmental protest",
+     "Fiji urban skyline Suva night",
+     "Fiji rural community gathering",
+     "Fiji island inequality illustration"
+    ],
+    "angle": "엇갈림과 긴장",
+    "locked": false
+   },
+   {
+    "title": "숨은 이유",
+    "narration": "그렇다면 왜 두 섬에만 인구가 모였는지 다시 살펴볼까요? Viti Levu와 Vanua Levu는 자연스럽게 비옥한 토양과 풍부한 담수를 품고 있었습니다. 옛날에 작은 어선들이 정착지를 찾을 때, 가장 먼저 눈에 띈 것이 바로 이 두 섬이었죠. 항구가 발달하면서 무역이 활발해졌고, 식량과 물자를 쉽게 구할 수 있는 곳이 곧 행정 중심이 되었습니다. 수도 수바와 나디는 그 흐름을 타고 성장했으며, 오늘날에도 대부분의 기업과 학교가 이곳에 자리 잡고 있습니다. 반면, 바다 건너 먼 섬들, 예를 들어 Ono‑i‑Lau는 아름다운 산호초와 고요한 해변을 자랑하지만, 물과 농경지가 부족해 정착이 어려웠습니다. 그래서 인구는 거의 없지만, 피지의 자연다양성을 보여주는 중요한 존재로 남아 있습니다. 결국 두 섬이 인구와 경제의 심장 역할을 하게 된 것은 자연조건과 역사의 우연한 교차점이 만든 결과였습니다. 이제 그 교차점이 피지 문화에 어떤 흔적을 남겼는지 살펴보겠습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "비옥한 토양"
+     },
+     {
+      "sentence": 4,
+      "text": "항구 발달"
+     },
+     {
+      "sentence": 7,
+      "text": "자연조건"
+     }
+    ],
+    "recap": "두 섬이 인구와 경제의 중심이 된 이유를 밝혀냈다.",
+    "image_queries": [
+     "Fiji Viti Levu coastline sunrise",
+     "Vanua Levu rice fields aerial view",
+     "Suva city market bustling",
+     "Nadi airport runway tropical",
+     "Ono-i-Lau coral reef underwater",
+     "Fiji traditional canoe on sea",
+     "Fiji rural village water well",
+     "Fiji mountain forest mist",
+     "Fiji fishermen at dawn",
+     "Fiji school children playing",
+     "Fiji tropical fruit market",
+     "Fiji volcanic island landscape"
+    ],
+    "angle": "뜻밖의 전환",
+    "locked": false
+   },
+   {
+    "title": "두 섬에 모인 이유",
+    "narration": "앞서 보신 바와 같이 피지는 수백 개의 섬이 흩어져 있지만, 사람들의 발걸음은 결국 두 곳에 머뭅니다. Viti Levu의 해안가에 서면, 바다를 가르는 바람에 실려 온 어선들의 흔적이 눈에 띕니다. 그곳엔 수도 수바와 나디가 자리 잡아 행정과 무역의 중심이 되고, 비옥한 토양과 풍부한 담수가 농업을 가능하게 합니다. 반대편 Vanua Levu 역시 비슷한 자연 조건을 갖추고 있어, 섬 전체 인구의 대부분이 이 두 섬에 모이게 됩니다. 반면, 바깥쪽에 흩어진 Ono‑i‑Lau 군도는 인구가 거의 없지만, 울창한 열대림과 청명한 바다로 피지의 다양성을 보여줍니다. 이렇게 두 섬이 차지하는 비중은 지리적 이점과 역사의 흐름이 만든 결과라 할 수 있습니다. 이제 여러분은 왜 피지의 인구가 두 섬에 집중되는지, 그 배경에 숨은 자연과 인간의 이야기를 떠올릴 수 있을 것입니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "Viti Levu"
+     },
+     {
+      "sentence": 3,
+      "text": "Vanua Levu"
+     },
+     {
+      "sentence": 5,
+      "text": "Ono‑i‑Lau"
+     }
+    ],
+    "recap": "두 섬의 자연과 역사가 인구 집중을 만든 이유",
+    "image_queries": [
+     "Fiji Viti Levu coastline sunrise",
+     "Suva city street market",
+     "Nadi airport runway tropical",
+     "Vanua Levu rice fields",
+     "Fiji river with irrigation",
+     "Ono i Lau islands aerial view",
+     "Fijian rainforest canopy",
+     "Traditional Fijian canoe on sea",
+     "Pacific island volcanic landscape",
+     "Fiji coral reef snorkeling",
+     "Fijian village wooden houses",
+     "Sunset over Fiji islands"
+    ],
+    "angle": "여운",
+    "locked": false
+   }
+  ]
+ },
+ "52": {
+  "manual": true,
+  "intro_text": "벨기에 브뤼셀에는 세계에서 가장 유명한 작은 동상이 하나 있습니다. 그런데 이 동상에는 무려 1,200벌의 옷이 있고, 프랑스의 왕이 직접 사과하며 훈장까지 선물했습니다. 도대체 오줌싸는 소년 하나가 어떻게 왕과 세계 각국의 관심을 받게 된 걸까요?",
+  "outro_text": "작은 동상 하나에 담긴 이야기는 생각보다 거대했습니다. 처음에는 도시의 분수였지만, 수백 년의 역사를 거치며 왕실의 사과를 받고 세계 각국의 문화를 입는 브뤼셀의 상징이 된 것이죠. 어쩌면 이 작은 소년의 옷장에는 브뤼셀이라는 도시의 역사가 고스란히 담겨 있는지도 모릅니다.",
+  "thumb": {
+   "banner": "프랑스 왕이 사과하고",
+   "big": "훈장까지 바친",
+   "count": "브뤼셀의 작은 소년 동상",
+   "mode": "image",
+   "image": "my_thumb\\deep_52.jpg",
+   "title": "프랑스 왕이 사과하고 훈장까지 선물한 브뤼셀의 작은 소년 동상"
+  },
+  "style": "story",
+  "n": 5,
+  "minutes": 8.0,
+  "created": "2026-11-15 21:20",
+  "instruction": "",
+  "sections": [
+   {
+    "title": "마넨 피스 의상 비밀",
+    "narration": "브뤼셀의 한 골목에는 세계적으로 유명한 작은 청동 소년이 있습니다. 바로 오줌싸개 동상, 마네켄 피스입니다. 그런데 이 동상에는 조금 특별한 옷장이 있습니다. 무려 1,200벌에 달하는 의상이 보관되어 있죠. 전통 의상부터 직업 유니폼, 각국에서 선물한 옷까지 종류도 다양합니다. 심지어 옷을 입히는 날짜도 공식 일정으로 관리합니다. 단순한 장난처럼 보이지만, 이 전통에는 수백 년의 역사가 숨어 있습니다. 그런데 이 작은 동상에게 프랑스 왕이 직접 사과하며 옷을 선물한 적도 있다는 사실, 알고 계셨나요?",
+    "keywords": [
+     {
+      "sentence": 4,
+      "text": "1,200벌의 특별한 옷장"
+     }
+    ],
+    "recap": "작은 청동 소년에게 1,200벌의 옷장이 생긴 이유는 무엇일까요?",
+    "image_queries": [
+     "Manneken Pis Brussels costume",
+     "Manneken Pis wardrobe museum",
+     "Manneken Pis colorful costumes"
+    ],
+    "angle": "장면과 궁금증",
+    "locked": true,
+    "kw_manual": true,
+    "clip_queries": [
+     "Manneken Pis Brussels fountain",
+     "Manneken Pis costume close up",
+     "Brussels old town tourist street"
+    ],
+    "clips": [
+     {
+      "query": "Manneken Pis Brussels fountain",
+      "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\1\\clip_1_267.mp4",
+      "source": "pixabay",
+      "user": "NickyPe",
+      "page": "https://pixabay.com/videos/id-113748/",
+      "id": "pixabay113748",
+      "check": "ok",
+      "use": false
+     },
+     {
+      "query": "Brussels old town tourist street",
+      "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\1\\clip_3_4804.mp4",
+      "source": "pixabay",
+      "user": "caelan",
+      "page": "https://pixabay.com/videos/id-28302/",
+      "id": "pixabay28302",
+      "check": "ok",
+      "use": true
+     }
+    ]
+   },
+   {
+    "title": "400년 넘은 전통의 시작",
+    "narration": "마네켄 피스가 처음부터 옷을 입었던 것은 아닙니다. 이 동상은 15세기부터 브뤼셀의 식수 공급에 사용되던 분수 시설과 관련이 있었습니다. 그런데 17세기 초, 사람들은 이 작은 소년에게 특별한 의미를 부여하기 시작합니다. 1615년 그림에는 이미 의상을 입은 모습이 등장하고, 1616년에는 옷을 입혔다는 기록도 확인됩니다. 이후 축제나 특별한 행사 때마다 옷을 입히는 풍습이 자리 잡았습니다. 1698년에는 바이에른의 선제후 막시밀리안 에마누엘이 군복 형태의 의상을 선물했다는 기록도 남아 있습니다. 처음에는 특별한 행사에 등장하는 의상이었지만, 시간이 흐르면서 세계 각국의 문화가 모이는 독특한 전통으로 발전했습니다. 그런데 이 동상의 옷장에는 프랑스 왕실과 얽힌 더욱 놀라운 이야기가 있습니다.",
+    "keywords": [
+     {
+      "sentence": 4,
+      "text": "400년 넘은 의상 전통"
+     }
+    ],
+    "recap": "동상에 옷을 입히는 풍습은 이미 17세기에 존재했습니다.",
+    "image_queries": [
+     "Manneken Pis 17th century historical painting",
+     "Manneken Pis 1615 painting",
+     "Maximilian Emmanuel Bavaria historical portrait"
+    ],
+    "angle": "그 시작",
+    "locked": true,
+    "kw_manual": true,
+    "clip_queries": [
+     "Brussels historic square festival crowd",
+     "bronze boy statue close up",
+     "17th century brewer costume illustration"
+    ],
+    "clips": [
+     {
+      "query": "Brussels historic square festival crowd",
+      "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\2\\clip_1_9249.mp4",
+      "source": "pixabay",
+      "user": "tmeier1964",
+      "page": "https://pixabay.com/videos/id-2402/",
+      "id": "pixabay2402",
+      "check": "ok",
+      "use": true
+     }
+    ]
+   },
+   {
+    "title": "프랑스 왕의 뜻밖의 사과",
+    "narration": "1747년, 브뤼셀에 주둔하던 프랑스 병사들이 마네켄 피스를 훔치려는 사건이 벌어집니다. 작은 분수 조각 하나를 둘러싸고 도시의 자존심이 흔들린 것이죠. 이 소식을 접한 프랑스 국왕 루이 15세는 뜻밖의 조치를 취합니다. 병사들의 행동에 대한 사과의 의미로 마네켄 피스에게 특별한 의상과 훈장을 선물한 것입니다. 바로 성 루이 기사단 훈장이었습니다. 이 훈장은 원래 용맹한 장교들에게 수여하던 명예로운 훈장이었습니다. 작은 청동 소년이 왕으로부터 기사 작위를 받은 셈이죠. 이때 선물한 의상은 오늘날까지 보존된 가장 오래된 의상으로 알려져 있습니다. 단순한 장난거리였던 동상이 도시의 상징이자 외교적인 존재로까지 격상된 순간이었습니다.",
+    "keywords": [
+     {
+      "sentence": 4,
+      "text": "프랑스 왕의 사과와 훈장"
+     }
+    ],
+    "recap": "병사들의 동상 절도 시도에 프랑스 왕이 직접 사과했습니다.",
+    "image_queries": [
+     "Louis XV portrait",
+     "Manneken Pis 1747 costume",
+     "Order of Saint Louis medal",
+     "18th century French military uniform"
+    ],
+    "angle": "엇갈림과 긴장",
+    "locked": true,
+    "kw_manual": true,
+    "clip_queries": [
+     "Louis XV Palace of Versailles",
+     "18th century French royal court reenactment",
+     "1. Antique French military medal close up"
+    ],
+    "clips": [
+     {
+      "query": "Louis XV Palace of Versailles",
+      "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\3\\clip_1_8954.mp4",
+      "source": "pixabay",
+      "user": "Kingbueno2020",
+      "page": "https://pixabay.com/videos/id-45157/",
+      "id": "pixabay45157",
+      "check": "ok",
+      "use": true
+     }
+    ]
+   },
+   {
+    "title": "세계 각국이 보내는 옷",
+    "narration": "이후 마네켄 피스의 옷장은 세계 각국의 문화가 모이는 공간으로 성장했습니다. 각국 대사관과 단체, 직업 협회 등이 전통 의상이나 특별한 유니폼을 기증하기 시작했죠. 실제로 한국 정부도 1957년 전통 의상을 선물했습니다. 그런데 원하는 옷을 마음대로 선물할 수 있는 것은 아닙니다. 먼저 브뤼셀 시 당국에 공식 신청을 해야 하고, 관련 위원회의 심사를 통과해야 합니다. 광고나 상업적 목적은 물론 정치적·종교적 메시지를 담은 의상도 허용되지 않습니다. 기증이 승인되면 공식 전달식까지 진행됩니다. 이렇게 추가되는 의상은 매년 약 20~30벌에 달합니다. 결국 이 옷장은 단순한 기념품 수집장이 아니라 세계 여러 나라와 브뤼셀을 연결하는 문화 교류의 공간이 된 것입니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "세계 각국의 의상 기증"
+     }
+    ],
+    "recap": "의상 한 벌을 기증하는 데에도 공식적인 심사와 절차가 필요합니다.",
+    "image_queries": [
+     "Manneken Pis Korean traditional costume",
+     "Manneken Pis international costumes",
+     "Manneken Pis costume donation ceremony"
+    ],
+    "angle": "뜻밖의 전환",
+    "locked": true,
+    "kw_manual": true,
+    "clip_queries": [
+     "Traditional national costumes parade",
+     "International cultural costume exhibition",
+     "1. Manneken Pis dressing ceremony Brussels"
+    ],
+    "clips": [
+     {
+      "query": "International cultural costume exhibition",
+      "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\4\\clip_2_3049.mp4",
+      "source": "pixabay",
+      "user": "Joko_Narimo",
+      "page": "https://pixabay.com/videos/id-148230/",
+      "id": "pixabay148230",
+      "check": "ok",
+      "use": true
+     }
+    ]
+   },
+   {
+    "title": "1,200벌의 옷장에 담긴 의미",
+    "narration": "그렇다면 이렇게 많은 옷은 어떻게 관리할까요? 브뤼셀에는 마네켄 피스의 의상만을 전시하는 별도의 박물관도 있습니다. 이름은 가드로브 마네켄 피스, 말 그대로 마네켄 피스의 옷장입니다. 이곳에는 약 1,200벌의 의상이 보관되어 있고, 의상 하나하나를 역사적 유물처럼 목록화해 관리합니다. 실제 동상은 시청 직원이 공식 일정에 따라 옷을 갈아입히며, 의상은 몸에 맞도록 단추와 벨크로 등을 사용해 고정합니다. 동상은 1년 중 약 절반을 의상을 입은 채 보내기도 합니다. 작은 청동 소년 하나를 위해 별도의 옷장과 박물관, 관리 체계까지 만들어진 셈이죠. 오늘날 마네켄 피스의 옷은 단순한 장식이 아닙니다. 브뤼셀의 유머와 역사, 그리고 세계 각국의 문화가 한곳에 모인 살아 있는 기록입니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "동상 하나를 위한 박물관"
+     }
+    ],
+    "recap": "작은 동상의 의상은 이제 브뤼셀의 역사문화유산이 되었습니다.",
+    "image_queries": [
+     "GardeRobe MannekenPis museum interior",
+     "Manneken Pis costume collection",
+     "Manneken Pis dressing ceremony"
+    ],
+    "angle": "여운",
+    "locked": true,
+    "kw_manual": true,
+    "clip_queries": [
+     "Museum costume exhibition",
+     "Historical clothing collection museum",
+     "Museum curator handling antique clothing"
+    ],
+    "clips": [
+     {
+      "query": "Historical clothing collection museum",
+      "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\5\\clip_2_3803.mp4",
+      "source": "pixabay",
+      "user": "Vimeo-Free-Videos",
+      "page": "https://pixabay.com/videos/id-1331/",
+      "id": "pixabay1331",
+      "check": "ok",
+      "use": false
+     },
+     {
+      "query": "Museum curator handling antique clothing",
+      "path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\deep_clips\\52\\5\\clip_3_9818.mp4",
+      "source": "pixabay",
+      "user": "AttilaPergel",
+      "page": "https://pixabay.com/videos/id-111279/",
+      "id": "pixabay111279",
+      "check": "ok",
+      "use": true
+     }
+    ]
+   }
+  ]
+ },
+ "1037": {
+  "manual": true,
+  "intro_text": "연료가 절반뿐인 여객기가 41,000피트에서 엔진 두 개를 모두 잃었습니다. 조종사들은 어떻게 17분을 더 날았고, 어디에 내려앉았을까요? 이 영상은 사고의 씨앗이 된 연료 계산, 엔진이 멈춘 순간의 조종실, 글라이더 조종사의 판단, 그리고 그 뒤에 벌어진 일을 순서대로 따라갑니다.",
+  "outro_text": "연료 계산에서 파운드를 킬로그램으로 잘못 읽은 순간부터, 17분의 활공과 경주장 착륙까지. 69명은 한 사람의 영웅이 아니라, 서로 다른 경험을 가진 두 조종사의 판단 덕분에 살아남았습니다. 다음에도 놓치지 않을 만한 사건 이야기로 돌아오겠습니다.",
+  "thumb": {
+   "banner": "엔진 두 개가 멈췄다",
+   "big": "연료 절반뿐인 767",
+   "count": "17분 활공 · 69명 전원 생존"
+  },
+  "style": "story",
+  "n": 8,
+  "minutes": 7.0,
+  "created": "2026-12-16 03:28",
+  "instruction": "",
+  "sections": [
+   {
+    "title": "엔진이 멈춘 신형 여객기",
+    "narration": "1983년 7월 23일, 캐나다 상공 41,000피트에서 여객기의 엔진 두 개가 모두 멈췄습니다. 에어 캐나다 143편, 보잉 767이었고 승객 61명과 승무원 8명이 타고 있었습니다. 이 기체는 767 중 47번째로 만들어져 인도된 지 넉 달도 되지 않은 새 비행기였습니다. 노선은 몬트리올에서 오타와를 거쳐 에드먼턴으로 가는 정기편이었습니다. 고장 난 엔진은 없었습니다. 연료가 모자랐을 뿐입니다. 조종사들은 연료가 충분하다고 믿고 이륙했습니다. 그 믿음은 단위 하나를 잘못 읽은 계산에서 시작됐습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "엔진 두 개 정지",
+      "en": "Both engines out"
+     },
+     {
+      "sentence": 3,
+      "text": "47번째 767",
+      "en": "The 47th Boeing 767"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "새 767이 단위 하나를 잘못 읽은 연료 계산 때문에 하늘에서 멈췄다.",
+    "image_queries": [
+     "Air Canada Boeing 767 C-GAUN Gimli Glider",
+     "Boeing 767-200 Air Canada 1980s",
+     "Boeing 767 on runway takeoff",
+     "Montreal Dorval airport 1980s",
+     "airliner cruising at high altitude above clouds",
+     "Boeing 767 cockpit glass cockpit",
+     "Air Canada passengers boarding airliner 1980s",
+     "Boeing 767 first flight 1981",
+     "Canada map flight route Montreal Edmonton",
+     "jet airliner engine closeup"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "counter",
+      "s": 1,
+      "e": 1,
+      "title": "엔진이 멈춘 고도",
+      "rows": [
+       {
+        "label": "캐나다 상공",
+        "value": 41000,
+        "unit": "피트"
+       }
+      ]
+     }
+    ],
+    "mood": "mystery",
+    "title_en": "A new jet with both engines dead"
+   },
+   {
+    "title": "고장 난 연료계",
+    "narration": "사건의 씨앗은 하루 전 에드먼턴에서 뿌려졌습니다. 이 767의 연료량 지시 장치에서 결함이 발견됐고, 정비사는 회로 차단기를 뽑아 고장 난 채널을 꺼 두었습니다. 그날의 기장들은 계기를 믿는 대신 연료 탱크에 막대를 넣어 재는 방식으로 연료를 확인했습니다. 7월 23일 몬트리올에서 조종을 넘겨받은 사람은 밥 피어슨 기장과 모리스 퀸탈 부기장이었습니다. 한 정비사가 꺼 둔 채널을 다시 켰지만 자체 점검이 실패했고, 그는 그대로 켜 둔 채 자리를 떠났습니다. 그 결과 연료 계기판은 완전히 비어 버렸습니다. 피어슨은 오타와에 들르지 않고 에드먼턴까지 한 번에 갈 연료를 싣기로 했습니다. 이제 연료가 얼마나 들었는지는 막대로 잰 눈금과 계산에만 달려 있었습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "연료계 결함",
+      "en": "Faulty fuel gauge"
+     },
+     {
+      "sentence": 6,
+      "text": "계기판 먹통",
+      "en": "Dead cockpit display"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "고장 난 연료계 탓에 연료는 막대로 재서 직접 계산해야 했다.",
+    "image_queries": [
+     "Boeing 767 cockpit fuel gauges instruments",
+     "aircraft maintenance technician circuit breaker panel",
+     "airline mechanic inspecting jet at night",
+     "fuel quantity indicator aircraft panel",
+     "dipstick measuring fuel tank aircraft wing",
+     "Edmonton International Airport 1980s",
+     "airline captain and first officer in cockpit 1980s",
+     "aircraft refueling truck airport",
+     "blank cockpit display screen",
+     "Montreal Mirabel Dorval airport terminal 1983"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "tension",
+    "terms": [
+     {
+      "sentence": 2,
+      "term": "연료량 지시 장치",
+      "desc": "탱크에 연료가 얼마나 남았는지 계기판에 보여 주는 장치",
+      "term_en": "Fuel quantity indicator",
+      "desc_en": "Shows how much fuel is left in each tank"
+     },
+     {
+      "sentence": 2,
+      "term": "회로 차단기",
+      "desc": "스위치를 뽑아 특정 장치의 전기를 끊는 안전 부품",
+      "term_en": "Circuit breaker",
+      "desc_en": "A safety switch that cuts power to a system"
+     }
+    ],
+    "title_en": "The broken fuel gauge"
+   },
+   {
+    "title": "킬로그램과 파운드의 함정",
+    "narration": "비행 계획서가 요구한 연료는 22,300킬로그램이었습니다. 막대로 재 보니 탱크에는 7,682리터가 남아 있었습니다. 리터를 킬로그램으로 바꾸려면 연료 밀도를 곱해야 합니다. 올바른 밀도는 리터당 0.803킬로그램인데, 급유 서류에는 리터당 1.77파운드라고 적혀 있었습니다. 정비 팀은 이 1.77을 파운드가 아니라 킬로그램으로 읽고 계산했습니다. 그래서 약 20,088리터를 더 실어야 하는데 4,917리터만 실었습니다. 이렇게 실린 연료는 약 10,100킬로그램으로, 필요한 양의 절반에도 못 미쳤습니다. 이 767은 캐나다에서 처음으로 날게 된 미터법 비행기였고, 지상 직원들은 오랫동안 파운드로 일해 왔습니다. 게다가 비행기관사가 없는 2인 승무로 바뀌면서, 연료 계산의 책임이 누구에게 있는지도 정해져 있지 않았습니다.",
+    "keywords": [
+     {
+      "sentence": 4,
+      "text": "0.803 대 1.77",
+      "en": "0.803 vs 1.77"
+     },
+     {
+      "sentence": 7,
+      "text": "필요량의 절반",
+      "en": "Half the fuel needed"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "리터당 1.77파운드를 킬로그램으로 읽는 바람에 연료가 절반도 안 실렸다.",
+    "image_queries": [
+     "fuel density conversion kilograms pounds",
+     "calculator and flight plan paperwork",
+     "aircraft fuel truck refueling jet airliner",
+     "metric conversion Canada 1970s signs kilometres",
+     "fuel tank gauge dipstick measuring",
+     "airline dispatch office flight planning 1980s",
+     "Boeing 767 refueling at gate",
+     "pounds and kilograms weighing scale",
+     "mathematics calculation mistake chalkboard",
+     "Air Canada ground crew airport ramp"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "bars",
+      "s": 6,
+      "e": 7,
+      "title": "연료량 비교",
+      "rows": [
+       {
+        "label": "필요한 연료",
+        "value": 22300,
+        "unit": "kg"
+       },
+       {
+        "label": "실제로 실린 연료",
+        "value": 10100,
+        "unit": "kg"
+       }
+      ]
+     }
+    ],
+    "mood": "tension",
+    "terms": [
+     {
+      "sentence": 3,
+      "term": "연료 밀도",
+      "desc": "연료 1리터의 무게. 이 값을 곱해야 리터가 킬로그램이 됩니다",
+      "term_en": "Fuel density",
+      "desc_en": "Weight per liter; needed to convert liters to kilograms"
+     },
+     {
+      "sentence": 9,
+      "term": "비행기관사",
+      "desc": "조종사 옆에서 연료와 엔진을 관리하던 승무원",
+      "term_en": "Flight engineer",
+      "desc_en": "Crew member who once managed fuel and engines"
+     }
+    ],
+    "title_en": "The kilogram and pound trap"
+   },
+   {
+    "title": "오타와에서도 반복된 계산",
+    "narration": "비행기는 몬트리올을 이륙해 오타와에 착륙했습니다. 오타와에서 막대로 잰 연료는 11,430리터였고, 급유원이 알려 준 밀도는 1.78이었습니다. 똑같은 계산이 한 번 더 되풀이됐습니다. 피어슨은 비행 컴퓨터에 20,400킬로그램이 실려 있다고 입력했지만, 실제 연료는 9,250킬로그램이었습니다. 두 배가 넘는 차이였는데 아무도 알아채지 못했습니다. 추가 급유는 하지 않았습니다. 승객 61명을 태운 767은 에드먼턴을 향해 다시 이륙했습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "11,430리터",
+      "en": "11,430 liters"
+     },
+     {
+      "sentence": 4,
+      "text": "입력 20,400kg",
+      "en": "20,400 kg entered"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "오타와에서도 같은 계산이 되풀이돼 실제 연료는 컴퓨터 입력의 절반이었다.",
+    "image_queries": [
+     "Ottawa airport 1980s terminal",
+     "Boeing 767 landing at airport",
+     "Boeing 767 taking off runway",
+     "flight management computer cockpit",
+     "airport tarmac sunset airliner",
+     "pilot entering data into flight computer",
+     "fuel truck beside airliner wing",
+     "Boeing 767 climbing departure clouds",
+     "Canada prairies from the air",
+     "airliner passengers window seat sky"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "bars",
+      "s": 4,
+      "e": 5,
+      "title": "컴퓨터 입력과 실제 연료",
+      "rows": [
+       {
+        "label": "컴퓨터에 입력한 연료",
+        "value": 20400,
+        "unit": "kg"
+       },
+       {
+        "label": "실제 연료",
+        "value": 9250,
+        "unit": "kg"
+       }
+      ]
+     }
+    ],
+    "mood": "tension_high",
+    "title_en": "The same math, repeated in Ottawa"
+   },
+   {
+    "title": "41,000피트의 경보음",
+    "narration": "비행기가 온타리오주 레드 레이크 상공 41,000피트를 지날 때였습니다. 왼쪽 엔진의 연료 압력 경보가 울렸고, 곧이어 오른쪽 엔진 경보도 울렸습니다. 조종사들은 윈니펙으로 항로를 돌렸습니다. 몇 초 뒤 왼쪽 엔진이 꺼졌고, 승무원 누구도 들어 본 적 없는 모든 엔진 정지 경보가 울렸습니다. 오른쪽 엔진도 곧 멈췄습니다. 전자식 비행 계기가 꺼지고 배터리로 움직이는 예비 계기만 남았는데, 그중에는 승강계가 없었습니다. 엔진이 만들던 전기와 유압이 사라지자 램 에어 터빈이라는 작은 바람개비가 내려와 최소한의 유압만 지탱했습니다. 이런 상황에서 따라 할 절차서는 존재하지 않았습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "연료 압력 경보",
+      "en": "Fuel pressure alarm"
+     },
+     {
+      "sentence": 4,
+      "text": "모든 엔진 정지",
+      "en": "All engines stopped"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "41,000피트에서 엔진 두 개가 멈췄고 이런 상황의 절차서는 없었다.",
+    "image_queries": [
+     "airliner cockpit warning lights alarm",
+     "Boeing 767 cockpit pilots emergency",
+     "Red Lake Ontario aerial view",
+     "Boeing 767 ram air turbine RAT",
+     "airliner at high altitude sunset clouds",
+     "cockpit instrument panel battery backup altimeter",
+     "engine failure jet engine turbine",
+     "Winnipeg airport aerial 1980s",
+     "airliner descending through clouds",
+     "pilots hands on control yoke cockpit"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "climax",
+    "terms": [
+     {
+      "sentence": 6,
+      "term": "승강계",
+      "desc": "비행기가 얼마나 빨리 오르내리는지 보여 주는 계기",
+      "term_en": "Vertical speed indicator",
+      "desc_en": "Shows how fast the plane climbs or descends"
+     },
+     {
+      "sentence": 7,
+      "term": "램 에어 터빈",
+      "desc": "바람의 힘으로 돌아 비상용 전기와 유압을 만드는 장치",
+      "term_en": "Ram air turbine",
+      "desc_en": "A wind-driven backup source of electric and hydraulic power"
+     }
+    ],
+    "title_en": "The alarm at 41,000 feet"
+   },
+   {
+    "title": "글라이더 조종사의 계산",
+    "narration": "피어슨 기장은 엔진이 없는 비행기, 글라이더를 직접 타던 조종사였습니다. 그는 767이 이제 거대한 글라이더가 되었다고 판단했습니다. 속도는 220노트, 시속 약 410킬로미터로 맞췄습니다. 767의 활공비는 약 12대 1로, 이상적인 값인 약 20대 1에는 못 미쳤습니다. 퀸탈 부기장은 예비 고도계와 윈니펙 관제 레이더가 알려 주는 거리로 도착 가능성을 계산했습니다. 결과는 윈니펙까지 닿지 못한다는 것이었습니다. 그때 퀸탈이 복무 시절 근무했던 김리 공군 기지를 떠올렸습니다. 이미 폐쇄된 옛 캐나다 공군 기지의 활주로가 가까이 있었던 것입니다. 레드 레이크에서 김리까지는 약 225킬로미터였습니다. 피어슨은 기수를 김리로 돌렸습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "글라이더 조종사",
+      "en": "A glider pilot"
+     },
+     {
+      "sentence": 6,
+      "text": "윈니펙 불가",
+      "en": "Winnipeg out of reach"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "글라이더 경험의 피어슨과 옛 기지를 아는 퀸탈이 김리를 택했다.",
+    "image_queries": [
+     "glider sailplane pilot soaring",
+     "Blanik L-13 sailplane",
+     "Gimli Manitoba former RCAF station runway aerial",
+     "Winnipeg aerial view Manitoba",
+     "airliner gliding without engines sky",
+     "pilot calculating distance altitude gauge",
+     "Manitoba prairie landscape Lake Winnipeg",
+     "Royal Canadian Air Force base 1960s",
+     "map of Manitoba Red Lake Gimli",
+     "Lake Winnipeg shoreline Gimli"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "route",
+      "s": 9,
+      "e": 10,
+      "title": "레드 레이크에서 김리까지",
+      "points": [
+       {
+        "name": "레드 레이크",
+        "lat": 51.02,
+        "lon": -93.83
+       },
+       {
+        "name": "김리",
+        "lat": 50.63,
+        "lon": -96.99
+       }
+      ],
+      "label": "약 225킬로미터",
+      "pad": 0.3
+     }
+    ],
+    "mood": "suspense",
+    "terms": [
+     {
+      "sentence": 3,
+      "term": "노트",
+      "desc": "배와 비행기의 속도 단위. 1노트는 시속 약 1.85킬로미터",
+      "term_en": "Knot",
+      "desc_en": "Speed unit; 1 knot is about 1.85 km/h"
+     },
+     {
+      "sentence": 4,
+      "term": "활공비",
+      "desc": "높이 1을 잃는 동안 앞으로 가는 거리. 12대 1이면 12배",
+      "term_en": "Glide ratio",
+      "desc_en": "Distance covered per unit of height lost; 12:1 means 12 times"
+     }
+    ],
+    "title_en": "The glider pilot's calculation"
+   },
+   {
+    "title": "경주 트랙 위의 착륙",
+    "narration": "그런데 김리 활주로의 일부는 이미 자동차 경주 트랙으로 바뀌어 있었습니다. 그날은 윈니펙 스포츠카 클럽의 가족의 날이어서 활주로와 주변에 차와 캠핑객이 가득했습니다. 비행기는 너무 높고 빠르게 접근하고 있었습니다. 피어슨은 일부러 방향타와 조종간을 엇갈리게 밟아 비행기를 옆으로 미끄러뜨리는 포워드 슬립으로 고도를 깎았습니다. 바퀴는 중력으로 내려왔지만 앞바퀴는 완전히 잠기지 않았습니다. 착지하자마자 피어슨이 힘껏 브레이크를 밟아 타이어 두 개가 터졌고, 접힌 앞바퀴가 땅을 긁으며 불꽃이 튀었습니다. 자전거를 타던 소년 두 명이 가까스로 비켜났습니다. 비행기는 가드레일 근처에서 멈췄고, 코 부분의 작은 불은 경주 참가자들이 소화기로 껐습니다. 연료가 떨어진 지 17분 만이었습니다. 승객 61명을 포함한 69명이 전원 살아남았고, 10명이 다쳤는데 일부는 짧은 탈출 슬라이드 때문이었습니다.",
+    "keywords": [
+     {
+      "sentence": 4,
+      "text": "포워드 슬립",
+      "en": "Forward slip"
+     },
+     {
+      "sentence": 9,
+      "text": "17분 만에 착륙",
+      "en": "Landed after 17 minutes"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "너무 높고 빠른 767이 포워드 슬립으로 경주장에 내려 69명이 전원 살았다.",
+    "image_queries": [
+     "Gimli Industrial Park airport runway race track",
+     "Gimli Glider landing site Manitoba",
+     "Boeing 767 nose gear collapsed on runway",
+     "sports car race at airfield 1980s spectators",
+     "forward slip landing aircraft sideslip",
+     "airliner emergency evacuation slides",
+     "firefighters extinguisher aircraft nose",
+     "children riding bicycles runway",
+     "Boeing 767 skidding on runway sparks",
+     "passengers evacuating via inflatable slide"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "counter",
+      "s": 9,
+      "e": 10,
+      "title": "연료가 떨어진 뒤 착륙까지",
+      "rows": [
+       {
+        "label": "활공 시간",
+        "value": 17,
+        "unit": "분"
+       },
+       {
+        "label": "생존자",
+        "value": 69,
+        "unit": "명 전원"
+       }
+      ]
+     }
+    ],
+    "mood": "peak",
+    "terms": [
+     {
+      "sentence": 4,
+      "term": "포워드 슬립",
+      "desc": "비행기를 옆으로 미끄러뜨려 공기 저항을 키우고 고도를 빠르게 낮추는 조종법",
+      "term_en": "Forward slip",
+      "desc_en": "Flying sideways to add drag and lose altitude fast"
+     }
+    ],
+    "title_en": "Landing on a racetrack"
+   },
+   {
+    "title": "영웅과 징계, 그 뒤의 비행기",
+    "narration": "조사 위원회는 에어 캐나다의 조직과 장비 결함을 사고의 원인으로 지목했습니다. 동시에 승무원들의 전문성과 기량은 높이 평가했습니다. 그러나 1983년 10월 에어 캐나다는 피어슨을 6개월 강등하고 퀸탈을 2주 정직시켰으며, 정비 직원 3명도 정직했습니다. 두 사람은 나중에 항소해 다시 비행에 복귀했습니다. 1985년 두 사람은 국제항공연맹이 주는 첫 뛰어난 조종 기량 디플로마를 받았습니다. 밴쿠버 시뮬레이터에서 같은 상황을 시험한 다른 승무원들은 모두 추락했습니다. 비행기는 임시 수리와 정식 수리를 마치고 약 25년을 더 날았습니다. 2008년 1월 1일 마지막 상업 비행을 했고, 같은 달 24일 피어슨과 퀸탈이 탄 채 캘리포니아 모하비 사막의 보관소로 마지막 비행을 했습니다. 단위 하나를 잘못 읽은 계산이 69명의 목숨을 걸었고, 두 조종사의 판단이 그것을 지켜 냈습니다.",
+    "keywords": [
+     {
+      "sentence": 3,
+      "text": "강등과 정직",
+      "en": "Demotion and suspension"
+     },
+     {
+      "sentence": 5,
+      "text": "국제항공연맹 디플로마",
+      "en": "FAI diploma"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "두 조종사는 징계를 받았지만 항소로 복귀했고 비행기는 25년 더 날았다.",
+    "image_queries": [
+     "Air Canada Boeing 767 C-GAUN retired Mojave",
+     "aircraft boneyard Mojave California",
+     "Gimli Glider museum exhibit Manitoba",
+     "aviation safety investigation report documents",
+     "pilot receiving award diploma ceremony",
+     "flight simulator cockpit training",
+     "Air Canada Boeing 767 in flight 2000s",
+     "Gimli Glider mural Manitoba",
+     "Mojave airport aircraft storage desert",
+     "airline pilots uniform portrait 1980s"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "timeline",
+      "s": 3,
+      "e": 5,
+      "title": "사고 이후",
+      "events": [
+       {
+        "when": "1983년 10월",
+        "text": "기장 강등, 부기장 정직"
+       },
+       {
+        "when": "1985년",
+        "text": "국제항공연맹 첫 디플로마"
+       }
+      ]
+     }
+    ],
+    "mood": "relief",
+    "title_en": "Hero, discipline, and the plane afterwards"
+   }
+  ]
+ },
+ "1047": {
+  "manual": true,
+  "intro_text": "1917년 12월 6일 아침, 시속 2킬로미터도 안 되는 느린 충돌이 항구 도시 하나를 지웠습니다. 폭약을 가득 실은 배는 왜 그 수로에 있었고, 불타는 배를 두고 사람들은 무엇을 했을까요? 이 영상은 충돌의 순간, 마지막 전보를 보낸 기사, 핵 이전 최대 폭발, 그리고 책임을 가린 재판까지 순서대로 따라갑니다.",
+  "outro_text": "배 두 척의 서툰 항해, 불타는 배를 구경하던 사람들, 그리고 끝까지 전신기 앞에 남은 한 사람. 1,782명이 숨진 핼리팩스 폭발은 작은 실수가 얼마나 크게 번질 수 있는지 보여 줍니다. 다음에도 놓치지 않을 만한 사건 이야기로 돌아오겠습니다.",
+  "thumb": {
+   "banner": "도시를 지운 20분",
+   "big": "배 두 척의 충돌",
+   "count": "1,782명 사망, 핵 이전 최대 폭발"
+  },
+  "style": "story",
+  "n": 8,
+  "minutes": 7.0,
+  "created": "2026-12-15 22:07",
+  "instruction": "",
+  "sections": [
+   {
+    "title": "폭발 전날의 항구",
+    "narration": "1917년 12월 6일 아침, 캐나다 노바스코샤의 항구 도시 핼리팩스는 평소처럼 하루를 시작했습니다. 핼리팩스와 건너편 다트머스에는 6만 명이 넘는 사람이 살았고, 제1차 세계대전 때문에 항구는 유럽으로 가는 호송선단이 모이는 곳이었습니다. 상선들은 안쪽 베드퍼드 만에 모여 출항을 기다렸고, 입구에는 잠수함을 막는 그물이 두 겹으로 쳐져 있었습니다. 항구를 지나는 물자의 무게는 전쟁 전의 거의 아홉 배로 늘어 있었습니다. 그 항구로 프랑스 화물선 몽블랑호가 들어오고 있었습니다. 프랑스 정부의 명령으로 뉴욕을 떠나 핼리팩스를 거쳐 프랑스 보르도로 가는 길이었습니다. 이 배가 무엇을 싣고 있었는지 아는 사람은 거의 없었습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "전시 항구",
+      "en": "A wartime port"
+     },
+     {
+      "sentence": 6,
+      "text": "뉴욕 → 보르도",
+      "en": "New York to Bordeaux"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "전쟁 중이던 핼리팩스 항구로 정체를 숨긴 프랑스 화물선이 들어왔다.",
+    "image_queries": [
+     "Halifax Harbour 1917 ships convoy",
+     "Halifax Nova Scotia waterfront 1910s",
+     "Bedford Basin convoy World War I",
+     "SS Mont-Blanc French cargo ship",
+     "Halifax Richmond district 1917 houses",
+     "Halifax Dockyard 1917",
+     "World War I merchant ships harbour Canada",
+     "Halifax Narrows harbour 1917 map",
+     "Dartmouth Halifax ferry 1910s",
+     "Halifax streets 1917 horse carts"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "route",
+      "s": 5,
+      "e": 6,
+      "title": "몽블랑호의 항로",
+      "points": [
+       {
+        "name": "뉴욕",
+        "lat": 40.71,
+        "lon": -74.0
+       },
+       {
+        "name": "핼리팩스",
+        "lat": 44.65,
+        "lon": -63.57
+       },
+       {
+        "name": "보르도",
+        "lat": 44.84,
+        "lon": -0.58
+       }
+      ],
+      "label": "전쟁터로 가던 길",
+      "pad": 0.15
+     }
+    ],
+    "mood": "mystery",
+    "title_en": "The harbour before the blast"
+   },
+   {
+    "title": "폭탄을 실은 배",
+    "narration": "몽블랑호의 화물칸에는 폭약의 재료인 피크르산이 2,300톤 들어 있었습니다. 여기에 TNT 500톤과 면화약 10톤이 더해졌습니다. 갑판 위에는 불이 잘 붙는 증기를 내는 벤졸이 드럼통에 담겨 줄지어 실려 있었습니다. 한 척의 배가 도시 하나를 날릴 만한 화약고였던 셈입니다. 벤졸은 불이 붙으면 순식간에 번지고, 피크르산은 열과 충격에 폭발할 수 있는 물질입니다. 그런 화물이 한 배의 화물칸과 갑판에 함께 실려 있었던 것입니다. 이제 이 배가 좁은 항구 수로로 들어서고 있었습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "피크르산 2,300톤",
+      "en": "2,300 t of picric acid"
+     },
+     {
+      "sentence": 4,
+      "text": "떠다니는 화약고",
+      "en": "A floating powder keg"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "몽블랑호는 폭약 원료 수천 톤과 벤졸 드럼통을 실은 떠다니는 화약고였다.",
+    "image_queries": [
+     "picric acid yellow crystals",
+     "TNT explosive crates World War I",
+     "guncotton explosive",
+     "benzol drums on ship deck",
+     "World War I munitions ship loading",
+     "cargo ship hold crates explosives 1917",
+     "steamship deck barrels cargo",
+     "munitions transport convoy World War I",
+     "Halifax Harbour Narrows ships 1917",
+     "SS Mont-Blanc cargo ship"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "bars",
+      "s": 2,
+      "e": 2,
+      "title": "몽블랑호의 화물",
+      "rows": [
+       {
+        "label": "피크르산",
+        "value": 2300,
+        "unit": "톤"
+       },
+       {
+        "label": "TNT",
+        "value": 500,
+        "unit": "톤"
+       },
+       {
+        "label": "면화약",
+        "value": 10,
+        "unit": "톤"
+       }
+      ]
+     }
+    ],
+    "mood": "tension",
+    "terms": [
+     {
+      "sentence": 1,
+      "term": "피크르산",
+      "desc": "강력한 폭약의 원료가 되는 노란 결정. 충격과 열에 민감합니다",
+      "term_en": "Picric acid",
+      "desc_en": "A yellow crystal used to make powerful explosives; sensitive to shock and heat"
+     },
+     {
+      "sentence": 3,
+      "term": "벤졸",
+      "desc": "불이 잘 붙는 증기를 내는 투명한 액체 연료",
+      "term_en": "Benzol",
+      "desc_en": "A clear liquid fuel whose vapor ignites easily"
+     }
+    ],
+    "title_en": "A ship loaded with explosives"
+   },
+   {
+    "title": "좁은 수로의 충돌",
+    "narration": "같은 시각 노르웨이 화물선 이모호는 도선사의 안내를 받으며 반대 방향으로 항구를 빠져나가고 있었습니다. 이모호는 석탄이 늦게 도착해 출항이 하루 미뤄졌고, 그 시간을 만회하려고 제한 속도를 넘겨 좁은 수로로 들어섰습니다. 수로 한가운데에서 이모호는 맞은편 쪽으로 밀려 몽블랑호의 앞길을 가로막았습니다. 두 배가 거의 나란해졌을 때 이모호가 경적을 세 번 울리며 엔진을 후진시켰습니다. 그러자 프로펠러의 힘으로 뱃머리가 옆으로 돌아 몽블랑호를 향했습니다. 오전 8시 45분, 이모호의 뱃머리가 몽블랑호 1번 화물칸을 들이받았습니다. 충격은 크지 않았지만 몽블랑호 갑판 위에는 벤졸 드럼이 있었습니다. 충돌 속도는 시속 1.9킬로미터, 약 1노트에 불과했습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "속도 위반",
+      "en": "Speeding"
+     },
+     {
+      "sentence": 4,
+      "text": "경적 세 번",
+      "en": "Three whistle blasts"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "속도를 낸 이모호가 수로를 가로막고 1노트로 몽블랑호를 들이받았다.",
+    "image_queries": [
+     "SS Imo Norwegian steamship",
+     "Halifax Narrows channel ships collision",
+     "ship collision harbour 1917 painting",
+     "ship bow hitting cargo ship hull",
+     "steamship whistle signals pilot bridge",
+     "Halifax Harbour Narrows Dartmouth shore",
+     "Norwegian steamer relief ship 1917",
+     "ship pilot on bridge 1910s",
+     "Halifax Harbour map Narrows Bedford Basin",
+     "ship propeller reverse engines wake"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "tension",
+    "terms": [
+     {
+      "sentence": 1,
+      "term": "도선사",
+      "desc": "항구의 물길을 잘 아는 현지 전문가. 배에 올라 안전하게 안내합니다",
+      "term_en": "Harbour pilot",
+      "desc_en": "A local expert who guides ships through a port"
+     },
+     {
+      "sentence": 8,
+      "term": "노트",
+      "desc": "배의 속도 단위. 1노트는 시속 약 1.85킬로미터",
+      "term_en": "Knot",
+      "desc_en": "Speed unit; 1 knot is about 1.85 km/h"
+     }
+    ],
+    "title_en": "Collision in the Narrows"
+   },
+   {
+    "title": "불타는 배",
+    "narration": "충돌로 갑판 위 벤졸 드럼이 부서지면서 증기가 흘러나왔습니다. 이모호의 엔진이 후진하며 튄 불꽃이 증기에 옮겨붙었고, 불은 배 옆면을 타고 번졌습니다. 선장은 곧 폭발할 것이라고 판단해 선원들에게 배를 버리라고 명령했습니다. 선원들은 구명보트를 타고 반대편 해안으로 필사적으로 노를 저었습니다. 주인을 잃은 몽블랑호는 불길을 단 채 떠내려가 6번 부두에 닿았습니다. 부두 주변에서는 많은 사람들이 불타는 배를 구경하려고 창가와 거리로 모여들었습니다. 오전 8시 45분 충돌에서 9시 4분 35초 폭발까지는 겨우 20분이었습니다.",
+    "keywords": [
+     {
+      "sentence": 3,
+      "text": "배를 버려라",
+      "en": "Abandon ship"
+     },
+     {
+      "sentence": 5,
+      "text": "6번 부두",
+      "en": "Pier 6"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "불붙은 몽블랑호를 선원들이 버리고 떠났고, 배는 6번 부두로 흘러갔다.",
+    "image_queries": [
+     "burning ship harbour fire smoke 1917",
+     "lifeboat rowing crew abandon ship",
+     "ship on fire at pier",
+     "Halifax Pier 6 north end 1917",
+     "crowd watching burning ship harbour",
+     "ship fire black smoke dock",
+     "sailors rowing lifeboat toward shore",
+     "Halifax Richmond waterfront railway yards",
+     "windows crowd watching fire street 1910s",
+     "burning steamship drifting harbour"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "timeline",
+      "s": 7,
+      "e": 7,
+      "title": "폭발까지 20분",
+      "events": [
+       {
+        "when": "8시 45분",
+        "text": "이모호와 충돌"
+       },
+       {
+        "when": "그 뒤",
+        "text": "선원 탈출, 불붙은 채 표류"
+       },
+       {
+        "when": "9시 4분 35초",
+        "text": "대폭발"
+       }
+      ]
+     }
+    ],
+    "mood": "tension_high",
+    "title_en": "The burning ship"
+   },
+   {
+    "title": "마지막 전보",
+    "narration": "배가 불타는 동안 리치먼드 역에는 철도 전신 기사 빈스 코일먼이 있었습니다. 한 선원이 달려와 그 배가 탄약선이라고 알려 주었습니다. 역은 6번 부두 바로 옆이어서 가장 위험한 곳이었습니다. 코일먼은 도망치는 대신 전신기 앞에 남았습니다. 그가 보낸 전문은 이렇습니다. 열차를 세우시오. 탄약선이 불타며 6번 부두로 향하고 있고 곧 폭발할 것입니다. 이 경고를 받은 세인트존발 급행 10호 열차는 로킹엄 역에서 약 15분 멈춰 섰고, 열차에는 300명 가까운 승객이 타고 있었습니다. 코일먼은 45세에 폭발로 숨졌고, 그의 전신 키와 시계는 지금 핼리팩스의 해양 박물관에 전시돼 있습니다. 그의 경고가 얼마나 많은 사람을 살렸는지에 대해서는 역사가들 사이에 논쟁이 있습니다.",
+    "keywords": [
+     {
+      "sentence": 4,
+      "text": "도망치지 않았다",
+      "en": "He did not flee"
+     },
+     {
+      "sentence": 6,
+      "text": "열차를 세우시오",
+      "en": "Hold the train"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "전신 기사 코일먼은 도망치지 않고 열차를 세우라는 마지막 전보를 보냈다.",
+    "image_queries": [
+     "Vince Coleman telegraph operator Halifax",
+     "Richmond railway station Halifax 1917",
+     "telegraph key Morse code operator",
+     "Intercolonial Railway train 1917",
+     "Rockingham station Nova Scotia",
+     "Maritime Museum of the Atlantic Halifax",
+     "telegraph office 1910s operator at desk",
+     "steam locomotive passenger train 1917 Canada",
+     "Halifax railway yards 1917",
+     "Morse telegraph key close up"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "counter",
+      "s": 8,
+      "e": 8,
+      "title": "급행 10호 열차",
+      "rows": [
+       {
+        "label": "탑승 승객 약",
+        "value": 300,
+        "unit": "명"
+       },
+       {
+        "label": "로킹엄 역 정차",
+        "value": 15,
+        "unit": "분"
+       }
+      ]
+     }
+    ],
+    "mood": "suspense",
+    "terms": [
+     {
+      "sentence": 1,
+      "term": "전신",
+      "desc": "전기 신호로 글자를 멀리 보내는 통신. 당시 철도 운행의 핵심이었습니다",
+      "term_en": "Telegraph",
+      "desc_en": "Sends text by electric signals; key to railway operations then"
+     }
+    ],
+    "title_en": "The last telegram"
+   },
+   {
+    "title": "오전 9시 4분 35초",
+    "narration": "오전 9시 4분 35초, 몽블랑호가 폭발했습니다. 위력은 TNT 약 2.9킬로톤으로, 핵무기가 등장하기 전까지 인류가 만든 가장 큰 폭발이었습니다. 반경 800미터 안의 건물은 거의 모두 무너졌고 리치먼드 지구는 지도에서 사라졌습니다. 배의 닻대는 3,200미터 밖에 떨어졌고, 포신은 5,600미터 북쪽까지 날아갔습니다. 폭발이 일으킨 바닷물의 파도는 이모호를 해안 위로 밀어 올렸습니다. 파도는 다트머스 터프츠 코브에 대대로 살던 미크맥족 마을도 쓸어 갔습니다. 부두를 구경하던 수많은 사람들 쪽으로 창문 유리가 한꺼번에 깨져 날아들었고, 수백 명이 시력을 잃었습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "핵 이전 최대 폭발",
+      "en": "Largest blast before nuclear weapons"
+     },
+     {
+      "sentence": 3,
+      "text": "리치먼드 소멸",
+      "en": "Richmond wiped out"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "TNT 2.9킬로톤의 폭발이 반경 800미터를 지웠고 파편은 수 킬로미터를 날았다.",
+    "image_queries": [
+     "Halifax Explosion mushroom smoke cloud 1917",
+     "Halifax Explosion devastation Richmond ruins",
+     "Halifax Explosion aftermath photograph",
+     "Halifax Explosion Imo washed ashore Dartmouth",
+     "Halifax Explosion anchor shank monument",
+     "Halifax Explosion Mont-Blanc gun barrel",
+     "Halifax Explosion blast damage buildings",
+     "Halifax Explosion tsunami harbour",
+     "Halifax Explosion Richmond district destroyed",
+     "broken glass shattered windows ruins 1917"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "bars",
+      "s": 3,
+      "e": 4,
+      "title": "폭발이 미친 거리",
+      "rows": [
+       {
+        "label": "파괴 반경",
+        "value": 800,
+        "unit": "m"
+       },
+       {
+        "label": "닻대가 떨어진 곳",
+        "value": 3200,
+        "unit": "m"
+       },
+       {
+        "label": "포신이 날아간 곳",
+        "value": 5600,
+        "unit": "m"
+       }
+      ]
+     }
+    ],
+    "mood": "climax",
+    "terms": [
+     {
+      "sentence": 2,
+      "term": "킬로톤",
+      "desc": "폭발의 위력 단위. 1킬로톤은 TNT 1,000톤이 터지는 에너지",
+      "term_en": "Kiloton",
+      "desc_en": "Unit of blast power; 1 kt equals 1,000 t of TNT"
+     }
+    ],
+    "title_en": "9:04:35 a.m."
+   },
+   {
+    "title": "눈보라 속의 구조",
+    "narration": "연기가 걷히자 항구 북쪽은 폐허로 변해 있었습니다. 최소 1,782명이 숨졌고 약 9,000명이 다쳤습니다. 병원은 곧 가득 찼고, 인근 노바스코샤와 뉴브런즈윅에서 구조 열차가 출발했습니다. 그런데 다음 날 눈보라가 몰아쳐 구조를 늦췄고, 무너진 집에 갇힌 생존자들 위로 눈이 쌓였습니다. 미국 보스턴에서도 의료진과 물자를 실은 구호 열차가 눈보라를 뚫고 도착했습니다. 노바스코샤는 그 고마움을 기억해 지금도 해마다 보스턴에 크리스마스 트리를 보냅니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "사망 1,782명",
+      "en": "At least 1,782 dead"
+     },
+     {
+      "sentence": 4,
+      "text": "눈보라",
+      "en": "Blizzard"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "1,782명이 숨지고 9,000명이 다쳤으며, 눈보라 속에서도 구호 열차가 달려왔다.",
+    "image_queries": [
+     "Halifax Explosion relief train rescue",
+     "Halifax Explosion blizzard snow ruins",
+     "Halifax Explosion survivors hospital",
+     "Halifax Explosion temporary shelters",
+     "Halifax Explosion rescue workers rubble",
+     "Boston relief train Halifax 1917",
+     "Halifax Explosion injured treated",
+     "Halifax Explosion refugees homeless",
+     "Boston Christmas tree Nova Scotia",
+     "Halifax Explosion cleanup and rebuilding"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "counter",
+      "s": 2,
+      "e": 2,
+      "title": "폭발의 피해",
+      "rows": [
+       {
+        "label": "최소 사망자",
+        "value": 1782,
+        "unit": "명"
+       },
+       {
+        "label": "부상자 약",
+        "value": 9000,
+        "unit": "명"
+       }
+      ]
+     }
+    ],
+    "mood": "suspense",
+    "title_en": "Rescue in a blizzard"
+   },
+   {
+    "title": "책임은 누구에게",
+    "narration": "사고 직후 조사에서는 몽블랑호의 선장과 도선사, 해군 장교가 충돌의 책임을 졌습니다. 1918년 4월 법원도 몽블랑호에게 모든 잘못이 있다고 판결했습니다. 그러나 1919년 캐나다 대법원과 1920년 영국 추밀원은 두 배가 똑같이 항해 실수를 했다고 결론 내렸습니다. 형사 재판에서 유죄를 받은 사람은 끝내 나오지 않았습니다. 이모호의 선장 하콘 프롬과 도선사 윌리엄 헤이스는 폭발로 숨졌습니다. 이모호는 나중에 수리돼 고래 기름 운반선이 됐고, 1921년 포클랜드 제도에서 좌초해 버려졌습니다. 시속 1.9킬로미터의 느린 충돌 하나가 항구 도시 하나를 바꿔 놓은 하루였습니다.",
+    "keywords": [
+     {
+      "sentence": 3,
+      "text": "양쪽 모두 책임",
+      "en": "Both ships at fault"
+     },
+     {
+      "sentence": 4,
+      "text": "무죄 판결",
+      "en": "No one convicted"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "법정은 처음엔 몽블랑호를, 마지막엔 두 배 모두를 탓했고 유죄를 받은 사람은 없었다.",
+    "image_queries": [
+     "Halifax Explosion inquiry court 1918",
+     "Halifax Explosion memorial Fort Needham",
+     "Halifax Explosion Richmond rebuilt Hydrostone",
+     "Halifax Explosion survivors memorial service",
+     "SS Imo Guvernoren Falkland Islands wreck",
+     "Halifax Explosion anchor shank Armdale memorial",
+     "Halifax Explosion commemorative bell tower",
+     "court judges 1918 hearing",
+     "Halifax Hydrostone district houses",
+     "Fort Needham memorial Halifax"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "timeline",
+      "s": 2,
+      "e": 3,
+      "title": "책임을 가린 재판",
+      "events": [
+       {
+        "when": "1918년 4월",
+        "text": "법원, 몽블랑호 전적 책임"
+       },
+       {
+        "when": "1919년",
+        "text": "캐나다 대법원, 양쪽 책임"
+       },
+       {
+        "when": "1920년",
+        "text": "영국 추밀원, 양쪽 같은 책임"
+       }
+      ]
+     }
+    ],
+    "mood": "relief",
+    "terms": [
+     {
+      "sentence": 3,
+      "term": "추밀원",
+      "desc": "당시 영국 제국에서 식민지 재판의 최종 항소를 맡던 기관",
+      "term_en": "Privy Council",
+      "desc_en": "The final court of appeal for the British Empire at the time"
+     }
+    ],
+    "title_en": "Who was to blame?"
+   }
+  ]
+ },
+ "1065": {
+  "manual": true,
+  "intro_text": "1961년 미국 농지에 수소폭탄 두 개가 떨어졌고, 한 개는 폭발까지 안전 스위치가 단 하나 남아 있었습니다. 냉전 시대에 핵무기는 만들어지고, 옮겨지고, 오판될 뻔했습니다. 그 가운데 다섯 장면을 순서대로 따라가 봅니다.",
+  "outro_text": "핵을 달고 나는 미사일은 취소됐고, 병사의 핵포는 퇴역했습니다. 하지만 떨어진 폭탄과 잘못 울린 경보는 규칙이 있어도 사고가 났다는 걸 보여 줍니다. 마지막 장면에서 판단을 미룬 장교 한 사람이 있었다는 사실이 이 다섯 이야기를 이어 줍니다.",
+  "thumb": {
+   "banner": "냉전의 핵 사고",
+   "big": "스위치 하나 남았던 날",
+   "count": "핵·냉전 사건 파일 5건"
+  },
+  "style": "story",
+  "n": 5,
+  "minutes": 7.0,
+  "created": "2026-12-21 00:48",
+  "instruction": "",
+  "sections": [
+   {
+    "title": "핵으로 나는 미사일",
+    "narration": "냉전이 시작되자 미국은 핵을 더 멀리, 더 빠르게 보낼 방법을 찾았습니다. 그 한 가지가 원자로를 엔진으로 쓰는 미사일이었습니다. 미국은 1964년까지 핵 연료로 달리는 램제트 엔진을 두 번 시험 가동했고, 이것을 순항 미사일에 달려고 했습니다. 1957년 1월 1일 공군과 원자력 위원회가 이 연구를 맡겼고, 시험장은 네바다 주 잭애스 플랫츠에 120만 달러를 들여 지었습니다. 이 미사일은 마하 3, 약 시속 3,700킬로미터로 날아갈 계획이었습니다. 고도 150미터까지 낮게 날아 방공망을 피하도록 설계됐습니다. 1961년 5월 14일 첫 엔진은 46메가와트로 전량 가동했고, 1964년 5월 20일 더 큰 엔진은 461메가와트를 냈습니다. 그런데 대륙간탄도미사일 기술이 예상보다 빨리 발전했고, 대기 중에 방사성 물질을 퍼뜨릴 위험에 대한 우려도 커졌습니다. 프로젝트 플루토는 1964년 7월 1일, 시작 7년 6개월 만에 취소됐습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "핵 램제트",
+      "en": "nuclear ramjet"
+     },
+     {
+      "sentence": 5,
+      "text": "461메가와트",
+      "en": "461 MW"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "핵으로 나는 미사일 플루토는 엔진 시험에 성공하고도 취소됐다.",
+    "image_queries": [
+     "Project Pluto Tory II ramjet",
+     "Jackass Flats Nevada test site",
+     "SLAM supersonic cruise missile concept",
+     "nuclear ramjet engine test 1964",
+     "Cold War missile development",
+     "Nevada desert test facility 1960s"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "mystery",
+    "reuse_from": 1053,
+    "title_en": "Project Pluto: the nuclear-powered missile"
+   },
+   {
+    "title": "보병에게 준 핵무기",
+    "narration": "같은 시기 미군은 반대로 핵을 아주 작게 만들어 땅 위의 병사에게 맡기려 했습니다. 미군은 데이비 크로켓이라는 이름의 핵포를 만들어, 23.1kg짜리 핵탄두를 1961년부터 일반 보병 부대에 배치했습니다. 포탄 하나가 34kg이었고 폭발력은 TNT 10~20톤이었습니다. 소련과 맞선 냉전에서 병력이 모자라다고 본 미군이, 전선에 핵을 직접 가져가려고 만든 무기였습니다. 사거리는 가벼운 M28이 2km, 무거운 M29가 4km였습니다. 문제는 방사선이었습니다. 폭발 지점에서 400m 안은 치명적인 선량이었습니다. 게다가 정확도가 낮아서, 본 발사 전에 37mm 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 탄두를 거뒀고 1971년에 마지막 핵탄두가 퇴역했습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "23.1kg 핵탄두",
+      "en": "23.1 kg warhead"
+     },
+     {
+      "sentence": 6,
+      "text": "치명 반경 400m",
+      "en": "400 m lethal radius"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "핵을 병사가 다루는 크기로 줄였지만 쓰는 쪽도 반경 안에 들 수 있었다.",
+    "image_queries": [
+     "Davy Crockett nuclear weapon M28",
+     "Davy Crockett M388 projectile",
+     "Cold War US Army Europe 1960s",
+     "Davy Crockett recoilless gun jeep",
+     "radiation hazard symbol",
+     "US Army soldiers 1960s nuclear weapon"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "tension",
+    "reuse_from": 1058,
+    "title_en": "The Davy Crockett: a nuclear weapon for infantry"
+   },
+   {
+    "title": "수소폭탄 낙하",
+    "narration": "그러나 핵무기는 쓰기도 전에, 옮기는 도중에 사고를 냈습니다. 1961년 1월 24일, 미국 노스캐롤라이나 주 골즈버러 근처에서 B-52 폭격기가 추락했습니다. 이 폭격기에는 3.8메가톤급 마크 39 수소폭탄 두 개가 실려 있었습니다. 폭격기는 10,000피트 고도에서 스핀에 빠졌고, 조종사는 9,000피트에서 승무원에게 탈출을 명령했습니다. 연료는 3분 만에 37,000파운드가 새어 나갔습니다. 두 폭탄은 모두 분리되면서 발사 순서를 시작했고, 안전장치가 제대로 작동하지 않았습니다. 그중 한 폭탄은 폭발까지 안전 스위치 단 하나만 남은 상태였습니다. 폭탄은 담배와 면 농지 약 5.2제곱킬로미터에 흩어졌고, 현장에 도착한 폭발물 처리팀은 접근하기 쉬운 폭탄부터 해제했습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "1961년 골즈버러",
+      "en": "Goldsboro 1961"
+     },
+     {
+      "sentence": 6,
+      "text": "스위치 하나",
+      "en": "one switch left"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "수소폭탄 두 개가 떨어졌고 하나는 안전 스위치 하나만 남았다.",
+    "image_queries": [
+     "Goldsboro North Carolina 1961 B-52 crash site",
+     "Mark 39 hydrogen bomb",
+     "B-52 Stratofortress bomber",
+     "North Carolina farmland tobacco field",
+     "explosive ordnance disposal team 1961",
+     "Goldsboro bomb parachute"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "tension_high",
+    "reuse_from": 1055,
+    "title_en": "Goldsboro: one switch left"
+   },
+   {
+    "title": "바다에 빠진 수소폭탄",
+    "narration": "5년 뒤에는 같은 종류의 사고가 이번에는 다른 나라 하늘에서 벌어졌습니다. 1966년 1월 17일, 작전 크롬 돔에 참여하던 미국 B-52 폭격기가 스페인 팔로마레스 상공에서 수소폭탄 4개를 떨어뜨렸습니다. 세 개는 육지에 떨어졌습니다. 그중 두 개는 충격으로 일반 폭약이 터져 플루토늄이 2제곱킬로미터에 퍼졌습니다. 네 번째 폭탄은 지중해에 빠졌고, 80일 뒤에야 회수됐습니다. 오염된 토양 약 1,750톤은 미국으로 옮겨 처리했습니다. 스페인은 이 사고 뒤 핵무기를 실은 미국 항공기의 자국 영공 비행을 금지했습니다. 이 사고와 1968년 툴레 추락 사고는 작전 크롬 돔이 끝나는 데 영향을 줬습니다. 하지만 마을에는 이 사건을 기념하는 공식 기념비가 없고, 1966년 1월 17일을 뜻하는 거리 이름만 남아 있습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "스페인 팔로마레스",
+      "en": "Palomares, Spain"
+     },
+     {
+      "sentence": 4,
+      "text": "80일 뒤 회수",
+      "en": "recovered after 80 days"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "스페인 하늘에서 수소폭탄 4개가 떨어졌고 하나는 80일 뒤 바다에서 건졌다.",
+    "image_queries": [
+     "Palomares 1966 B-52 hydrogen bomb",
+     "Palomares Spain village",
+     "Mediterranean Sea search recovery bomb 1966",
+     "Operation Chrome Dome B-52",
+     "plutonium contamination soil Spain",
+     "Palomares street memorial"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "suspense",
+    "reuse_from": 1056,
+    "title_en": "Palomares: the hydrogen bomb lost at sea"
+   },
+   {
+    "title": "미사일 5발 경보",
+    "narration": "그리고 1983년, 이번에는 기계가 아니라 판단이 문제였습니다. 1983년 9월 26일, 소련의 조기경보 시스템 오코는 미국이 쏜 대륙간탄도미사일 1발을 감지했습니다. 곧이어 4발이 더 있다고 보고했습니다. 당시 소련 규정은 경보가 들어오면 즉시 미국에 핵 반격을 하도록 되어 있었습니다. 모스크바 근교 세르푸호프 15 벙커에서 근무하던 스타니슬라프 페트로프 중령은 이 경보를 곧바로 상부에 올리지 않고 추가 증거를 기다리기로 결정했습니다. 조사 결과 경보를 낸 것은 위성 경보 시스템의 오작동이었습니다. 핵 전문가 브루스 블레어는 이 사건을 우연히 핵전쟁에 가장 가까이 다가간 순간이라고 평가했습니다. 그는 당시 소련이 작은 실수와 사고에도 매우 취약한 일촉즉발의 경계 상태였다고 말했습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "오코 경보",
+      "en": "Oko alert"
+     },
+     {
+      "sentence": 4,
+      "text": "기다린 한 장교",
+      "en": "the officer who waited"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "위성 경보 오작동 앞에서 한 장교가 상부 보고를 미루고 기다렸다.",
+    "image_queries": [
+     "Soviet early warning satellite Oko",
+     "Serpukhov-15 bunker",
+     "Soviet nuclear command console",
+     "Stanislav Petrov",
+     "Cold War 1983 tension",
+     "Soviet missile attack warning display"
+    ],
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "climax",
+    "reuse_from": 1054,
+    "title_en": "Five missiles on the screen: Petrov"
+   }
+  ]
+ }
 }
