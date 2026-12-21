@@ -4188,5 +4188,402 @@
    "why": "대본과 대조해 쓸 수 있는 행이 부족",
    "nh": "3db64e9972c3"
   }
+ },
+ "1053": {
+  "narration": "미국은 1960년대 초, 핵 연료로 구동되는 램제트 엔진을 순항 미사일에 달려 보겠다는 야심찬 계획을 실행했습니다. 1957년 1월 1일, 공군과 원자력 위원회는 로렌스 방사선 연구소에 초음속 저고도 미사일용 원자로 열 적용 가능성을 조사하도록 맡겼습니다. 네바다 주 잭애스 플랫츠에 120만 달러를 투자해 시험장을 건설하고, 1961년 5월 14일 최초 엔진 토리 II‑A가 46 MW 출력을 기록했습니다. 3년 뒤인 1964년 5월 20일, 더 큰 토리 II‑C가 461 MW를 내며 원자력 램제트의 실현 가능성을 입증했죠. 이 미사일은 마하 3, 시속 약 3,700 km로 저고도 150 m를 비행해 방공망을 회피하도록 설계되었습니다. 하지만 같은 시기에 대륙간탄도미사일 기술이 급속히 발전했고, 대기 중 방사성 물질이 퍼질 위험에 대한 우려도 커졌습니다. 결국 7년 반 동안 진행된 프로젝트 플루토는 1964년 7월 1일, 공식적으로 취소되었습니다. 이처럼 핵 추진 순항 미사일은 당시 미국이 추구한 ‘고속·저고도·핵전력’ 삼위일체를 구현하려는 시도였지만, 기술적·환경적 한계에 부딪힌 사례로 남습니다. 다음에는 대만의 방위 전략이 어떻게 달라지는지 살펴보겠습니다.",
+  "keywords": [
+   {
+    "sentence": 1,
+    "text": "핵 연료 램제트 엔진"
+   },
+   {
+    "sentence": 3,
+    "text": "마하 3 순항 미사일"
+   },
+   {
+    "sentence": 6,
+    "text": "프로젝트 플루토 취소"
+   }
+  ],
+  "compare": {
+   "title": "미국 vs 대만",
+   "left": "미국",
+   "right": "대만",
+   "rows": [
+    {
+     "label": "핵 추진 연구",
+     "left": "시도·취소",
+     "right": "제한적"
+    },
+    {
+     "label": "ICBM 개발 속도",
+     "left": "빠름",
+     "right": "느림"
+    },
+    {
+     "label": "방사성 위험 인식",
+     "left": "높음",
+     "right": "엄격"
+    }
+   ]
+  },
+  "recap": "핵 램제트 순항 미사일, 기술적 한계와 환경 우려로 중단되었습니다.",
+  "broll": [
+   "Nevada desert test site",
+   "nuclear reactor control room",
+   "supersonic missile launch"
+  ],
+  "verify": {
+   "status": "skipped",
+   "notes": [
+    "교차검증 꺼짐(CROSS_CHECK=0) - 직접 검증하거나 확인하세요"
+   ]
+  },
+  "sig": "ca6cb7dff6de",
+  "model": "openai/gpt-oss-120b",
+  "created": "2026-12-21 00:03",
+  "bridge_to": "대만",
+  "infographic": {
+   "on": false,
+   "none": true,
+   "why": "대본과 대조해 쓸 수 있는 행이 부족",
+   "nh": "691c7240d1c7"
+  },
+  "audio": "/home/runner/work/shorts/shorts/audio/lf_1053_미국.mp3",
+  "timing": "/home/runner/work/shorts/shorts/audio/lf_1053_미국_timing.json",
+  "tts_hash": "c54ec3efec06"
+ },
+ "1058": {
+  "narration": "1960년대 초, 미군은 보병 부대가 직접 운반할 수 있는 ‘데이비 크로켓’이라는 소형 핵포를 개발했습니다. 무게 23.1kg의 핵탄두를 장착한 포탄은 34kg에 불과했으며, 폭발력은 TNT 10~20톤 수준이었습니다. 냉전 초기에 병력 부족을 이유로 전선에 핵을 바로 배치하려는 시도였죠. 가벼운 M28 모델은 사거리 2km, 무거운 M29는 4km까지 도달했습니다. 하지만 방사선 위험이 심각했습니다. 폭발 지점에서 400m 이내는 치명적인 방사선량에 노출되었고, 정확도가 낮아 발사 전 37mm 관측용 총으로 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 첫 시험 발사가 이루어졌으며, 마지막 핵탄두는 1971년에 퇴역했습니다. 이 무기는 핵을 작게 만든 기술적 성공을 보여주지만, 사용자를 포함한 주변 모두를 위험에 빠뜨릴 정도로 위험했습니다. 당시 전쟁의 절박함과 핵전략의 변화를 단적으로 보여주는 사례라 할 수 있습니다. 이제 미국의 또 다른 핵무기 이야기를 살펴보겠습니다.",
+  "keywords": [
+   {
+    "sentence": 1,
+    "text": "데이비 크로켓"
+   },
+   {
+    "sentence": 2,
+    "text": "23.1kg 핵탄두"
+   },
+   {
+    "sentence": 5,
+    "text": "방사선 위험"
+   }
+  ],
+  "compare": {
+   "title": "대만 vs 미국",
+   "left": "대만",
+   "right": "미국",
+   "rows": [
+    {
+     "label": "핵무기 규모",
+     "left": "소형",
+     "right": "대형"
+    },
+    {
+     "label": "배치 방식",
+     "left": "보병 직접",
+     "right": "전략적 요새"
+    },
+    {
+     "label": "사용 기간",
+     "left": "짧음",
+     "right": "오래"
+    }
+   ]
+  },
+  "recap": "데이비 크로켓은 보병이 운반한 소형 핵포였지만 방사선 위험 때문에 금세 퇴역했습니다.",
+  "broll": [
+   "cold war artillery",
+   "portable nuclear weapon",
+   "military training field"
+  ],
+  "verify": {
+   "status": "skipped",
+   "notes": [
+    "교차검증 꺼짐(CROSS_CHECK=0) - 직접 검증하거나 확인하세요"
+   ]
+  },
+  "sig": "1a1ba299ff50",
+  "model": "openai/gpt-oss-120b",
+  "created": "2026-12-21 00:05",
+  "bridge_to": "미국",
+  "infographic": {
+   "on": true,
+   "kind": "timeline",
+   "title": "핵포 개발·시험·퇴역",
+   "s": 1,
+   "dur": 5.0,
+   "unit": "",
+   "rows": [
+    {
+     "label": "1960년대 초",
+     "value": null,
+     "text": "데이비 크로켓 개발"
+    },
+    {
+     "label": "1967년 8월",
+     "value": null,
+     "text": "유럽 첫 시험 발사"
+    },
+    {
+     "label": "1971년",
+     "value": null,
+     "text": "마지막 핵탄두 퇴역"
+    }
+   ],
+   "none": false,
+   "nh": "db01079d6c37"
+  },
+  "audio": "/home/runner/work/shorts/shorts/audio/lf_1058_대만.mp3",
+  "timing": "/home/runner/work/shorts/shorts/audio/lf_1058_대만_timing.json",
+  "tts_hash": "6d43850d9461"
+ },
+ "1055": {
+  "narration": "1961년 1월 24일, 북캐롤라이나 골즈버러 근처 하늘을 가르던 B‑52가 갑자기 스핀에 빠졌습니다. 조종사는 9,000피트 고도에서 승무원에게 탈출을 명령했고, 다섯 명은 낙하산으로 안전하게 내려왔습니다. 그러나 두 명은 추락으로 목숨을 잃었습니다. 이 폭격기에는 3.8메가톤급 마크 39 수소폭탄 두 개가 실려 있었으며, 고도 10,000피트에서 연료가 새어 나가 3분 만에 37,000파운드가 사라졌습니다. 폭탄 두 개는 자동 분리 장치가 작동해 각각 낙하했지만, 안전 메커니즘이 제대로 작동하지 않았습니다. 한 폭탄은 폭발까지 남은 안전 스위치가 단 하나였고, 다른 폭탄은 완전히 해체되었습니다. 폭탄 파편은 약 5.2제곱킬로미터에 걸쳐 흩어졌고, 현장에 도착한 폭발물 처리팀은 가장 접근이 쉬운 폭탄부터 차례로 해제했습니다. 당시 기술자들은 이 상황이 “충분히 일어날 법했다”고 평가했으며, 핵무기 운반 중 안전 장치의 미비가 얼마나 위험한지를 보여주는 사례가 되었습니다. 오늘 우리는 그날의 사건이 어떻게 진행됐는지, 그리고 왜 이런 위험이 발생했는지를 살펴보았습니다. 다음엔 스페인의 흥미로운 문화 이야기를 이어가겠습니다.",
+  "keywords": [
+   {
+    "sentence": 1,
+    "text": "골즈버러 B‑52 추락"
+   },
+   {
+    "sentence": 5,
+    "text": "마크 39 수소폭탄"
+   },
+   {
+    "sentence": 9,
+    "text": "안전 스위치 단 하나"
+   }
+  ],
+  "compare": {
+   "title": "미국 vs 스페인",
+   "left": "미국",
+   "right": "스페인",
+   "rows": [
+    {
+     "label": "핵무기 운반",
+     "left": "엄격 관리",
+     "right": "없음"
+    },
+    {
+     "label": "비행 사고 빈도",
+     "left": "높음",
+     "right": "낮음"
+    },
+    {
+     "label": "안전 장치 신뢰도",
+     "left": "불완전",
+     "right": "엄격"
+    }
+   ]
+  },
+  "recap": "골즈버러 B‑52 사고는 핵 안전의 허점을 드러냈습니다.",
+  "broll": [
+   "B-52 aircraft crash",
+   "nuclear bomb components",
+   "explosive ordnance disposal team"
+  ],
+  "verify": {
+   "status": "skipped",
+   "notes": [
+    "교차검증 꺼짐(CROSS_CHECK=0) - 직접 검증하거나 확인하세요"
+   ]
+  },
+  "sig": "c92b9b893ee6",
+  "model": "openai/gpt-oss-120b",
+  "created": "2026-12-21 00:06",
+  "bridge_to": "스페인",
+  "infographic": {
+   "on": true,
+   "kind": "steps",
+   "title": "사건 흐름",
+   "s": 1,
+   "dur": 5.0,
+   "unit": "",
+   "rows": [
+    {
+     "label": "스핀",
+     "value": null,
+     "text": "B‑52가 스핀[1]"
+    },
+    {
+     "label": "탈출명령",
+     "value": null,
+     "text": "9,000피트에서 탈출[2]"
+    },
+    {
+     "label": "낙하산",
+     "value": null,
+     "text": "5명 안전 착지[2]"
+    },
+    {
+     "label": "폭탄분리",
+     "value": null,
+     "text": "자동 분리·낙하[5]"
+    },
+    {
+     "label": "폭발물처리",
+     "value": null,
+     "text": "팀이 해제[7]"
+    }
+   ],
+   "none": false,
+   "nh": "d92eac140183"
+  },
+  "audio": "/home/runner/work/shorts/shorts/audio/lf_1055_미국.mp3",
+  "timing": "/home/runner/work/shorts/shorts/audio/lf_1055_미국_timing.json",
+  "tts_hash": "59dfd0c0a722"
+ },
+ "1056": {
+  "narration": "1966년 1월 17일, 스페인 팔로마레스 상공에서 미군 B‑52가 수소폭탄 네 개를 투하했습니다. 그 중 세 개는 육지에 떨어졌고, 두 개는 충격으로 일반 폭약이 폭발했습니다. 플루토늄이 약 2제곱킬로미터에 걸쳐 퍼졌습니다. 네 번째 폭탄은 지중해에 빠져 80일 뒤에야 회수되었습니다. 회수된 폭탄은 미국으로 옮겨졌고, 오염된 토양 약 1,750톤도 함께 수송되었습니다. 이 사건 이후 스페인은 핵무기를 실은 미국 군용기의 자국 영공 비행을 금지했습니다. 같은 시기에 일어난 1968년 툴레 추락 사고와 함께 작전 크롬 돔이 종료되는 데 영향을 주었습니다. 팔로마레스 마을에는 공식 기념비가 없지만, 사건 날짜를 딴 거리 이름만 남아 있습니다. 주민들은 여전히 방사능 오염에 대한 불안감을 품고 있습니다. 이 사고는 스페인의 핵 정책에 큰 변화를 가져왔습니다. 다음 이야기는 소련의 핵 전략을 살펴보겠습니다.",
+  "keywords": [
+   {
+    "sentence": 1,
+    "text": "팔로마레스"
+   },
+   {
+    "sentence": 2,
+    "text": "수소폭탄"
+   },
+   {
+    "sentence": 4,
+    "text": "80일"
+   },
+   {
+    "sentence": 6,
+    "text": "영공 비행 금지"
+   }
+  ],
+  "compare": {
+   "title": "스페인 vs 미국",
+   "left": "스페인",
+   "right": "미국",
+   "rows": [
+    {
+     "label": "핵 비행 규제",
+     "left": "엄격",
+     "right": "느슨"
+    },
+    {
+     "label": "사고 처리 방식",
+     "left": "외부 회수",
+     "right": "내부 정리"
+    },
+    {
+     "label": "공식 기념 여부",
+     "left": "없음",
+     "right": "있음"
+    }
+   ]
+  },
+  "recap": "팔로마레스 수소폭탄 투하와 회수 과정, 스페인의 정책 변화",
+  "broll": [
+   "Cold War bomber flight",
+   "Mediterranean sea recovery",
+   "Spanish coastal town"
+  ],
+  "verify": {
+   "status": "skipped",
+   "notes": [
+    "교차검증 꺼짐(CROSS_CHECK=0) - 직접 검증하거나 확인하세요"
+   ]
+  },
+  "sig": "29a48a7fbb4e",
+  "model": "openai/gpt-oss-120b",
+  "created": "2026-12-21 00:07",
+  "bridge_to": "소련",
+  "infographic": {
+   "on": true,
+   "kind": "timeline",
+   "title": "핵 사고 연대기",
+   "s": 1,
+   "dur": 5.0,
+   "unit": "",
+   "rows": [
+    {
+     "label": "80일 뒤",
+     "value": null,
+     "text": "네 번째 폭탄은 지중해에 빠져 80일 뒤에야 회수되었습"
+    },
+    {
+     "label": "1968년",
+     "value": null,
+     "text": "같은 시기에 일어난 1968년 툴레 추락 사고와 함께 "
+    }
+   ],
+   "none": false,
+   "nh": "93febd284e70"
+  },
+  "audio": "/home/runner/work/shorts/shorts/audio/lf_1056_스페인.mp3",
+  "timing": "/home/runner/work/shorts/shorts/audio/lf_1056_스페인_timing.json",
+  "tts_hash": "628984b60ba3"
+ },
+ "1054": {
+  "narration": "1983년 9월 26일, 소련 조기경보 시스템이 미국의 ICBM을 감지했습니다. 첫 경보는 한 발, 곧 네 발이 추가로 들어왔습니다. 당시 규정은 경보가 오면 즉시 미국에 핵 반격을 명령하도록 되어 있었습니다. 세르푸호프 15 벙커에 있던 페트로프 중령은 바로 보고하지 않고 추가 증거를 기다리기로 했습니다. 그는 위성 신호가 불안정할 수 있다는 점을 기억했습니다. 몇 분 뒤 위성 시스템이 오류를 일으킨 것이 확인되었습니다. 실제 미사일은 발사되지 않았고, 경보는 잘못된 신호였습니다. 페트로프의 침착함 덕분에 핵 대응이 이뤄지지 않았습니다. 핵 전문가 블레어는 이 순간을 ‘핵전쟁에 가장 가까운 순간’이라고 평가했습니다. 그는 소련이 작은 실수에도 큰 위험에 처해 있었다고 설명했습니다. 이 사건은 냉전 시절 양측이 얼마나 긴장 상태였는지를 보여줍니다. 결국 한 사람의 판단이 전 세계를 구한 셈이었습니다.",
+  "keywords": [
+   {
+    "sentence": 1,
+    "text": "핵경보 오작동"
+   },
+   {
+    "sentence": 4,
+    "text": "페트로프 중령"
+   },
+   {
+    "sentence": 9,
+    "text": "핵전쟁 위기"
+   }
+  ],
+  "compare": null,
+  "recap": "한 판단이 전쟁을 막은 순간이었습니다.",
+  "broll": [
+   "cold war command center",
+   "satellite malfunction alert",
+   "military bunker interior"
+  ],
+  "verify": {
+   "status": "skipped",
+   "notes": [
+    "교차검증 꺼짐(CROSS_CHECK=0) - 직접 검증하거나 확인하세요"
+   ]
+  },
+  "sig": "520e56201ebc",
+  "model": "openai/gpt-oss-120b",
+  "created": "2026-12-21 00:08",
+  "bridge_to": "",
+  "infographic": {
+   "on": true,
+   "kind": "steps",
+   "title": "핵 위기 대응 과정",
+   "s": 1,
+   "dur": 5.0,
+   "unit": "",
+   "rows": [
+    {
+     "label": "감지",
+     "value": null,
+     "text": "소련 조기경보 (1)"
+    },
+    {
+     "label": "경보",
+     "value": null,
+     "text": "한 발→네 발 추가 (2)"
+    },
+    {
+     "label": "오류",
+     "value": null,
+     "text": "위성 오류 확인 (6)"
+    },
+    {
+     "label": "안전",
+     "value": null,
+     "text": "핵 대응 안함 (8)"
+    }
+   ],
+   "none": false,
+   "nh": "4b7065497351"
+  },
+  "audio": "/home/runner/work/shorts/shorts/audio/lf_1054_소련.mp3",
+  "timing": "/home/runner/work/shorts/shorts/audio/lf_1054_소련_timing.json",
+  "tts_hash": "c3e449d5b494"
  }
 }
