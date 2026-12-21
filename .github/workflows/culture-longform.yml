@@ -177,6 +177,12 @@ jobs:
           path: deep_cache
           key: deep-cache-${{ github.run_id }}
           restore-keys: deep-cache-
+      - name: 쇼츠 장면 이미지 캐시 복원 (쇼츠에서 만든 AI·실사 이미지를 롱폼에서 그대로 재사용)
+        uses: actions/cache/restore@v4
+        with:
+          path: img_cache
+          key: shorts-images-${{ github.run_id }}
+          restore-keys: shorts-images-
       - run: pip install -r requirements.txt
 
       - name: 공유 설정 적용 (PC UI의 목소리·속도·자막 설정, 수동 실행 입력이 있으면 그 값 우선)

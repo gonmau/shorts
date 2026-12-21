@@ -418,6 +418,24 @@ def materialize(src, data):
             _rs = _restore(src, k, i, db[i], LS)
         except Exception as e:
             print(f"    [심층편] 캐시 복원 실패 {k}: {type(e).__name__}: {e}", flush=True)
+        try:   # 쇼츠에서 이미 만든(AI 포함) 장면 이미지를 그대로 가져와 쓴다: 섹션의 reuse_from=원본 쇼츠 번호
+            _m = s.get("reuse_from")
+            if _m is not None:
+                import img_cache as _IC
+                from common import visual_dir as _vdir
+                _srcd = _IC.CACHE / str(int(_m))
+                _n = len(list(_srcd.glob("scene_*.jpg"))) if _srcd.exists() else 0
+                if _n:
+                    _IC.restore_item(_srcd, _vdir(BASE, i, db[i]))
+                    _keep = min(_n, len(db[i].get("image_queries") or []) or _n)
+                    db[i]["image_queries"] = (db[i].get("image_queries") or [])[:_keep] or [""] * _keep
+                    db[i]["scene_count"] = _keep
+                    _save_db(db)
+                    print(f"    [심층편] 섹션 {k}: 쇼츠 #{_m} 이미지 {_n}장 재사용 (장면 {_keep}개)", flush=True)
+                else:
+                    print(f"    [심층편] 섹션 {k}: 쇼츠 #{_m} 이미지 캐시가 없어 검색 사진으로 채웁니다", flush=True)
+        except Exception as e:
+            print(f"    [심층편] 이미지 재사용 실패 {k}: {type(e).__name__}: {e}", flush=True)
         if not s.get("kw_manual"):
             kw_ = align_keywords(s["narration"], kw_)
         _allc = [c for c in (s.get("clips") or []) if isinstance(c, dict) and c.get("path") and Path(c["path"]).exists()]
