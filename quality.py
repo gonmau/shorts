@@ -548,12 +548,18 @@ def stage_script(it, llm):
         if not text:
             return None
         issues = check_script(it, text)
-        print(f"    대본 {rnd + 1}차: {_nsp(text)}자, 문제 {len(issues)}개 {issues[:3] if issues else ''}")
-        if best is None or len(issues) < best[0]:
-            best = (len(issues), text, issues)
-        if not issues:
+        try:
+            import story_craft as _sc
+            story = _sc.check_short(text)          # 이야기 설계(동기·전환·회수): 다시 쓰기 피드백으로만 쓰고 검수 상태엔 영향 없음
+        except Exception:
+            story = []
+        print(f"    대본 {rnd + 1}차: {_nsp(text)}자, 문제 {len(issues)}개 {issues[:3] if issues else ''} / 이야기 {len(story)}개 {story[:2] if story else ''}")
+        if best is None or (len(issues), len(story)) < best[3]:
+            best = (len(issues), text, issues, (len(issues), len(story)))
+        it["story_issues"] = story if best[1] == text else it.get("story_issues", [])
+        if not issues and not story:
             break
-        prev, fb = text, issues
+        prev, fb = text, issues + story
     it["narration"], it["script_issues"] = best[1], best[2]
     if best[2]:
         it["status"], it["review_note"] = "review", "자동 규칙 검사를 통과하지 못함: " + "; ".join(best[2][:4])

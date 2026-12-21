@@ -127,6 +127,28 @@ def check_longform(title, intro, sections, outro):
     return out
 
 
+_TURN = re.compile(r"(그런데|하지만|그러나|문제는|그러자|알고 보니|사실은|반면|오히려|그럼에도|뜻밖에|그때)")
+_FEEL = re.compile(r"(충격적|엄청난|어마어마|경악|끔찍한|믿을 수 없|상상도 못)")
+
+
+def check_short(text):
+    """쇼츠 대본 구조 점검 -> 문제 문자열 목록 (가볍게: 동기·전환·회수·감정어)"""
+    ss = _sents(text)
+    out = []
+    if len(ss) < 5:
+        return out
+    if not _WHY.search(" ".join(ss[:-1])):
+        out.append("동기('왜 그랬나·무엇이 두려웠나') 문장이 없음 — 사건 사이에 이유를 한 문장 넣기")
+    if not _TURN.search(" ".join(ss[1:-1])):
+        out.append("중간에 반전·전환('그런데/하지만/알고 보니') 문장이 없음 — 예상을 뒤집는 지점 만들기")
+    if _overlap(ss[0], ss[-1]) == 0:
+        out.append("마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기")
+    m = _FEEL.search(text)
+    if m:
+        out.append(f"감정을 직접 말하는 표현 '{m.group(0)}' — 장면·숫자로 대체")
+    return out
+
+
 def check_deep(src):
     d = json.loads((Path(__file__).parent / "deep_db.json").read_text(encoding="utf-8"))[str(src)]
     th = d.get("thumb") or {}
