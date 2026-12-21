@@ -75,10 +75,10 @@ def _stem(w):
 
 
 def _overlap(a, b):
-    sa = {_stem(x) for x in _nouns(a)}
-    sb = {_stem(x) for x in _nouns(b)}
-    sa = {x for x in sa if len(x) >= 2}
-    return len(sa & sb)
+    sa = {w[:2] for w in re.findall(r"[가-힣A-Za-z0-9]+", str(a)) if len(w) >= 1 and len(w[:2]) == 2 or len(w) >= 2}
+    sb = {w[:2] for w in re.findall(r"[가-힣A-Za-z0-9]+", str(b)) if len(w) >= 2}
+    stop = {"이번", "그런", "그리", "하지", "그래", "있습", "했습", "입니", "것은", "수가", "대한"}
+    return len((sa & sb) - stop)
 
 
 def check_longform(title, intro, sections, outro):
