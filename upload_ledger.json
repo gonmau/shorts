@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21 02:29",
- "channel_videos": 302,
- "normal": 240,
+ "updated": "2026-12-22 06:17",
+ "channel_videos": 306,
+ "normal": 242,
  "rap": 30,
  "both": 26,
  "privacy": {
-  "public": 264,
+  "public": 266,
   "private": 4,
   "?": 4
  },
@@ -2651,7 +2651,7 @@
     "privacy": "public",
     "date": "2026-12-08",
     "views": null,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -3145,13 +3145,36 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1074,
+   "title": "28명을 살린 7미터 구명보트",
+   "normal": {
+    "idx": 1074,
+    "id": "8aYIAHSweOw",
+    "privacy": "public",
+    "date": "2026-12-21",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1075,
+   "title": "107킬로미터를 달려 705명을 건진 배",
+   "normal": {
+    "idx": 1075,
+    "id": "3sg5CZWJIkw",
+    "privacy": "public",
+    "date": "2026-12-21",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
    550,
    919,
-   960,
    1022,
    1026,
    1063,
@@ -3159,6 +3182,16 @@
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "QT1qPvd1okE",
+    "title": "핵을 하늘에, 병사 손에 둔 냉전 — 터질 뻔한 5장면",
+    "privacy": "public"
+   },
+   {
+    "id": "_sqpvJjoyd4",
+    "title": "핵·냉전 사건 파일 모음",
+    "privacy": "private"
+   },
    {
     "id": "YTsDJWZskQs",
     "title": "김리 글라이더 — 연료 없이 날아간 여객기 | 그 뒤에 숨은 이야기",
@@ -3330,8 +3363,8 @@
     "privacy": "private"
    },
    {
-    "id": "K3ghBqoTezE",
-    "title": "애니멀포스 조립 가즈아의 하이라이트(2:20 ~ 7:20)/Highlig",
+    "id": "dvsj8gAMnpg",
+    "title": "어린이 입맛 떡복이 먹방",
     "privacy": "private"
    },
    {
