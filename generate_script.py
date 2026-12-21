@@ -188,7 +188,12 @@ def build_prompt(fact):
         _pb = _cur.playbook_text()
     except Exception:
         _pb = ""
-    return _sp.apply(_build_prompt_base(fact), "script") + _aud.script_block(fact) + _pb + _hook_variant_block(fact)
+    try:
+        import story_craft as _sc
+        _st = _sc.short_block()
+    except Exception:
+        _st = ""
+    return _sp.apply(_build_prompt_base(fact), "script") + _aud.script_block(fact) + _pb + _hook_variant_block(fact) + _st
 
 
 HOOK_B = """

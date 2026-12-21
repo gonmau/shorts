@@ -1579,56 +1579,53 @@
  },
  "1065": {
   "manual": true,
-  "intro_text": "1961년 미국 농지에 수소폭탄 두 개가 떨어졌고, 한 개는 폭발까지 안전 스위치가 단 하나 남아 있었습니다. 냉전 시대에 핵무기는 만들어지고, 옮겨지고, 오판될 뻔했습니다. 그 가운데 다섯 장면을 순서대로 따라가 봅니다.",
-  "outro_text": "핵을 달고 나는 미사일은 취소됐고, 병사의 핵포는 퇴역했습니다. 하지만 떨어진 폭탄과 잘못 울린 경보는 규칙이 있어도 사고가 났다는 걸 보여 줍니다. 마지막 장면에서 판단을 미룬 장교 한 사람이 있었다는 사실이 이 다섯 이야기를 이어 줍니다.",
-  "thumb": {
-   "banner": "냉전의 핵 사고",
-   "big": "스위치 하나 남았던 날",
-   "count": "핵·냉전 사건 파일 5건"
-  },
   "style": "story",
   "n": 5,
-  "minutes": 7.0,
-  "created": "2026-12-21 00:48",
-  "instruction": "",
+  "minutes": 9.0,
+  "created": "2026-12-19 13:00",
+  "instruction": "중심 질문: 핵을 늘 쏠 준비 상태로 둔 냉전, 그 대가로 무엇이 터질 뻔했고 무엇이 막았나",
   "sections": [
    {
-    "title": "핵으로 나는 미사일",
-    "narration": "냉전이 시작되자 미국은 핵을 더 멀리, 더 빠르게 보낼 방법을 찾았습니다. 그 한 가지가 원자로를 엔진으로 쓰는 미사일이었습니다. 미국은 1964년까지 핵 연료로 달리는 램제트 엔진을 두 번 시험 가동했고, 이것을 순항 미사일에 달려고 했습니다. 1957년 1월 1일 공군과 원자력 위원회가 이 연구를 맡겼고, 시험장은 네바다 주 잭애스 플랫츠에 120만 달러를 들여 지었습니다. 이 미사일은 마하 3, 약 시속 3,700킬로미터로 날아갈 계획이었습니다. 고도 150미터까지 낮게 날아 방공망을 피하도록 설계됐습니다. 1961년 5월 14일 첫 엔진은 46메가와트로 전량 가동했고, 1964년 5월 20일 더 큰 엔진은 461메가와트를 냈습니다. 그런데 대륙간탄도미사일 기술이 예상보다 빨리 발전했고, 대기 중에 방사성 물질을 퍼뜨릴 위험에 대한 우려도 커졌습니다. 프로젝트 플루토는 1964년 7월 1일, 시작 7년 6개월 만에 취소됐습니다.",
+    "title": "핵추진 미사일",
+    "narration": "미국이 핵을 하늘에 계속 띄워 두려 했던 가장 극단적인 방법은, 핵으로 나는 미사일이었습니다. 이유는 불안이었습니다. 1950년대 말의 탄도미사일은 아직 정확하지 않았고, 한 번 쏘면 되돌릴 수도 없었습니다. 그래서 공군은 낮게 날아 소련의 방공망을 피하고, 명령이 있을 때까지 날다가 되돌아올 수도 있는 미사일을 원했습니다. 해법이 프로젝트 플루토였습니다. 원자로로 공기를 직접 데워 뿜는 핵 램제트 엔진을 쓰면 연료 걱정을 크게 덜 수 있어서, 마하 3으로 고도 150미터까지 낮게 날며 핵탄두를 16개까지 떨어뜨리는 구상이었습니다. 1961년 5월 14일 세계 최초의 핵 램제트 엔진이 켜졌고, 1964년 5월에는 더 큰 엔진이 461메가와트 전량 가동에 성공했습니다. 그런데 이 미사일은 날아가는 내내 방사성 물질을 뿌릴 수밖에 없었습니다. 게다가 대륙간탄도미사일이 빠르게 믿을 만해지자, 시험에 성공하고도 한 달 반 만에 계획은 접혔습니다. 하늘의 핵은 접혔지만, 핵을 곁에 두려는 욕심은 접히지 않았습니다. 그렇다면 땅 위에서는 어떻게 했을까요? 이번에는 병사의 손이었습니다.",
     "keywords": [
      {
-      "sentence": 1,
+      "sentence": 7,
       "text": "핵 램제트",
       "en": "nuclear ramjet"
      },
      {
-      "sentence": 5,
+      "sentence": 7,
       "text": "461메가와트",
       "en": "461 MW"
      }
     ],
     "kw_manual": true,
-    "recap": "핵으로 나는 미사일 플루토는 엔진 시험에 성공하고도 취소됐다.",
+    "recap": "핵 미사일, 방사능과 ICBM에 밀려 취소",
     "image_queries": [
      "Project Pluto Tory II ramjet",
-     "Jackass Flats Nevada test site",
      "SLAM supersonic cruise missile concept",
+     "Jackass Flats Nevada test site",
      "nuclear ramjet engine test 1964",
+     "low altitude cruise missile flying",
      "Cold War missile development",
-     "Nevada desert test facility 1960s"
+     "radiation hazard symbol",
+     "Nevada desert test facility 1960s",
+     "ICBM launch 1960s",
+     "Cold War air defense radar"
     ],
     "angle": "직접 입력",
     "locked": true,
-    "mood": "mystery",
+    "mood": "tense",
     "reuse_from": 1053,
     "title_en": "Project Pluto: the nuclear-powered missile"
    },
    {
-    "title": "보병에게 준 핵무기",
-    "narration": "같은 시기 미군은 반대로 핵을 아주 작게 만들어 땅 위의 병사에게 맡기려 했습니다. 미군은 데이비 크로켓이라는 이름의 핵포를 만들어, 23.1kg짜리 핵탄두를 1961년부터 일반 보병 부대에 배치했습니다. 포탄 하나가 34kg이었고 폭발력은 TNT 10~20톤이었습니다. 소련과 맞선 냉전에서 병력이 모자라다고 본 미군이, 전선에 핵을 직접 가져가려고 만든 무기였습니다. 사거리는 가벼운 M28이 2km, 무거운 M29가 4km였습니다. 문제는 방사선이었습니다. 폭발 지점에서 400m 안은 치명적인 선량이었습니다. 게다가 정확도가 낮아서, 본 발사 전에 37mm 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 1967년 8월 유럽에서 탄두를 거뒀고 1971년에 마지막 핵탄두가 퇴역했습니다.",
+    "title": "병사에게 맡긴 핵",
+    "narration": "병사의 손에 핵을 맡긴 건 소련 전차 때문이었습니다. 서독의 풀다 갭으로 수천 대의 소련 전차가 밀려들면 막을 병력이 모자란다고 본 미군은, 핵을 후방 기지가 아니라 최전선 대대에 맡기기로 했습니다. 그렇게 나온 것이 데이비 크로켓입니다. 23.1킬로그램짜리 핵탄두를 포탄에 담아 지프나 장갑차에 싣고 다니며 쏘는 핵포였고, 위력은 TNT 10~20톤으로 아주 작았습니다. 문제는 그 작은 핵이 오히려 쏘는 쪽을 위협한다는 점이었습니다. 사거리는 2~4킬로미터인데 치명적인 방사선은 400미터까지 닿았고, 정확도가 낮아서 관측용 총을 먼저 쏴 탄도를 확인해야 했습니다. 더 무서운 건 통제였습니다. 핵을 쏠지 말지가 대대 단위까지 내려오자, 병사 한 명이 핵전쟁을 시작할 수도 있다는 걱정이 커졌습니다. 당시 장교들은 핵 포탄이 한 발이라도 나가면 전쟁이 걷잡을 수 없이 번질 거라고 말했습니다. 결국 데이비 크로켓은 한 번도 실전에서 쓰이지 않았습니다. 1967년 유럽에서 탄두를 거뒀고, 1971년에 마지막 탄두가 퇴역했습니다. 핵을 가까이 둘수록 통제는 사람 한 명의 판단에 달리게 됩니다. 그런데 이 위험은 곧 하늘에서 실제로 터집니다.",
     "keywords": [
      {
-      "sentence": 1,
+      "sentence": 4,
       "text": "23.1kg 핵탄두",
       "en": "23.1 kg warhead"
      },
@@ -1639,114 +1636,138 @@
      }
     ],
     "kw_manual": true,
-    "recap": "핵을 병사가 다루는 크기로 줄였지만 쓰는 쪽도 반경 안에 들 수 있었다.",
+    "recap": "병사의 핵포, 통제 불능이라 퇴역",
     "image_queries": [
      "Davy Crockett nuclear weapon M28",
      "Davy Crockett M388 projectile",
-     "Cold War US Army Europe 1960s",
+     "Fulda Gap Cold War tanks",
      "Davy Crockett recoilless gun jeep",
+     "US Army soldiers 1960s nuclear weapon",
+     "Soviet tanks Cold War Europe",
      "radiation hazard symbol",
-     "US Army soldiers 1960s nuclear weapon"
+     "US Army Europe 1960s",
+     "nuclear warning sign",
+     "Cold War US Army soldiers"
     ],
     "angle": "직접 입력",
     "locked": true,
-    "mood": "tension",
+    "mood": "tense",
     "reuse_from": 1058,
-    "title_en": "The Davy Crockett: a nuclear weapon for infantry"
+    "title_en": "Davy Crockett: a nuke for the infantry"
    },
    {
-    "title": "수소폭탄 낙하",
-    "narration": "그러나 핵무기는 쓰기도 전에, 옮기는 도중에 사고를 냈습니다. 1961년 1월 24일, 미국 노스캐롤라이나 주 골즈버러 근처에서 B-52 폭격기가 추락했습니다. 이 폭격기에는 3.8메가톤급 마크 39 수소폭탄 두 개가 실려 있었습니다. 폭격기는 10,000피트 고도에서 스핀에 빠졌고, 조종사는 9,000피트에서 승무원에게 탈출을 명령했습니다. 연료는 3분 만에 37,000파운드가 새어 나갔습니다. 두 폭탄은 모두 분리되면서 발사 순서를 시작했고, 안전장치가 제대로 작동하지 않았습니다. 그중 한 폭탄은 폭발까지 안전 스위치 단 하나만 남은 상태였습니다. 폭탄은 담배와 면 농지 약 5.2제곱킬로미터에 흩어졌고, 현장에 도착한 폭발물 처리팀은 접근하기 쉬운 폭탄부터 해제했습니다.",
+    "title": "하늘에 띄운 핵폭탄",
+    "narration": "그래서 실제로 하늘에 상시 띄운 것은 미사일이 아니라 폭격기였습니다. 미국은 소련의 기습을 받아도 곧바로 보복할 수 있도록, 수소폭탄을 실은 B-52를 하루 24시간 내내 하늘에 띄워 두었습니다. 기지에 있다가 먼저 파괴될까 두려웠기 때문입니다. 1961년 1월 24일, 이 순찰을 돌던 B-52가 노스캐롤라이나 골즈버러 상공에서 공중급유를 받다가 날개에서 연료가 새는 것을 알게 됩니다. 곧 기체가 공중에서 분해됐고, 3.8메가톤급 수소폭탄 두 개가 떨어져 나갔습니다. 히로시마 원폭의 250배가 넘는 위력입니다. 폭탄에는 여러 겹의 안전장치가 있었지만, 한 폭탄은 낙하산이 펴진 채 내려앉았을 때 이미 대부분이 풀려 있었습니다. 터지지 않게 막은 것은 낮은 전압의 스위치 단 하나였습니다. 다른 폭탄은 땅에 부딪혀 부서졌고, 그 일부는 땅속 15미터까지 파도 끝내 찾지 못했습니다. 미 공군은 지금도 그 땅을 함부로 파지 못하게 권리를 사 두었습니다. 그런데 이 작전은 계속됐고, 5년 뒤 스페인 하늘에서 또 폭탄이 떨어졌습니다.",
     "keywords": [
      {
-      "sentence": 1,
+      "sentence": 4,
       "text": "1961년 골즈버러",
       "en": "Goldsboro 1961"
      },
      {
-      "sentence": 6,
+      "sentence": 8,
       "text": "스위치 하나",
       "en": "one switch left"
      }
     ],
     "kw_manual": true,
-    "recap": "수소폭탄 두 개가 떨어졌고 하나는 안전 스위치 하나만 남았다.",
+    "recap": "하늘의 핵 폭격기, 스위치 하나가 막음",
     "image_queries": [
      "Goldsboro North Carolina 1961 B-52 crash site",
-     "Mark 39 hydrogen bomb",
      "B-52 Stratofortress bomber",
+     "Mark 39 hydrogen bomb",
+     "aerial refueling B-52 tanker",
      "North Carolina farmland tobacco field",
      "explosive ordnance disposal team 1961",
-     "Goldsboro bomb parachute"
+     "Goldsboro bomb parachute",
+     "Strategic Air Command bomber crew 1960s",
+     "bomber airborne alert Cold War",
+     "excavation farm field"
     ],
     "angle": "직접 입력",
     "locked": true,
-    "mood": "tension_high",
+    "mood": "tense",
     "reuse_from": 1055,
-    "title_en": "Goldsboro: one switch left"
+    "title_en": "Goldsboro 1961: one switch left"
    },
    {
-    "title": "바다에 빠진 수소폭탄",
-    "narration": "5년 뒤에는 같은 종류의 사고가 이번에는 다른 나라 하늘에서 벌어졌습니다. 1966년 1월 17일, 작전 크롬 돔에 참여하던 미국 B-52 폭격기가 스페인 팔로마레스 상공에서 수소폭탄 4개를 떨어뜨렸습니다. 세 개는 육지에 떨어졌습니다. 그중 두 개는 충격으로 일반 폭약이 터져 플루토늄이 2제곱킬로미터에 퍼졌습니다. 네 번째 폭탄은 지중해에 빠졌고, 80일 뒤에야 회수됐습니다. 오염된 토양 약 1,750톤은 미국으로 옮겨 처리했습니다. 스페인은 이 사고 뒤 핵무기를 실은 미국 항공기의 자국 영공 비행을 금지했습니다. 이 사고와 1968년 툴레 추락 사고는 작전 크롬 돔이 끝나는 데 영향을 줬습니다. 하지만 마을에는 이 사건을 기념하는 공식 기념비가 없고, 1966년 1월 17일을 뜻하는 거리 이름만 남아 있습니다.",
+    "title": "스페인에 쏟아진 수소폭탄",
+    "narration": "그 5년 뒤 같은 작전이 사고를 냈습니다. 1966년 1월 17일, 스페인 남부 팔로마레스. 같은 24시간 감시 비행을 하던 B-52가, 오래 날기 위해 꼭 필요한 공중급유를 받으려다 고도 9,000미터가 넘는 하늘에서 급유기와 부딪혔습니다. 기계 고장이 아니라 급유 중의 충돌이었습니다. 급유기 승무원 네 명이 모두 죽었고, 폭격기 승무원도 세 명이 숨졌습니다. 폭격기에 실려 있던 수소폭탄 네 개가 쏟아졌습니다. 세 개는 육지에 떨어졌는데, 그중 두 개는 충격으로 일반 폭약이 터져 플루토늄이 약 2제곱킬로미터에 퍼졌습니다. 핵폭발은 아니었지만 오염은 현실이었고, 미국은 오염된 흙 약 1,750톤을 본국으로 실어 갔습니다. 네 번째 폭탄은 지중해에 빠졌습니다. 바다에서 폭탄이 떨어지는 걸 본 어부 한 명의 증언으로 위치를 좁혀 갔고, 80일이 지나서야 건져 올렸습니다. 이 사고와 1968년 그린란드 사고가 겹치면서 24시간 비행 작전은 막을 내렸고, 스페인은 핵을 실은 미군기의 자국 영공 비행을 금지했습니다. 폭탄은 떨어져도 터지지 않게 만들 수 있었습니다. 그렇다면 멀쩡히 작동하던 경보 장치가 틀린 답을 내놓으면 어떻게 될까요?",
     "keywords": [
      {
-      "sentence": 1,
+      "sentence": 2,
       "text": "스페인 팔로마레스",
       "en": "Palomares, Spain"
      },
      {
-      "sentence": 4,
+      "sentence": 10,
       "text": "80일 뒤 회수",
       "en": "recovered after 80 days"
      }
     ],
     "kw_manual": true,
-    "recap": "스페인 하늘에서 수소폭탄 4개가 떨어졌고 하나는 80일 뒤 바다에서 건졌다.",
+    "recap": "공중 충돌, 수소폭탄 4개 낙하",
     "image_queries": [
      "Palomares 1966 B-52 hydrogen bomb",
      "Palomares Spain village",
      "Mediterranean Sea search recovery bomb 1966",
-     "Operation Chrome Dome B-52",
+     "aerial refueling collision B-52 KC-135",
      "plutonium contamination soil Spain",
-     "Palomares street memorial"
+     "Palomares street memorial",
+     "US Navy submarine search Mediterranean 1966",
+     "Spanish fisherman boat Mediterranean",
+     "Almeria Spain coast",
+     "soil sampling radiation cleanup"
     ],
     "angle": "직접 입력",
     "locked": true,
-    "mood": "suspense",
+    "mood": "tense",
     "reuse_from": 1056,
-    "title_en": "Palomares: the hydrogen bomb lost at sea"
+    "title_en": "Palomares 1966: four bombs fell"
    },
    {
-    "title": "미사일 5발 경보",
-    "narration": "그리고 1983년, 이번에는 기계가 아니라 판단이 문제였습니다. 1983년 9월 26일, 소련의 조기경보 시스템 오코는 미국이 쏜 대륙간탄도미사일 1발을 감지했습니다. 곧이어 4발이 더 있다고 보고했습니다. 당시 소련 규정은 경보가 들어오면 즉시 미국에 핵 반격을 하도록 되어 있었습니다. 모스크바 근교 세르푸호프 15 벙커에서 근무하던 스타니슬라프 페트로프 중령은 이 경보를 곧바로 상부에 올리지 않고 추가 증거를 기다리기로 결정했습니다. 조사 결과 경보를 낸 것은 위성 경보 시스템의 오작동이었습니다. 핵 전문가 브루스 블레어는 이 사건을 우연히 핵전쟁에 가장 가까이 다가간 순간이라고 평가했습니다. 그는 당시 소련이 작은 실수와 사고에도 매우 취약한 일촉즉발의 경계 상태였다고 말했습니다.",
+    "title": "오작동한 핵 경보",
+    "narration": "그런 경보가 실제로 울린 적이 있습니다. 1983년 9월 26일 새벽, 모스크바 근교 세르푸호프 15 벙커에서 소련의 조기경보 위성 시스템 오코가 미사일 경보를 울렸습니다. 미국이 쏜 대륙간탄도미사일 1발, 곧이어 4발이 더 날아온다는 보고였습니다. 하필 3주 전 소련이 대한항공 여객기를 격추해 269명이 숨진 직후라, 미소 관계가 극도로 날카로웠기 때문에 더 위험한 순간이었습니다. 규정은 분명했습니다. 경보가 들어오면 곧바로 미국에 핵 반격을 하는 것이었습니다. 당직 장교 스타니슬라프 페트로프 중령은 이 경보를 상부에 올리지 않고 기다리기로 했습니다. 진짜 전면 공격이라면 미사일이 겨우 5발일 리 없다고 봤고, 지상 레이더에는 아무것도 잡히지 않았기 때문입니다. 미사일은 오지 않았습니다. 조사 결과, 위성이 구름 꼭대기에 반사된 햇빛을 미사일 발사로 착각한 것이었습니다. 핵 전문가 브루스 블레어는 이 사건을 우연히 핵전쟁에 가장 가까이 다가간 순간이라고 평가했습니다. 기계는 틀렸고, 그 틀린 답을 믿지 않은 사람이 한 명 있었습니다.",
     "keywords": [
      {
-      "sentence": 1,
+      "sentence": 2,
       "text": "오코 경보",
       "en": "Oko alert"
      },
      {
-      "sentence": 4,
+      "sentence": 7,
       "text": "기다린 한 장교",
       "en": "the officer who waited"
      }
     ],
     "kw_manual": true,
-    "recap": "위성 경보 오작동 앞에서 한 장교가 상부 보고를 미루고 기다렸다.",
+    "recap": "오작동 경보, 한 사람이 기다림",
     "image_queries": [
      "Soviet early warning satellite Oko",
      "Serpukhov-15 bunker",
      "Soviet nuclear command console",
      "Stanislav Petrov",
      "Cold War 1983 tension",
-     "Soviet missile attack warning display"
+     "Soviet missile attack warning display",
+     "Moscow 1983 night",
+     "satellite orbiting earth",
+     "radar screen operator Cold War",
+     "sunlight reflecting clouds high altitude"
     ],
     "angle": "직접 입력",
     "locked": true,
-    "mood": "climax",
+    "mood": "tense",
     "reuse_from": 1054,
-    "title_en": "Five missiles on the screen: Petrov"
+    "title_en": "1983: the false alarm"
    }
-  ]
+  ],
+  "intro_text": "1961년, 미국 노스캐롤라이나 농지에 수소폭탄 두 개가 떨어졌습니다. 히로시마 원폭의 250배가 넘는 위력이었고, 터지기까지 남은 안전장치는 스위치 단 하나였습니다. 냉전 때 미국과 소련은 핵을 언제든 쏠 수 있도록 늘 곁에 두려 했습니다. 하늘에는 핵폭탄을 실은 폭격기를 하루 종일 띄웠고, 핵으로 나는 미사일까지 만들려 했으며, 땅에서는 병사에게 핵포를 맡기려 했습니다. 이 영상은 핵을 대기시킨 대가로 터질 뻔한 다섯 장면을 따라갑니다. 먼저 핵을 어디까지 끌고 갔는지 두 가지를 보고, 이어서 실제로 하늘에서 떨어진 수소폭탄 두 건과 잘못 울린 경보 한 건을 봅니다. 끝까지 보면, 핵전쟁을 막은 것이 무엇이었는지 알게 됩니다.",
+  "outro_text": "다섯 장면을 이어 보면 하나의 이야기가 됩니다. 냉전의 미국과 소련은 핵을 언제든 쏠 수 있게 곁에 두려 했고, 하늘에는 핵 미사일과 폭격기를, 땅에는 병사의 핵포를 두려 했습니다. 준비가 길어질수록 사고도 쌓였습니다. 골즈버러에서는 스위치 하나가 마지막 선을 지켰고, 팔로마레스에서는 폭탄이 터지지 않은 덕에 오염에서 그쳤습니다. 그리고 마지막 순간 핵전쟁을 가른 것은 장치가 아니라, 경보를 의심하고 기다린 사람 한 명의 판단이었습니다. 스위치 하나가 남았던 그날부터 한 사람이 기다린 그 새벽까지, 핵을 막아 낸 것은 늘 아슬아슬한 한 줄이었습니다.",
+  "thumb": {
+   "banner": "냉전, 핵을 늘 대기시킨 대가",
+   "big": "스위치 하나 남았던 날",
+   "count": "터질 뻔한 5장면"
+  },
+  "video_title": "핵을 하늘에, 병사 손에 둔 냉전 — 터질 뻔한 5장면"
  }
 }

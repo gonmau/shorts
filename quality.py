@@ -358,6 +358,7 @@ def stage_scenario(it, llm):
 - 비트 하나는 한국 시청자 눈에 어떻게 낯선지/무엇이 놀라운지 관점을 넣는 문장(role=lens, 사실 주장 없이 관점만 → claim_ids는 빈 배열).
 - 마지막(role=close)은 여운이 남는 한 문장. 구독·좋아요 요청 금지.
 - 각 비트의 claim_ids 는 위 사실 id 만 사용(lens 제외).
+- 사건이라면 비트 하나는 '왜 그런 일을 했나/벌어졌나(동기·두려움)'를 설명합니다. 마지막 비트는 첫 비트가 연 궁금증의 답으로 닫습니다.
 JSON만 출력: {{"beats": [{{"role": "hook|context|detail|turn|lens|payoff|close", "claim_ids": ["c1"], "note": "이 문장에서 할 말(15자 이상)"}}]}}"""
     res = llm.ask("당신은 쇼츠 시나리오 작가입니다. JSON만 출력합니다.", prompt, 1800, lambda t: jparse(t), temperature=0.5)
     if not res:

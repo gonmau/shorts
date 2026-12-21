@@ -108,6 +108,11 @@ def _prompt(item, ev, angle, k, n, prev, minutes, instruction, en, style="topic"
     ins = (f"\n- Editor's extra instruction (follow it): {instruction}" if en else f"\n- 편집자 추가 지시 (반드시 반영): {instruction}") if instruction else ""
     story_en = ("\n- STORY MODE: this is ONE continuous story, not a fact list. Keep a single thread, name a concrete scene, person-less but vivid detail, and leave one open question that the next section answers. Avoid 'first/second/third' listing." if style == "story" else "")
     story_ko = ("\n- 서사 모드: 사실 나열이 아니라 하나의 이야기 줄기로 씁니다. 구체적인 장면과 감각적 디테일을 넣고, 첫 섹션에서 던진 궁금증을 마지막에 풀며, 각 섹션 끝은 다음이 궁금해지는 한 줄로 끝내세요. '첫째, 둘째' 식 나열 금지." if style == "story" else "")
+    try:
+        import story_craft as _sc
+        _craft = _sc.longform_block("section")
+    except Exception:
+        _craft = ""
     if en:
         return f"""You write section {k} of {n} of ONE long YouTube video (a deep dive on a single subject) for the channel "Korea A to Z".
 Subject: {topic} (country/place: {country})
@@ -145,7 +150,7 @@ Return pure JSON only:
 - keywords: 핵심만 2~3개(최대 4개), 화면에 띄울 짧은 문구(14자 이내)와, 그 말이 나오는 문장 번호(1부터).
 - title_en: 소제목의 영어 번역(40자 이내). keywords 의 en: 각 문구의 짧은 영어 번역(30자 이내). 화면에 한글 밑 작은 글씨로 들어갑니다.
 - image_queries: 장면 순서에 맞는 서로 다른 영어 스톡사진 검색어 정확히 {nq}개 (2~5단어, 구체적이고 다양하게). 브랜드/특정 인물 금지.
-- recap: 이 섹션 한 줄 요약 (30자 이내).{story_ko}{ins}
+- recap: 이 섹션 한 줄 요약 (30자 이내).{story_ko}{_craft}{ins}
 순수 JSON만 출력:
 {{"title":"...","title_en":"...","narration":"...","keywords":[{{"sentence":1,"text":"...","en":"..."}}],"image_queries":["..."],"recap":"..."}}"""
 
@@ -392,6 +397,14 @@ def materialize(src, data):
     """섹션마다 가상 소재를 facts_db.json 끝에 붙인다 -> (새 번호 목록). 롱폼 대본(잠금)도 같이 저장."""
     import longform_script as LS
     cleanup()
+    try:   # 이야기 구조 점검 (경고만 출력)
+        import story_craft as _sc
+        _iss = _sc.check_longform(data.get("video_title", ""), data.get("intro_text", ""), data["sections"], data.get("outro_text", ""))
+        for _w, _m in _iss:
+            print(f"    [이야기 점검] {_w}: {_m}", flush=True)
+        if not _iss: print("    [이야기 점검] 통과", flush=True)
+    except Exception as e:
+        print(f"    [이야기 점검] 실패: {type(e).__name__}: {e}", flush=True)
     try:   # 저장소(deep_img)에 보관된 이미지를 먼저 되살려 이어서 만든다
         import deep_persist
         deep_persist.restore(src)
