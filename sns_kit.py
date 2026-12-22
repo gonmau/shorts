@@ -53,14 +53,21 @@ def teaser_cut(video, narration):
     srt = os.path.splitext(video)[0] + ".srt"
     cut = None
     if os.path.exists(srt):
-        key = re.sub(r"\s", "", sents[turn])[:6]
+        cues = []
         for blk in open(srt, encoding="utf-8").read().split("\n\n"):
             ln = blk.strip().split("\n")
-            if len(ln) >= 3 and key in re.sub(r"\s", "", "".join(ln[2:])):
-                h, m, sec = ln[1].split(" --> ")[0].replace(",", ".").split(":"); cut = int(h) * 3600 + int(m) * 60 + float(sec); break
+            if len(ln) >= 3 and "-->" in ln[1]:
+                h, m, sec = ln[1].split(" --> ")[0].replace(",", ".").split(":")
+                cues.append((int(h) * 3600 + int(m) * 60 + float(sec), re.sub(r"\s", "", "".join(ln[2:]))))
+        flat = "".join(c[1] for c in cues); key = re.sub(r"\s", "", sents[turn])[:8]; pos = flat.find(key)
+        if pos >= 0:
+            acc = 0
+            for t0, tx in cues:
+                if acc + len(tx) > pos: cut = t0; break
+                acc += len(tx)
     if cut is None:
         tot = sum(len(t) for t in sents); cut = dur * sum(len(t) for t in sents[:turn]) / max(tot, 1)
-    return max(12, min(cut - 0.3, 40, dur))
+    return max(6, min(cut - 0.15, 40, dur))
 
 
 def short_kit(idx, out, work):
