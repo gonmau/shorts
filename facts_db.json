@@ -115841,7 +115841,7 @@
     "confidence": "source",
     "created_at": "2026-12-09T20:43:37+00:00",
     "narration": "스페인 부뇰의 토마토 싸움에서는 2015년에만 약 145,000킬로그램의 토마토가 던져졌습니다. 라 토마티나는 매년 8월 마지막 수요일에 열립니다. 그런데 이 축제는 1950년대 초 프랑코 정권에 의해 금지됐습니다. 시민들이 시위를 하고 체포까지 당한 끝에야 다시 허용됐습니다. 토마토는 던지기 전에 부드럽게 으깨야 하는데, 부상을 막으려는 규정입니다. 싸움은 보통 1시간 정도 이어지고, 끝나면 소방차가 물을 뿌려 거리와 광장을 씻어냅니다. 전날에는 긴 기름진 기둥을 올라가 햄을 떨어뜨리는 '팔로 하손' 행사가 열립니다. 2013년부터는 티켓제로 바뀌어 참가자가 20,000명으로 제한됩니다. 한때 금지당했던 토마토 싸움이, 이제는 입장권이 있어야 들어갈 수 있는 축제가 됐습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": false,
     "curate_score": 9,
@@ -115890,7 +115890,8 @@
       "fire truck hosing street Buñol",
       "palo jabón ham pole climbing",
       "La Tomatina ticket wristband",
-      "La Tomatina participants red street"
+      "La Tomatina participants red street",
+      "La Tomatina"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -115902,7 +115903,145 @@
     ],
     "note": "기존 소재와 중복 — 제작 금지",
     "narration_original": "2015년 라 토마티나에서는 무려 145,000 kg의 토마토가 던져졌습니다. 이 축제는 스페인 부뇰에서 매년 8월 마지막 수요일에 열리는 전통 행사입니다. 1950년대 초 프랑코 정권이 금지했지만 시민들의 시위와 체포 끝에 다시 허용되었습니다. 2002년 스페인 관광부가 라 토마티나를 국제 관광객 관심 축제로 지정했습니다. 그런데 축제 전날에는 ‘팔로 하손’이라는 긴 기름진 기둥을 올라가 햄을 떨어뜨리는 독특한 행사가 열립니다. 전투는 보통 1시간 정도 지속되고, 이후 소방차가 물을 뿌려 거리와 광장을 깨끗이 씻어냅니다. 2013년부터는 티켓제로 전환돼 참가 인원이 20,000명으로 제한되어 안전하게 즐길 수 있습니다.",
-    "story_rewrite": "2026-12-22 직접 재작성"
+    "story_rewrite": "2026-12-22 직접 재작성",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1024_스페인_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1024_스페인_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of Buñol town square in summer, thousands of participants in colorful clothing tossing massive piles of ripe red tomatoes into the air, seen from above with the town's historic church roof in the background.",
+      "A panoramic shot from the edge of the town's main street, crowds of people seen from behind hurling tomatoes, the sun low in the sky casting long shadows over the cobblestones, with a distant mountain range beyond.",
+      "An early morning scene of Buñol plaza on the last Wednesday of August, empty streets lined with banners and tomato crates awaiting the festival, the sky bright and clear.",
+      "A black‑and‑white stylized street scene from the 1950s showing police barricades and signs forbidding gatherings, with a somber crowd of silhouetted protesters outside a municipal building in Buñol.",
+      "A dramatic low‑angle view of a line of protestors marching forward, police in uniform forming a barrier, and a few figures being led away in handcuffs, the town hall looming behind them.",
+      "A close‑up wide shot of a wooden table piled with tomatoes being gently mashed with a large wooden pestle, steam rising, and safety signs posted nearby, set in an open-air market stall.",
+      "A twilight view of the plaza after the tomato fight, fire trucks spraying water jets across the streets, the red‑stained ground glistening, with lanterns lighting the scene and crowds beginning to disperse.",
+      "A high‑angle view of a towering greasy pole erected in a festival arena, participants climbing from the ground, a large ham suspended at the top, with spectators watching from the surrounding stands.",
+      "A modern overhead shot of a ticket booth with a digital counter showing 20,000 entries, a line of eager participants waiting, and the town’s iconic clock tower in the background.",
+      "A dusk scene of the Buñol plaza gated with a velvet rope and a ticket checkpoint, illuminated signs indicating entry only with a pass, and a distant view of the tomato‑smeared streets beyond the fence."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of Buñol town square in summer, thousands of participants in colorful clothing tossing massive piles of ripe red tomatoes into the air, seen from above with the town's historic church roof in the background.",
+      "",
+      "",
+      "A black‑and‑white stylized street scene from the 1950s showing police barricades and signs forbidding gatherings, with a somber crowd of silhouetted protesters outside a municipal building in Buñol.",
+      "",
+      "",
+      "A twilight view of the plaza after the tomato fight, fire trucks spraying water jets across the streets, the red‑stained ground glistening, with lanterns lighting the scene and crowds beginning to disperse.",
+      "",
+      "A modern overhead shot of a ticket booth with a digital counter showing 20,000 entries, a line of eager participants waiting, and the town’s iconic clock tower in the background."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of Buñol town square in summer, thousands of participants in "
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "antoniollerena",
+        "page": "https://pixabay.com/photos/woman-parade-moors-and-christians-7767045/",
+        "id": 7767045
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "WikimediaImages",
+        "page": "https://pixabay.com/photos/pesetas-coins-spain-money-currency-836080/",
+        "id": 836080
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A black‑and‑white stylized street scene from the 1950s showing police barricades"
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "mailanmaik",
+        "page": "https://pixabay.com/photos/market-lamps-light-person-hoi-an-2494520/",
+        "id": 2494520
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "AndrzejRembowski",
+        "page": "https://pixabay.com/photos/fire-brigade-fire-hose-fire-truck-4208077/",
+        "id": 4208077
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A twilight view of the plaza after the tomato fight, fire trucks spraying water "
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "flydime",
+        "license": "CC BY-SA 2.0",
+        "title": "La Tomatina Spain.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Tomatina_Spain.jpg",
+        "id": "c:16303597"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern overhead shot of a ticket booth with a digital counter showing 20,000 e"
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "davidd from Waialua, Oahu, Hawaii, USA",
+        "license": "CC BY 2.0",
+        "title": "La Tomatina souvenir display (2006).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Tomatina_souvenir_display_(2006).jpg",
+        "id": "c:18146502"
+      }
+    ],
+    "image_queries_done": [
+      "La Tomatina Buñol tomato fight crowd",
+      "La Tomatina festival August Spain",
+      "Franco regime Spain 1950s",
+      "Spain 1950s protest arrest crowd",
+      "crushed tomatoes street festival",
+      "fire truck hosing street Buñol",
+      "palo jabón ham pole climbing",
+      "La Tomatina ticket wristband",
+      "La Tomatina participants red street",
+      "La Tomatina"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "puuikibeach",
+        "license": "CC BY 2.0",
+        "title": "Two men preparing greasy pole for La Tomatina festival.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Two_men_preparing_greasy_pole_for_La_Tomatina_festival.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "flydime",
+        "license": "CC BY-SA 2.0",
+        "title": "La Tomatina Spain.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Tomatina_Spain.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1024_스페인.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1024_스페인.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "dPcVA6fImQk",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-22T15:34:31.794807+09:00"
   },
   {
     "country": "아르헨티나",
