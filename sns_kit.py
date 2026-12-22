@@ -50,7 +50,7 @@ def short_kit(idx, out, work):
     if not yid: return f"## 쇼츠 {idx}\n(유튜브 업로드 기록 없음 — 건너뜀)\n"
     url = f"https://www.youtube.com/shorts/{yid}"
     title = f"{f.get('title_line1','')} {f.get('title_line2','')}".strip()
-    hook = first_sentence(f.get("hook") or f.get("narration"))
+    hook = first_sentence(f.get("narration") or f.get("hook"))
     post = f"{hook}\n\n{tags(f,2)}".strip()
     if x_len(post) > 270: post = f"{title}\n\n{tags(f,2)}".strip()
     reply = f"전체 이야기는 유튜브에서 ▶ {url}"
