@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22 06:17",
- "channel_videos": 306,
- "normal": 242,
+ "updated": "2026-12-23 04:37",
+ "channel_videos": 310,
+ "normal": 246,
  "rap": 30,
  "both": 26,
  "privacy": {
-  "public": 266,
+  "public": 270,
   "private": 4,
   "?": 4
  },
@@ -1083,7 +1083,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 1,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1107,7 +1107,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 9,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2655,6 +2655,18 @@
    }
   },
   {
+   "idx": 1020,
+   "title": "사막에 새겨진 70마리 동물 그림",
+   "normal": {
+    "idx": 1020,
+    "id": "kK05VScHCbw",
+    "privacy": "public",
+    "date": "2026-12-22",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
    "idx": 1022,
    "title": "부탄 행복지표 도입 2008년 첫 설문",
    "normal": {
@@ -2664,6 +2676,30 @@
     "date": "2026-12-10",
     "views": null,
     "missing": true
+   }
+  },
+  {
+   "idx": 1023,
+   "title": "치즈를 쫓는 사람들 못 잡아도 상품",
+   "normal": {
+    "idx": 1023,
+    "id": "N_FoLVGfDTw",
+    "privacy": "public",
+    "date": "2026-12-22",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1024,
+   "title": "금지됐던 토마토 싸움이 돌아왔다",
+   "normal": {
+    "idx": 1024,
+    "id": "dPcVA6fImQk",
+    "privacy": "public",
+    "date": "2026-12-22",
+    "views": null,
+    "missing": false
    }
   },
   {
@@ -2686,6 +2722,18 @@
     "id": "4Ist0TLNbCk",
     "privacy": "public",
     "date": "2026-12-10",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1028,
+   "title": "1년 중 가장 긴 밤 이란은 수박을 먹는다",
+   "normal": {
+    "idx": 1028,
+    "id": "I21JiWez5aY",
+    "privacy": "public",
+    "date": "2026-12-22",
     "views": null,
     "missing": false
    }
@@ -3173,6 +3221,8 @@
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
+   326,
+   328,
    550,
    919,
    1022,
