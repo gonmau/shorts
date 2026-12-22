@@ -115454,7 +115454,7 @@
     "confidence": "source",
     "created_at": "2026-12-09T09:35:05+00:00",
     "narration": "페루 나스카 사막에는 70여 개가 넘는 동물 그림이 땅에 새겨져 있습니다. 벌새, 거미, 물고기, 콘도르, 원숭이, 도마뱀까지 있고, 전체 선 길이는 1,300킬로미터가 넘습니다. 가장 큰 그림은 길이가 약 370미터입니다. 그런데 만드는 방법은 단순합니다. 붉은 산화철이 덮인 자갈을 10~15센티미터 깊이로 걷어내 아래의 황회색 흙을 드러냈을 뿐입니다. 이 선들은 기원전 500년부터 서기 500년 사이에 만들어졌습니다. 지금까지 남아 있는 건 건조한 고원에 바람이 없는 안정된 기후 때문입니다. 게다가 21세기 들어 드론이 수백 개의 새로운 그림을 찾아냈고, 아직 발견되지 않은 것도 있을 것으로 봅니다. 흙을 걷어낸 단순한 선이 지금도 새로 발견되는 그림이 되고 있습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": false,
     "curate_score": 9,
@@ -115495,7 +115495,8 @@
       "Nazca geoglyph close up ground lines",
       "Nazca pampa aerial view",
       "Nazca lines monkey geoglyph",
-      "Peru dry desert plateau"
+      "Peru dry desert plateau",
+      "Nazca lines"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -115508,7 +115509,152 @@
     "hold_reason": "품질 파이프라인 시험 결과: 검수 점수 7, 대본이 사실 나열형 — 다듬기 전 제작 보류",
     "note": "품질 시험 소재 — 제작 보류",
     "narration_original": "페루 사막에 70여 종의 동물 형태가 거대한 그림으로 새겨져 있습니다. 이 지오글리프 군집은 나스카 사막의 토양 위에 새겨집니다. 선은 10~15 cm 깊이로, 적갈색 코팅 자갈을 제거해 황회색 토양을 드러냅니다. 대부분의 선 폭은 33 cm보다 약간 넓어 눈에 잘 띕니다. 그런데 21세기 드론으로 수백 개의 새로운 지상화가 발견되었습니다. 우리 눈에 익숙한 동물과는 다른, 사막 특유의 기하학적 형태가 신기하게 다가옵니다. 선들은 약 500 m 고도에서 가장 선명하게 보이며, 산기슭에서도 관찰 가능합니다. 건조하고 바람이 없는 고원 기후 덕분에 그림이 자연스럽게 보존됩니다.",
-    "story_rewrite": "2026-12-22 직접 재작성"
+    "story_rewrite": "2026-12-22 직접 재작성",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1020_페루_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1020_페루_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A sweeping aerial view of the Peruvian desert showing dozens of faint, ancient animal geoglyphs etched into the earth, with the sun low on the horizon casting long shadows.",
+      "A distant perspective from a dune ridge looking over a vast network of Nazca lines, each animal figure outlined in contrasting soil tones against the arid landscape.",
+      "A panoramic shot from a high-altitude drone capturing a cluster of hummingbird, spider, fish, condor, monkey, and lizard geoglyphs, their total length stretching over 1,300 kilometers across the desert floor.",
+      "A wide-angle view of the largest Nazca geoglyph, a 370‑meter long figure, clearly visible from above as a precise, geometric shape cut into the ground.",
+      "An overhead scene of workers removing a thin layer of red iron‑oxide stones, revealing the pale yellowish soil beneath, showing the simple technique used to create the lines.",
+      "A side‑profile view of a trench being cleared of red gravel, the freshly exposed light‑colored earth forming a crisp line against the surrounding desert.",
+      "A sunrise illustration of the Nazca desert with faint outlines of lines dating from 500 BC to 500 AD, the ancient markings glowing softly in early light.",
+      "A calm, windless plateau scene at dusk where the preserved Nazca lines lie undisturbed, the stable climate highlighted by a clear, still sky over the arid highlands.",
+      "A modern drone hovering above the desert, its camera capturing newly discovered geoglyphs among the existing lines, emphasizing the ongoing exploration of the site.",
+      "A wide shot of a drone’s flight path over freshly uncovered soil lines, illustrating how simple excavated markings continue to reveal new ancient designs in the desert."
+    ],
+    "ai_prompts_done": [
+      "A sweeping aerial view of the Peruvian desert showing dozens of faint, ancient animal geoglyphs etched into the earth, with the sun low on the horizon casting long shadows.",
+      "",
+      "",
+      "A wide-angle view of the largest Nazca geoglyph, a 370‑meter long figure, clearly visible from above as a precise, geometric shape cut into the ground.",
+      "",
+      "",
+      "A sunrise illustration of the Nazca desert with faint outlines of lines dating from 500 BC to 500 AD, the ancient markings glowing softly in early light.",
+      "",
+      "A modern drone hovering above the desert, its camera capturing newly discovered geoglyphs among the existing lines, emphasizing the ongoing exploration of the site."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping aerial view of the Peruvian desert showing dozens of faint, ancient a"
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "monikawl999",
+        "page": "https://pixabay.com/photos/peru-scribblings-spider-nasca-lines-1177687/",
+        "id": 1177687
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "sgrunden",
+        "page": "https://pixabay.com/photos/nazca-lines-peru-air-floor-5567470/",
+        "id": 5567470
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle view of the largest Nazca geoglyph, a 370‑meter long figure, clearl"
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "monikawl999",
+        "page": "https://pixabay.com/photos/nasca-peru-nasca-plateau-1089342/",
+        "id": 1089342
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "LoggaWiggler",
+        "page": "https://pixabay.com/photos/nasca-nasca-lines-peru-parrot-inka-43228/",
+        "id": 43228
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sunrise illustration of the Nazca desert with faint outlines of lines dating f"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "LoggaWiggler",
+        "page": "https://pixabay.com/photos/nazca-lines-nasca-lines-scribblings-43224/",
+        "id": 43224
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern drone hovering above the desert, its camera capturing newly discovered "
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "title": "Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 46.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_46.JPG",
+        "id": "c:42787842"
+      }
+    ],
+    "image_queries_done": [
+      "Nazca lines hummingbird aerial",
+      "Nazca lines spider geoglyph",
+      "Nazca lines condor",
+      "Nazca desert plateau Peru",
+      "Nazca lines drone discovery new geoglyph",
+      "Nazca geoglyph close up ground lines",
+      "Nazca pampa aerial view",
+      "Nazca lines monkey geoglyph",
+      "Peru dry desert plateau",
+      "Nazca lines"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "title": "Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 49.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_49.JPG",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "PsamatheM",
+        "license": "CC BY-SA 4.0",
+        "title": "04-Nazca Lines-nX-36.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:04-Nazca_Lines-nX-36.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "PsamatheM",
+        "license": "CC BY-SA 4.0",
+        "title": "04-Nazca Lines-nX-54.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:04-Nazca_Lines-nX-54.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1020_페루.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1020_페루.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "kK05VScHCbw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-22T17:40:30.009684+09:00"
   },
   {
     "country": "핀란드",
@@ -115774,7 +115920,7 @@
     "confidence": "source",
     "created_at": "2026-12-09T20:41:25+00:00",
     "narration": "영국 글로스터셔의 경사면에서는 해마다 굴러 내려가는 치즈 휠을 사람들이 쫓아 달립니다. 코퍼스 힐 치즈 굴리기는 브록워스에서 봄 은행 휴일마다 열립니다. 길이 200야드 경사면을 내려가며 쫓는 것은 7~9파운드짜리 더블 글로스터 치즈입니다. 그런데 이 치즈는 사람보다 약 1초 먼저 출발해 높은 속도로 굴러 내려가서, 관중을 넘어뜨리거나 다치게 할 수도 있습니다. 규칙도 독특합니다. 가장 먼저 결승선에 들어온 사람은 치즈를 잡을 필요가 없고, 못 잡아도 그 치즈를 상으로 받습니다. 첫 서면 기록은 1836년 6월 9일 베로우스 워체스터 저널에 실렸고, 전통이 600년 전까지 거슬러 올라간다는 설도 있습니다. 코로나19로 2020·2021년에는 취소됐다가 2022년 6월 5일에 돌아왔습니다. 잡을 수 없을 만큼 빨리 굴러가는 치즈가, 가장 먼저 내려온 사람의 상품이 됩니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": false,
     "curate_score": 9,
@@ -115815,7 +115961,8 @@
       "Cooper's Hill steep slope runners tumbling",
       "Berrow's Worcester Journal 1836 newspaper",
       "cheese rolling 2022 crowd return",
-      "cheese wheel rolling downhill"
+      "cheese wheel rolling downhill",
+      "Cooper's Hill Cheese-Rolling and"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -115827,7 +115974,150 @@
     ],
     "note": "기존 소재와 중복 — 제작 금지",
     "narration_original": "코퍼스 힐 치즈 굴리기 대회는 200야드 경사면을 내려가 7~9파운드 치즈 휠을 쫓는 것이 핵심입니다. 이 행사는 영국 글로스터셔 브록워스의 코퍼스 힐에서 매년 봄 은행 휴일에 열리는 전통 행사입니다. 위험도가 낮아 미성년자도 자유롭게 참여할 수 있습니다. 그런데 치즈는 약 1초 앞서 출발해 높은 속도로 굴러 관중을 넘어뜨리거나 다칠 위험이 있습니다. 그래서 첫 번째로 결승선에 도착한 사람은 치즈를 잡지 못해도 그 치즈 자체를 승리 상으로 받습니다. 코로나19 팬데믹으로 2020·2021년은 취소됐지만 2022년 6월 5일에 성공적으로 복귀했습니다. 첫 번째 서면 기록은 1836년 6월 9일 베로우스 워체스터 저널에 실려 역사의 깊이를 보여줍니다.",
-    "story_rewrite": "2026-12-22 직접 재작성"
+    "story_rewrite": "2026-12-22 직접 재작성",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1023_영국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1023_영국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of the steep green hill in Gloucestershire, England, with dozens of colorful spectators lining the slope as a large round cheese rolls down the hill during a spring bank holiday.",
+      "From a low angle behind the crowd, the hill at Cooper's Hill shows a line of people in traditional British summer clothing sprinting downhill, the cheese wheel visible ahead, under a bright blue sky.",
+      "A panoramic shot of the 200-yard gradient of Cooper's Hill, focusing on the massive double Gloucester cheese, 7 to 9 pounds, tumbling fast while a sea of tiny figures chase it from a distance.",
+      "A side view from the hill's midpoint captures the cheese wheel mid‑roll, with a blur of runners in the background and the historic stone walls of the hill framing the scene.",
+      "A dynamic wide shot from the hilltop looking down shows the cheese launching ahead of the runners, a few spectators tumbling over the grassy slope as it speeds past.",
+      "A distant view of the finish line at the bottom of the hill, where a lone runner crosses first, arms raised, while the cheese rolls past unnoticed, the crowd cheering from the sidelines.",
+      "From behind the winning runner, the camera looks toward the finish banner as the cheese continues rolling past, emphasizing the runner's triumph without needing to catch the cheese.",
+      "An old‑style sepia illustration‑like scene depicting a 19th‑century newspaper office with a hand‑written article dated June 9, 1836, referencing the cheese‑rolling tradition, surrounded by vintage printing equipment.",
+      "A modern empty hilltop scene in early summer 2022, with a lone cheese wheel placed at the top, signs indicating the event's return after COVID‑19 cancellations, and a clear sky suggesting anticipation.",
+      "A wide-angle view of the hill’s base showing the victorious runner standing beside the stopped cheese, the crowd gathered around, and the cheese being lifted as a trophy, all under festive banners."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of the steep green hill in Gloucestershire, England, with dozens of colorful spectators lining the slope as a large round cheese rolls down the hill during a spring bank holiday.",
+      "",
+      "",
+      "A side view from the hill's midpoint captures the cheese wheel mid‑roll, with a blur of runners in the background and the historic stone walls of the hill framing the scene.",
+      "",
+      "",
+      "From behind the winning runner, the camera looks toward the finish banner as the cheese continues rolling past, emphasizing the runner's triumph without needing to catch the cheese.",
+      "",
+      "A modern empty hilltop scene in early summer 2022, with a lone cheese wheel placed at the top, signs indicating the event's return after COVID‑19 cancellations, and a clear sky suggesting anticipation."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the steep green hill in Gloucestershire, England, with doz"
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/gloucestershire-england-107520/",
+        "id": 107520
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "PublicDomainPictures",
+        "page": "https://pixabay.com/photos/cheese-wheels-wheels-of-cheese-2785/",
+        "id": 2785
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view from the hill's midpoint captures the cheese wheel mid‑roll, with a "
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "Wounds_and_Cracks",
+        "page": "https://pixabay.com/photos/cheese-grater-grated-grated-cheese-8379082/",
+        "id": 8379082
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "NickyPe",
+        "page": "https://pixabay.com/photos/rails-mountains-forest-trees-8268290/",
+        "id": 8268290
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From behind the winning runner, the camera looks toward the finish banner as the"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "Emilia_Baczynska",
+        "page": "https://pixabay.com/photos/pizza-dough-pizza-italian-pizza-3751466/",
+        "id": 3751466
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern empty hilltop scene in early summer 2022, with a lone cheese wheel plac"
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "ClickerHappy",
+        "page": "https://pixabay.com/photos/hills-blue-sky-clouds-farmlands-2165759/",
+        "id": 2165759
+      }
+    ],
+    "image_queries_done": [
+      "Cooper's Hill cheese rolling race",
+      "Brockworth Gloucestershire hill",
+      "Double Gloucester cheese wheel",
+      "cheese rolling crowd spectators",
+      "cheese rolling winner holding cheese",
+      "Cooper's Hill steep slope runners tumbling",
+      "Berrow's Worcester Journal 1836 newspaper",
+      "cheese rolling 2022 crowd return",
+      "cheese wheel rolling downhill",
+      "Cooper's Hill Cheese-Rolling and"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "michael warren from Bristol, UK",
+        "license": "CC BY 2.0",
+        "title": "Cheese Rolling 2006 - Dionne Carter leading the Ladies downhill race.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cheese_Rolling_2006_-_Dionne_Carter_leading_the_Ladies_downhill_race.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Dave Farrance",
+        "license": "CC BY-SA 3.0",
+        "title": "A race at the Cooper's Hill Cheese Rolling and Wake, on Cooper's Hill, Brockworth, Glouces",
+        "page": "https://commons.wikimedia.org/wiki/File:A_race_at_the_Cooper%27s_Hill_Cheese_Rolling_and_Wake,_on_Cooper%27s_Hill,_Brockworth,_Gloucestershire,_on_27_May_2013.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Pete Verdon",
+        "license": "Public domain",
+        "title": "A view from the top of Cooper's Hill, Gloucestershire, on 3 October 2005.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:A_view_from_the_top_of_Cooper%27s_Hill,_Gloucestershire,_on_3_October_2005.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1023_영국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1023_영국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "N_FoLVGfDTw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-22T17:42:08.610732+09:00"
   },
   {
     "country": "스페인",
@@ -116508,7 +116798,7 @@
     "confidence": "source",
     "created_at": "2026-12-09T23:00:52+00:00",
     "narration": "이란에는 1년 중 가장 긴 밤에 가족이 모여 밤새 시를 읽고 석류와 수박을 먹는 풍습이 있습니다. 이 '얄다 밤'은 겨울이 시작되는 동지의 밤입니다. 사람들은 빨간 석류와 수박을 꼭 상에 올립니다. 그 붉은색이 새벽의 붉은 빛과 생명의 빛을 상징하기 때문입니다. 가장 어두운 밤을 붉은 과일로 견디는 셈입니다. 하페즈 같은 시인의 시를 읽으며 먹고 마시고, 해가 뜨기를 기다립니다. 그런데 이 풍습은 아주 오래됐습니다. 기원전 502년 다리우스 1세 때부터 아케메네스 제국의 공식 달력에 들어 있었습니다. 지금의 풍습 중 상당수도 그때와 거의 변함이 없습니다. 이름 '얄다'는 '출생'을 뜻하는 말에서 왔으니, 가장 긴 밤은 어둠의 끝에서 새로 태어날 빛을 기다리는 밤입니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -116557,7 +116847,8 @@
       "winter solstice sunrise",
       "Persepolis Achaemenid Empire",
       "Darius the Great relief Persepolis",
-      "Yalda celebration Iran table"
+      "Yalda celebration Iran table",
+      "Yalda Night"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -116578,7 +116869,150 @@
       "flags": []
     },
     "narration_original": "이란에서는 1년 중 가장 길고 어두운 밤에 가족이 모여 시를 읽고 석류와 수박을 먹습니다. 이 '얄다 밤'은 겨울이 시작되는 동지 무렵의 밤입니다. 친구와 가족이 모여 먹고 마시며 하페즈 같은 시인의 시를 읽습니다. 과일과 견과류를 먹는데, 특히 석류와 수박이 중요합니다. 그 빨간색이 새벽의 붉은 빛과 생명의 빛을 상징하기 때문입니다. 이름 '얄다'는 시리아 기독교인에게서 빌려 온 말로, 탄생을 뜻합니다. 그런데 이 풍습은 아주 오래됐습니다. 기원전 502년부터 고대 이란 아케메네스 제국의 공식 달력에 들어 있었습니다. 지금의 풍습 중 상당수도 그 시대와 달라지지 않았습니다. 다른 이름인 '칠라'는 겨울 석 달 중 첫 마흔 날이 시작되는 밤이라는 뜻에서 나왔습니다.",
-    "story_rewrite": "2026-12-22 직접 재작성"
+    "story_rewrite": "2026-12-22 직접 재작성",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1028_이란_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1028_이란_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A twilight courtyard in a traditional Iranian village, families gathered around low tables laden with pomegranates and watermelons, elders reading poetry aloud while children sit on rugs, the scene captured from a low angle showing the glowing lanterns.",
+      "A snowy mountain village at the winter solstice, the sky deep indigo, silhouettes of houses with smoke rising, a lone figure lighting a fire in the central square, viewed from a high aerial perspective.",
+      "An ornate banquet hall interior with long wooden tables covered in red pomegranates and watermelons, the fruit arranged in symmetrical patterns, captured from a side view that emphasizes the vibrant colors against dark stone walls.",
+      "A sunrise over a desert oasis, the first light painting the sky crimson, reflecting off a shallow pool surrounded by bowls of red fruit, seen from a wide panoramic angle highlighting the contrast of darkness and emerging light.",
+      "A dimly lit garden at night, families huddled under a canopy of lanterns, holding bowls of red fruit, the scene framed from behind their shoulders to show the perseverance against darkness.",
+      "An ancient stone pavilion beside a river, a poet's scroll unfurled on a stand, people sipping tea and eating fruit, the camera positioned low to capture the rising sun's first rays over the water.",
+      "A historic illustration style mural on a palace wall depicting a centuries‑old Yalda celebration, with stylized figures in flowing robes, viewed from a slight upward angle to emphasize the timelessness of the tradition.",
+      "A reconstructed Achaemenid palace courtyard, stone columns and reliefs, a ceremonial calendar stone inscribed with the year 502 BC, lit by torches, captured from a wide angle showing the grandeur of the empire.",
+      "A modern Iranian living room with traditional décor, a family arranging pomegranates and watermelons on a low table, the setting mirrors an ancient scene, shot from a corner to show continuity across eras.",
+      "A symbolic night sky over a quiet hillside, the longest night fading into dawn, a single lantern rising like a newborn star, captured from a distant viewpoint to convey hope and rebirth."
+    ],
+    "ai_prompts_done": [
+      "A twilight courtyard in a traditional Iranian village, families gathered around low tables laden with pomegranates and watermelons, elders reading poetry aloud while children sit on rugs, the scene captured from a low angle showing the glowing lanterns.",
+      "",
+      "",
+      "A sunrise over a desert oasis, the first light painting the sky crimson, reflecting off a shallow pool surrounded by bowls of red fruit, seen from a wide panoramic angle highlighting the contrast of darkness and emerging light.",
+      "",
+      "",
+      "A historic illustration style mural on a palace wall depicting a centuries‑old Yalda celebration, with stylized figures in flowing robes, viewed from a slight upward angle to emphasize the timelessness of the tradition.",
+      "",
+      "A modern Iranian living room with traditional décor, a family arranging pomegranates and watermelons on a low table, the setting mirrors an ancient scene, shot from a corner to show continuity across eras."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A twilight courtyard in a traditional Iranian village, families gathered around "
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "stevepb",
+        "page": "https://pixabay.com/photos/light-lamp-bedside-lamp-465350/",
+        "id": 465350
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "StarFlames",
+        "page": "https://pixabay.com/photos/people-joy-smile-holiday-friends-2295052/",
+        "id": 2295052
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sunrise over a desert oasis, the first light painting the sky crimson, reflect"
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "ThoughtCatalog",
+        "page": "https://pixabay.com/photos/tea-time-reading-poetry-leisure-3240766/",
+        "id": 3240766
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "tarotize",
+        "page": "https://pixabay.com/photos/winter-solstice-tree-sun-nature-566380/",
+        "id": 566380
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A historic illustration style mural on a palace wall depicting a centuries‑old Y"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "viarami",
+        "page": "https://pixabay.com/photos/great-wall-of-china-beijing-china-5483516/",
+        "id": 5483516
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern Iranian living room with traditional décor, a family arranging pomegran"
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "Ri_Lens",
+        "page": "https://pixabay.com/photos/fireworks-night-celebration-festive-10444646/",
+        "id": 10444646
+      }
+    ],
+    "image_queries_done": [
+      "Yalda night Iran family",
+      "Yalda night pomegranate watermelon table",
+      "Persian family gathering winter night",
+      "pomegranate red seeds",
+      "Hafez poetry book Persian",
+      "winter solstice sunrise",
+      "Persepolis Achaemenid Empire",
+      "Darius the Great relief Persepolis",
+      "Yalda celebration Iran table",
+      "Yalda Night"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Vfnyos",
+        "license": "CC BY-SA 4.0",
+        "title": "L04vb2pizbcs.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:L04vb2pizbcs.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Mohammadmosalman",
+        "license": "CC0",
+        "title": "Fruits used in yalda at 2017.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Fruits_used_in_yalda_at_2017.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Homaaaa",
+        "license": "CC BY-SA 4.0",
+        "title": "KafBeex a kind of sweet in iran.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:KafBeex_a_kind_of_sweet_in_iran.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1028_이란.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1028_이란.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "I21JiWez5aY",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-22T17:43:48.762761+09:00"
   },
   {
     "country": "영국",
