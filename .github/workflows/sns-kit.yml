@@ -26,6 +26,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - name: ffmpeg 설치
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: 키트 만들기
         run: python sns_kit.py --shorts "${{ inputs.shorts }}" --longform "${{ inputs.longform }}" --clip "${{ inputs.clip }}" --out /tmp/sns_kit
       - name: sns-kit 브랜치에 올리기 (이전 내용은 지움)
