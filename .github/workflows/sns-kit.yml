@@ -1,0 +1,35 @@
+# X·인스타 반자동 게시 키트 (문안 + 영상) 를 만들어 'sns-kit' 브랜치에 올린다 (매번 덮어씀)
+# 수동 실행: Actions > sns-kit > Run workflow
+name: sns-kit
+on:
+  workflow_dispatch:
+    inputs:
+      shorts:
+        description: "쇼츠 소재 번호 (쉼표로 여러 개)"
+        default: ""
+      longform:
+        description: "롱폼 id (쉼표로 여러 개)"
+        default: ""
+      clip:
+        description: "롱폼 하이라이트 길이(초)"
+        default: "75"
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: sns-kit
+  cancel-in-progress: false
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 키트 만들기
+        run: python sns_kit.py --shorts "${{ inputs.shorts }}" --longform "${{ inputs.longform }}" --clip "${{ inputs.clip }}" --out /tmp/sns_kit
+      - name: sns-kit 브랜치에 올리기 (이전 내용은 지움)
+        run: |
+          cd /tmp/sns_kit && git init -q -b sns-kit && git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add -A && git commit -q -m "sns kit" && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git push -q -f origin sns-kit
