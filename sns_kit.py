@@ -44,6 +44,25 @@ def find_short_video(idx, work):
     return None
 
 
+def teaser_cut(video, narration):
+    """반전 문장('그런데/하지만…') 시작 직전 시각(초). SRT가 있으면 그 자막 시작, 없으면 문장 길이 비례 추정, 최소 12초·최대 40초"""
+    sents = re.split(r"(?<=[.!?])\s+", narration.strip())
+    turn = next((k for k, t in enumerate(sents) if k >= 1 and re.search(r"(그런데|하지만|그러나|알고 보니|문제는)", t)), None)
+    dur = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video]).stdout.strip() or 0)
+    if turn is None: return min(25, dur)
+    srt = os.path.splitext(video)[0] + ".srt"
+    cut = None
+    if os.path.exists(srt):
+        key = re.sub(r"\s", "", sents[turn])[:6]
+        for blk in open(srt, encoding="utf-8").read().split("\n\n"):
+            ln = blk.strip().split("\n")
+            if len(ln) >= 3 and key in re.sub(r"\s", "", "".join(ln[2:])):
+                h, m, sec = ln[1].split(" --> ")[0].replace(",", ".").split(":"); cut = int(h) * 3600 + int(m) * 60 + float(sec); break
+    if cut is None:
+        tot = sum(len(t) for t in sents); cut = dur * sum(len(t) for t in sents[:turn]) / max(tot, 1)
+    return max(12, min(cut - 0.3, 40, dur))
+
+
 def short_kit(idx, out, work):
     f = json.load(open("facts_db.json", encoding="utf-8"))[idx]
     yid = f.get("youtube_id")
@@ -53,12 +72,15 @@ def short_kit(idx, out, work):
     hook = first_sentence(f.get("narration") or f.get("hook"))
     post = f"{hook}\n\n{tags(f,2)}".strip()
     if x_len(post) > 270: post = f"{title}\n\n{tags(f,2)}".strip()
-    reply = f"전체 이야기는 유튜브에서 ▶ {url}"
-    ig = f"{hook}\n\n전체 영상은 프로필 링크의 유튜브 {HANDLE} 에서 볼 수 있어요.\n\n{tags(f,5)}"
-    v = find_short_video(idx, work); vname = ""
+    reply = f"결말은 유튜브에서 ▶ {url}"
+    ig = f"{hook}\n\n다음 이야기는 프로필 링크의 유튜브 {HANDLE} 에서 볼 수 있어요.\n\n{tags(f,5)}"
+    v = find_short_video(idx, work); vname = ""; note = ""
     if v:
-        vname = f"short_{idx}.mp4"; shutil.copy(v, os.path.join(out, vname))
-    return (f"## 쇼츠 {idx} — {title}\n영상 파일: {vname or '못 찾음(보관 14일 지남) — 유튜브 스튜디오에서 다운로드'}\n"
+        vname = f"short_{idx}_teaser.mp4"
+        t = teaser_cut(v, f.get("narration", ""))
+        sh(["ffmpeg", "-y", "-i", v, "-t", f"{t:.2f}", "-vf", "fade=t=out:st=%.2f:d=0.4" % max(t - 0.4, 0), "-af", "afade=t=out:st=%.2f:d=0.4" % max(t - 0.4, 0), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-movflags", "+faststart", os.path.join(out, vname)])
+        shutil.copy(v, os.path.join(out, f"short_{idx}_full.mp4")); note = f" (예고편 {t:.0f}초, 전체본은 short_{idx}_full.mp4)"
+    return (f"## 쇼츠 {idx} — {title}\n영상 파일: {vname or '못 찾음(보관 14일 지남) — 유튜브 스튜디오에서 다운로드'}{note}\n"
             f"유튜브: {url}\n\n### X 본문 (영상 첨부) — 글자수 {x_len(post)}/280\n```\n{post}\n```\n"
             f"### X 첫 답글 (링크)\n```\n{reply}\n```\n### 인스타 릴스 캡션\n```\n{ig}\n```\n")
 
