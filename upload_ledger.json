@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23 04:37",
- "channel_videos": 310,
- "normal": 246,
+ "updated": "2026-12-24 04:17",
+ "channel_videos": 311,
+ "normal": 247,
  "rap": 30,
  "both": 26,
  "privacy": {
-  "public": 270,
+  "public": 271,
   "private": 4,
   "?": 4
  },
@@ -1095,7 +1095,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 2,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2759,7 +2759,7 @@
     "privacy": "public",
     "date": "2026-12-10",
     "views": null,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -3217,16 +3217,30 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1076,
+   "title": "핵잠수함의 첫 격침 323명 숨진 순양함",
+   "normal": {
+    "idx": 1076,
+    "id": "71WU-8AreNM",
+    "privacy": "public",
+    "date": "2026-12-23",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
    326,
+   327,
    328,
    550,
    919,
    1022,
    1026,
+   1032,
    1063,
    1068
   ],
