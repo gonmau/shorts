@@ -36,6 +36,10 @@ on:
       redo:
         description: "이미 만든 영상 다시 제작할 DB 번호 (예: 98,99 / 비워두면 안 함)"
         default: ""
+      redo_images:
+        description: "redo 와 함께 켜면 장면 이미지도 처음부터 다시 받음 (이미지 캐시 삭제)"
+        type: boolean
+        default: false
       redo_script:
         description: "대본부터 다시 만들 DB 번호 (예: 101 / 번호 뒤에 !를 붙이면(101!) 대본은 두고 검수 대기열로 되살림 / 비워두면 안 함)"
         default: ""
@@ -180,7 +184,7 @@ jobs:
 
       - name: 영상 다시 제작 대상 되돌리기 (선택)
         if: ${{ env.REDO != '' }}
-        run: python redo_videos.py --indexes "$REDO"
+        run: python redo_videos.py --indexes "$REDO" ${{ github.event.inputs.redo_images == 'true' && '--images' || '' }}
 
       - name: 대본부터 다시 만들 대상 되돌리기 (선택)
         if: ${{ env.REDO_SCRIPT != '' }}

@@ -35,6 +35,28 @@ def revive(db, i):
     print(f"  [{i}] {f.get('country', '')}: 검수 대기열로 되살림 (review.txt에서 직접 고치세요)")
 
 
+IMG_KEYS = ("ai_prompts", "ai_prompts_done", "image_credits", "image_queries_done", "image_source")
+
+
+def reset_images(db, idxs):
+    """장면 이미지를 처음부터 다시 받게 한다: Actions 캐시(img_cache/<번호>)와 visuals 폴더의 장면 파일, 이미지 기록을 지운다 (검색어 image_queries 는 유지)."""
+    import shutil
+    from pathlib import Path
+    from common import visual_dir
+    base = Path(__file__).resolve().parent
+    for i in idxs:
+        if not (0 <= i < len(db)):
+            continue
+        shutil.rmtree(base / "img_cache" / str(i), ignore_errors=True)
+        d = visual_dir(base, i, db[i])
+        for q in (d, d.parent / (d.name + "_clean")):
+            for fp in list(q.glob("scene_*.png")) + list(q.glob("motion_*")) + list(q.glob("motion_src_*")) + list(q.glob("clip_hook.mp4")):
+                fp.unlink(missing_ok=True)
+        for k in IMG_KEYS:
+            db[i].pop(k, None)
+        print(f"  [{i}] 장면 이미지 초기화 (새로 받음)")
+
+
 def redo_script(db, idxs):
     """대본부터 다시: 대본/제목/핵심 문구/검색어/팩트체크/번역/음성/영상 기록을 지우고 소재 단계(verified)로 되돌린다.
     폐기(rejected)된 소재도 다시 시도할 수 있다. 소재(hook/body/twist)는 그대로 둔다."""
@@ -57,6 +79,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--indexes", default="", help="쉼표로 구분한 DB 번호 (예: 98,99)")
     ap.add_argument("--script", action="store_true", help="대본부터 다시 만들기")
+    ap.add_argument("--images", action="store_true", help="장면 이미지도 처음부터 다시 받기")
     args = ap.parse_args()
     toks = [x.strip() for x in args.indexes.replace(" ", "").split(",") if x.strip()]
     idxs = [int(x.rstrip("!")) for x in toks if x.rstrip("!").isdigit()]
@@ -65,6 +88,8 @@ def main():
         print("redo 대상 없음")
         return
     db = load_db()
+    if args.images:
+        reset_images(db, idxs)
     if args.script:
         redo_script(db, idxs)
         save_db(db)
