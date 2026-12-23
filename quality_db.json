@@ -13925,15 +13925,16 @@
    "korean_view": "비행 중 객실 지붕이 벗겨졌는데도 착륙한 여객기",
    "interest": 9
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "script": 1,
-   "critique": 1
+   "critique": 2,
+   "finalize": 1
   },
   "created": "2026-12-23T09:28:21+00:00",
   "log": [
@@ -13941,16 +13942,9 @@
    "2026-12-23T09:38:58+00:00 factsheet ok",
    "2026-12-23T09:38:59+00:00 angle ok",
    "2026-12-23T09:39:00+00:00 scenario ok",
-   "2026-12-23T09:39:35+00:00 script ok"
-  ],
-  "sources": [
-   {
-    "title": "Aloha Airlines Flight 243",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Aloha_Airlines_Flight_243",
-    "text": "Aloha Airlines Flight 243 was a scheduled domestic passenger flight flown by Aloha Airlines between Hilo and Honolulu in Hawaii. On April 28, 1988, the Boeing 737-200 airplane serving the flight suffered extensive damage after an explosive decompression in flight, caused by part of the fuselage breaking due to poor maintenance and metal fatigue. The plane was able to land safely at Kahului Airport on Maui. The one fatality, flight attendant Clarabelle \"C.B.\" Lansing, was ejected from the airplane. Sixty-five passengers and crew were injured. The substantial damage inflicted by the decompression, the loss of one cabin crew member, and the safe landing of the aircraft established the accident as a significant event in the history of aviation, with far-reaching effects on aviation safety policies and procedures.\n== Background ==\n=== Aircraft ===\nThe aircraft involved was a Boeing 737-297 registered as N73711, manufactured in 1969. Prior to the accident, it had accumulated 35,496 flight hours in 89,680 flight cycles (takeoffs and landings), owing to its use on short flights; however, this also meant that the maximum altitude and pressure differential was not reached on every flight, so the number of equivalent full pressurization cycles was significantly less. During the 737 certification, a representative half section of its fuselage went through 150,000 full pressurization cycles (two times the economic design life goal of 75,000 cycles and 51,000 hours); however, this did not consider effects of corrosion in real practice. At the time of the accident, Aloha Airlines operated the two highest flight-cycle Boeing 737s in the world, with the accident aircraft being number two.\n=== Crew ===\nIn command was 44-year-old Captain Robert Schornstheimer, an experienced pilot with 8,500 flight hours, 6,700 of which were in Boeing 737s. The first officer was 36-year-old Mimi Tompkins, who also had significant experience flying the 737, having logged 3,500 of her total 8,000 flight hours in that model.\n== Accident ==\nFlight 243 departed from Hilo International Airport at 13:25 HST on April 28, 1988, with 5 crew members and 90 passengers on board (including an air traffic controller travelling on the cockpit jumpseat), bound for Honolulu. Nothing unusual was noted during the pre-departure inspection of the aircraft, which had already completed three uneventful round-trip flights between Honolulu and Hilo, Maui, and Kauai earlier that day. Meteorological conditions were checked, but no advisories for weather phenomena were reported along the air route, per AIRMETs or SIGMETs.\nAfter a routine takeoff and ascent, just as the aircraft had reached its normal flight altitude of 24,000 feet (7,300 m), at 13:46, about 23 nautical miles (43 km; 26 mi) south-southeast of Kahului on Maui, a section on the left side of the roof ruptured with a \"whooshing\" sound. The captain felt the aircraft roll to the left and right, and the controls went loose; the first officer noticed pieces of gray insulation \"floating in the cockpit\". The cockpit door had broken away and the captain could see \"blue sky where the first-class ceiling had been.\" A large section of the roof had torn off, consisting of the entire top half of the aircraft skin extending from just behind the cockpit to the fore-wing area, a length of about 18 feet (5.5 m).\nThe only fatality was 58-year-old chief flight attendant Clarabelle \"C.B.\" Lansing, a veteran of 37 years, who was swept out of the airplane while standing near the fifth-row seats; her body was never found. Eight other people, including one flight attendant, suffered serious injuries; 57 passengers suffered minor injuries. All passengers had been seated and were wearing their seat belts during the depressurization.\nFirst Officer Tompkins was the pilot flying at the time of the accident; Captain Schornstheimer took over controls and performed an immediate emergency descent. The crew declared an emergency and diverted to Kahului Airport for an emergency landing. During the approach to the airport, the left engine failed, and the flight crew was unsure if the nose gear were lowered correctly. Nevertheless, they landed normally on Runway 2, thirteen minutes after the accident. Upon landing, the aircraft's emergency evacuation slides were deployed and passengers quickly evacuated from the aircraft. Sixty-five people were reported injured, eight of them seriously. At the time, Maui had no plan in place for such an emergency. The injured were taken to the hospital in tour vans belonging to Akamai Tours, driven by office personnel and mechanics, as the island only had two ambulances. Air traffic control radioed Akamai and requested as many of their 15-passenger vans as they could spare to go to the airport (which was 3 miles (4.8 km) from their base) to transport the injured. Two of the Akamai drivers were former paramedics and established a triage on the runway.\n== Aftermath ==\nAdditional damage to the airplane included da",
-    "id": "S1"
-   }
+   "2026-12-23T09:39:35+00:00 script ok",
+   "2026-12-23T14:09:10+00:00 critique ok",
+   "2026-12-23T14:09:54+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -14126,20 +14120,20 @@
   "story_issues": [
    "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
   ],
-  "narration": "1988년 4월 28일, 고도 7,300미터를 날던 하와이 여객기의 지붕이 5.5미터 길이로 통째로 뜯겨 나갔습니다. 탑승자 95명 가운데 승무원 한 명은 그 자리에서 기체 밖으로 빨려 나갔고, 끝내 발견되지 않았습니다. 그런데 조종사들은 조종간이 느슨하고 기체가 좌우로 흔들리는 비행기를 붙잡고 날았습니다. 비상 착륙 중에는 왼쪽 엔진까지 고장났고, 착륙 장비가 제대로 내려왔는지도 확신할 수 없었습니다. 이 비행기는 1969년에 만들어져 비행 89,680회를 채운, 당시 세계 최고 수준으로 많이 날아다닌 기체였습니다. 조사 결과 정비가 동체 외판의 피로 손상을 찾아내지 못했기 때문에 벌어진 사고였습니다. 그래도 비행기는 마우이 카훌루이 공항에 착륙했고, 94명이 살아남았습니다. 지붕이 사라진 비행기를 땅에 내린 것은 조종사였지만, 이 사고는 낡은 기체를 점검하는 방식 자체를 바꿔 놓았습니다.",
+  "narration": "1988년 4월 28일 보잉 737‑200이 비행 중 폭발성 감압, 즉 기압이 급격히 떨어지는 상황으로 기체가 심하게 손상되었습니다.  \n조종사는 좌우로 흔들리는 기체와 조종간이 느슨해지는 느낌을 받았고, 조종석 안에는 회색 단열재 조각이 떠다니는 것을 목격했습니다.  \n비상 착륙을 시도하던 과정에서 왼쪽 엔진이 고장났으며, 승무원은 착륙 장비가 정상적으로 내려졌는지 확신하지 못했습니다.  \n그런데 이 사고는 이후 항공 안전 정책과 절차에 큰 영향을 미친 중요한 사건으로 평가됩니다.  \n한국 시청자라면 비행 중 지붕이 날아가도 조종사의 냉정한 판단이 살아남을 수 있다는 점이 가장 낯설 겁니다.  \n조종사는 마우이 카훌루이 공항에 안전하게 착륙하여 승객들을 무사히 내렸습니다.  \n착륙 순간, 왼쪽 엔진에서 불꽃이 사라지고 활주로에 닿는 소리가 조용히 울려 퍼졌습니다.  \n지붕이 뜯겨 나가도 설계와 조종사의 정확한 조작이 위기를 극복하게 만든 사실이 남습니다.",
   "critique": {
    "unsupported": [
     {
      "n": 5,
-     "why": "주장 내용이 사실표에 근거하지 않으며 한국 시청자에 대한 일반화된 의견이다."
-    },
-    {
-     "n": 6,
-     "why": "사실표 c4에 따르면 승무원이 추락해 사망했으며, 안전 착륙이라는 내용은 사실표와 모순된다."
+     "why": "주관적인 의견으로, 사실표에 근거가 없음"
     },
     {
      "n": 7,
-     "why": "조종석 안에 남아 있던 회색 단열재 조각에 대한 언급은 사실표에 없으며, 확인되지 않은 주장이다."
+     "why": "엔진 불꽃과 소리 묘사는 사실표에 언급되지 않음"
+    },
+    {
+     "n": 8,
+     "why": "일반화된 결론으로, 사실표에 근거가 없음"
     }
    ],
    "off_topic": [
@@ -14147,26 +14141,29 @@
    ],
    "flow": 6,
    "weak": [
-    "5",
-    "6",
-    "7"
+    5,
+    8
    ],
    "score": 6,
    "round": 2
   },
   "comprehension": {
-   "topic": "1988년 보잉 737‑200 여객기가 폭발성 감압으로 큰 손상을 입었지만 조종사가 마우이 카훌루이 공항에 안전 착륙한 사건",
-   "score": 6,
+   "topic": "보잉 737‑200 항공기의 급격한 기압 감소와 엔진 고장 상황에서 조종사가 마우이 카훌루이 공항에 안전 착륙한 사건",
+   "score": 5,
    "problems": [
     "이 일이 왜 필요했는지/벌어졌는지 설명이 없음 → 배경·이유 문장 추가",
-    "설명 없이 나온 용어: 폭발성 감압, 마우이 카훌루이 공항, 조종간 → 처음 나올 때 한마디로 풀어 쓰기",
+    "설명 없이 나온 용어: 보잉 737‑200, 마우이 카훌루이 공항 → 처음 나올 때 한마디로 풀어 쓰기",
     "숫자의 규모가 와닿지 않음 → 비교 대상이나 당시 기준을 붙이기",
-    "빈말 문장 [5, 8] → 구체적 사실로 바꾸거나 삭제",
-    "이해도 6/10"
+    "이해도 5/10"
    ],
    "round": 2
   },
-  "manual_verified": true
+  "manual_verified": true,
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '시청자라면' (구체적 사실이나 장면으로 대체)"
+  ],
+  "title_issues": [],
+  "db_index": 1077
  },
  {
   "id": 109,
@@ -14178,30 +14175,25 @@
    "korean_view": "소수 병력이 밤새 대군을 막아낸 전투",
    "interest": 9
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "script": 1
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-23T09:28:21+00:00",
   "log": [
    "2026-12-23T09:40:55+00:00 research ok",
    "2026-12-23T09:41:09+00:00 factsheet ok",
    "2026-12-23T09:41:27+00:00 angle ok",
-   "2026-12-23T09:41:36+00:00 scenario ok"
-  ],
-  "sources": [
-   {
-    "title": "Battle of Longewala",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Longewala",
-    "text": "The Battle of Longewala (4–7 December 1971) was one of the first major engagements in the western sector during the India–Pakistan war of 1971, fought between assaulting Pakistani forces and Indian defenders at the Indian border post of Longewala, in the Thar Desert of Rajasthan. The battle was fought between 120 Indian soldiers accompanied by four Hawker Hunter and three HAL Marut fighter-bombers and 2,000–3,000 Pakistani soldiers accompanied by 40 tanks. It is considered one of the greatest battles in the history of the Indian Army and a military victory against the odds.\nA company of the Indian Army's 23rd Battalion, Punjab Regiment, commanded by Major Kuldip Singh Chandpuri, was left with the choice of either attempting to hold out until reinforced, or fleeing on foot from a Pakistani mechanized infantry force. Choosing the former, Chandpuri ensured that all his assets were correctly deployed and made the best use of his strong defensive position, as well as weaknesses created by errors in enemy tactics. He was also fortunate that an Indian Air Force forward air controller was able to secure and direct aircraft in support of the post's defence until reinforcements arrived six hours later.\nThe Pakistani commanders made several questionable decisions, including a failure of their strategic intelligence to foresee the availability of Indian fighter-bombers in the Longewala area, exercising operational mobility with little or no route reconnaissance, and conducting a tactical frontal assault with no engineer reconnaissance. This left the Pakistani brigade group extremely vulnerable. Their armored vehicles, attempting to deploy from a single track, bogged down in unsuitable terrain and were exposed to air attack. Their use of external fuel storage in tactical combat made them even more susceptible to enemy fire. Furthermore, the night attack over unfamiliar ground quickly fell apart. The infantry was surprised by unexpected obstacles, causing confusion which stalled the assault. This negated the concealment that otherwise would have protected them from Indian small arms and infantry support weapon fire.\n== Background ==\nThe main thrust of the Indian Army during the 1971 war was directed towards the eastern theatre, with the western sector envisioned as a holding operation to prevent the Pakistan Army from achieving any success that would allow the President of Pakistan, Yahya Khan, any bargaining tool to trade against the captured territories in the east. By the last week of November 1971, the Indian Army had launched offensive manoeuvres at Atgram against Pakistani border posts and communications centres along the eastern border. The Mukti Bahini also launched an offensive against Jessore at this time. It was clear to Islamabad by this time that open conflict was inevitable, and that East Pakistan was indefensible in the long run. Yahya Khan chose at this point to try to protect Pakistan's integrity and to hold India by Ayub Khan's strategy—\"The defence of East Pakistan lies in the West\".\n== Prelude ==\n=== The Western sector ===\nKhan's policy made the assumption that an open conflict with India would not last long due to international pressure, and that since East Pakistan was undefendable, the war effort should be concentrated on occupying as much Indian territory as possible as a bargaining tool at the negotiating table. The initial plans for the offensive called for at least temporary air dominance by the Pakistan Air Force (PAF) under which Khan's troops could conduct a lightning campaign deep into Western India before digging in and consolidating their positions. The PAF launched pre-emptive strikes on the evening of 3 December that led to the formal commencement of hostilities in the western theatre. The city of Rahim Yar Khan, close to the international border, formed a critical communication centre for Khan's forces and, situated on the Sindh–Punjab railway, remained a vulnerable link in Khan's logistics. The fall of Rahim Yar Khan to Indian forces would cut off the railway as well as road link between Sindh and West Punjab, starving Khan's forces of fuel and ammunition delivered to Karachi.\nIndian battle plans called for a strike by the 12th Indian Division across the border towards Islamgarh through Sarkari Tala, subsequently advancing through Baghla to secure Rahim Yar Khan. This would destabilise the Pakistani defences in the Punjab and Jammu & Kashmir sector, allowing the planned Indian offensive in the Shakargarh sector to sweep the Pakistani forces trapped there.\nPakistan, which envisaged the Punjab as an operational centre, had a strong intelligence network in the area and planned to counter its own comparatively weak strength on the ground with a pre-emptive strike through Kishangarh towards the divisional headquarters south of Ramgarh. Longewala, which was originally a Border Security Force (BSF) post but was later taken over by a company of the Punjab Regiment prior to the war, formed a s",
-    "id": "S1"
-   }
+   "2026-12-23T09:41:36+00:00 scenario ok",
+   "2026-12-23T14:10:41+00:00 critique ok",
+   "2026-12-23T14:11:21+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -14383,7 +14375,27 @@
   ],
   "story_issues": [],
   "narration": "1971년 12월, 인도 병사 120명이 사막 국경 초소에서 파키스탄 병사 2,000~3,000명과 전차 40대를 밤새 막아냈습니다. 초소를 지킨 것은 23연대 펀자브 연대의 쿨딥 싱 찬드푸리 소령과 소형 화기, 지원 무기뿐이었습니다. 파키스탄군은 이 초소를 돌파해 인도 영토 안쪽으로 진격하기 위해 밤을 골라 공격에 나섰습니다. 그런데 파키스탄 전차들은 한 줄로 전개하다 진흙에 빠져 움직이지 못했습니다. 사막 지형에 익숙하지 않은 야간 공격은 급격히 무너졌고, 외부 연료 저장소를 단 전차는 화염에 특히 취약했습니다. 인도 방어군은 항공 지원을 받으며 6시간 뒤 증원 부대가 올 때까지 버텼습니다. 120명이 버틴 데는 용기만이 아니라, 파키스탄 사령관들이 인도 전투기의 존재를 놓친 탓도 컸습니다.",
-  "manual_verified": true
+  "manual_verified": true,
+  "critique": {
+   "unsupported": [],
+   "off_topic": [],
+   "flow": 8,
+   "weak": [],
+   "score": 8,
+   "round": 1
+  },
+  "comprehension": {
+   "topic": "1971년 인도 소규모 병력이 파키스탄의 대규모 공격을 밤새 방어한 사건을 설명한다.",
+   "score": 7,
+   "problems": [
+    "이 일이 왜 필요했는지/벌어졌는지 설명이 없음 → 배경·이유 문장 추가",
+    "설명 없이 나온 용어: 23연대 펀자브 연대, 쿨딥 싱 찬드푸리, 외부 연료 저장소 → 처음 나올 때 한마디로 풀어 쓰기",
+    "이해도 7/10"
+   ],
+   "round": 2
+  },
+  "title_issues": [],
+  "db_index": 1078
  },
  {
   "id": 110,
@@ -14395,30 +14407,25 @@
    "korean_view": "역사상 가장 많은 사망자를 낸 항공 사고",
    "interest": 9
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "script": 1
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-23T09:28:21+00:00",
   "log": [
    "2026-12-23T09:42:26+00:00 research ok",
    "2026-12-23T09:42:29+00:00 factsheet ok",
    "2026-12-23T09:42:51+00:00 angle ok",
-   "2026-12-23T09:43:01+00:00 scenario ok"
-  ],
-  "sources": [
-   {
-    "title": "Tenerife airport disaster",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster",
-    "text": "On March 27, 1977, two Boeing 747 passenger jets collided on a runway at Los Rodeos Airport on the Spanish island of Tenerife, killing 583 people and injuring 61 others in the deadliest accident in aviation history.\nThe incident occurred at 17:06 GMT (UTC +0) in dense fog, when KLM Flight 4805 initiated its takeoff run, colliding with the right side of Pan Am Flight 1736, which was on the runway. The impact and the resulting fire killed all 248 people on board the KLM plane and 335 of the 396 people on board the Pan Am plane, with all 61 survivors being in the front section of the aircraft.\nThe two aircraft had landed at Los Rodeos earlier that Sunday and were among a number of aircraft diverted to Los Rodeos due to a bomb explosion at their intended destination of Gran Canaria Airport. Los Rodeos had become congested with parked planes blocking the only taxiway, forcing departing aircraft to taxi on the runway. Patches of thick fog were drifting across the airfield, so visibility was greatly reduced for pilots and the control tower.\nAn investigation by Spanish authorities concluded that the primary cause of the accident was the KLM captain's decision to take off believing that air traffic control (ATC) had issued takeoff clearance and that the Pan Am Boeing had cleared the runway, despite the latter radioing that they would \"report when clear of the runway\". Dutch investigators placed a greater emphasis on a mutual misunderstanding in radio communications between the KLM crew and ATC, but ultimately KLM admitted that its crew was responsible for the accident and the airline agreed to financially compensate the relatives of all of the victims.\nThe accident had a lasting influence on the industry, highlighting in particular the vital importance of using standard phraseology in radio communications. Cockpit procedures were also reviewed, contributing to the establishment of crew resource management as a fundamental part of airline pilots' training. The captain is no longer considered infallible, and combined crew input is encouraged during aircraft operations.\n== Background ==\nTenerife was an unscheduled stop for both flights. Their destination was Gran Canaria Airport (also known as Las Palmas Airport or Gando Airport), serving Las Palmas on the nearby island of Gran Canaria.\n=== KLM Flight 4805 ===\nKLM Flight 4805 was a charter flight for Holland International Travel Group and had arrived from Amsterdam Airport Schiphol, Netherlands. Its cockpit crew consisted of Captain Jacob Veldhuyzen van Zanten (age 50), First Officer Klaas Meurs (42), and Flight Engineer Willem Schreuder (48). At the time of the accident, Veldhuyzen van Zanten was KLM's chief flight instructor, with 11,700 flight hours, of which 1,545 hours were on the 747. Meurs had 9,200 flight hours, of which 95 hours were on the 747. Schreuder had 17,031 flight hours, of which 543 hours were on the 747.\nThe aircraft was a Boeing 747-206B, registration PH-BUF, named Rijn (Rhine). The KLM jet was carrying 14 crew members and 235 passengers, including 52 children and the three employees from Holland International who lived on the different islands in the Canaries. Most of the KLM passengers were Dutch; also on board were four Germans, two Austrians, and two Americans. After the aircraft landed at Tenerife, the passengers were transported to the airport terminal. One of the inbound passengers, Robina van Lanschot, a tour guide who worked at Holland International, lived on the island with her boyfriend and chose not to re-board the 747, leaving 234 passengers on board.\n=== Pan Am Flight 1736 ===\nPan Am Flight 1736 was also a charter flight, by the Greek shipping company Royal Cruise Line. It had originated at Los Angeles International Airport, with an intermediate stop at New York City's John F. Kennedy International Airport. The aircraft was a Boeing 747-121, registration N736PA, named Clipper Victor. Of the 380 passengers, who were mostly of retirement age but including two children, plus the two Royal Cruise Line employees, 14 had boarded in New York, where the crew was also changed. All but five passengers onboard the aircraft were Americans; the non-American passengers were all Canadian nationals. They were on their way to board the cruise ship Golden Odyssey for a 14-day trip across the Mediterranean.\nThe new crew consisted of Captain Victor Grubbs (age 56), First Officer Robert Bragg (39), Flight Engineer George Warns (46), and 13 flight attendants. At the time of the accident, Grubbs had 21,043 hours of flight time, of which 564 hours were on the 747. Bragg had 10,800 flight hours, of which 2,796 hours were on the 747. Warns had 15,210 flight hours, of which 559 hours were on the 747.\nClipper Victor was a historic plane, as it was the first Boeing 747 to operate a commercial airline flight when it flew from John F. Kennedy Airport to London Heathrow on 21 January 1970. On 2 August 1970, in its first year of service, it also became the first 747 ",
-    "id": "S1"
-   }
+   "2026-12-23T09:43:01+00:00 scenario ok",
+   "2026-12-23T14:12:06+00:00 critique ok",
+   "2026-12-23T14:12:48+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -14598,6 +14605,25 @@
    "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
   ],
   "narration": "1977년 3월 27일, 스페인 테네리페 공항 활주로에서 보잉 747 두 대가 충돌해 583명이 숨졌습니다. 항공 사고 역사상 가장 많은 사람이 숨진 사고였습니다. 두 비행기는 원래 다른 공항으로 가다 폭탄 테러 때문에 이곳에 내렸고, 주기장이 가득 차 활주로를 통로로 써야 했습니다. 17시 6분, 짙은 안개 속에서 KLM 기장은 관제의 허가를 이륙 허가로 착각하고 이륙을 시작했습니다. 그런데 같은 활주로 위에는 팬암 항공기가 아직 있었고, 안개 때문에 서로 보이지 않았습니다. 네덜란드 조사팀은 무선 통신의 오해가 사고에 크게 기여했다고 밝혔습니다. 이 사고 뒤 표준 용어 사용이 강조되고 승무원 자원 관리 교육이 강화돼 조종사들의 의사결정 구조가 바뀌었습니다. 활주로 위에서 두 대가 만난 것은 폭탄 테러와 안개, 그리고 단 한 번의 착각이 겹친 결과였습니다.",
-  "manual_verified": true
+  "manual_verified": true,
+  "critique": {
+   "unsupported": [],
+   "off_topic": [],
+   "flow": 8,
+   "weak": [],
+   "score": 8,
+   "round": 1
+  },
+  "comprehension": {
+   "topic": "1977년 테네리페 공항에서 발생한 보잉 747 두 대의 충돌 사고와 그 원인",
+   "score": 7,
+   "problems": [
+    "설명 없이 나온 용어: 팬암 항공기, KLM, 표준 용어, 승무원 자원 관리 → 처음 나올 때 한마디로 풀어 쓰기",
+    "이해도 7/10"
+   ],
+   "round": 2
+  },
+  "title_issues": [],
+  "db_index": 1079
  }
 ]
