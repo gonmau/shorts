@@ -1,0 +1,41 @@
+# 외부 수요·경쟁 점검 (YouTube 검색). mode=test: 잘된/못된 영상 20개로 검증, q: 쉼표로 구분한 검색어
+name: demand-check
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test 또는 q"
+        default: "test"
+      queries:
+        description: "mode=q 일 때 검색어(쉼표 구분)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install google-api-python-client google-auth
+      - name: 점검
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "q" ]; then
+            IFS=',' read -ra Q <<< "${{ github.event.inputs.queries }}"
+            python demand_check.py q "${Q[@]}"
+          else
+            python demand_check.py test
+          fi
+      - name: 결과 커밋
+        run: |
+          git config user.name "culture-shorts-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add demand_test.md demand_test.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "수요 점검 결과 [skip ci]" && git pull -q --rebase && git push)
