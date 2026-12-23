@@ -994,6 +994,32 @@ def build_one(idx, item):
     except Exception as e:
         print(f"  움직이는 그래픽 적용 실패: {type(e).__name__}: {e}")
 
+    # 스톡 영상 훅 (item["clip_query"], 영어): 첫 문장이 읽히는 동안 실제 촬영 영상을 이미지 박스에 깐다. 실패하면 그냥 이미지로 진행
+    try:
+        _cq = str(item.get("clip_query") or "").strip()
+        if _cq:
+            import clip_fetch
+            from moviepy.editor import VideoFileClip
+            _cp = Path(visual_paths[0]).parent / "clip_hook.mp4"
+            if not _cp.exists():
+                _cr = clip_fetch.fetch(_cq, _cp)
+                print(f"  스톡 영상 받기: {'성공' if _cr else '없음'} ({_cq})")
+            if _cp.exists():
+                _bw, _bh = IMG_BOX[2] - IMG_BOX[0], IMG_BOX[3] - IMG_BOX[1]
+                _vc = VideoFileClip(str(_cp), audio=False)
+                _sents0 = split_sentences(script)
+                _tot0 = sum(_nospace(x) for x in _sents0) or 1
+                _t1 = time_at_fraction(_nospace(_sents0[0]) / _tot0, timings) if _sents0 else 4.0
+                _dur = min(max(_t1, 3.0), 6.0, _vc.duration, audio_duration)
+                _vc = _vc.subclip(0, _dur)
+                _sc = max(_bw / _vc.w, _bh / _vc.h)
+                _vc = _vc.resize(_sc)
+                _vc = _vc.crop(x_center=_vc.w / 2, y_center=_vc.h / 2, width=_bw, height=_bh)
+                scene_clips.append(_vc.set_start(0).set_position((IMG_BOX[0], IMG_BOX[1])))
+                print(f"  스톡 영상 훅: 0~{_dur:.1f}s")
+    except Exception as e:
+        print(f"  스톡 영상 적용 실패: {type(e).__name__}: {e}")
+
     # 배경 템플릿(프로필/제목/크레딧/하단바) + 이미지 박스 + 모서리 오버레이
     title1, title2 = split_title(item)
     template = make_template(

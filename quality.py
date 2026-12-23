@@ -653,6 +653,16 @@ def stage_finalize(it, llm):
         print(f"    (제목 보충 중 오류 {type(e).__name__})")
     if not gs.title_ok(fact):
         return None                                   # 제목이 아직 없음
+    try:   # 훅 구간에 깔 스톡 영상 검색어 (Pixabay 영상, 일반 장면). 실패해도 이미지로 진행
+        _cq = llm.ask("당신은 영상 편집자입니다. JSON만 출력합니다.",
+                      f"쇼츠 첫 장면에 깔 무료 스톡 영상(실제 촬영) 검색어를 영어로 하나 정하세요.\n소재: {s['subject']}\n첫 문장: {sents[0]}\n"
+                      "조건: 일반 장면(예: 'warship at sea', 'submarine underwater', 'airplane takeoff', 'explosion smoke', 'soldiers marching', 'mountain storm')이어야 하고 "
+                      "사람 얼굴·특정 국가 군복·로고가 두드러지지 않게. 소재와 시대·장소가 크게 어긋나지 않게(현대 도시는 옛 사건에 부적합). 2~3 단어.\n"
+                      'JSON: {"clip_query": "..."}', 200, lambda t: jparse(t), temperature=0.3)
+        if _cq and str(_cq.get("clip_query") or "").strip():
+            fact["clip_query"] = str(_cq["clip_query"]).strip()[:40]
+    except Exception as e:
+        print(f"    (스톡 검색어 생성 실패 {type(e).__name__})")
     _ti = _ts.title_issues(f"{fact.get('title_line1','')} {fact.get('title_line2','')}")
     it["title_issues"] = _ti
     if _ti:
