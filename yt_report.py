@@ -45,8 +45,12 @@ def fetch(an, yt, days, top):
     end = date.today() - timedelta(days=1)
     start = end - timedelta(days=days - 1)
     q = dict(ids="channel==MINE", startDate=start.isoformat(), endDate=end.isoformat())
-    vids = _rows(an.reports().query(**q, dimensions="video", sort="-views", maxResults=200,
-                                   metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,subscribersGained,shares").execute())
+    _m = "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,subscribersGained,shares"
+    try:   # engagedViews = 첫 프레임을 넘겨 시청된 수 (engagedViews/views ≈ 스와이프 안 한 비율)
+        vids = _rows(an.reports().query(**q, dimensions="video", sort="-views", maxResults=200, metrics=_m + ",engagedViews").execute())
+    except Exception as e:
+        print(f"  engagedViews 조회 불가({type(e).__name__}) -> 없이 진행", flush=True)
+        vids = _rows(an.reports().query(**q, dimensions="video", sort="-views", maxResults=200, metrics=_m).execute())
     meta = {}
     ids = [v["video"] for v in vids]
     try:
