@@ -1,0 +1,22 @@
+name: clip-coverage
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - run: python clip_coverage.py
+      - name: 결과 커밋
+        run: |
+          git config user.name "culture-shorts-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add clip_coverage.md clip_coverage.json
+          git diff --cached --quiet || (git commit -m "영상 커버리지 점검 [skip ci]" && git pull -q --rebase && git push)
