@@ -994,6 +994,33 @@ def build_one(idx, item):
     except Exception as e:
         print(f"  움직이는 그래픽 적용 실패: {type(e).__name__}: {e}")
 
+    # AI 모션 장면: 앞쪽 장면 N개(item["i2v"], 기본 환경변수 I2V_SCENES)를 무료 이미지→영상(Wan 2.2)으로 움직인다. 실패하면 정지 이미지 그대로
+    try:
+        _nm = int(item.get("i2v", os.environ.get("I2V_SCENES", "0")) or 0)
+        if _nm > 0:
+            import i2v_motion
+            _fdir = Path(visual_paths[0]).parent
+            from moviepy.editor import VideoFileClip, vfx
+            _wt = str(item.get("wiki_title") or "").replace("_", " ")
+            for k_ in range(min(_nm, n_scenes)):
+                _len = _ends[k_] - starts[k_]
+                _png = _fdir / f"motion_src_{k_+1:02d}.png"
+                srcs[k_].convert("RGB").save(_png)
+                _txt = _stexts[k_] if k_ < len(_stexts) else ""
+                _pr = f"{_wt}, historical documentary footage, realistic, natural subtle motion, slow camera push in".strip(", ")
+                _mp = i2v_motion.animate(_png, _pr, _len + 0.3, _fdir / f"motion_{k_+1:02d}.mp4")
+                if not _mp:
+                    continue
+                _mc = VideoFileClip(str(_mp), audio=False)
+                _mc = _mc.resize((IMG_BOX[2] - IMG_BOX[0], IMG_BOX[3] - IMG_BOX[1]))
+                if _mc.duration < _len:
+                    _mc = _mc.fx(vfx.freeze, t=max(_mc.duration - 0.05, 0), total_duration=_len)
+                _mc = _mc.subclip(0, min(_mc.duration, _len)).set_start(starts[k_]).set_position((IMG_BOX[0], IMG_BOX[1]))
+                scene_clips.append(_mc)
+                print(f"  AI 모션 장면 {k_+1}: {starts[k_]:.1f}s~{_ends[k_]:.1f}s")
+    except Exception as e:
+        print(f"  AI 모션 적용 실패: {type(e).__name__}: {e}")
+
     # 스톡 영상 훅 (item["clip_query"], 영어): 첫 문장이 읽히는 동안 실제 촬영 영상을 이미지 박스에 깐다. 실패하면 그냥 이미지로 진행
     try:
         _cq = str(item.get("clip_query") or "").strip()
