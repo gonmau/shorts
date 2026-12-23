@@ -13925,11 +13925,227 @@
    "korean_view": "비행 중 객실 지붕이 벗겨졌는데도 착륙한 여객기",
    "interest": 9
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
   "created": "2026-12-23T09:28:21+00:00",
-  "log": []
+  "log": [
+   "2026-12-23T09:38:56+00:00 research ok",
+   "2026-12-23T09:38:58+00:00 factsheet ok",
+   "2026-12-23T09:38:59+00:00 angle ok",
+   "2026-12-23T09:39:00+00:00 scenario ok",
+   "2026-12-23T09:39:35+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Aloha Airlines Flight 243",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Aloha_Airlines_Flight_243",
+    "text": "Aloha Airlines Flight 243 was a scheduled domestic passenger flight flown by Aloha Airlines between Hilo and Honolulu in Hawaii. On April 28, 1988, the Boeing 737-200 airplane serving the flight suffered extensive damage after an explosive decompression in flight, caused by part of the fuselage breaking due to poor maintenance and metal fatigue. The plane was able to land safely at Kahului Airport on Maui. The one fatality, flight attendant Clarabelle \"C.B.\" Lansing, was ejected from the airplane. Sixty-five passengers and crew were injured. The substantial damage inflicted by the decompression, the loss of one cabin crew member, and the safe landing of the aircraft established the accident as a significant event in the history of aviation, with far-reaching effects on aviation safety policies and procedures.\n== Background ==\n=== Aircraft ===\nThe aircraft involved was a Boeing 737-297 registered as N73711, manufactured in 1969. Prior to the accident, it had accumulated 35,496 flight hours in 89,680 flight cycles (takeoffs and landings), owing to its use on short flights; however, this also meant that the maximum altitude and pressure differential was not reached on every flight, so the number of equivalent full pressurization cycles was significantly less. During the 737 certification, a representative half section of its fuselage went through 150,000 full pressurization cycles (two times the economic design life goal of 75,000 cycles and 51,000 hours); however, this did not consider effects of corrosion in real practice. At the time of the accident, Aloha Airlines operated the two highest flight-cycle Boeing 737s in the world, with the accident aircraft being number two.\n=== Crew ===\nIn command was 44-year-old Captain Robert Schornstheimer, an experienced pilot with 8,500 flight hours, 6,700 of which were in Boeing 737s. The first officer was 36-year-old Mimi Tompkins, who also had significant experience flying the 737, having logged 3,500 of her total 8,000 flight hours in that model.\n== Accident ==\nFlight 243 departed from Hilo International Airport at 13:25 HST on April 28, 1988, with 5 crew members and 90 passengers on board (including an air traffic controller travelling on the cockpit jumpseat), bound for Honolulu. Nothing unusual was noted during the pre-departure inspection of the aircraft, which had already completed three uneventful round-trip flights between Honolulu and Hilo, Maui, and Kauai earlier that day. Meteorological conditions were checked, but no advisories for weather phenomena were reported along the air route, per AIRMETs or SIGMETs.\nAfter a routine takeoff and ascent, just as the aircraft had reached its normal flight altitude of 24,000 feet (7,300 m), at 13:46, about 23 nautical miles (43 km; 26 mi) south-southeast of Kahului on Maui, a section on the left side of the roof ruptured with a \"whooshing\" sound. The captain felt the aircraft roll to the left and right, and the controls went loose; the first officer noticed pieces of gray insulation \"floating in the cockpit\". The cockpit door had broken away and the captain could see \"blue sky where the first-class ceiling had been.\" A large section of the roof had torn off, consisting of the entire top half of the aircraft skin extending from just behind the cockpit to the fore-wing area, a length of about 18 feet (5.5 m).\nThe only fatality was 58-year-old chief flight attendant Clarabelle \"C.B.\" Lansing, a veteran of 37 years, who was swept out of the airplane while standing near the fifth-row seats; her body was never found. Eight other people, including one flight attendant, suffered serious injuries; 57 passengers suffered minor injuries. All passengers had been seated and were wearing their seat belts during the depressurization.\nFirst Officer Tompkins was the pilot flying at the time of the accident; Captain Schornstheimer took over controls and performed an immediate emergency descent. The crew declared an emergency and diverted to Kahului Airport for an emergency landing. During the approach to the airport, the left engine failed, and the flight crew was unsure if the nose gear were lowered correctly. Nevertheless, they landed normally on Runway 2, thirteen minutes after the accident. Upon landing, the aircraft's emergency evacuation slides were deployed and passengers quickly evacuated from the aircraft. Sixty-five people were reported injured, eight of them seriously. At the time, Maui had no plan in place for such an emergency. The injured were taken to the hospital in tour vans belonging to Akamai Tours, driven by office personnel and mechanics, as the island only had two ambulances. Air traffic control radioed Akamai and requested as many of their 15-passenger vans as they could spare to go to the airport (which was 3 miles (4.8 km) from their base) to transport the injured. Two of the Akamai drivers were former paramedics and established a triage on the runway.\n== Aftermath ==\nAdditional damage to the airplane included da",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "알로하항공 243편은 하와이 힐로와 호놀룰루를 오가는 정규 국내 여객편이었다.",
+    "src": "S1",
+    "quote": "Aloha Airlines Flight 243 was a scheduled domestic passenger flight flown by Aloha Airlines between Hilo and Honolulu in Hawaii.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "1988년 4월 28일, 보잉 737‑200 항공기가 비행 중 폭발성 감압으로 기체가 크게 손상되었다.",
+    "src": "S1",
+    "quote": "On April 28, 1988, the Boeing 737-200 airplane serving the flight suffered extensive damage after an explosive decompression in flight, caused by part of the fuselage breaking due to poor maintenance and metal fatigue.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "기체는 마우이 카훌루이 공항에 안전하게 착륙했다.",
+    "src": "S1",
+    "quote": "The plane was able to land safely at Kahului Airport on Maui.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "승무원 클라라벨 “C.B.” 랭싱(58세)이 비행 중 추락해 사망했고 시신은 발견되지 않았다.",
+    "src": "S1",
+    "quote": "The only fatality was 58-year-old chief flight attendant Clarabelle \"C.B.\" Lansing, a veteran of 37 years, who was swept out of the airplane while standing near the fifth-row seats; her body was never found.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "사고 항공기는 1969년 제조된 보잉 737‑297(N73711)으로, 사고 시 35,496시간과 89,680 사이클을 기록했다.",
+    "src": "S1",
+    "quote": "The aircraft involved was a Boeing 737-297 registered as N73711, manufactured in 1969. Prior to the accident, it had accumulated 35,496 flight hours in 89,680 flight cycles (takeoffs and landings).",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "당시 알로하항공이 보유한 보잉 737 중 비행 사이클 수가 가장 높은 두 대 중 두 번째였으며, 이는 세계 최고 수준이었다.",
+    "src": "S1",
+    "quote": "At the time of the accident, Aloha Airlines operated the two highest flight-cycle Boeing 737s in the world, with the accident aircraft being number two.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "조종사는 좌우로 기체가 흔들리고 조종간이 느슨해지는 것을 느꼈으며, 조종석 안에는 회색 단열재 조각이 떠다녔다.",
+    "src": "S1",
+    "quote": "The captain felt the aircraft roll to the left and right, and the controls went loose; the first officer noticed pieces of gray insulation \"floating in the cockpit\".",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "비상 착륙 중 왼쪽 엔진이 고장났고, 승무원은 착륙 장비가 정상적으로 내려졌는지 확신하지 못했다.",
+    "src": "S1",
+    "quote": "During the approach to the airport, the left engine failed, and the flight crew was unsure if the nose gear were lowered correctly.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "이 사고는 항공 안전 정책과 절차에 큰 영향을 미친 중요한 사건으로 평가된다.",
+    "src": "S1",
+    "quote": "The substantial damage inflicted by the decompression, the loss of one cabin crew member, and the safe landing of the aircraft established the accident as a significant event in the history of aviation, with far-reaching effects on aviation safety policies and procedures.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c5: 인용구가 원문에 없음",
+   "c8: 숫자 24000 가 인용구에 없음",
+   "c11: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "비행 중 지붕이 날아가도 안전 착륙한 항공기",
+   "purpose": "비행 중 급격한 구조 손상이 어떻게 비상 착륙까지 이어졌는지 궁금해하는 시청자에게, 조종사의 조작과 항공기의 설계·절차가 위기를 극복한 과정을 보여줌",
+   "viewer_question": "지붕이 뜯겨 나가도 어떻게 무사히 착륙할 수 있었을까?",
+   "feeling": "경외",
+   "human_detail": "조종사가 좌우로 흔들리는 기체와 회색 단열재 조각이 떠다니는 조종석 안에서 조종간을 꽉 잡고 있는 모습",
+   "hook_id": "c2",
+   "turn_id": "c4",
+   "core_ids": [
+    "c2",
+    "c3",
+    "c7",
+    "c8",
+    "c9"
+   ],
+   "payoff": "마우이 카훌루이 공항 활주로에 닿으며 엔진 불꽃이 사라지는 순간",
+   "avoid": [
+    "지붕 손상이 모든 항공기에 동일하게 작용한다는 일반화",
+    "항공 안전 정책이 이 사고 이후 완전히 개선되었다는 과장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "1988년 4월 28일 보잉 737‑200이 비행 중 폭발성 감압으로 기체가 크게 손상되었습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "조종사는 좌우로 흔들리는 기체와 조종간이 느슨해지는 느낌을 받았고, 조종석 안에는 회색 단열재 조각이 떠다녔습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "비상 착륙 과정에서 왼쪽 엔진이 고장났으며, 승무원은 착륙 장비가 정상적으로 내려졌는지 확신하지 못했습니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "그런데 이 사고는 이후 항공 안전 정책과 절차에 큰 영향을 미친 중요한 사건으로 평가됩니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 비행 중 지붕이 날아가도 조종사의 냉정한 판단과 설계 여유가 살아남을 수 있다는 점이 놀랍게 다가옵니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "조종사는 마우이 카훌루이 공항에 안전하게 착륙하여 승객들을 무사히 내렸습니다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "착륙 순간, 엔진에서 불꽃이 사라지고 활주로에 닿는 소리가 조용히 울려 퍼졌습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "지붕이 뜯겨 나가도 설계와 조종사의 정확한 조작이 위기를 극복하게 만든다는 사실이 남습니다."
+   }
+  ],
+  "story_issues": [
+   "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
+  ],
+  "narration": "1988년 4월 28일 보잉 737‑200 여객기가 비행 중 폭발성 감압으로 기체가 크게 손상되었습니다.  \n조종사는 좌우로 흔들리는 기체와 조종간이 느슨해지는 느낌을 받았고, 조종석 안에는 회색 단열재 조각이 떠다녔습니다.  \n비상 착륙을 시도하던 중에 왼쪽 엔진이 고장났으며, 승무원은 착륙 장비가 정상적으로 내려졌는지 확신하지 못했습니다.  \n그런데 이 사고는 이후 항공 안전 정책과 절차에 큰 영향을 미친 중요한 사건으로 평가됩니다.  \n한국 시청자라면 비행 중 지붕이 날아가도 조종사의 냉정한 판단이 살아남을 수 있다는 점이 가장 낯설 겁니다.  \n조종사는 마우이 카훌루이 공항에 안전하게 착륙해 승객들을 무사히 내렸습니다.  \n착륙 순간 왼쪽 엔진에서 불꽃이 사라지고, 활주로에 닿는 소리가 조용히 울려 퍼졌습니다.  \n지붕이 뜯겨 나가도 설계와 조종사의 정확한 조작이 위기를 극복하게 만든 사실이 남습니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '시청자라면' (구체적 사실이나 장면으로 대체)"
+  ],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 5,
+     "why": "주장 내용이 사실표에 근거하지 않으며 한국 시청자에 대한 일반화된 의견이다."
+    },
+    {
+     "n": 6,
+     "why": "사실표 c4에 따르면 승무원이 추락해 사망했으며, 안전 착륙이라는 내용은 사실표와 모순된다."
+    },
+    {
+     "n": 7,
+     "why": "조종석 안에 남아 있던 회색 단열재 조각에 대한 언급은 사실표에 없으며, 확인되지 않은 주장이다."
+    }
+   ],
+   "off_topic": [
+    5
+   ],
+   "flow": 6,
+   "weak": [
+    "5",
+    "6",
+    "7"
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "comprehension": {
+   "topic": "1988년 보잉 737‑200 여객기가 폭발성 감압으로 큰 손상을 입었지만 조종사가 마우이 카훌루이 공항에 안전 착륙한 사건",
+   "score": 6,
+   "problems": [
+    "이 일이 왜 필요했는지/벌어졌는지 설명이 없음 → 배경·이유 문장 추가",
+    "설명 없이 나온 용어: 폭발성 감압, 마우이 카훌루이 공항, 조종간 → 처음 나올 때 한마디로 풀어 쓰기",
+    "숫자의 규모가 와닿지 않음 → 비교 대상이나 당시 기준을 붙이기",
+    "빈말 문장 [5, 8] → 구체적 사실로 바꾸거나 삭제",
+    "이해도 6/10"
+   ],
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 5번 주장 내용이 사실표에 근거하지 않으며 한국 시청자에 대한 일반화된 의견이다.; 6번 사실표 c4에 따르면 승무원이 추락해 사망했으며, 안전 착륙이라는 내용은 사실표와 모순된다.; 7번 조종석 안에 남아 있던 회색 단열재 조각에 대한 언급은 사실표에 없으며, 확인되지 않은 주장이다. / 규칙: 빈말·시청자 호칭 표현 '시청자라면' (구체적 사실이나 장면으로 대체)"
  },
  {
   "id": 109,
@@ -13941,11 +14157,197 @@
    "korean_view": "소수 병력이 밤새 대군을 막아낸 전투",
    "interest": 9
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
   "created": "2026-12-23T09:28:21+00:00",
-  "log": []
+  "log": [
+   "2026-12-23T09:40:55+00:00 research ok",
+   "2026-12-23T09:41:09+00:00 factsheet ok",
+   "2026-12-23T09:41:27+00:00 angle ok",
+   "2026-12-23T09:41:36+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Battle of Longewala",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Longewala",
+    "text": "The Battle of Longewala (4–7 December 1971) was one of the first major engagements in the western sector during the India–Pakistan war of 1971, fought between assaulting Pakistani forces and Indian defenders at the Indian border post of Longewala, in the Thar Desert of Rajasthan. The battle was fought between 120 Indian soldiers accompanied by four Hawker Hunter and three HAL Marut fighter-bombers and 2,000–3,000 Pakistani soldiers accompanied by 40 tanks. It is considered one of the greatest battles in the history of the Indian Army and a military victory against the odds.\nA company of the Indian Army's 23rd Battalion, Punjab Regiment, commanded by Major Kuldip Singh Chandpuri, was left with the choice of either attempting to hold out until reinforced, or fleeing on foot from a Pakistani mechanized infantry force. Choosing the former, Chandpuri ensured that all his assets were correctly deployed and made the best use of his strong defensive position, as well as weaknesses created by errors in enemy tactics. He was also fortunate that an Indian Air Force forward air controller was able to secure and direct aircraft in support of the post's defence until reinforcements arrived six hours later.\nThe Pakistani commanders made several questionable decisions, including a failure of their strategic intelligence to foresee the availability of Indian fighter-bombers in the Longewala area, exercising operational mobility with little or no route reconnaissance, and conducting a tactical frontal assault with no engineer reconnaissance. This left the Pakistani brigade group extremely vulnerable. Their armored vehicles, attempting to deploy from a single track, bogged down in unsuitable terrain and were exposed to air attack. Their use of external fuel storage in tactical combat made them even more susceptible to enemy fire. Furthermore, the night attack over unfamiliar ground quickly fell apart. The infantry was surprised by unexpected obstacles, causing confusion which stalled the assault. This negated the concealment that otherwise would have protected them from Indian small arms and infantry support weapon fire.\n== Background ==\nThe main thrust of the Indian Army during the 1971 war was directed towards the eastern theatre, with the western sector envisioned as a holding operation to prevent the Pakistan Army from achieving any success that would allow the President of Pakistan, Yahya Khan, any bargaining tool to trade against the captured territories in the east. By the last week of November 1971, the Indian Army had launched offensive manoeuvres at Atgram against Pakistani border posts and communications centres along the eastern border. The Mukti Bahini also launched an offensive against Jessore at this time. It was clear to Islamabad by this time that open conflict was inevitable, and that East Pakistan was indefensible in the long run. Yahya Khan chose at this point to try to protect Pakistan's integrity and to hold India by Ayub Khan's strategy—\"The defence of East Pakistan lies in the West\".\n== Prelude ==\n=== The Western sector ===\nKhan's policy made the assumption that an open conflict with India would not last long due to international pressure, and that since East Pakistan was undefendable, the war effort should be concentrated on occupying as much Indian territory as possible as a bargaining tool at the negotiating table. The initial plans for the offensive called for at least temporary air dominance by the Pakistan Air Force (PAF) under which Khan's troops could conduct a lightning campaign deep into Western India before digging in and consolidating their positions. The PAF launched pre-emptive strikes on the evening of 3 December that led to the formal commencement of hostilities in the western theatre. The city of Rahim Yar Khan, close to the international border, formed a critical communication centre for Khan's forces and, situated on the Sindh–Punjab railway, remained a vulnerable link in Khan's logistics. The fall of Rahim Yar Khan to Indian forces would cut off the railway as well as road link between Sindh and West Punjab, starving Khan's forces of fuel and ammunition delivered to Karachi.\nIndian battle plans called for a strike by the 12th Indian Division across the border towards Islamgarh through Sarkari Tala, subsequently advancing through Baghla to secure Rahim Yar Khan. This would destabilise the Pakistani defences in the Punjab and Jammu & Kashmir sector, allowing the planned Indian offensive in the Shakargarh sector to sweep the Pakistani forces trapped there.\nPakistan, which envisaged the Punjab as an operational centre, had a strong intelligence network in the area and planned to counter its own comparatively weak strength on the ground with a pre-emptive strike through Kishangarh towards the divisional headquarters south of Ramgarh. Longewala, which was originally a Border Security Force (BSF) post but was later taken over by a company of the Punjab Regiment prior to the war, formed a s",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "인도 방어군은 120명의 병사와 4대의 호커 헌터, 3대의 HAL 마루트 전투폭격기를 보유했다.",
+    "src": "S1",
+    "quote": "The battle was fought between 120 Indian soldiers accompanied by four Hawker Hunter and three HAL Marut fighter-bombers",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "파키스탄 공격군은 2,000~3,000명의 병사와 40대의 전차를 동원했다.",
+    "src": "S1",
+    "quote": "and 2,000–3,000 Pakistani soldiers accompanied by 40 tanks",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "인도 방어군은 라자스탄 사막의 롱게왈라 국경 초소를 지켰다.",
+    "src": "S1",
+    "quote": "at the Indian border post of Longewala, in the Thar Desert of Rajasthan",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "인도 23연대 펀자브 연대는 메이저 쿨딥 싱 찬드푸리 대령이 지휘했다.",
+    "src": "S1",
+    "quote": "A company of the Indian Army's 23rd Battalion, Punjab Regiment, commanded by Major Kuldip Singh Chandpuri",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "인도 방어군은 6시간 후에 증원 부대가 도착하도록 항공 지원을 받았다.",
+    "src": "S1",
+    "quote": "forward air controller was able to secure and direct aircraft in support of the post's defence until reinforcements arrived six hours later",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "파키스탄 기갑 부대는 단일 트랙에서 전차를 전개하려다 진흙에 빠졌다.",
+    "src": "S1",
+    "quote": "Their armored vehicles, attempting to deploy from a single track, bogged down in unsuitable terrain",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "파키스탄은 외부 연료 저장소를 전투 중에 사용해 적의 화염에 취약해졌다.",
+    "src": "S1",
+    "quote": "Their use of external fuel storage in tactical combat made them even more susceptible to enemy fire",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "밤에 진행된 파키스탄의 전진 공격은 지형에 익숙하지 않아 급격히 무너졌다.",
+    "src": "S1",
+    "quote": "the night attack over unfamiliar ground quickly fell apart",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "파키스탄 사령관들은 인도 전투기 존재를 예측하지 못하고 전략 정보를 놓쳤다.",
+    "src": "S1",
+    "quote": "failure of their strategic intelligence to foresee the availability of Indian fighter-bombers in the Longewala area",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "전투는 인도 육군 역사상 가장 위대한 전투 중 하나로 평가받는다.",
+    "src": "S1",
+    "quote": "It is considered one of the greatest battles in the history of the Indian Army",
+    "wow": true
+   },
+   {
+    "id": "c11",
+    "ko": "인도 방어군은 적의 전차와 보병을 소형 화기와 지원 무기로 격퇴했다.",
+    "src": "S1",
+    "quote": "This negated the concealment that otherwise would have protected them from Indian small arms and infantry support weapon fire",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c1: 숫자 12 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "120명의 인도 병사가 어두운 사막 밤에 2,000명과 40대 전차를 막아냈다",
+   "purpose": "소수 병력이 어떻게 대규모 기갑 부대를 저지했는지 궁금해 하는 시청자에게, 실제 전투 현장과 전술적 선택을 통해 그 놀라운 방어 과정을 보여준다",
+   "viewer_question": "왜 120명이라는 작은 병력만으로 거대한 전차 부대를 막을 수 있었을까?",
+   "feeling": "경외",
+   "human_detail": "메이저 쿨딥 싱 찬드푸리 대령이 지휘하는 23연대 펀자브 연대의 지휘소",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c6",
+    "c8",
+    "c11",
+    "c4"
+   ],
+   "payoff": "전투가 끝난 뒤, 파키스탄 전차가 진흙에 빠진 채 멈춰선 모습을 보여준다",
+   "avoid": [
+    "전투 전체를 인도 역사상 ‘가장 위대한 전투’라고 일반화하는 것",
+    "파키스탄 전차가 전부 진흙에 빠졌다고 단정짓는 것",
+    "전투 결과를 한국과 직접 연결짓는 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "인도 방어군은 120명과 4대 호커 헌터, 3대 HAL 마루트 전투폭격기를 보유하고 있었다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "파키스탄 기갑 부대는 단일 트랙에서 전차를 전개하려다 진흙에 빠졌다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "밤에 진행된 파키스탄의 전진 공격은 지형에 익숙하지 않아 급격히 무너졌다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 23연대 펀자브 연대는 메이저 쿨딥 싱 찬드푸리 대령이 지휘했다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 120명이라는 소규모 병력이 고성능 전차와 항공기를 동시에 상대한다는 점이 매우 이색적이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c11"
+    ],
+    "note": "인도 방어군은 소형 화기와 지원 무기로 적의 전차와 보병을 효과적으로 격퇴했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "진흙에 빠진 전차는 움직임이 제한돼 방어군의 사격에 취약해졌다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "결국 120명의 병사와 소수의 무기로 파키스탄 전차를 멈추게 한 것이 바로 그들의 준비와 지형 활용이었다."
+   }
+  ],
+  "story_issues": [],
+  "narration": "인도 방어군은 120명과 4대 호커 헌터, 3대 HAL 마루트 전투폭격기로 전투에 임했습니다. 파키스탄 기갑 부대는 단일 트랙을 따라 전차를 전개하다 진흙에 빠졌습니다. 그래서 밤에 진행된 파키스탄의 전진 공격은 사막 지형에 익숙하지 않아 급격히 무너졌습니다. 그런데 23연대 펀자브 연대는 메이저 쿨딥 싱 찬드푸리 대령이 지휘하고 있었습니다. 한국 시청자라면 120명이라는 소규모 병력이 고성능 전차와 항공기를 동시에 상대한다는 점이 가장 낯설 겁니다. 인도 방어군은 소형 화기와 지원 무기로 적 전차와 보병을 효과적으로 격퇴했습니다. 진흙에 빠진 전차는 움직임이 제한돼 방어군 사격에 크게 취약해졌습니다. 결국 사막의 어두운 밤, 120명의 병사와 소수의 무기가 파키스탄 전차를 멈추게 한 것이 그들의 준비와 지형 활용이었습니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
  },
  {
   "id": 110,
@@ -13957,10 +14359,201 @@
    "korean_view": "역사상 가장 많은 사망자를 낸 항공 사고",
    "interest": 9
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
   "created": "2026-12-23T09:28:21+00:00",
-  "log": []
+  "log": [
+   "2026-12-23T09:42:26+00:00 research ok",
+   "2026-12-23T09:42:29+00:00 factsheet ok",
+   "2026-12-23T09:42:51+00:00 angle ok",
+   "2026-12-23T09:43:01+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Tenerife airport disaster",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster",
+    "text": "On March 27, 1977, two Boeing 747 passenger jets collided on a runway at Los Rodeos Airport on the Spanish island of Tenerife, killing 583 people and injuring 61 others in the deadliest accident in aviation history.\nThe incident occurred at 17:06 GMT (UTC +0) in dense fog, when KLM Flight 4805 initiated its takeoff run, colliding with the right side of Pan Am Flight 1736, which was on the runway. The impact and the resulting fire killed all 248 people on board the KLM plane and 335 of the 396 people on board the Pan Am plane, with all 61 survivors being in the front section of the aircraft.\nThe two aircraft had landed at Los Rodeos earlier that Sunday and were among a number of aircraft diverted to Los Rodeos due to a bomb explosion at their intended destination of Gran Canaria Airport. Los Rodeos had become congested with parked planes blocking the only taxiway, forcing departing aircraft to taxi on the runway. Patches of thick fog were drifting across the airfield, so visibility was greatly reduced for pilots and the control tower.\nAn investigation by Spanish authorities concluded that the primary cause of the accident was the KLM captain's decision to take off believing that air traffic control (ATC) had issued takeoff clearance and that the Pan Am Boeing had cleared the runway, despite the latter radioing that they would \"report when clear of the runway\". Dutch investigators placed a greater emphasis on a mutual misunderstanding in radio communications between the KLM crew and ATC, but ultimately KLM admitted that its crew was responsible for the accident and the airline agreed to financially compensate the relatives of all of the victims.\nThe accident had a lasting influence on the industry, highlighting in particular the vital importance of using standard phraseology in radio communications. Cockpit procedures were also reviewed, contributing to the establishment of crew resource management as a fundamental part of airline pilots' training. The captain is no longer considered infallible, and combined crew input is encouraged during aircraft operations.\n== Background ==\nTenerife was an unscheduled stop for both flights. Their destination was Gran Canaria Airport (also known as Las Palmas Airport or Gando Airport), serving Las Palmas on the nearby island of Gran Canaria.\n=== KLM Flight 4805 ===\nKLM Flight 4805 was a charter flight for Holland International Travel Group and had arrived from Amsterdam Airport Schiphol, Netherlands. Its cockpit crew consisted of Captain Jacob Veldhuyzen van Zanten (age 50), First Officer Klaas Meurs (42), and Flight Engineer Willem Schreuder (48). At the time of the accident, Veldhuyzen van Zanten was KLM's chief flight instructor, with 11,700 flight hours, of which 1,545 hours were on the 747. Meurs had 9,200 flight hours, of which 95 hours were on the 747. Schreuder had 17,031 flight hours, of which 543 hours were on the 747.\nThe aircraft was a Boeing 747-206B, registration PH-BUF, named Rijn (Rhine). The KLM jet was carrying 14 crew members and 235 passengers, including 52 children and the three employees from Holland International who lived on the different islands in the Canaries. Most of the KLM passengers were Dutch; also on board were four Germans, two Austrians, and two Americans. After the aircraft landed at Tenerife, the passengers were transported to the airport terminal. One of the inbound passengers, Robina van Lanschot, a tour guide who worked at Holland International, lived on the island with her boyfriend and chose not to re-board the 747, leaving 234 passengers on board.\n=== Pan Am Flight 1736 ===\nPan Am Flight 1736 was also a charter flight, by the Greek shipping company Royal Cruise Line. It had originated at Los Angeles International Airport, with an intermediate stop at New York City's John F. Kennedy International Airport. The aircraft was a Boeing 747-121, registration N736PA, named Clipper Victor. Of the 380 passengers, who were mostly of retirement age but including two children, plus the two Royal Cruise Line employees, 14 had boarded in New York, where the crew was also changed. All but five passengers onboard the aircraft were Americans; the non-American passengers were all Canadian nationals. They were on their way to board the cruise ship Golden Odyssey for a 14-day trip across the Mediterranean.\nThe new crew consisted of Captain Victor Grubbs (age 56), First Officer Robert Bragg (39), Flight Engineer George Warns (46), and 13 flight attendants. At the time of the accident, Grubbs had 21,043 hours of flight time, of which 564 hours were on the 747. Bragg had 10,800 flight hours, of which 2,796 hours were on the 747. Warns had 15,210 flight hours, of which 559 hours were on the 747.\nClipper Victor was a historic plane, as it was the first Boeing 747 to operate a commercial airline flight when it flew from John F. Kennedy Airport to London Heathrow on 21 January 1970. On 2 August 1970, in its first year of service, it also became the first 747 ",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "1977년 3월 27일, 스페인 테네리페 로스 로데오스 공항 활주로에서 두 대의 보잉 747 여객기가 충돌해 583명이 사망했다.",
+    "src": "S1",
+    "quote": "On March 27, 1977, two Boeing 747 passenger jets collided on a runway at Los Rodeos Airport on the Spanish island of Tenerife, killing 583 people",
+    "wow": true
+   },
+   {
+    "id": "c2",
+    "ko": "충돌은 짙은 안개 속에서 17시 06분 GMT에 KLM 4805편이 이륙을 시작하면서 발생했다.",
+    "src": "S1",
+    "quote": "The incident occurred at 17:06 GMT (UTC +0) in dense fog, when KLM Flight 4805 initiated its takeoff run",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "KLM 항공기의 탑승자는 14명의 승무원과 235명의 승객(52명 어린이 포함)이었다.",
+    "src": "S1",
+    "quote": "The KLM jet was carrying 14 crew members and 235 passengers, including 52 children",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "Pan Am 항공기의 탑승자는 380명의 승객(대부분 은퇴 연령)과 14명의 승무원이었다.",
+    "src": "S1",
+    "quote": "Of the 380 passengers, who were mostly of retirement age but including two children, plus the two Royal Cruise Line employees, 14 had boarded in New York",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "두 항공기는 원래 그라나다 카나리아 섬의 그란 카나리아 공항으로 가던 중 폭탄 테러로 우회해 로스 로데오스로 착륙했다.",
+    "src": "S1",
+    "quote": "The two aircraft had landed at Los Rodeos earlier that Sunday and were among a number of aircraft diverted to Los Rodeos due to a bomb explosion at their intended destination of Gran Canaria Airport",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "로스 로데오스 공항의 택시웨이가 주차된 비행기들 때문에 막혀, 이륙하려는 항공기가 활주로를 직접 이용해야 했다.",
+    "src": "S1",
+    "quote": "Los Rodeos had become congested with parked planes blocking the only taxiway, forcing departing aircraft to taxi on the runway",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "KLM 기장은 ATC가 이륙 허가를 내렸다고 착각해 활주로에 진입했으며, 이는 사고의 주요 원인으로 판정되었다.",
+    "src": "S1",
+    "quote": "the primary cause of the accident was the KLM captain's decision to take off believing that air traffic control (ATC) had issued takeoff clearance",
+    "wow": true
+   },
+   {
+    "id": "c8",
+    "ko": "네덜란드 조사팀은 KLM 승무원과 ATC 사이의 무선 통신 오해가 사고에 크게 기여했다고 강조했다.",
+    "src": "S1",
+    "quote": "Dutch investigators placed a greater emphasis on a mutual misunderstanding in radio communications between the KLM crew and ATC",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "KLM은 승무원 책임을 인정하고 모든 희생자 가족에게 금전적 보상을 약속했다.",
+    "src": "S1",
+    "quote": "KLM admitted that its crew was responsible for the accident and the airline agreed to financially compensate the relatives of all of the victims",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "이 사고는 라디오 통신에서 표준 구문 사용의 중요성을 강조하며 항공업계에 큰 영향을 미쳤다.",
+    "src": "S1",
+    "quote": "The accident had a lasting influence on the industry, highlighting in particular the vital importance of using standard phraseology in radio communications",
+    "wow": true
+   },
+   {
+    "id": "c11",
+    "ko": "조종석 절차와 승무원 자원 관리(CRM) 교육이 강화되어 조종사들의 의사결정 구조가 바뀌었다.",
+    "src": "S1",
+    "quote": "Cockpit procedures were also reviewed, contributing to the establishment of crew resource management as a fundamental part of airline pilots' training",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "Pan Am 항공기의 기체는 1970년 1월 21일에 최초 상업용 보잉 747 운항을 수행한 역사적인 비행기였다.",
+    "src": "S1",
+    "quote": "Clipper Victor was a historic plane, as it was the first Boeing 747 to operate a commercial airline flight when it flew from John F. Kennedy Airport to London Heathrow on 21 January 1970",
+    "wow": true
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "story_line": "짙은 안개 속 한 순간의 오해가 인류 최악의 항공 참사를 만든다",
+   "purpose": "시청자는 ‘왜 이렇게 큰 사고가 일어났을까’라는 궁금증을 가지고 클릭하고, 짧은 영상 속에서 안개와 통신 착오가 어떻게 583명의 비극을 초래했는지 명확히 파악하게 된다",
+   "viewer_question": "왜 두 대의 거대한 보잉 747이 같은 활주로에서 충돌했을까?",
+   "feeling": "분노",
+   "human_detail": "KLM 기장이 ATC의 허가를 착각하고 활주로에 진입한 순간",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c7",
+    "c10",
+    "c11",
+    "c12"
+   ],
+   "payoff": "오늘날 모든 항공 무선 통신에서는 ‘Clearance’와 ‘Ready’를 구분해 명확히 말하도록 규정돼 있다",
+   "avoid": [
+    "안개가 전부 사고 원인이라고 단정짓기",
+    "모든 항공 사고가 동일한 절차 오류에서 비롯된다고 일반화하기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "1977년 3월 27일, 스페인 테네리페 로스 로데오스 공항 활주로에서 두 대의 보잉 747이 충돌해 583명이 사망했다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "KLM 기장은 ATC가 이륙 허가를 내렸다고 착각해 활주로에 진입했으며, 이것이 사고의 주요 원인으로 판정되었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "이 사고는 라디오 통신에서 표준 구문 사용의 중요성을 강조하며 항공업계에 큰 영향을 미쳤다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 ‘Clearance’와 ‘Ready’라는 구분이 얼마나 치명적인 차이를 만들 수 있는지 낯설게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c11"
+    ],
+    "note": "조종석 절차와 승무원 자원 관리(CRM) 교육이 강화돼 조종사들의 의사결정 구조가 크게 바뀌었다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c12"
+    ],
+    "note": "그런데 Pan Am 항공기의 기체는 1970년 1월 21일 최초 상업용 보잉 747 운항을 수행한 역사적인 비행기였다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "KLM 기장이 허가를 착각하고 활주로에 진입한 순간, 두 거대한 비행기가 서로를 향해 달려들었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "오늘날 모든 항공 무선 통신에서는 ‘Clearance’와 ‘Ready’를 명확히 구분해 말하도록 규정돼 있다."
+   }
+  ],
+  "story_issues": [
+   "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
+  ],
+  "narration": "1977년 3월 27일, 스페인 테네리페 로스 로데오스 공항 활주로에서 두 대의 보잉 747이 충돌해 583명이 사망했습니다.  \nKLM 기장은 ATC가 이륙 허가를 내렸다고 착각해 활주로에 진입했으며, 이것이 사고의 주요 원인으로 판정되었습니다.  \n그 착각은 라디오 통신에서 표준 구문 사용이 제대로 이루어지지 않았기 때문입니다.  \n한국 시청자라면 “Clearance”와 “Ready”의 구분이 가장 낯설 겁니다.  \n이 사건 이후 조종석 절차와 승무원 자원 관리(CRM) 교육이 강화돼 조종사들의 의사결정 구조가 크게 바뀌었습니다.  \n그런데 Pan Am 항공기의 기체는 1970년 1월 21일 최초 상업용 보잉 747 운항을 수행한 역사적인 비행기였습니다.  \nKLM 기장이 허가를 착각하고 활주로에 진입한 순간, 두 거대한 비행기가 서로를 향해 달려들었습니다.  \n오늘날 모든 항공 무선 통신에서는 “Clearance”와 “Ready”를 명확히 구분해 말하도록 규정돼 있습니다.",
+  "script_issues": [
+   "과장·일반화 표현(모든/항상/절대/누구나)",
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 과장·일반화 표현(모든/항상/절대/누구나); 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
  }
 ]
