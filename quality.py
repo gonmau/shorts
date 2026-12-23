@@ -27,6 +27,7 @@ from pathlib import Path
 import requests
 
 import common
+import topic_score as _ts
 import generate_script as gs
 
 QDB = Path("quality_db.json")
@@ -147,6 +148,7 @@ def propose(llm, n):
 - 영어 위키백과에 '그 소재 하나를 다룬 독립 문서'가 실제로 있는 것만. wiki_title 에는 그 문서의 정확한 영어 제목을 씁니다(예: "Hanami", "Cooper's Hill Cheese-Rolling and Wake", "Eisteddfod"). 확신이 없거나 지어낸 풍습·단체·제도는 제외합니다.
 - 서로 다른 대륙·지역을 섞습니다. 선정적·혐오·민감(자살·성·종교 비하·학살 중심) 소재 제외. 군사 작전·전투·항공/선박 사고·무기·사기극·스포츠 사건은 환영(전쟁 전체나 국가 간 정치 논쟁이 아니라 '사건 하나'). 제목 한 줄로 '누가 무엇을 해서 어떤 결과'가 말해져야 합니다.
 - 한국 국내 정치(현직·전직 대통령·정당·선거)와 남북·북한 관계가 들어가는 소재는 제안 금지(예: 판문점 도끼 사건, 한국전쟁 정치 이슈, 한국 대통령이 나오는 사건).
+- {_ts.RUBRIC}
 - 이미 다룬 소재와 겹치지 않기: {topics[:5500]}
 - 이번 대기 목록: {have[:600]}
 
@@ -155,7 +157,7 @@ JSON 배열만 출력: [{{"country": "나라(한국어)", "subject": "소재 한
     if not res:
         print("[제안] 응답 없음")
         return 0
-    res = sorted([r for r in res if isinstance(r, dict) and r.get("wiki_title") and r.get("subject")], key=lambda r: -int(r.get("interest") or 0))
+    res = sorted([r for r in res if isinstance(r, dict) and r.get("wiki_title") and r.get("subject")], key=lambda r: -(int(r.get("interest") or 0) + _ts.topic_score(r)))
     added, nid = 0, max([x["id"] for x in q] or [0]) + 1
     for r in res:
         if added >= n:
@@ -650,7 +652,11 @@ def stage_finalize(it, llm):
     except Exception as e:
         print(f"    (제목 보충 중 오류 {type(e).__name__})")
     if not gs.title_ok(fact):
-        return None                                   # 제목이 아직 없음 → 다음 실행에서 이 단계부터 다시
+        return None                                   # 제목이 아직 없음
+    _ti = _ts.title_issues(f"{fact.get('title_line1','')} {fact.get('title_line2','')}")
+    it["title_issues"] = _ti
+    if _ti:
+        print(f"    [제목 점검] {' / '.join(_ti)}")
     if not fact.get("hashtags"):
         tags = gs.make_hashtags(llm.client, llm.models, fact)
         if tags:
