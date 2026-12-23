@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-23 10:21:22 (KST) · 기록 2886건 · 소재 1077개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-23 21:36:35 (KST) · 기록 2887건 · 소재 1079개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -41,7 +41,7 @@
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 96 | 25 | 10시간 15분 |
 | 쇼츠 | 192 | 12 | 12시간 17분 |
-| 코드업데이트 | 170 | 0 | 0초 |
+| 코드업데이트 | 171 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -144,6 +144,7 @@
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
 | 22:28 | Actions | 롱폼 | culture-longform #31 | ❌ failure |  | https://github.com/gonmau/shorts/actions/runs/49115015012 |
+| 21:46 | PC | 코드업데이트 | gonmau/shorts: 16개 (ai_images.py, anim_info.py, build_longform.py, build_video.py, check_country.py, common.py) | ✅ |  |  |
 | 17:28 | Actions | 롱폼 | culture-longform #30 | ❌ failure |  | https://github.com/gonmau/shorts/actions/runs/49085836954 |
 | 15:07 | Actions | 롱폼 | culture-longform #29 | ❌ failure |  | https://github.com/gonmau/shorts/actions/runs/49074030100 |
 | 14:30 | Actions | 롱폼 | culture-longform #28 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/49070065031 |
