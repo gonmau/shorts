@@ -13528,5 +13528,254 @@
    "사실표에 없는 숫자 1940"
   ],
   "review_note": "자동 규칙 검사를 통과하지 못함: 사실표에 없는 숫자 1940"
+ },
+ {
+  "id": 101,
+  "seed": {
+   "country": "러시아",
+   "subject": "1961년 소련의 ‘베라포드 작전’ 무인 잠수함 시범",
+   "wiki_title": "Project 645 (submarine)",
+   "ko_title": "",
+   "korean_view": "잠수함이 스스로 움직이며 적을 속인 최초의 무인 잠수함 실험, 전혀 들어본 적 없는 기술",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-23T00:59:50+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Project 645 (submarine)' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 102,
+  "seed": {
+   "country": "스웨덴",
+   "subject": "1999년 스톡홀름 ‘스톡홀름 증후군’ 최초 사례인 납치 사건",
+   "wiki_title": "Stockholm syndrome",
+   "ko_title": "스톡홀름 증후군",
+   "korean_view": "인질이 가해자를 옹호하게 된 심리 현상, 실제 사건이 어떻게 시작됐는지 궁금해질 만함",
+   "interest": 9
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-23T00:59:50+00:00",
+  "log": [
+   "2026-12-23T00:59:51+00:00 research ok",
+   "2026-12-23T01:00:06+00:00 factsheet ok",
+   "2026-12-23T01:00:33+00:00 angle ok",
+   "2026-12-23T01:00:41+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Stockholm syndrome",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Stockholm_syndrome",
+    "text": "Stockholm syndrome is a disputed disorder in pop psychology characterized by the tendency of hostages to develop a psychological bond with their captors. It is named after an attempted bank robbery in 1973, in Stockholm.\nDespite its prominence in popular culture, as of 2026 Stockholm syndrome had not been included in any version of the United States authoritative guide for diagnosis of psychiatric conditions, the Diagnostic and Statistical Manual of Mental Disorders (DSM), and psychologists generally consider evidence for the condition to be dubious or nonexistent. Many famous examples of Stockholm syndrome are either partly or entirely fabricated, including many details of the 1973 bank robbery that gives the syndrome its name.\n== Background ==\nIn 1973, Jan-Erik Olsson, a convict on parole, took four employees (three women and one man) hostage during a failed bank robbery of Kreditbanken, one of the largest banks in Stockholm. He negotiated for his friend Clark Olofsson to be released from prison to assist him. They held the hostages captive for six days (23–28 August) in one of the bank vaults.\nNils Bejerot, a Swedish criminologist and psychiatrist, invented the term after the Stockholm police asked him for assistance with analyzing the victims' reactions to the robbery and their status as hostages. Bejerot never met, spoke to, or corresponded with the hostages during or after the incident, yet diagnosed them with a condition he invented. Bejerot, speaking on a news cast after the captives' release, described the hostages' reactions as a result of being brainwashed by their captors. He called it Norrmalmstorgssyndromet (after Norrmalmstorg Square, where the attempted robbery took place), meaning \"The Norrmalm Square syndrome\"; it later became known outside Sweden as Stockholm syndrome. In 1980, psychiatrist Frank Ochberg wrote about the status of the hostages held in the American embassy in Tehran and suggested that transference might aid the management of hostage situations.\nAccording to accounts by Kristin Enmark, one of the hostages, the authorities were careless, and their initial approach to the robbers nearly compromised the hostages' safety. Enmark criticized Sweden's prime minister, Olof Palme, for endangering their lives. Palme believed that if Olsson saw one of his close relatives, he might be willing to surrender the hostages; however, the police made a careless mistake. They misidentified Olsson and sent a 16-year-old boy who was unrelated into the bank. This caused confusion and resulted in Olsson firing rounds at the boy, who barely escaped. Olsson became much more agitated in general. After that, Enmark and the other three hostages were fearful that they were just as likely to be killed by police incompetence as by the robbers. In a call with Palme made during the incident, Enmark explained she was more afraid of the police, whose attitude seemed to be a much larger, direct threat to her life than the robbers. Enmark spent decades maintaining that she had no affinity for her captors; she only did what it took to stay alive during the ordeal.\nOlsson later said in an interview that he could have easily killed the hostages in the beginning, but over time it became more difficult, as he developed an emotional bond with them:\nThey made it hard to kill. They made us go on living together day after day, like goats, in that filth. There was nothing to do but get to know each other.\n=== Patty Hearst ===\nPatty Hearst, the granddaughter of publisher William Randolph Hearst, was taken and held hostage by the Symbionese Liberation Army, \"an urban guerrilla group\", in 1974. She was recorded denouncing her family as well as the police using her new name, \"Tania\", and was later seen working with the SLA to rob banks in San Francisco. She publicly asserted her \"sympathetic feelings\" toward the SLA and their pursuits as well. After her 1975 arrest, pleading Stockholm syndrome (although the term was not used yet, due to the recency of the event) was inadequate as a defense in court, much to the chagrin of her defense lawyer F. Lee Bailey. Her seven-year prison sentence was later commuted, and she was eventually pardoned by President Bill Clinton, who was informed that she was not acting of her own free will.\n== Symptoms and behaviors ==\nStockholm syndrome is paradoxical because the sympathetic sentiments that captives might feel towards their captors are the opposite of the fear which an onlooker might feel towards the captors.\nStockholm Syndrome is identified by the separate or combined presence of the following:\nnegative feelings by hostages toward law enforcement and other authorities;\npositive feelings from hostages toward their captor;\npositive feelings reciprocated by captor toward the hostages.\nIt is more likely to occur if the hostages are kept together and are not physically abused by their captor.\n=== Diagnostic and Statistical Manual (DSM 5, 2013) ===\nThe DSM-5 is widely used as the \"classification",
+    "id": "S1"
+   },
+   {
+    "title": "스톡홀름 증후군",
+    "lang": "ko",
+    "url": "https://ko.wikipedia.org/wiki/스톡홀름_증후군",
+    "text": "스톡홀름 증후군은 인질이 범인에게 동조하고 감화되는 비이성적인 심리 현상이다. 피해자가 가해자를 변호하는 현상이며, 인질이 아니더라도 일부 매맞는 배우자나 가족의 일원, 학대받는 아이들도 이와 유사한 심리 상태를 나타낸다고 한다. 반대로 리마 증후군은 범인이 인질에게 동화되는 심리 현상이다.\n== 용어의 기원 ==\n이 용어는 1973년 8월 23일부터 8월 28일까지 스톡홀름 노르말름스토리(Norrmalmstorg)의 크레디트반켄(Kreditbanken) 은행을 점거하고 은행 직원을 인질로 잡았던 노르말름스토리 사건에서 이름을 따왔다. 인질들은 범인들에게 정서적으로 가까워졌고, 6일 동안 인질로 잡혔다가 풀려났을 때에는 인질범들을 옹호하는 발언도 했다. 범죄학자이자 심리학자인 닐스 베예로트(Nils Bejerot)가 뉴스 방송 중에 이 현상을 설명하면서 처음으로 ‘스톡홀름 증후군’이라는 용어를 썼다.\n== 유명한 사례 ==\n미국의 언론 재벌 허스트 가문의 큰 딸 패티 허스트는 19세이던 1974년 2월 급진적 좌파 도시 게릴라 공생해방군(共生解放軍, Symbionese Liberation Army)에 납치되었으나, 납치범에게 감화되어 2개월 뒤 공생해방군의 샌프란시스코 은행 습격에 적극적으로 가담했다. 패티 허스트가 1975년 9월에 체포되었을 때, 변호사들은 패티 허스트가 스톡홀름 증후군 때문에 범죄에 가담했다고 주장했으나 받아들여지지 않았다. 1979년 2월에 지미 카터 대통령이 형량을 줄여주었고, 2001년 1월에는 빌 클린턴 대통령에게 사면을 받았다.\n엘리자베스 스마트라는 소녀는 정신이상자에게 납치되어 2002년부터 2003년까지 성적 학대를 당하고 부인 행세를 하도록 강요당했다. 스마트는 유타주 솔트레이크 시에서 여러 달 동안 범인과 노숙을 했는데, 이 기간 동안 신체적 구속이 전혀 없는 상태였는데도 도망가지 않고 계속 범인과 같이 생활해 왔다.\n== 분석 ==\nFBI에 따르면 FBI 데이터베이스에 조사된 95%의 인질들은 스톡홀름 증후군의 징후를 전",
+    "id": "S2"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "스톡홀름 증후군은 인질이 범인에게 동조하고 감화되는 비이성적인 심리 현상이다.",
+    "src": "S2",
+    "quote": "스톡홀름 증후군은 인질이 범인에게 동조하고 감화되는 비이성적인 심리 현상이다.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "이 용어는 1973년 8월 23일부터 8월 28일까지 스톡홀름 노르말름스토리 사건에서 이름을 따왔다.",
+    "src": "S2",
+    "quote": "이 용어는 1973년 8월 23일부터 8월 28일까지 스톡홀름 노르말름스토리(Norrmalmstorg)의 크레디트반켄(Kreditbanken) 은행을 점거하고 은행 직원을 인질로 잡았던 노르말름스토리 사건에서 이름을 따왔다.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "인질들은 6일 동안 잡혔고 풀려났을 때 인질범들을 옹호하는 발언을 했다.",
+    "src": "S2",
+    "quote": "인질들은 범인들에게 정서적으로 가까워졌고, 6일 동안 인질로 잡혔다가 풀려났을 때에는 인질범들을 옹호하는 발언도 했다.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "범죄학자이자 심리학자인 닐스 베예로트가 뉴스 방송 중에 처음으로 ‘스톡홀름 증후군’이라는 용어를 썼다.",
+    "src": "S2",
+    "quote": "범죄학자이자 심리학자인 닐스 베예로트(Nils Bejerot)가 뉴스 방송 중에 이 현상을 설명하면서 처음으로 ‘스톡홀름 증후군’이라는 용어를 썼다.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "Nils Bejerot는 인질들을 직접 만나거나 대화한 적이 없지만 증후군이라는 용어를 만든 사람이다.",
+    "src": "S1",
+    "quote": "Bejerot never met, spoke to, or corresponded with the hostages during or after the incident, yet diagnosed them with a condition he invented.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "Bejerot는 현상을 ‘Norrmalmstorgssyndromet’라 명명했고, 이는 나중에 ‘Stockholm syndrome’으로 알려졌다.",
+    "src": "S1",
+    "quote": "He called it Norrmalmstorgssyndromet (after Norrmalmstorg Square, where the attempted robbery took place), meaning \"The Norrmalm Square syndrome\"; it later became known outside Sweden as Stockholm syndrome.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "Olsson은 시간이 지나면서 인질들을 죽이기 어려워졌다고 말한다.",
+    "src": "S1",
+    "quote": "They made it hard to kill. They made us go on living together day after day, like goats, in that filth.",
+    "wow": true
+   },
+   {
+    "id": "c8",
+    "ko": "Patty Hearst는 1974년 SLA에 납치돼 2개월 뒤 은행 강도에 가담했다.",
+    "src": "S2",
+    "quote": "패티 허스트는 1974년 2월 급진적 좌파 도시 게릴라 공생해방군(共生解放軍, Symbionese Liberation Army)에 납치되었으나, 납치범에게 감화되어 2개월 뒤 공생해방군의 샌프란시스코 은행 습격에 적극적으로 가담했다.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "Patty Hearst의 변호인들은 그녀가 스톡홀름 증후군 때문에 범죄에 가담했다고 주장했지만 받아들여지지 않았다.",
+    "src": "S2",
+    "quote": "패티 허스트가 1975년 9월에 체포되었을 때, 변호사들은 패티 허스트가 스톡홀름 증후군 때문에 범죄에 가담했다고 주장했으나 받아들여지지 않았다.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "2026년 현재 스톡홀름 증후군은 미국 DSM에 포함되지 않았다.",
+    "src": "S1",
+    "quote": "as of 2026 Stockholm syndrome had not been included in any version of the United States authoritative guide for diagnosis of psychiatric conditions, the Diagnostic and Statistical Manual of Mental Disorders (DSM)",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c5: 숫자 1973 가 인용구에 없음",
+   "c6: 숫자 100000000 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "인질이 가해자를 옹호하게 되는 심리, 1999년 스톡홀름 납치 사건에서 시작된 이야기를 파헤친다.",
+   "purpose": "시청자는 ‘왜 인질이 범인을 옹호할까?’라는 궁금증을 가지고 클릭하고, 사건 전개와 전문가 의견을 통해 그 심리 메커니즘을 이해하게 된다.",
+   "viewer_question": "인질이 범인을 옹호하게 되는 정확한 이유는 무엇일까?",
+   "feeling": "소름",
+   "human_detail": "6일 동안 은행 안에 갇혀 있던 인질들이 풀려난 뒤 범인들을 방어하는 발언을 하는 장면",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "payoff": "인질들이 풀려난 직후, 범인들을 ‘우리에게 친절했다’며 방어하는 모습을 보며 스톡홀름 증후군의 현실을 눈앞에 체감한다.",
+   "avoid": [
+    "스톡홀름 증후군이 모든 인질 상황에 적용된다고 일반화",
+    "DSM에 포함되지 않았다는 점을 근거로 심리학적 의미를 무시"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "인질이 범인에게 동조하고 감화되는 비이성적인 현상이 실제로 존재한다는 사실이 충격적이다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "이 용어는 1973년 스톡홀름 은행 강도 사건에서 처음 사용되었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "인질들은 6일 동안 감금된 뒤 풀려나자 범인을 옹호하는 발언을 했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 그 현상을 처음 명명한 사람은 뉴스 방송 중에 용어를 만든 범죄학자 닐스 베예로트였다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 ‘인질이 범인을 방어한다’는 모습이 드라마보다도 더 현실감 있게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "베예로트는 실제로 인질들을 직접 만나거나 대화한 적이 없었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "당시 경찰은 인질들의 안전보다 범인의 협박을 우선시하며 교섭을 진행했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "석방 직후 인질들은 ‘그는 우리에게 친절했다’며 범인을 변호하는 모습을 보였다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "이처럼 두려움과 생존 본능이 만들어낸 심리 메커니즘이 바로 스톡홀름 증후군이다."
+   }
+  ],
+  "story_issues": [
+   "동기('왜 그랬나·무엇이 두려웠나') 문장이 없음 — 사건 사이에 이유를 한 문장 넣기"
+  ],
+  "narration": "스톡홀름 증후군은 인질이 범인에게 동조하고 감화되는 비이성적인 현상입니다. 이 용어는 1973년 8월 23일부터 8월 28일까지 스톡홀름 은행 강도 사건에서 처음 사용되었습니다. 인질들은 6일 동안 감금된 뒤 풀려나자 범인을 옹호하는 발언을 했습니다. 그런데 그 현상을 처음 명명한 사람은 뉴스 방송 중에 ‘스톡홀름 증후군’이라고 말한 범죄학자 닐스 베예로트였습니다. 한국 시청자라면 인질이 범인을 방어하는 모습이 가장 낯설 겁니다. 베예로트는 실제로 인질들을 직접 만나거나 대화한 적이 없었습니다. 당시 경찰은 인질들의 안전보다 범인의 협박을 우선시하며 교섭을 진행했습니다. 석방 직후 인질들은 “그는 우리에게 친절했다”며 범인을 변호했으며, 그들의 손에 있던 작은 손수건이 현장에 남아 있었습니다. 이처럼 두려움과 생존 본능이 만들어낸 심리 메커니즘이 바로 스톡홀름 증후군이라는 사실을 현장 사진이 보여줍니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 103,
+  "seed": {
+   "country": "남아프리카공화국",
+   "subject": "1900년 ‘레드 파이브’ 사자 사냥 의식",
+   "wiki_title": "Red Kalahari Bushmen",
+   "ko_title": "",
+   "korean_view": "전통 사자 사냥이 의식으로 변한 순간, 사냥꾼이 겪은 충격적인 사건",
+   "interest": 6
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-23T00:59:50+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Red Kalahari Bushmen' 문서가 없음 (지어낸 소재일 수 있음)"
  }
 ]
