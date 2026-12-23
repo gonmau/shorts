@@ -37,7 +37,7 @@ def key_scenes(item):
     n = len(make_prompts(item))
     if k <= 0 or k >= n:
         return None
-    pos = [1, round(n * 0.4), round(n * 0.7), n - 1, round(n * 0.55), round(n * 0.85), 2, n]
+    pos = [1, 2, 3, round(n * 0.4), round(n * 0.7), n - 1, round(n * 0.55), round(n * 0.85), n]   # 앞 3장면은 AI 모션(이미지→영상)의 원본이라 항상 AI 이미지로
     out = []
     for p in pos:
         p = max(1, min(n, int(p)))
