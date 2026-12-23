@@ -69151,7 +69151,8 @@
     "prev_status": "verified",
     "curate_top": false,
     "rap_score": 2,
-    "reject_reason": "자동 선별 5점: 겨울밤·수박 대비"
+    "reject_reason": "자동 선별 5점: 겨울밤·수박 대비",
+    "dup_of": 1028
   },
   {
     "topic": "박사(Doctor) 칭호의 기원과 현대 사용",
@@ -127802,8 +127803,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 16개 / 자료 ARA General Belgrano",
     "confidence": "source",
     "created_at": "2026-12-23T01:06:50+00:00",
-    "narration": "1982년 5월 2일, 영국 핵잠수함이 구형 어뢰 세 발을 쏴서 아르헨티나 순양함 한 척을 침몰시켰습니다. 승무원 1,093명 중 323명이 숨졌고, 이는 포클랜드 전쟁에서 아르헨티나군이 잃은 사람의 거의 절반이었습니다. 핵잠수함이 어뢰로 적 군함을 가라앉힌 것은 역사상 이때가 처음이었습니다. 그런데 이 배가 있던 곳은 영국이 선포한 200해리 전면 봉쇄 구역 바깥이었습니다. 영국은 이 배가 자국 함대에 위협이 된다고 판단하고 교전 규칙까지 바꿔 공격을 허가했습니다. 아르헨티나는 배가 이미 본토 쪽으로 돌아가는 중이었다고 맞서서, 지금도 이 공격이 합법이었는지 논란이 남아 있습니다. 이 배는 원래 미국 군함 피닉스호로 태평양 전쟁에서 싸운 뒤, 아르헨티나에 팔려 31년을 복무한 낡은 배였습니다. 그런데 그 낡은 배 한 척이 가라앉자 아르헨티나 해군은 사실상 항구에 묶였습니다.",
-    "status": "scripted",
+    "narration": "1982년 5월 2일, 영국 핵잠수함이 구형 어뢰 세 발을 쏴서 아르헨티나 순양함 한 척을 침몰시켰습니다. 승무원 1,093명 중 323명이 숨졌고, 이는 포클랜드 전쟁에서 아르헨티나군이 잃은 사람의 거의 절반이었습니다. 핵잠수함이 어뢰로 적 군함을 가라앉힌 것은 역사상 이때가 처음이었습니다. 그런데 이 배가 있던 곳은 영국이 선포한 200해리 전면 봉쇄 구역 바깥이었습니다. 영국은 이 배가 자국 함대에 위협이 된다고 판단하고 교전 규칙까지 바꿔 공격을 허가했습니다. 아르헨티나는 배가 이미 본토 쪽으로 돌아가는 중이었다고 맞서서, 지금도 이 공격이 합법이었는지 논란이 남아 있습니다. 이 배는 원래 미국 군함 피닉스호로 태평양 전쟁에서 싸운 뒤, 아르헨티나에 팔려 31년을 복무한 낡은 배였습니다. 그런데 그 낡은 배 한 척이 가라앉자 아르헨티나 해군은 사실상 항구에 묶였습니다. 사건 파일, 열여덟 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "시청자는 ‘핵잠수함이 실제 전투에서 선박을 침몰시킨 적이 있나’는 궁금증을 가지고 클릭하고, 영상은 그 사건이 전쟁 전환점이 된 구체적 과정과 의미를 보여줍니다",
     "feeling": "소름",
@@ -127851,7 +127852,14 @@
       "USS Phoenix cruiser 1938",
       "Falkland Islands map",
       "Argentine Navy 1982 sailors",
-      "nuclear submarine periscope"
+      "nuclear submarine periscope",
+      "ARA General Belgrano",
+      "Argentina landmark",
+      "Argentina culture",
+      "Argentina street",
+      "Argentina people",
+      "Argentina skyline",
+      "Argentina nature"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -127860,6 +127868,223 @@
       "핵잠수함",
       "어뢰공격",
       "전면봉쇄"
-    ]
+    ],
+    "series_no": 18,
+    "series_base": "1982년 5월 2일, 영국 핵잠수함이 구형 어뢰 세 발을 쏴서 아르헨티나 순양함 한 척을 침몰시켰습니다. 승무원 1,093명 중 323명이 숨졌고, 이는 포클랜드 전쟁에서 아르헨티나군이 잃은 사람의 거의 절반이었습니다. 핵잠수함이 어뢰로 적 군함을 가라앉힌 것은 역사상 이때가 처음이었습니다. 그런데 이 배가 있던 곳은 영국이 선포한 200해리 전면 봉쇄 구역 바깥이었습니다. 영국은 이 배가 자국 함대에 위협이 된다고 판단하고 교전 규칙까지 바꿔 공격을 허가했습니다. 아르헨티나는 배가 이미 본토 쪽으로 돌아가는 중이었다고 맞서서, 지금도 이 공격이 합법이었는지 논란이 남아 있습니다. 이 배는 원래 미국 군함 피닉스호로 태평양 전쟁에서 싸운 뒤, 아르헨티나에 팔려 31년을 복무한 낡은 배였습니다. 그런데 그 낡은 배 한 척이 가라앉자 아르헨티나 해군은 사실상 항구에 묶였습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1076_영국·아르헨티나_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1076_영국·아르헨티나_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A cold Atlantic dawn scene showing a sleek 1970s British nuclear submarine submerged, launching three vintage torpedoes toward a distant Argentine cruiser silhouetted on the horizon, viewed from a wide underwater perspective.",
+      "The same British submarine from a side angle beneath the surface, three torpedo trails arcing toward an Argentine warship, with faint ripples indicating impact, captured in a panoramic ocean view.",
+      "A somber aerial view of a massive naval disaster, with smoke rising from a sinking Argentine cruiser and dozens of lifeboats scattered, while distant coastlines hint at the Falklands conflict.",
+      "A distant crowd of mourners on a foggy pier, silhouettes of navy uniforms and black armbands, observing the wreckage of the sunken cruiser against a gray sky.",
+      "An overhead map-style illustration showing the location of the sunken cruiser relative to the Falkland Islands, with red markers indicating 323 casualties among 1,093 crew, emphasizing the scale of loss.",
+      "A historic naval museum exhibit displaying a model of a nuclear submarine and a torpedo, with a caption noting it was the first time a submarine sank an enemy warship, shown from a wide gallery angle.",
+      "A wide oceanic scene depicting the 200-nautical-mile exclusion zone marked by floating buoys, with the Argentine cruiser just outside the red‑ringed area, under a cloudy sky.",
+      "A satellite‑style view of the South Atlantic showing concentric circles denoting the British blockade, the cruiser positioned just beyond the outer circle, with faint wave patterns indicating movement.",
+      "A strategic war room illustration with a large table map, British officers pointing at a ship icon outside the blockade, indicating a rule‑change decision, captured from a high angle.",
+      "A diplomatic conference hall with shadowy figures seated around a long table, papers strewn about, representing Argentine officials debating the legality of the attack, viewed from the back of the room.",
+      "A courtroom‑like setting with Argentine naval officers standing before a judge’s bench, gesturing toward a large map of the South Atlantic, emphasizing ongoing controversy, seen from a side perspective.",
+      "A protest rally on a dockside, crowds holding placards with abstract symbols (no text), waves of people seen from behind, illustrating continued Argentine dissent over the attack.",
+      "An old naval yard displaying a rusted US WWII destroyer named Phoenix, its hull painted with Argentine flags, anchored among other vintage ships, captured in a wide panoramic shot.",
+      "A close‑up of the Phoenix’s nameplate (blurred to avoid text) and weathered hull, with Argentine flags fluttering, set against a sunset sky, showing its long service history.",
+      "A bustling Argentine port scene at night, with empty berths and a single illuminated dock where the sunken cruiser once lay, highlighting the navy’s effective immobilization, viewed from a distant shoreline.",
+      "An archival file cabinet opened to a thick dossier labeled 'Record 18', with aged paper edges and a faint glow, suggesting the continuation of a historical investigation, captured from a top‑down angle."
+    ],
+    "ai_prompts_done": [
+      "A cold Atlantic dawn scene showing a sleek 1970s British nuclear submarine submerged, launching three vintage torpedoes toward a distant Argentine cruiser silhouetted on the horizon, viewed from a wide underwater perspective.",
+      "",
+      "",
+      "",
+      "",
+      "A historic naval museum exhibit displaying a model of a nuclear submarine and a torpedo, with a caption noting it was the first time a submarine sank an enemy warship, shown from a wide gallery angle.",
+      "",
+      "",
+      "",
+      "",
+      "A courtroom‑like setting with Argentine naval officers standing before a judge’s bench, gesturing toward a large map of the South Atlantic, emphasizing ongoing controversy, seen from a side perspective.",
+      "",
+      "",
+      "",
+      "A bustling Argentine port scene at night, with empty berths and a single illuminated dock where the sunken cruiser once lay, highlighting the navy’s effective immobilization, viewed from a distant shoreline."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A cold Atlantic dawn scene showing a sleek 1970s British nuclear submarine subme"
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "ARA General Belgrano underway.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ARA_General_Belgrano_underway.jpg",
+        "id": "c:2873244"
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "NRO, USGS. Processing by Harry Stranger",
+        "license": "Public domain",
+        "title": "Puerto Belgrano Naval Base Argentina (25 February 1981) - KH-9 HEXAGON Satellite Image.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Puerto_Belgrano_Naval_Base_Argentina_(25_February_1981)_-_KH-9_HEXAGON_Satellite_Image.png",
+        "id": "c:203268360"
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "Djwosa",
+        "page": "https://pixabay.com/photos/falkland-war-panorama-856297/",
+        "id": 856297
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "NRO, USGS. Processing by Harry Stranger",
+        "license": "Public domain",
+        "title": "Puerto Belgrano Naval Base Argentina (12 November 1972) - KH-9 HEXAGON Satellite Image.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Puerto_Belgrano_Naval_Base_Argentina_(12_November_1972)_-_KH-9_HEXAGON_Satellite_Image.png",
+        "id": "c:203268278"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A historic naval museum exhibit displaying a model of a nuclear submarine and a "
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "u_z3u7n7e7",
+        "page": "https://pixabay.com/photos/penguins-falkland-islands-nest-5414467/",
+        "id": 5414467
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "Armada de la República Argentina (ARA) Dirección: Av. Comodoro Py Nº 2055 – Ciud",
+        "license": "Public domain",
+        "title": "General Belgrano Flota de Mar ARA parche.png",
+        "page": "https://commons.wikimedia.org/wiki/File:General_Belgrano_Flota_de_Mar_ARA_parche.png",
+        "id": "c:105260936"
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/submarine-sea-silhouette-sub-168884/",
+        "id": 168884
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Ministerio de Cultura de la Nación Argentina",
+        "license": "CC BY-SA 2.0",
+        "title": "Homenaje a la tripulación del ARA General Belgrano en el Museo Malvinas (17347754735).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Homenaje_a_la_tripulaci%C3%B3n_del_ARA_General_Belgrano_en_el_Museo_Malvinas_(17347754735).jpg",
+        "id": "c:39932818"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A courtroom‑like setting with Argentine naval officers standing before a judge’s"
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "ArtTower",
+        "page": "https://pixabay.com/photos/emotional-couple-tango-dance-50309/",
+        "id": 50309
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "ArtTower",
+        "page": "https://pixabay.com/photos/tango-dancing-couple-dancers-man-108483/",
+        "id": 108483
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "alejo15084",
+        "page": "https://pixabay.com/photos/bariloche-patagonia-argentina-3685204/",
+        "id": 3685204
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling Argentine port scene at night, with empty berths and a single illumin"
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "sebadelval",
+        "page": "https://pixabay.com/photos/mountain-andes-patagonia-argentina-5173654/",
+        "id": 5173654
+      }
+    ],
+    "image_queries_done": [
+      "ARA General Belgrano cruiser",
+      "General Belgrano sinking 1982 life rafts",
+      "HMS Conqueror submarine",
+      "Falklands War 1982 Royal Navy",
+      "Mark 8 torpedo",
+      "USS Phoenix cruiser 1938",
+      "Falkland Islands map",
+      "Argentine Navy 1982 sailors",
+      "nuclear submarine periscope",
+      "ARA General Belgrano",
+      "Argentina landmark",
+      "Argentina culture",
+      "Argentina street",
+      "Argentina people",
+      "Argentina skyline",
+      "Argentina nature"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "ARA General Belgrano underway.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ARA_General_Belgrano_underway.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "ARA General Belgrano underway.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ARA_General_Belgrano_underway.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "USS Phoenix (CL-46) steams down the channel at Pearl Harbor on 7 December 1941 (NH 50766).",
+        "page": "https://commons.wikimedia.org/wiki/File:USS_Phoenix_(CL-46)_steams_down_the_channel_at_Pearl_Harbor_on_7_December_1941_(NH_50766).jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1076_영국·아르헨티나.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1076_영국·아르헨티나.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "71WU-8AreNM",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-23T10:21:14.580114+09:00"
   }
 ]
