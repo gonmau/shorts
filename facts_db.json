@@ -128106,7 +128106,7 @@
     "confidence": "source",
     "created_at": "2026-12-23T14:09:10+00:00",
     "narration": "1988년 4월 28일 보잉 737‑200이 비행 중 폭발성 감압, 즉 기압이 급격히 떨어지는 상황으로 기체가 심하게 손상되었습니다.  \n조종사는 좌우로 흔들리는 기체와 조종간이 느슨해지는 느낌을 받았고, 조종석 안에는 회색 단열재 조각이 떠다니는 것을 목격했습니다.  \n비상 착륙을 시도하던 과정에서 왼쪽 엔진이 고장났으며, 승무원은 착륙 장비가 정상적으로 내려졌는지 확신하지 못했습니다.  \n그런데 이 사고는 이후 항공 안전 정책과 절차에 큰 영향을 미친 중요한 사건으로 평가됩니다.  \n한국 시청자라면 비행 중 지붕이 날아가도 조종사의 냉정한 판단이 살아남을 수 있다는 점이 가장 낯설 겁니다.  \n조종사는 마우이 카훌루이 공항에 안전하게 착륙하여 승객들을 무사히 내렸습니다.  \n착륙 순간, 왼쪽 엔진에서 불꽃이 사라지고 활주로에 닿는 소리가 조용히 울려 퍼졌습니다.  \n지붕이 뜯겨 나가도 설계와 조종사의 정확한 조작이 위기를 극복하게 만든 사실이 남습니다.",
-    "status": "scripted",
+    "status": "rejected",
     "review_ok": true,
     "purpose": "비행 중 급격한 구조 손상이 어떻게 비상 착륙까지 이어졌는지 궁금해하는 시청자에게, 조종사의 조작과 항공기의 설계·절차가 위기를 극복한 과정을 보여줌",
     "feeling": "경외",
@@ -128159,7 +128159,8 @@
       "마우이카훌루이공항",
       "폭발성감압",
       "항공안전"
-    ]
+    ],
+    "reject_reason": "성/민감 소재 자동 제외(시신)"
   },
   {
     "country": "인도",
@@ -128175,8 +128176,8 @@
     "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 14개 / 자료 Battle of Longewala",
     "confidence": "source",
     "created_at": "2026-12-23T14:10:41+00:00",
-    "narration": "1971년 12월, 인도 병사 120명이 사막 국경 초소에서 파키스탄 병사 2,000~3,000명과 전차 40대를 밤새 막아냈습니다. 초소를 지킨 것은 23연대 펀자브 연대의 쿨딥 싱 찬드푸리 소령과 소형 화기, 지원 무기뿐이었습니다. 파키스탄군은 이 초소를 돌파해 인도 영토 안쪽으로 진격하기 위해 밤을 골라 공격에 나섰습니다. 그런데 파키스탄 전차들은 한 줄로 전개하다 진흙에 빠져 움직이지 못했습니다. 사막 지형에 익숙하지 않은 야간 공격은 급격히 무너졌고, 외부 연료 저장소를 단 전차는 화염에 특히 취약했습니다. 인도 방어군은 항공 지원을 받으며 6시간 뒤 증원 부대가 올 때까지 버텼습니다. 120명이 버틴 데는 용기만이 아니라, 파키스탄 사령관들이 인도 전투기의 존재를 놓친 탓도 컸습니다.",
-    "status": "scripted",
+    "narration": "1971년 12월, 인도 병사 120명이 사막 국경 초소에서 파키스탄 병사 2,000~3,000명과 전차 40대를 밤새 막아냈습니다. 초소를 지킨 것은 23연대 펀자브 연대의 쿨딥 싱 찬드푸리 소령과 소형 화기, 지원 무기뿐이었습니다. 파키스탄군은 이 초소를 돌파해 인도 영토 안쪽으로 진격하기 위해 밤을 골라 공격에 나섰습니다. 그런데 파키스탄 전차들은 한 줄로 전개하다 진흙에 빠져 움직이지 못했습니다. 사막 지형에 익숙하지 않은 야간 공격은 급격히 무너졌고, 외부 연료 저장소를 단 전차는 화염에 특히 취약했습니다. 인도 방어군은 항공 지원을 받으며 6시간 뒤 증원 부대가 올 때까지 버텼습니다. 120명이 버틴 데는 용기만이 아니라, 파키스탄 사령관들이 인도 전투기의 존재를 놓친 탓도 컸습니다. 사건 파일, 열아홉 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "소수 병력이 어떻게 대규모 기갑 부대를 저지했는지 궁금해 하는 시청자에게, 실제 전투 현장과 전술적 선택을 통해 그 놀라운 방어 과정을 보여준다",
     "feeling": "경외",
@@ -128220,7 +128221,14 @@
       "Indian Army soldiers 1971",
       "Longewala war memorial",
       "Rajasthan desert border",
-      "Punjab Regiment Indian Army"
+      "Punjab Regiment Indian Army",
+      "India landmark",
+      "India culture",
+      "India street",
+      "India people",
+      "India skyline",
+      "India nature",
+      "India tradition"
     ],
     "scene_count": 16,
     "hashtags": [
@@ -128229,7 +128237,216 @@
       "펀자브연대",
       "파키스탄전차",
       "사막초소"
-    ]
+    ],
+    "series_no": 19,
+    "series_base": "1971년 12월, 인도 병사 120명이 사막 국경 초소에서 파키스탄 병사 2,000~3,000명과 전차 40대를 밤새 막아냈습니다. 초소를 지킨 것은 23연대 펀자브 연대의 쿨딥 싱 찬드푸리 소령과 소형 화기, 지원 무기뿐이었습니다. 파키스탄군은 이 초소를 돌파해 인도 영토 안쪽으로 진격하기 위해 밤을 골라 공격에 나섰습니다. 그런데 파키스탄 전차들은 한 줄로 전개하다 진흙에 빠져 움직이지 못했습니다. 사막 지형에 익숙하지 않은 야간 공격은 급격히 무너졌고, 외부 연료 저장소를 단 전차는 화염에 특히 취약했습니다. 인도 방어군은 항공 지원을 받으며 6시간 뒤 증원 부대가 올 때까지 버텼습니다. 120명이 버틴 데는 용기만이 아니라, 파키스탄 사령관들이 인도 전투기의 존재를 놓친 탓도 컸습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1078_인도_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1078_인도_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide night‑time desert outpost with sand dunes, illuminated by muzzle flashes as a small Indian infantry line holds off a massive Pakistani force of tanks and soldiers under a starry sky.",
+      "A low angle view of the same desert outpost at dawn, showing exhausted Indian soldiers silhouetted against the rising sun while abandoned Pakistani tanks lie in the sand.",
+      "A distant aerial perspective of the desert border post, with dust clouds swirling around scattered Indian rifles and a convoy of stalled Pakistani tanks stuck in mud.",
+      "A panoramic shot of a rugged desert trench where Lieutenant Colonel Kuldeep Singh Chandpuri stands behind a sandbag wall, surrounded by light machine guns and support weapons.",
+      "From behind the trench, the silhouette of the Indian commander watches the horizon, with rows of sand‑filled barrels and a lone anti‑tank gun pointing outward.",
+      "A moonlit scene of Pakistani troops advancing toward the outpost, their silhouettes moving through the dunes as they prepare a night assault.",
+      "A close‑up (but not facial) view of Pakistani soldiers loading mortars near the outpost, their shadows stretching across the sand under a dim lantern.",
+      "A side view of a line of Pakistani tanks bogged in deep mud, wheels spinning uselessly as desert sand engulfs their tracks.",
+      "A rear‑angle shot of a single Pakistani tank stuck in a crater, its turret tilted upward, with desert dust billowing around it.",
+      "A chaotic night battle scene where flames erupt from a Pakistani tank’s external fuel tank, casting orange light over the sand and scattering smoke.",
+      "An overhead view of the desert battlefield at night, showing burning wreckage of tanks and scattered Indian infantry positions holding the line.",
+      "A wide shot of Indian defensive positions receiving low‑altitude fighter jets overhead, their contrails crossing the night sky as reinforcements approach in the distance.",
+      "A distant view of the desert horizon with Indian transport trucks emerging, illuminated by searchlights as they reinforce the outpost after six hours.",
+      "A dramatic silhouette of Indian soldiers standing tall on a sand ridge, with faint outlines of unseen Indian fighter aircraft above the clouds.",
+      "A dimly lit archival room with a dusty file cabinet labeled “Record 19”, a single candle flickering beside an open dossier, suggesting continuation of the story.",
+      "A close‑up of a weathered leather notebook on a wooden table, pages turning to reveal the next entry, while a faint map of the desert battlefield lies underneath."
+    ],
+    "ai_prompts_done": [
+      "A wide night‑time desert outpost with sand dunes, illuminated by muzzle flashes as a small Indian infantry line holds off a massive Pakistani force of tanks and soldiers under a starry sky.",
+      "",
+      "",
+      "",
+      "",
+      "A moonlit scene of Pakistani troops advancing toward the outpost, their silhouettes moving through the dunes as they prepare a night assault.",
+      "",
+      "",
+      "",
+      "",
+      "An overhead view of the desert battlefield at night, showing burning wreckage of tanks and scattered Indian infantry positions holding the line.",
+      "",
+      "",
+      "",
+      "A dimly lit archival room with a dusty file cabinet labeled “Record 19”, a single candle flickering beside an open dossier, suggesting continuation of the story."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide night‑time desert outpost with sand dunes, illuminated by muzzle flashes "
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "Nirmal Katariya3",
+        "license": "CC BY-SA 4.0",
+        "title": "Fountain at Longewala post l.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Fountain_at_Longewala_post_l.jpg",
+        "id": "c:72642469"
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/aircraft-fighter-jet-flying-flight-63028/",
+        "id": 63028
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "Momentmal",
+        "page": "https://pixabay.com/photos/tank-battle-tank-cannon-war-machine-2729903/",
+        "id": 2729903
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "RichardMc",
+        "page": "https://pixabay.com/photos/rajasthan-camel-safari-trekking-3132408/",
+        "id": 3132408
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A moonlit scene of Pakistani troops advancing toward the outpost, their silhouet"
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "Couleur",
+        "page": "https://pixabay.com/photos/red-army-rifleman-fighter-2041127/",
+        "id": 2041127
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "Mohamed_hassan",
+        "page": "https://pixabay.com/photos/caravan-desert-safari-dune-camels-3341872/",
+        "id": 3341872
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "29458918",
+        "page": "https://pixabay.com/photos/uniform-army-war-republic-day-7406028/",
+        "id": 7406028
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "PavanPrasad_IND",
+        "page": "https://pixabay.com/photos/india-mysore-palace-architecture-10514028/",
+        "id": 10514028
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead view of the desert battlefield at night, showing burning wreckage of"
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "jpeter2",
+        "page": "https://pixabay.com/photos/man-india-hindu-portrait-hinduism-613601/",
+        "id": 613601
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "devstudioin",
+        "page": "https://pixabay.com/photos/holi-festival-color-dance-10539482/",
+        "id": 10539482
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "ibrahimpoonawala553",
+        "page": "https://pixabay.com/photos/boats-sea-skyline-cityscape-7001054/",
+        "id": 7001054
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit archival room with a dusty file cabinet labeled “Record 19”, a singl"
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "artosuraj",
+        "page": "https://pixabay.com/photos/chhath-puja-puja-prayer-ritual-10556488/",
+        "id": 10556488
+      }
+    ],
+    "image_queries_done": [
+      "Battle of Longewala",
+      "Longewala post Rajasthan",
+      "Hawker Hunter Indian Air Force",
+      "T-59 tank Pakistan Army",
+      "Thar desert night",
+      "Indian Army soldiers 1971",
+      "Longewala war memorial",
+      "Rajasthan desert border",
+      "Punjab Regiment Indian Army",
+      "India landmark",
+      "India culture",
+      "India street",
+      "India people",
+      "India skyline",
+      "India nature",
+      "India tradition"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Ayush 1988",
+        "license": "CC BY-SA 3.0",
+        "title": "HAL Marut used in the battle of longewala.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HAL_Marut_used_in_the_battle_of_longewala.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Vijay Tiwari09",
+        "license": "CC BY-SA 4.0",
+        "title": "WLUS (20).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:WLUS_(20).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Swapnil.Karambelkar",
+        "license": "CC BY-SA 4.0",
+        "title": "Yoddhasthal Permanent Exhibition Southern command Indian Army Bhopal (87).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yoddhasthal_Permanent_Exhibition_Southern_command_Indian_Army_Bhopal_(87).jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1078_인도.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1078_인도.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "Dxf9ZFmex3I",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-24T07:25:52.211165+09:00"
   },
   {
     "country": "스페인",
@@ -128246,7 +128463,7 @@
     "confidence": "source",
     "created_at": "2026-12-23T14:12:06+00:00",
     "narration": "1977년 3월 27일, 스페인 테네리페 공항 활주로에서 보잉 747 두 대가 충돌해 583명이 숨졌습니다. 항공 사고 역사상 가장 많은 사람이 숨진 사고였습니다. 두 비행기는 원래 다른 공항으로 가다 폭탄 테러 때문에 이곳에 내렸고, 주기장이 가득 차 활주로를 통로로 써야 했습니다. 17시 6분, 짙은 안개 속에서 KLM 기장은 관제의 허가를 이륙 허가로 착각하고 이륙을 시작했습니다. 그런데 같은 활주로 위에는 팬암 항공기가 아직 있었고, 안개 때문에 서로 보이지 않았습니다. 네덜란드 조사팀은 무선 통신의 오해가 사고에 크게 기여했다고 밝혔습니다. 이 사고 뒤 표준 용어 사용이 강조되고 승무원 자원 관리 교육이 강화돼 조종사들의 의사결정 구조가 바뀌었습니다. 활주로 위에서 두 대가 만난 것은 폭탄 테러와 안개, 그리고 단 한 번의 착각이 겹친 결과였습니다.",
-    "status": "scripted",
+    "status": "rejected",
     "review_ok": true,
     "purpose": "시청자는 ‘왜 이렇게 큰 사고가 일어났을까’라는 궁금증을 가지고 클릭하고, 짧은 영상 속에서 안개와 통신 착오가 어떻게 583명의 비극을 초래했는지 명확히 파악하게 된다",
     "feeling": "분노",
@@ -128299,6 +128516,7 @@
       "KLM",
       "팬암항공",
       "폭탄테러"
-    ]
+    ],
+    "reject_reason": "성/민감 소재 자동 제외(테러)"
   }
 ]
