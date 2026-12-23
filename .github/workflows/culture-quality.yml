@@ -87,7 +87,7 @@ jobs:
             DB_CHANGED=1
             git diff --quiet "$(git merge-base HEAD "origin/$B")" "origin/$B" -- facts_db.json && DB_CHANGED=0
             git show "origin/$B:facts_db.json" > /tmp/theirs_db.json 2>/dev/null || DB_CHANGED=0
-            git pull --rebase -X theirs origin "$B" || { git rebase --abort 2>/dev/null || true; sleep 3; continue; }
+            git pull --rebase --autostash -X theirs origin "$B" || { git rebase --abort 2>/dev/null || true; sleep 3; continue; }
             cp /tmp/mine_q.json quality_db.json
             if [ "$DB_CHANGED" = 1 ]; then
               python merge_remote_db.py /tmp/theirs_db.json /tmp/mine_db.json || true
