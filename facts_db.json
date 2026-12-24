@@ -31080,7 +31080,7 @@
     "upload_kind": "normal",
     "youtube_publish_at": "",
     "yt_title": "케냐 법원, 선례는? 그럼에도 바뀔까",
-    "yt_missing": true
+    "yt_missing": false
   },
   {
     "topic": "다사라(Vijayadashami)의 10번째 날",
@@ -81874,7 +81874,7 @@
     "youtube_privacy": "public",
     "youtube_publish_at": "",
     "yt_title": "인도네시아 보르네오 1881선 멈추면 바로 경계 위!",
-    "yt_missing": true
+    "yt_missing": false
   },
   {
     "topic": "19세기 세계 3위 규모의 제국 러시아 해군",
@@ -118491,13 +118491,15 @@
     "srt_path": "/home/runner/work/shorts/shorts/videos/1037_캐나다.srt",
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/1037_캐나다.mp4",
     "status_v6": "video_done",
-    "youtube_id": "SDap6khfdic",
+    "youtube_id": "YTsDJWZskQs",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-11",
-    "youtube_privacy": "public",
+    "uploaded_at": "2026-12-16",
+    "youtube_privacy": "private",
     "youtube_publish_at": "",
-    "yt_title": "캐나다 연료 없이 활공한 여객기 김리 글라이더",
-    "yt_missing": false
+    "yt_title": "김리 글라이더 — 연료 없이 날아간 여객기 | 그 뒤에 숨은 이야기",
+    "yt_missing": false,
+    "prev_youtube_id": "SDap6khfdic",
+    "uploaded_manually": true
   },
   {
     "country": "영국",
@@ -128364,7 +128366,7 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/1077_미국.mp4",
     "status_v6": "video_done",
     "youtube_id": "f18lqWNZPQE",
-    "youtube_privacy": "private",
+    "youtube_privacy": "public",
     "youtube_publish_at": "",
     "yt_title": "미국 지붕이 뜯긴 여객기 95명 중 94명 생존",
     "yt_missing": false
@@ -128991,7 +128993,11 @@
     "status_v6": "video_done",
     "youtube_id": "wKuztpOFFL4",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-24T13:03:26.970880+09:00"
+    "uploaded_at": "2026-12-24",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "벨기에 요새 지붕에 내린 80명 1,200명 요새가 하루 만에",
+    "yt_missing": false
   },
   {
     "country": "콩고",
@@ -129263,6 +129269,10 @@
     "status_v6": "video_done",
     "youtube_id": "vfSjcw0MLE0",
     "thumb_ok": true,
-    "uploaded_at": "2026-12-24T13:05:09.109989+09:00"
+    "uploaded_at": "2026-12-24",
+    "youtube_privacy": "public",
+    "youtube_publish_at": "",
+    "yt_title": "콩고 아일랜드 평화유지군 150명 3,000명에게 닷새 버틴 포위전",
+    "yt_missing": false
   }
 ]
