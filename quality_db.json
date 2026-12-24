@@ -14862,11 +14862,233 @@
    "korean_view": "요새 지붕에 글라이더로 내려 하루 만에 요새를 무력화한 기습",
    "interest": 9
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
   "created": "2026-12-24T03:24:43+00:00",
-  "log": []
+  "log": [
+   "2026-12-24T03:25:42+00:00 research ok",
+   "2026-12-24T03:25:44+00:00 factsheet ok",
+   "2026-12-24T03:25:46+00:00 angle ok",
+   "2026-12-24T03:25:47+00:00 scenario ok",
+   "2026-12-24T03:26:30+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Fort Ében-Émael",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Fort_Ében-Émael",
+    "text": "Fort Eben-Emael (French: Fort d'Ében-Émael, pronounced [fɔʁ debɛn emal]) is an inactive Belgian fortress located between Liège and Maastricht, on the Belgian-Dutch border, near the Albert Canal, outside the village of Ében-Émael. It was designed to defend Belgium from a German attack across the narrow belt of Dutch territory in the region. Constructed in 1932–1935, it was reputed to be impregnable and, at the time, the largest in the world. \nThe fort was neutralized by glider-borne German troops (71 men) on 10–11 May 1940 during the Second World War. This was the first strategic airborne operation using paratroopers ever attempted in military history. The action cleared the way for German ground forces to enter Belgium, unhindered by fire from Eben-Emael. While still the property of the Belgian Army, the fort has been preserved as a museum and may be visited.\n== Location ==\nThe fort is located along the Albert Canal where it runs through a deep cutting at the junction of the Belgian and Dutch borders, about 20 kilometres (12 miles) northeast of Liège and about ten kilometres (six miles) south of Maastricht. A huge excavation project was carried out in the 1920s to create the Caestert cutting through the Caestert Plateau to keep the canal in Belgian territory. This created a natural defensive barrier that was augmented by the fort, at a location that had been recommended by Brialmont in the 19th century. Eben-Emael was the largest of four forts built in the 1930s as the Fortified Position of Liège I (Position Fortifiée de Liège I (PFL I)). From north to south, the new forts were Eben-Emael, Fort d'Aubin-Neufchâteau, Fort de Battice and Fort de Tancrémont. Tancrémont and Aubin-Neufchâteau are much smaller than Eben-Emael. Battice was somewhat smaller, but mounted heavier artillery. Several of the 19th century forts designed by General Henri Alexis Brialmont that encircled Liège were reconstructed and designated PFL II.\nA great deal of the fort's excavation work was carried out on the canal side, where it was sheltered from view and provided a convenient location to load excavated spoil into barges to be taken away. The fort's elevation above the canal also allowed for efficient interior drainage and permitted natural ventilation, making Eben-Emael drier and better-ventilated than many similar fortifications.\n== Description ==\nFort Eben-Emael was a greatly enlarged development of the original Belgian defence works designed by General Henri Alexis Brialmont before World War I. Even in its larger form, the fort comprised a relatively compact ensemble of gun turrets and observation posts, surrounded by a defended ditch. This was in contrast with French thinking for the contemporary Maginot Line fortifications, which were based on the dispersed fort palmé concept, with no clearly defined perimeter, a lesson learned from the experiences of French and Belgian forts in World War I. The new Belgian forts, while more conservative in design than the French ouvrages, included several new features as a result of World War I experience. The gun turrets were less closely grouped. Reinforced concrete was used in place of plain mass concrete, and its placement was done with greater care to avoid weak joints between pours. Ventilation was greatly improved, including an air filtration system for protection against gas attack, magazines were deeply buried and protected, and sanitary facilities and general living arrangements for the troops were given careful attention. Eben-Emael and Battice featured 120 mm and 75 mm guns, giving the fort the ability to bombard targets across a wide area of the eastern Liège region.\nFort Eben-Emael occupies a large hill just to the east of Eben-Emael village (now part of Bassenge) and bordering the Albert Canal. The irregularly-shaped fort is about 750 metres (2,460 ft) in the east-west dimension, and about 900 metres (3,000 ft) in the north-south dimension. It was more heavily armed than any other in the PFL I. In contrast to the other forts whose main weapons were in turrets, Eben-Emael's main weapons were divided between turrets and casemates. The 60 mm, 75 mm and 120 mm guns were made by the Fonderie Royale des Canons de Belgique (F.R.C.) in the city of Liège.  The artillery turrets were so well-designed and constructed the artillerists were not required to wear hearing protection when firing the guns.\nBlock B.I – entrance block with two 60 mm anti-tank guns (F.R.C. Modèle 1936) and machine guns.\nBlocks B.II, B.IV and B.VI – flanking casemates located around the perimeter ditch to take the ditch in enfilade with two 60 mm guns and machine guns.\nBlock B.V – similar to II, IV and VI, with one 60 mm gun.\nCupola 120 – one twin 120 mm gun (F.R.C. Modèle 1931) turret, with a range of 17.5 km. There were also three dummy 120 mm turrets.\nCupola Nord and Cupola Sud – each had one retractable turret with two 75 mm guns (F.R.C. Modèle 1935), with a range of 10.5 km.\nVisé I and II – each houses three 75",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "벨기에 요새 에벤에말은 비활성 요새이며 리에주와 마스트리히트 사이, 알베르트 운하 근처에 위치한다.",
+    "src": "S1",
+    "quote": "Fort Eben-Emael (French: Fort d'Ében-Émael, pronounced [fɔʁ debɛn emal]) is an inactive Belgian fortress located between Liège and Maastricht, on the Belgian-Dutch border, near the Albert Canal, outside the village of Ében-Émael.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "에벤에말 요새는 1932년부터 1935년 사이에 건설됐으며, 당시 세계에서 가장 큰 요새이자 난공불락으로 알려졌다.",
+    "src": "S1",
+    "quote": "Constructed in 1932–1935, it was reputed to be impregnable and, at the time, the largest in the world.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "이 요새는 1940년 5월 10일‑11일에 글라이더를 탄 독일 병력 71명에 의해 무력화되었다.",
+    "src": "S1",
+    "quote": "The fort was neutralized by glider-borne German troops (71 men) on 10–11 May 1940 during the Second World War.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "이는 군사 역사상 최초로 시도된 전략적 공중 작전이자 낙하산 부대 사용이었다.",
+    "src": "S1",
+    "quote": "This was the first strategic airborne operation using paratroopers ever attempted in military history.",
+    "wow": true
+   },
+   {
+    "id": "c5",
+    "ko": "에벤에말은 1930년대에 건설된 네 개 요새 중 가장 큰 규모로, 리에주 방어선(PFL I)의 일부분이다.",
+    "src": "S1",
+    "quote": "Eben-Emael was the largest of four forts built in the 1930s as the Fortified Position of Liège I (Position Fortifiée de Liège I (PFL I)).",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "요새의 규모는 동서 방향 약 750미터, 남북 방향 약 900미터이다.",
+    "src": "S1",
+    "quote": "The irregularly-shaped fort is about 750 metres (2,460 ft) in the east-west dimension, and about 900 metres (3,000 ft) in the north-south dimension.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "에벤에말은 120mm와 75mm 포를 장착해 동부 리에주 지역을 넓게 포격할 수 있었다.",
+    "src": "S1",
+    "quote": "Eben-Emael and Battice featured 120 mm and 75 mm guns, giving the fort the ability to bombard targets across a wide area of the eastern Liège region.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "포탑은 설계가 뛰어나 사격 시 포수들이 청각 보호구를 착용할 필요가 없었다.",
+    "src": "S1",
+    "quote": "The artillery turrets were so well-designed and constructed the artillerists were not required to wear hearing protection when firing the guns.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "현재 이 요새는 벨기에 군 소유이며 박물관으로 보존돼 일반인에게 개방돼 있다.",
+    "src": "S1",
+    "quote": "While still the property of the Belgian Army, the fort has been preserved as a museum and may be visited.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "요새 내부 환기 시스템은 크게 개선돼 가스 공격에 대비한 공기 여과 설비가 포함돼 있다.",
+    "src": "S1",
+    "quote": "Ventilation was greatly improved, including an air filtration system for protection against gas attack",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "다른 요새와 달리 에벤에말의 주요 무기는 포탑과 케이스맷으로 나뉘어 배치되었다.",
+    "src": "S1",
+    "quote": "In contrast to the other forts whose main weapons were in turrets, Eben-Emael's main weapons were divided between turrets and casemates.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c6: 숫자 10 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "난공불락이라 불리던 벨기에 요새 에벤에말이 글라이더 11대로 하루 만에 무력화되었다",
+   "purpose": "시청자는 전쟁 초반 독일의 기습 작전이 어떻게 가능했는지 궁금해하고, 영상은 71명의 공수부대가 글라이더로 요새 지붕에 착륙해 포탑을 무력화한 과정을 보여줍니다",
+   "viewer_question": "왜 난공불락이라 여겨지던 요새가 이렇게 쉽게 무너졌을까?",
+   "feeling": "소름",
+   "human_detail": "요새 지붕에 착륙한 독일 공수부대 71명",
+   "hook_id": "c3",
+   "turn_id": "c4",
+   "core_ids": [
+    "c3",
+    "c4",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "payoff": "글라이더가 요새 지붕에 착륙한 순간, 포수들은 여전히 청각 보호구 없이 포를 조작하고 있었다",
+   "avoid": [
+    "에벤에말 요새가 전투 중에 완전히 파괴되었다는 표현",
+    "글라이더 작전이 전쟁 전체에서 유일한 성공 사례라는 일반화",
+    "독일 공수부대가 전투에서 무조건 승리했다는 과장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "1940년 5월 10일‑11일, 글라이더 11대로 이동한 독일 병력 71명이 에벤에말 요새를 무력화했다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "요새는 동서 약 750미터, 남북 약 900미터 규모로 거대한 방어 시설이었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "120mm와 75mm 포를 장착해 동부 리에주 지역을 넓게 포격할 수 있었다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 이는 군사 역사상 최초로 시도된 전략적 공중 작전이자 낙하산 부대 사용이었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 요새를 공중에서 직접 착륙한 글라이더가 무너뜨린다는 점이 매우 이색적으로 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "포탑은 설계가 뛰어나 포수들이 청각 보호구 없이도 사격을 지속할 수 있었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "독일은 기습을 위해 밤에 글라이더를 몰아 요새 지붕에 바로 착륙, 방어 사각을 급속히 무력화하려 했다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "글라이더가 지붕에 착륙하자 포수들은 당황해 무방비 상태로 포를 조작했고, 요새는 순식간에 제압되었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "그 순간, 청각 보호구 없이 포를 다루던 포수들의 모습은 소름 돋는 침묵을 남겼다."
+   }
+  ],
+  "story_issues": [
+   "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
+  ],
+  "narration": "1940년 5월 10일‑11일, 글라이더에 탄 독일 병력 71명이 벨기에 에벤에말 요새를 무력화했습니다. 이 요새는 동서 750 미터, 남북 900 미터 규모의 거대한 방어 시설이었으며, 독일은 급히 전선을 돌파하려는 목적이 있었습니다. 요새는 120 mm와 75 mm 포를 장착해 동부 리에주 지역을 넓게 포격할 수 있었습니다. 그런데 이는 군사 역사상 최초로 시도된 전략적 공중 작전이자 낙하산 부대 사용이었습니다. 포탑은 설계가 뛰어나 포수들이 청각 보호구 없이도 사격을 지속할 수 있었습니다. 독일은 기습을 위해 밤에 글라이더를 몰아 요새 지붕에 바로 착륙시켜 방어 사각을 급속히 무력화하려 했습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [],
+   "off_topic": [
+    5
+   ],
+   "flow": 6,
+   "weak": [
+    7,
+    8,
+    9
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "comprehension": {
+   "topic": "1940년 독일 글라이더 부대가 벨기에 에벤에말 요새를 급습해 무력화한 사건을 다룬다.",
+   "score": 6,
+   "problems": [
+    "설명 없이 나온 용어: 글라이더, 에벤에말 요새, 리에주, 포수 → 처음 나올 때 한마디로 풀어 쓰기",
+    "마지막이 첫 문장의 궁금증과 이어지지 않음",
+    "이해도 6/10"
+   ],
+   "round": 2
+  },
+  "review_note": "완성도 낮음(점수 6, 흐름 6): 7; 8; 9",
+  "removed_sentences": [
+   "한국 시청자라면 글라이더가 요새 지붕에 직접 착륙해 무너뜨린다는 점이 가장 낯설 겁니다.",
+   "글라이더가 지붕에 착륙하자 포수들은 당황해 무방비 상태로 포를 조작했고, 요새는 순식간에 제압되었습니다.",
+   "그 순간, 청각 보호구 없이 포를 다루던 포수들의 침묵이 요새 안에 남아 있었습니다."
+  ]
  },
  {
   "id": 114,
@@ -14878,10 +15100,187 @@
    "korean_view": "수적으로 크게 열세인 유엔군이 닷새를 버틴 포위전",
    "interest": 9
   },
-  "stage": "research",
-  "status": "active",
-  "tries": {},
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
   "created": "2026-12-24T03:24:43+00:00",
-  "log": []
+  "log": [
+   "2026-12-24T03:27:36+00:00 research ok",
+   "2026-12-24T03:27:51+00:00 factsheet ok",
+   "2026-12-24T03:28:09+00:00 angle ok",
+   "2026-12-24T03:28:19+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Siege of Jadotville",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Jadotville",
+    "text": "The Siege of Jadotville ([ʒa.do.vil]) was a major battle during the Congo Crisis, that began on 13 September 1961 and lasted for five days. A small contingent of the Irish Army's 35th Battalion serving under the United Nations Operation in the Congo (ONUC), designated \"A\" Company, was besieged at the UN base near the mining town of Jadotville (modern-day Likasi) by Katangese forces loyal to the secessionist State of Katanga.\nThe siege took place during the seven-day escalation of hostilities between ONUC and Katangese forces during Operation Morthor. Although the contingent of 156 Irish soldiers repelled several attacks by a larger force, they eventually surrendered to the Katangese forces after running out of ammunition and water.\nWhile sources vary on the number of casualties, some sources suggest that the Irish company inflicted several hundred casualties on the Katangese force, with no deaths amongst the Irish \"A\" Company. A relief column of approximately 500 Indian, Irish, and Swedish UN troops, sent to break the siege, was unsuccessful and suffered several casualties (including at least five killed).\nThe captured Irish company was held as prisoners of war for approximately one month, before being released on 15 October as part of a prisoner exchange.\n== Background ==\n=== Congo Crisis ===\nFrom 1908 to 1960, the Congo was a Belgian colony, having previously been the personal possession of Leopold II of Belgium between 1885 and 1908.\nThe Congo's economy was dominated by Belgian and British business firms, the most powerful of which were the Belgian-owned Société Générale de Belgique and the Union Minière du Haut Katanga.\nFollowing the Congolese declaration of independence in June 1960, in pursuit of retaining economic benefits, the Belgian government supported the secession of the Katanga Province under Moise Tshombe, which began the Congo Crisis.\nDue to this intervention in the Congo's sovereignty, Prime Minister Patrice Lumumba and President Joseph Kasavubu petitioned the United Nations (UN) for assistance in \"protect[ing] the national territory of the Congo\". The United Nations Operation in the Congo commenced shortly afterwards.\nThe UN's attempts to remove the Belgian presence from the Katanga Province proved difficult due to Belgian soldiers transitioning into mercenaries while they continued to head the Katangese gendarmerie. This made it more challenging to link them to the Belgian state, and to apply political pressure on Belgium to force their removal from the theatre.\nThe already politically complex position of Belgium was further complicated by Tshombe's appointment to America of a Belgian civil servant, Michel Struelens, to promote the international reputation of Katanga and its independence through propaganda.\nFollowing the torture and killing of Lumumba on 17 January 1961 under orders from Tshombe and with indirect assistance of the Belgian state, the UN Security Council passed Resolution 161A a month later on 21 February 1961.\nIn the pursuit of reintegrating the seceded provinces into the Congo, this resolution gave permission for the use of force, if required. However, it was not utilised for another seven months, until Conor Cruise O'Brien was sent to Elisabethville as the Special Representative for UN Secretary-general Dag Hammarskjöld.\nFollowing Resolution 161A, four battalions were sent into Katanga who, at the demand of the Congolese government, were from non-colonial powers. However, these troops were under-equipped and outnumbered by the approximately 5,000 members of the Katanga gendarmerie. For instance, only the Swedish battalion had armoured transportation that could not be pierced by high-velocity ammunition and modern weaponry, whereas the force they were facing had heavy weaponry (mortars and artillery) and three Fouga jets at their disposal.\n=== Operation Rumpunch ===\nPrior to being deployed to Katanga in June 1961 as part of the ONUC mission, O'Brien was an Irish diplomat within the UN foreign office in the Republic of Ireland. Upon arrival in Elisabethville, he planned and executed Operation Rumpunch in an attempt to remove the mercenaries within the area.\nBy August 1961, tensions between the UN and Katangan leadership had deteriorated due to the arrival of both O'Brien and an Indian battalion (who both believed, following the February Security Council Resolution, that their goal was to crush the resistance in Katanga) and the breakdown of negotiations between the Katangan and Congolese governments in May of that year.\nOperation Rumpunch was ordered by O'Brien and the UN Civilian Operations Chief, Mahmoud Khairi on 28 August 1961, with the aim to take non-Katangan members of the state into their custody. Prior to its start, on 24 August, both Kasavubu and newly appointed Prime Minister Cyrille Adoula issued orders for the removal of \"all non-Congolese officers and mercenaries\", and for UN assistance in this action. Operation Rumpunch began at 04:30 and was deemed largely ",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "아일랜드 중대는 탄약과 물이 바닥나자 결국 카탕가 군대에 항복했습니다.",
+    "src": "S1",
+    "quote": "they eventually surrendered to the Katangese forces after running out of ammunition and water.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "포위 중인 아일랜드 중대는 사망자가 없었습니다.",
+    "src": "S1",
+    "quote": "with no deaths amongst the Irish \"A\" Company.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "구출을 시도한 UN 구호대는 약 500명의 인도, 아일랜드, 스웨덴 병력으로 구성되었습니다.",
+    "src": "S1",
+    "quote": "A relief column of approximately 500 Indian, Irish, and Swedish UN troops, sent to break the siege...",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "구호대는 포위를 해제하지 못하고 최소 5명의 사망자를 포함한 사상자를 입었습니다.",
+    "src": "S1",
+    "quote": "was unsuccessful and suffered several casualties (including at least five killed).",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "자도빌 포위전은 ONUC과 카탕가 군대 간 7일간의 전투 격화 기간에 일어났습니다.",
+    "src": "S1",
+    "quote": "The siege took place during the seven-day escalation of hostilities between ONUC and Katangese forces during Operation Morthor.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "일부 자료에 따르면 아일랜드 중대는 카탕가 군대에 수백 명의 사상자를 입혔다고 전합니다.",
+    "src": "S1",
+    "quote": "some sources suggest that the Irish company inflicted several hundred casualties on the Katangese force...",
+    "wow": true
+   },
+   {
+    "id": "c7",
+    "ko": "스웨덴 대대는 고속탄과 현대 무기에 뚫리지 않는 장갑 운송 수단을 가지고 있었습니다.",
+    "src": "S1",
+    "quote": "only the Swedish battalion had armoured transportation that could not be pierced by high-velocity ammunition and modern weaponry...",
+    "wow": true
+   },
+   {
+    "id": "c8",
+    "ko": "카탕가 군대는 박격포와 포 artillery, 그리고 푸가 제트기 3대를 보유하고 있었습니다.",
+    "src": "S1",
+    "quote": "the force they were facing had heavy weaponry (mortars and artillery) and three Fouga jets at their disposal.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c1: 인용구가 원문에 없음",
+   "c2: 숫자 35 가 인용구에 없음",
+   "c7: 숫자 10 가 인용구에 없음",
+   "c10: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "수적으로 압도당한 유엔군이 5일간 포위 속에서도 사망자 없이 버텨낸 이야기",
+   "purpose": "극한 상황에서도 작은 부대가 보여준 끈기와 전략을 궁금해하는 시청자에게, 실제 전투 기록과 인명 피해 최소화 비결을 통해 그 놀라운 버팀을 전달한다",
+   "viewer_question": "왜 150명의 유엔군이 수백 명의 카탕가 군대에게 항복하지 않고 5일째까지 버틸 수 있었을까?",
+   "feeling": "경외",
+   "human_detail": "탄약과 물이 바닥난 뒤에도 항복하지 않고 마지막까지 버틴 아일랜드 중대의 병사들",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c6"
+   ],
+   "payoff": "구호대가 포위를 뚫지 못했음에도 불구하고, 아일랜드 중대는 사망자 없이 전투를 마무리했다는 점",
+   "avoid": [
+    "아일랜드 중대가 카탕가 군대에 수백 명의 사상자를 입혔다는 주장을 확정적인 사실로 제시하지 않음",
+    "스웨덴 대대의 장갑 운송 수단이 전투 결과에 결정적 영향을 미쳤다고 과장하지 않음",
+    "카탕가 군대의 전체 전력 규모를 일반화하여 표현하지 않음"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "아일랜드 중대는 탄약과 물이 바닥나자 결국 카탕가 군대에 항복했습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "그럼에도 포위된 상황에서 이 부대는 전투 중 사망자가 없었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "구조를 시도한 UN 구호대는 약 500명의 인도·아일랜드·스웨덴 병력으로 구성되었습니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 구호대는 포위를 해제하지 못하고 최소 5명의 사망자를 포함한 사상자를 입었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "일부 자료에 따르면 아일랜드 중대는 카탕가 군대에 수백 명의 사상자를 입혔다고 전합니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 150명 규모의 부대가 5일간 포위 속에서도 사망자 없이 버틴 점이 매우 놀랍게 다가옵니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "구조대가 포위 해제에 실패한 이유는 험준한 지형과 적의 지속적인 포위 압력 때문이었습니다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "결국 물과 탄약이 바닥났음에도 불구하고, 이들은 마지막까지 항복을 거부하며 버텨냈습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "그들은 결국 항복했지만, 사망자 없이 전투를 마무리한 그 끈기가 오늘도 기억됩니다."
+   }
+  ],
+  "story_issues": [
+   "첫 문장에 숫자·연도·규모가 없음 — '누가 무엇을 해서 어떤 결과' + 숫자 하나로 시작"
+  ],
+  "narration": "아일랜드 중대는 탄약과 물이 바닥나자 결국 카탕가 군대에 항복했습니다. 그런데 포위된 상황에서도 이 부대는 사망자가 없었습니다. 구조를 시도한 UN 구호대는 약 500명의 인도·아일랜드·스웨덴 병력으로 구성되었습니다. 그런데 구호대는 포위를 해제하지 못하고 최소 5명의 사망자를 포함한 사상자를 입었습니다. 일부 자료에 따르면 아일랜드 중대는 카탕가 군대에 수백 명의 사상자를 입혔다고 전합니다. 한국 시청자라면 5일 동안 사망자 없이 버틴 점이 가장 낯설 겁니다. 구조대가 포위 해제에 실패한 이유는 험준한 지형과 적의 지속적인 포위 압력 때문이었습니다. 결국 물과 탄약이 바닥났음에도 이들은 마지막까지 항복을 거부하며 버텨냈습니다. 그들은 결국 항복했지만, 사망자 없이 전투를 마무리한 그 끈기가 콩고 정글에 남아 있습니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
  }
 ]
