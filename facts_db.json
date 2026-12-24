@@ -129289,8 +129289,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 9개 / 자료 St Nazaire Raid, National WWII Museum",
     "confidence": "source",
     "created_at": "2026-12-24T10:48:14.902229+00:00",
-    "narration": "1942년 3월 28일 새벽, 영국 구축함 한 척이 프랑스 루아르 강을 거슬러 올랐습니다. 독일 군함처럼 개조된 이 배의 선체 안에는 폭약 4.5톤이 채워져 있었습니다. 목표는 생나제르의 거대한 도크였습니다. 전함 티르피츠가 대서양에서 수리를 받을 수 있는 유일한 곳이었기 때문입니다. 배는 독일군 포화 속에서 도크 문을 정면으로 들이받았고, 대원들이 뛰어내려 시설을 부수기 시작했습니다. 작전에 나선 611명 가운데 169명이 돌아오지 못했고, 232명은 포로가 됐습니다. 그런데 폭약은 오전 9시가 지나도 터지지 않았습니다. 작전이 실패했다고 모두가 생각한 늦은 오전, 4.5톤이 한꺼번에 폭발했습니다. 독일군 수백 명이 그 자리에서 숨졌고, 도크는 전쟁이 끝난 뒤에도 몇 해가 지나서야 수리됐습니다. 이 작전으로 빅토리아 십자 훈장 5개가 수여됐습니다.",
-    "status": "scripted",
+    "narration": "1942년 3월 28일 새벽, 영국 구축함 한 척이 프랑스 루아르 강을 거슬러 올랐습니다. 독일 군함처럼 개조된 이 배의 선체 안에는 폭약 4.5톤이 채워져 있었습니다. 목표는 생나제르의 거대한 도크였습니다. 전함 티르피츠가 대서양에서 수리를 받을 수 있는 유일한 곳이었기 때문입니다. 배는 독일군 포화 속에서 도크 문을 정면으로 들이받았고, 대원들이 뛰어내려 시설을 부수기 시작했습니다. 작전에 나선 611명 가운데 169명이 돌아오지 못했고, 232명은 포로가 됐습니다. 그런데 폭약은 오전 9시가 지나도 터지지 않았습니다. 작전이 실패했다고 모두가 생각한 늦은 오전, 4.5톤이 한꺼번에 폭발했습니다. 독일군 수백 명이 그 자리에서 숨졌고, 도크는 전쟁이 끝난 뒤에도 몇 해가 지나서야 수리됐습니다. 이 작전으로 빅토리아 십자 훈장 5개가 수여됐습니다. 사건 파일, 스물세 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁사를 즐기는 시청자에게 작전의 대담함과 지연 폭발의 반전을 전달한다",
     "feeling": "경외",
@@ -129350,6 +129350,214 @@
       "Commandos landing craft",
       "HMS Campbeltown wedged in dock"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 23,
+    "series_base": "1942년 3월 28일 새벽, 영국 구축함 한 척이 프랑스 루아르 강을 거슬러 올랐습니다. 독일 군함처럼 개조된 이 배의 선체 안에는 폭약 4.5톤이 채워져 있었습니다. 목표는 생나제르의 거대한 도크였습니다. 전함 티르피츠가 대서양에서 수리를 받을 수 있는 유일한 곳이었기 때문입니다. 배는 독일군 포화 속에서 도크 문을 정면으로 들이받았고, 대원들이 뛰어내려 시설을 부수기 시작했습니다. 작전에 나선 611명 가운데 169명이 돌아오지 못했고, 232명은 포로가 됐습니다. 그런데 폭약은 오전 9시가 지나도 터지지 않았습니다. 작전이 실패했다고 모두가 생각한 늦은 오전, 4.5톤이 한꺼번에 폭발했습니다. 독일군 수백 명이 그 자리에서 숨졌고, 도크는 전쟁이 끝난 뒤에도 몇 해가 지나서야 수리됐습니다. 이 작전으로 빅토리아 십자 훈장 5개가 수여됐습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1082_프랑스_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1082_프랑스_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A lone British destroyer silhouetted against a pre-dawn sky, navigating upstream on the misty Loire River in 1942, seen from a low riverbank angle.",
+      "The same British destroyer gliding through foggy waters of the Loire at dawn, reflected in the river, viewed from a distant aerial perspective.",
+      "Inside the hull of a converted German-style warship, rows of sealed explosive crates totaling 4.5 tons line the dimly lit cargo hold, shown from a wide interior viewpoint.",
+      "The explosive-laden hull of the converted ship docked near the massive Saint-Nazaire dry dock, with the dock's towering gates looming in the background, seen from a side angle.",
+      "A massive concrete dry dock entrance at Saint-Nazaire, the only Atlantic facility capable of repairing the battleship Tirpitz, captured from a distant shoreline perspective.",
+      "The expansive Saint-Nazaire dry dock complex bathed in early morning light, emphasizing its size and isolation, viewed from an elevated viewpoint.",
+      "The converted ship ramming headfirst into the dry dock gate under heavy German artillery fire, smoke billowing, with troops leaping from the deck, seen from a wide side angle.",
+      "A dramatic wide shot of the ship colliding with the dock gate, explosions of tracer fire overhead, and soldiers descending into the dockyard, captured from a low ground perspective.",
+      "A somber scene of an empty battlefield with scattered equipment and a memorial plaque listing 611 participants, highlighting the loss of 169 and 232 prisoners, viewed from a distant hill.",
+      "A bleak, foggy shoreline with abandoned gear and a distant silhouette of a ship, evoking the casualties of 611 men, shown from a wide panoramic angle.",
+      "The dock interior shrouded in smoke and darkness as the 4.5 tons of explosives sit untouched past 9 AM, captured from a high angle overlooking the silent charges.",
+      "A sudden massive explosion lighting up the dockyard sky, the blast wave rippling across water, captured from a distant viewpoint that shows the full impact.",
+      "Hundreds of German soldiers lying amid rubble and flames in the dockyard after the explosion, with the damaged dock structure in the background, viewed from a wide aerial shot.",
+      "The ruined Saint-Nazaire dockyard under a gray sky, with broken steel and debris scattered, indicating years of neglect before post‑war repairs, seen from a distant hillside.",
+      "A ceremonial display of five Victoria Cross medals placed on a wooden table beside a vintage military map, captured from a side angle without any faces.",
+      "An aged, leather‑bound military file opened to page 23, with handwritten notes and a faint stamp, displayed on a wooden desk under soft lighting."
+    ],
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "commons",
+        "user": "Davies, F A (Lt), Royal Navy official photographer",
+        "license": "Public domain",
+        "title": "Operation Chariot- the Raid on St Nazaire, 27-28 March 1942 A13626A.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Operation_Chariot-_the_Raid_on_St_Nazaire,_27-28_March_1942_A13626A.jpg",
+        "id": "c:25088347"
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "Ware, C J (Lt), Royal Navy official photographer",
+        "license": "Public domain",
+        "title": "HMS Campbeltown and Castleton.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HMS_Campbeltown_and_Castleton.jpg",
+        "id": "c:3819858"
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Larneg",
+        "page": "https://pixabay.com/photos/france-harbor-cruise-pier-night-7094441/",
+        "id": 7094441
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "VP68",
+        "page": "https://pixabay.com/photos/saint-nazaire-bridge-port-brittany-4285239/",
+        "id": 4285239
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "Royal Air Force official photographer",
+        "license": "Public domain",
+        "title": "Operation Chariot- the Raid on St Nazaire, 27-28 March 1942 C2351.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Operation_Chariot-_the_Raid_on_St_Nazaire,_27-28_March_1942_C2351.jpg",
+        "id": "c:24476683"
+      },
+      {
+        "scene": 6,
+        "source": "commons",
+        "user": "Spender J H (Lt), War Office official photographer",
+        "license": "Public domain",
+        "title": "The Dieppe Raid, 19 August 1942 H22597.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Dieppe_Raid,_19_August_1942_H22597.jpg",
+        "id": "c:25338269"
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Master Sgt. Cody Ramirez",
+        "license": "Public domain",
+        "title": "230430-F-WE773-298 - AFSOC, Total Force landed MC-130J, MQ-9, A-10s, MH-6s on Wyoming High",
+        "page": "https://commons.wikimedia.org/wiki/File:230430-F-WE773-298_-_AFSOC,_Total_Force_landed_MC-130J,_MQ-9,_A-10s,_MH-6s_on_Wyoming_Highways.jpg",
+        "id": "c:131684621"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/hornet-f-a-18c-aircraft-carrier-60520/",
+        "id": 60520
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "13925374",
+        "page": "https://pixabay.com/photos/hermione-boat-saint-nazaire-4545617/",
+        "id": 4545617
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "PublicDomainPictures",
+        "page": "https://pixabay.com/photos/church-williamstown-australia-163869/",
+        "id": 163869
+      },
+      {
+        "scene": 11,
+        "source": "commons",
+        "user": "Harley Flowers from Mobile, USA",
+        "license": "CC BY-SA 2.0",
+        "title": "Wickes class destroyers at Balboa CZ (50124712927).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wickes_class_destroyers_at_Balboa_CZ_(50124712927).jpg",
+        "id": "c:105433616"
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "algodata",
+        "page": "https://pixabay.com/photos/cannon-rampart-artillery-military-3624734/",
+        "id": 3624734
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "photo-graphe",
+        "page": "https://pixabay.com/photos/fortification-basilica-beziers-1668417/",
+        "id": 1668417
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "Nowaja",
+        "page": "https://pixabay.com/photos/motorboat-the-vehicle-sea-speed-8575141/",
+        "id": 8575141
+      },
+      {
+        "scene": 15,
+        "source": "pixabay",
+        "user": "Military_Material",
+        "page": "https://pixabay.com/photos/lcac-landing-air-cushion-2528055/",
+        "id": 2528055
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "hhach",
+        "page": "https://pixabay.com/photos/belfast-ship-caroline-landing-stage-3795178/",
+        "id": 3795178
+      }
+    ],
+    "image_queries_done": [
+      "St Nazaire Raid",
+      "HMS Campbeltown destroyer",
+      "Normandie dry dock Saint-Nazaire",
+      "Loire estuary Saint-Nazaire 1942",
+      "Tirpitz battleship",
+      "British commandos 1942",
+      "Operation Chariot commandos",
+      "Motor Launch Royal Navy 1942",
+      "Saint-Nazaire submarine base",
+      "Victoria Cross",
+      "Wickes class destroyer",
+      "German coastal artillery 1942",
+      "Saint-Nazaire dry dock gates",
+      "Royal Navy motor gun boat",
+      "Commandos landing craft",
+      "HMS Campbeltown wedged in dock"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Doege",
+        "license": "CC BY-SA 3.0 de",
+        "title": "Bundesarchiv Bild 101I-621-2943-33, Luftwaffensoldat an leichter Flak im Hafen.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-621-2943-33,_Luftwaffensoldat_an_leichter_Flak_im_Hafen.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Kramer",
+        "license": "CC BY-SA 3.0 de",
+        "title": "Bundesarchiv Bild 101II-MW-3717-12A, St. Nazaire, zerstörtes britisches Schiff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101II-MW-3717-12A,_St._Nazaire,_zerst%C3%B6rtes_britisches_Schiff.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Kramer",
+        "license": "CC BY-SA 3.0 de",
+        "title": "Bundesarchiv Bild 101II-MW-3722-03, St. Nazaire, Zerstörer 'HMS Campbeltown'.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101II-MW-3722-03,_St._Nazaire,_Zerst%C3%B6rer_%27HMS_Campbeltown%27.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1082_프랑스.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1082_프랑스.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "UXE7jVjrRV4",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-24T19:59:30.569192+09:00"
   }
 ]
