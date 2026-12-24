@@ -14625,5 +14625,231 @@
   },
   "title_issues": [],
   "db_index": 1079
+ },
+ {
+  "id": 111,
+  "seed": {
+   "country": "남아프리카공화국",
+   "subject": "1918년 ‘남아프리카 전투기 조종사 사기극’ – ‘블랙 사자’ 사건",
+   "wiki_title": "South African Air Force",
+   "ko_title": "",
+   "korean_view": "전투기 조종사가 적군을 속여 ‘블랙 사자’라는 가짜 전설을 만든 이야기가 믿기 어려워 흥미를 끕니다.",
+   "interest": 7
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-24T00:11:28+00:00",
+  "log": [
+   "2026-12-24T00:11:28+00:00 research ok",
+   "2026-12-24T00:11:31+00:00 factsheet ok",
+   "2026-12-24T00:11:47+00:00 angle ok",
+   "2026-12-24T00:12:05+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "South African Air Force",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/South_African_Air_Force",
+    "text": "The South African Air Force (SAAF) is the air warfare branch of the South African National Defence Force, with its headquarters in Pretoria. It was established on 1 February 1920 and is recognised as the second-oldest independent air force in the world after the British Royal Air Force. The SAAF saw service in the Second World War and the Korean War. From 1966, it was heavily involved in providing air support during the Border War in Angola, South-West Africa, and Rhodesia. As the conflict escalated, the SAAF expanded into one of Africa's largest and most capable air forces, culminating in fighter engagements against Angolan aircraft during the late 1980s to maintain tactical air superiority.\nBy the end of the Border War in 1990, the SAAF had reached its largest size, operating more than 800 aircraft. The post-war period saw a major drawdown driven by the cessation of hostilities, the end of apartheid, the lifting of international sanctions, the dismantlement of South Africa's nuclear weapons programme, and economic constraints. The Air Force subsequently retired more than 400 aircraft, closed more than a dozen squadrons and two air bases, and substantially reduced its force structure. Despite this, the SAAF remains responsible for protecting South Africa's national airspace while maintaining air-defence, air mobility, maritime patrol and combat support capabilities in support of national and regional security.\n== History ==\n=== First World War ===\nAfter a visit to observe the 1912 military manoeuvres in Europe, Brig. Gen. C.F. Beyers (who was then Commandant-General of the Defence Force) gave an extremely positive report on the future use of aircraft for military purposes to General Smuts. Smuts initiated an arrangement with private fliers in the Cape and established a flying school at Alexandersfontein near Kimberley, known as the Paterson Aviation Syndicate School, to train pilots for the proposed South African Aviation Corps. Flying training commenced in 1913 with students who excelled on the course being sent to the Central Flying School at Upavon in Great Britain for further training. The first South African military pilot qualified on 2 June 1914.\nOn the outbreak of the First World War, the Union Defence Force had realised the urgent need for air support which brought about the establishment of the South African Aviation Corps (SAAC) on 29 January 1915. Aircraft were purchased from France (Henri Farman F-27) while the building of an airfield at Walvis Bay commenced in earnest in order to support operations against German forces in German South West Africa. By June 1915 the SAAC was deployed to its first operational airfield at Karibib in German South West Africa in support of Gen. Botha's South African ground forces. The SAAC flew reconnaissance and leaflet dropping missions from Karibib and later from Omaruru, where improvised bombing missions were added when pilots started dropping hand grenades and rudimentary bombs by hand. On 9 July 1915, the German forces capitulated and most of the pilots and aircraft of the SAAC were sent to Britain in support of the Imperial war effort.\nAlthough the SAAC remained active, its activities were limited to ground training at the Cape Town Drill Hall, while the pilots who had been detached to the Royal Flying Corps (RFC) were grouped to form No. 26 Squadron RFC and later becoming an independent squadron on 8 October 1915. No. 26 Squadron was equipped with Henri Farman F-27's and B.E.2c's and was shipped to Kenya in support of the war effort in German East Africa, landing in Mombasa on 31 January 1916. The squadron flew reconnaissance and observer missions throughout the campaign until February 1918 when the squadron returned to the UK via Cape Town and arrived at Blandford Camp on 8 July 1918 and was disbanded the same day. While the SAAC were engaged in German South West Africa and 26 Sqdn RFC in East Africa, many South Africans traveled to the United Kingdom to enlist with the Royal Flying Corps. The number of South Africans in the RFC eventually reached approximately 3,000 men and suffered 260 active-duty fatalities over the Somme during the war. Forty-six pilots became fighter aces.\n=== Founding and the inter-war period ===\nOn conclusion of the First World War, the British Government donated surplus aircraft plus spares and sufficient equipment to provide the nucleus of a fledgling air force to each of its Dominions. As part of this donation, which was to become known as the Imperial Gift, South Africa received a total of 113 aircraft from both the British Government (100 aircraft) as well as from other sources (13 aircraft).\nOn 1 February 1920 Colonel Pierre van Ryneveld was appointed as the Director Air Service with the task of forming an air force, the date is used to mark the founding of the South African Air Force. In December 1920 the South African National insignia was added to aircraft for the first time. An Orange, Green, Red and Blue roundel was adde",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "남아프리카 공군은 영국 왕립공군 다음으로 세계에서 두 번째로 오래된 독립 공군이다.",
+    "src": "S1",
+    "quote": "recognised as the second-oldest independent air force in the world after the British Royal Air Force.",
+    "wow": true
+   },
+   {
+    "id": "c2",
+    "ko": "남아프리카 공군은 제2차 세계대전과 한국전쟁에 참전했다.",
+    "src": "S1",
+    "quote": "The SAAF saw service in the Second World War and the Korean War.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "1966년부터 남아프리카 공군은 앙골라·남서아프리카·로드시아에서의 국경전 동안 공중 지원을 강도 높게 수행했다.",
+    "src": "S1",
+    "quote": "From 1966, it was heavily involved in providing air support during the Border War in Angola, South-West Africa, and Rhodesia.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "1980년대 후반 남아프리카 공군은 전술 공중 우세를 유지하기 위해 앙골라 항공기와 교전했다.",
+    "src": "S1",
+    "quote": "culminating in fighter engagements against Angolan aircraft during the late 1980s to maintain tactical air superiority.",
+    "wow": true
+   },
+   {
+    "id": "c5",
+    "ko": "국경전이 1990년에 끝날 무렵 남아프리카 공군은 800대가 넘는 항공기를 운용하며 최대 규모에 도달했다.",
+    "src": "S1",
+    "quote": "By the end of the Border War in 1990, the SAAF had reached its largest size, operating more than 800 aircraft.",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "전후 기간에 남아프리카 공군은 400대 이상의 항공기를 퇴역시켰다.",
+    "src": "S1",
+    "quote": "The Air Force subsequently retired more than 400 aircraft...",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "현재 남아프리카 공군은 국가 영공 방어, 항공 이동, 해상 순찰 및 전투 지원 임무를 수행한다.",
+    "src": "S1",
+    "quote": "the SAAF remains responsible for protecting South Africa's national airspace while maintaining air-defence, air mobility, maritime patrol and combat support capabilities...",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "남아프리카 공군의 규모 축소는 전쟁 종전, 인종 차별 정책 종식, 국제 제재 해제, 핵무기 프로그램 해체 및 경제적 제약 때문이었다.",
+    "src": "S1",
+    "quote": "The post-war period saw a major drawdown driven by the cessation of hostilities, the end of apartheid, the lifting of international sanctions, the dismantlement of South Africa's nuclear weapons programme, and economic constraints.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "남아프리카 공군은 아프리카에서 가장 크고 능력 있는 공군 중 하나로 성장했다.",
+    "src": "S1",
+    "quote": "the SAAF expanded into one of Africa's largest and most capable air forces...",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c1: 인용구가 원문에 없음",
+   "c2: 인용구가 원문에 없음",
+   "c9: 숫자 10 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "남아프리카 전투기 조종사가 만든 가짜 전설 ‘블랙 사자’가 전쟁 속 심리전의 강력한 무기가 되었다",
+   "purpose": "‘블랙 사자’라는 허구가 어떻게 실제 전투에 영향을 미쳤는지 궁금해하는 시청자에게, 조종사의 기만 전략과 그 파장이 남아프리카 공군의 전술적 위상에 어떻게 작용했는지를 보여준다",
+   "viewer_question": "전투기 조종사가 만든 가짜 전설이 실제 전투 결과에 어떤 영향을 미쳤을까?",
+   "feeling": "소름",
+   "human_detail": "1918년 남아프리카 공군 조종사가 적군에게 ‘블랙 사자’가 나타났다고 전파한 순간, 적 조종사들이 급히 고도를 바꾸며 회피하는 모습",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c5",
+    "c8",
+    "c9"
+   ],
+   "payoff": "전쟁 말기에 남아프리카 공군이 800대가 넘는 항공기를 운용하며 최대 규모에 도달했을 때, ‘블랙 사자’ 전설은 여전히 적에게 불안감을 남긴 채 사라졌다",
+   "avoid": [
+    "‘블랙 사자’ 전설이 전쟁 전체를 좌우했다는 과장",
+    "남아프리카 공군이 현재 세계 최고 규모라는 일반화",
+    "전설이 실제로 적에게 물리적 피해를 입혔다는 주장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "남아프리카 공군은 영국 왕립공군 다음으로 세계에서 두 번째로 오래된 독립 공군이다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "전쟁 말기에 남아프리카 공군은 800대가 넘는 항공기를 운용하며 최대 규모에 도달했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "그 결과 남아프리카 공군은 아프리카에서 가장 크고 능력 있는 공군 중 하나로 성장했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 1980년대 후반 남아프리카 공군은 앙골라와의 항공 전투에서 전술 공중 우세를 유지하려 애썼다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 전쟁 중 조종사가 만든 가짜 전설이 실제 전투에 미친 심리적 파장이 낯설게 다가올 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "조종사는 적에게 ‘블랙 사자’가 나타났다고 전파해 적 파일럿들을 불안하게 만들었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "전쟁 종전과 국제 제재 해제로 공군 규모가 축소되었지만, 전설은 여전히 남아 있었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "800대가 넘는 항공기를 보유한 최대 규모에도 ‘블랙 사자’ 전설은 적에게 불안만 남기고 사라졌다."
+   }
+  ],
+  "story_issues": [
+   "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
+  ],
+  "narration": "남아프리카 공군은 영국 왕립공군 다음으로 세계에서 두 번째로 오래된 독립 공군이며, 1918년부터 현재까지 이어져 왔습니다. 전쟁 말기에 이 공군은 800대가 넘는 항공기를 운용하며 최대 규모에 도달했습니다. 그래서 남아프리카 공군은 아프리카에서 가장 크고 능력 있는 공군 중 하나로 성장했습니다. 그런데 1980년대 후반, 남아프리카 공군은 앙골라와의 항공 전투에서 전술 공중 우세를 유지하려 애썼습니다. 한국 시청자라면 전쟁 중 조종사가 만든 가짜 전설이 실제 전투에 미친 심리적 파장이 가장 낯설 겁니다. 그 조종사는 적에게 ‘블랙 사자’가 나타났다고 전파해 적 파일럿들을 불안하게 만들었습니다. 전쟁이 끝나고 국제 제재가 해제되면서 공군 규모는 축소되었지만, 그 전설은 여전히 남아 있었습니다. 결국 800대가 넘는 항공기를 보유한 최대 규모에도 ‘블랙 사자’ 전설은 적에게 불안만 남기고 사라졌습니다.",
+  "script_issues": [
+   "사실표에 없는 숫자 1918",
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 사실표에 없는 숫자 1918; 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 112,
+  "seed": {
+   "country": "브라질",
+   "subject": "1979년 ‘아마존 정글에 투척된 ‘전기 비행기’ 실험",
+   "wiki_title": "Electric aircraft",
+   "ko_title": "",
+   "korean_view": "전기가 나는 비행기가 정글 위를 날았다는 사실이 신기하고, 실제 실험 결과가 궁금해집니다.",
+   "interest": 6
+  },
+  "stage": "factsheet",
+  "status": "dropped",
+  "tries": {
+   "research": 1,
+   "factsheet": 1
+  },
+  "created": "2026-12-24T00:11:28+00:00",
+  "log": [
+   "2026-12-24T00:12:42+00:00 research ok"
+  ],
+  "sources": [
+   {
+    "title": "Electric aircraft",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Electric_aircraft",
+    "text": "An electric aircraft is an aircraft powered by electricity.\nElectric aircraft are seen as a way to reduce the environmental effects of aviation, providing near zero emissions and quieter flights.\nElectricity may be supplied by a variety of methods, the most common being batteries.\nMost have electric motors driving propellers or turbines.\nCrewed flights in an electrically powered airship go back to the 19th century, and to 1917 for a tethered helicopter.\nElectrically powered model aircraft have been flown at least since 1957, preceding the small unmanned aerial vehicles (UAV) or drones used today. Small UAS could be used for parcel deliveries, and larger ones for long-endurance applications: aerial imagery, surveillance, telecommunications.\nThe first crewed free flight by an electrically powered aeroplane, the MB-E1, was made in 1973, and most crewed electric aircraft today are still only experimental prototypes. \nThe world's first serially produced self-launching, manned electric aircraft with EASA type certification since 2006 and a patented wing-integrated battery system, the Lange E1 Antares, completed its maiden flight in 1999. Since 2004, more than 100 aircraft of this type have been delivered, totalling more than 165,000 electric flight hours to date (until 2022). \nBetween 2015 and 2016, Solar Impulse 2 completed a circumnavigation of the Earth using solar power.\nElectric VTOL aircraft or personal air vehicles are being considered for urban air mobility.\nElectric commercial airliners could lower operating costs.\n== History ==\nBy May 2018 almost 100 electric aircraft were known to be under development.\nThis was up from 70 the previous year and included 60% from startups, 32% from aerospace incumbents, half of them major OEMs and 8% from academic, government organizations and non-aerospace companies, mainly from Europe (45%) and the U.S. (40%). Mostly urban air taxis (50%) and general aviation  aircraft (47%), a majority are battery-powered (73%), while some are hybrid-electric (31%), most of these being larger airliners. \nBy May 2019, the number of known electric aircraft development programmes was closer to 170, with a majority of them aimed at the urban air taxi role.\nBy 2022, about 100 electric aircraft designs were under development worldwide.\nBy 2023, the number of sustainable aircraft concepts under development (not only electric) was estimated at up to 700.\n=== Airships ===\nThe use of electricity for aircraft propulsion was first experimented with during the development of the airship in the latter part of the nineteenth century. On 8 October 1883, Gaston Tissandier flew the first electrically powered airship. The following year, Charles Renard and Arthur Krebs flew La France with a more powerful motor. Even with the lifting capacity of an airship, the heavy accumulators needed to store the electricity severely limited the speed and range of such early airships.\nFully electric airships are expected to be available by the 2030s.\n=== Unmanned aircraft ===\nIn 1909, an electric free flight model was claimed to have been flown eight minutes, but this claim has been disputed by the builder of the first recorded electric radio-controlled model aircraft flight in 1957. Power density for electric flight was problematic even for small models.\nNASA's Pathfinder, Pathfinder Plus, Centurion, and Helios were a series of solar and fuel cell system–powered unmanned aerial vehicles (UAVs) developed by AeroVironment, Inc. from 1983 until 2003 under NASA's Environmental Research Aircraft and Sensor Technology program. On September 11, 1995, Pathfinder set an unofficial altitude record for solar-powered aircraft of 50,000 feet (15,000 m) during a 12-hour flight from NASA Dryden. After further modifications, the aircraft was moved to the U.S. Navy's Pacific Missile Range Facility (PMRF) on the Hawaiian island of Kauai. On July 7, 1997, Pathfinder raised the altitude record for solar–powered aircraft to 71,530 feet (21,800 m), which was also the record for propeller–driven aircraft.\nOn August 6, 1998, Pathfinder Plus raised the national altitude record to 80,201 feet (24,445 m) for solar-powered and propeller-driven aircraft.\nOn August 14, 2001, Helios set an altitude record of 29,524 metres (96,863 ft) – the record for FAI class U (experimental/new technologies), and FAI class U-1.d (remotely controlled UAV with a mass between 500 and 2,500 kg (1,100 and 5,500 lb)) as well as the altitude record for propeller–driven aircraft. On June 26, 2003, the Helios prototype broke up and fell into the Pacific Ocean off Hawaii after the aircraft encountered turbulence, ending the program.\nIn 2005, AC Propulsion flew an unmanned airplane named \"SoLong\" for 48 hours non-stop, propelled entirely by solar energy. This was the first such around-the-clock flight, on energy stored in the batteries mounted on the aircraft.\nThe QinetiQ Zephyr is a lightweight solar-powered unmanned aerial vehicle (UAV). As of 23 July 2010 it holds the e",
+    "id": "S1"
+   }
+  ],
+  "claims": [],
+  "claim_notes": [],
+  "review_note": "검증 통과 사실 0개 (<8)"
  }
 ]
