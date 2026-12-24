@@ -15415,8 +15415,8 @@
    "korean_view": "폭약선이 대서양 최대 도크를 부순 작전",
    "interest": 9
   },
-  "stage": "finalize",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
@@ -15576,14 +15576,6 @@
     "note": "빅토리아 십자 훈장 5개가 수여됐습니다."
    }
   ],
-  "sources": [
-   {
-    "lang": "en",
-    "title": "St Nazaire Raid",
-    "url": "https://en.wikipedia.org/wiki/St_Nazaire_Raid",
-    "text": "The St Nazaire Raid or Operation Chariot was a British amphibious attack on the heavily defended Normandie dry dock at St Nazaire in German-occupied France during the Second World War. Of the 611 who sailed into the Loire on March 28, 1942, 169 lost their lives. The 4.5 tons of explosives in Campbeltown's hull exploded."
-   }
-  ],
   "critique": {
    "unsupported": [],
    "off_topic": [],
@@ -15606,6 +15598,7 @@
    "round": 2
   },
   "title_issues": [],
-  "manual": true
+  "manual": true,
+  "db_index": 1082
  }
 ]
