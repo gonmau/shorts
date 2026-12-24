@@ -11,6 +11,19 @@ _clients = {}
 NEG = "low quality, blurry, text, watermark, subtitles, deformed, extra limbs, modern cars, logo"
 
 
+
+def _mk_client(sid):
+    """HF_TOKEN 이 있으면 로그인해서 쓰고(최신: token=, 구버전: hf_token=), 없으면 익명."""
+    tok = os.environ.get("HF_TOKEN", "").strip()
+    if not tok:
+        return Client(sid, verbose=False)
+    for kw in ("token", "hf_token"):
+        try:
+            return Client(sid, verbose=False, **{kw: tok})
+        except TypeError:
+            continue
+    return Client(sid, verbose=False)
+
 def animate(img_path, prompt, seconds, dest, tries=2):
     """img_path 의 이미지를 seconds(2~5) 초 영상으로. 성공하면 dest(Path), 아니면 None."""
     global _dead
@@ -24,7 +37,7 @@ def animate(img_path, prompt, seconds, dest, tries=2):
     for sid in SPACES:
         for k in range(tries):
             try:
-                c = _clients.get(sid) or (Client(sid, hf_token=os.environ["HF_TOKEN"], verbose=False) if os.environ.get("HF_TOKEN", "").strip() else Client(sid, verbose=False))
+                c = _clients.get(sid) or _mk_client(sid)
                 _clients[sid] = c
                 t = time.time()
                 res = c.predict(input_image=handle_file(str(img_path)), prompt=prompt, negative_prompt=NEG,
