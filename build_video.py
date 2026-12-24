@@ -1114,6 +1114,8 @@ def build_one(idx, item):
         cap_y = IMG_BOX[3] - subtitles.CAP_H - 18
         if CAP_TOP:
             cap_y = IMG_BOX[1] - 12          # 패널은 상자 아래 기준 정렬: 2줄 패널의 윗선이 이미지 상단 안쪽에 오도록
+        if os.environ.get("CAP_BELOW", "1") != "0":
+            cap_y = IMG_BOX[3] + 50          # 자막은 사진 아래 흰 여백에 (사진을 가리지 않게)
         for start, end, text in (all_cues if subtitles.burn_in(caption_mode) else []):
             idxs = [k for k in range(n_scenes)
                     if starts[k] < end and (k == n_scenes - 1 or starts[k + 1] > start)] or [0]
