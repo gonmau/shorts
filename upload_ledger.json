@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24 04:17",
- "channel_videos": 311,
- "normal": 247,
+ "updated": "2026-12-25 04:14",
+ "channel_videos": 315,
+ "normal": 252,
  "rap": 30,
  "both": 26,
  "privacy": {
-  "public": 271,
-  "private": 4,
+  "public": 275,
+  "private": 5,
   "?": 4
  },
  "rows": [
@@ -1083,7 +1083,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 1,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1095,7 +1095,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 2,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2043,7 +2043,7 @@
     "privacy": "public",
     "date": "2026-12-03",
     "views": 345,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2759,7 +2759,7 @@
     "privacy": "public",
     "date": "2026-12-10",
     "views": null,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2815,9 +2815,9 @@
    "title": "연료 없이 활공한 여객기 김리 글라이더",
    "normal": {
     "idx": 1037,
-    "id": "SDap6khfdic",
-    "privacy": "public",
-    "date": "2026-12-11",
+    "id": "YTsDJWZskQs",
+    "privacy": "private",
+    "date": "2026-12-16",
     "views": null,
     "missing": false
    }
@@ -3229,18 +3229,76 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1077,
+   "title": "지붕이 뜯긴 여객기 95명 중 94명 생존",
+   "normal": {
+    "idx": 1077,
+    "id": "f18lqWNZPQE",
+    "privacy": "public",
+    "date": "2026-12-24",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1078,
+   "title": "병사 120명 대 전차 40대 롱게왈라 사막의 밤",
+   "normal": {
+    "idx": 1078,
+    "id": "AAy1OJY9eRg",
+    "privacy": "public",
+    "date": "2026-12-24",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1080,
+   "title": "요새 지붕에 내린 80명 1,200명 요새가 하루 만에",
+   "normal": {
+    "idx": 1080,
+    "id": "wKuztpOFFL4",
+    "privacy": "public",
+    "date": "2026-12-24",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1081,
+   "title": "아일랜드 평화유지군 150명 3,000명에게 닷새 버틴 포위전",
+   "normal": {
+    "idx": 1081,
+    "id": "vfSjcw0MLE0",
+    "privacy": "public",
+    "date": "2026-12-24",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1082,
+   "title": "폭약 4.5톤 실은 구축함 도크 문을 들이받은 새벽",
+   "normal": {
+    "idx": 1082,
+    "id": "UXE7jVjrRV4",
+    "privacy": "public",
+    "date": "2026-12-24",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   326,
-   327,
    328,
    550,
+   628,
    919,
    1022,
    1026,
-   1032,
    1063,
    1068
   ],
@@ -3250,16 +3308,6 @@
     "id": "QT1qPvd1okE",
     "title": "핵을 하늘에, 병사 손에 둔 냉전 — 터질 뻔한 5장면",
     "privacy": "public"
-   },
-   {
-    "id": "_sqpvJjoyd4",
-    "title": "핵·냉전 사건 파일 모음",
-    "privacy": "private"
-   },
-   {
-    "id": "YTsDJWZskQs",
-    "title": "김리 글라이더 — 연료 없이 날아간 여객기 | 그 뒤에 숨은 이야기",
-    "privacy": "private"
    },
    {
     "id": "ARQRYRkZrTQ",
@@ -3274,6 +3322,11 @@
    {
     "id": "eoEnrgRdQ8M",
     "title": "소련 핵위성이 캐나다에 방사성 파편 흩뿌림",
+    "privacy": "public"
+   },
+   {
+    "id": "SDap6khfdic",
+    "title": "캐나다 연료 없이 활공한 여객기 김리 글라이더",
     "privacy": "public"
    },
    {
