@@ -24,7 +24,7 @@ def animate(img_path, prompt, seconds, dest, tries=2):
     for sid in SPACES:
         for k in range(tries):
             try:
-                c = _clients.get(sid) or Client(sid, verbose=False)
+                c = _clients.get(sid) or (Client(sid, hf_token=os.environ["HF_TOKEN"], verbose=False) if os.environ.get("HF_TOKEN", "").strip() else Client(sid, verbose=False))
                 _clients[sid] = c
                 t = time.time()
                 res = c.predict(input_image=handle_file(str(img_path)), prompt=prompt, negative_prompt=NEG,
@@ -42,7 +42,7 @@ def animate(img_path, prompt, seconds, dest, tries=2):
             except Exception as e:
                 msg = str(e)
                 print(f"    [i2v] {sid} 실패({k+1}/{tries}): {type(e).__name__} {msg[:140]}", flush=True)
-                if "quota" in msg.lower() or "exceeded" in msg.lower() or "gpu" in msg.lower() and "limit" in msg.lower():
+                if "quota" in msg.lower() or "exceeded" in msg.lower() or "runs limit" in msg.lower():
                     _dead = True
                     return None
                 time.sleep(5)
