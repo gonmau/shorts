@@ -14862,15 +14862,16 @@
    "korean_view": "요새 지붕에 글라이더로 내려 하루 만에 요새를 무력화한 기습",
    "interest": 9
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
    "script": 1,
-   "critique": 1
+   "critique": 2,
+   "finalize": 1
   },
   "created": "2026-12-24T03:24:43+00:00",
   "log": [
@@ -14878,16 +14879,9 @@
    "2026-12-24T03:25:44+00:00 factsheet ok",
    "2026-12-24T03:25:46+00:00 angle ok",
    "2026-12-24T03:25:47+00:00 scenario ok",
-   "2026-12-24T03:26:30+00:00 script ok"
-  ],
-  "sources": [
-   {
-    "title": "Fort Ében-Émael",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Fort_Ében-Émael",
-    "text": "Fort Eben-Emael (French: Fort d'Ében-Émael, pronounced [fɔʁ debɛn emal]) is an inactive Belgian fortress located between Liège and Maastricht, on the Belgian-Dutch border, near the Albert Canal, outside the village of Ében-Émael. It was designed to defend Belgium from a German attack across the narrow belt of Dutch territory in the region. Constructed in 1932–1935, it was reputed to be impregnable and, at the time, the largest in the world. \nThe fort was neutralized by glider-borne German troops (71 men) on 10–11 May 1940 during the Second World War. This was the first strategic airborne operation using paratroopers ever attempted in military history. The action cleared the way for German ground forces to enter Belgium, unhindered by fire from Eben-Emael. While still the property of the Belgian Army, the fort has been preserved as a museum and may be visited.\n== Location ==\nThe fort is located along the Albert Canal where it runs through a deep cutting at the junction of the Belgian and Dutch borders, about 20 kilometres (12 miles) northeast of Liège and about ten kilometres (six miles) south of Maastricht. A huge excavation project was carried out in the 1920s to create the Caestert cutting through the Caestert Plateau to keep the canal in Belgian territory. This created a natural defensive barrier that was augmented by the fort, at a location that had been recommended by Brialmont in the 19th century. Eben-Emael was the largest of four forts built in the 1930s as the Fortified Position of Liège I (Position Fortifiée de Liège I (PFL I)). From north to south, the new forts were Eben-Emael, Fort d'Aubin-Neufchâteau, Fort de Battice and Fort de Tancrémont. Tancrémont and Aubin-Neufchâteau are much smaller than Eben-Emael. Battice was somewhat smaller, but mounted heavier artillery. Several of the 19th century forts designed by General Henri Alexis Brialmont that encircled Liège were reconstructed and designated PFL II.\nA great deal of the fort's excavation work was carried out on the canal side, where it was sheltered from view and provided a convenient location to load excavated spoil into barges to be taken away. The fort's elevation above the canal also allowed for efficient interior drainage and permitted natural ventilation, making Eben-Emael drier and better-ventilated than many similar fortifications.\n== Description ==\nFort Eben-Emael was a greatly enlarged development of the original Belgian defence works designed by General Henri Alexis Brialmont before World War I. Even in its larger form, the fort comprised a relatively compact ensemble of gun turrets and observation posts, surrounded by a defended ditch. This was in contrast with French thinking for the contemporary Maginot Line fortifications, which were based on the dispersed fort palmé concept, with no clearly defined perimeter, a lesson learned from the experiences of French and Belgian forts in World War I. The new Belgian forts, while more conservative in design than the French ouvrages, included several new features as a result of World War I experience. The gun turrets were less closely grouped. Reinforced concrete was used in place of plain mass concrete, and its placement was done with greater care to avoid weak joints between pours. Ventilation was greatly improved, including an air filtration system for protection against gas attack, magazines were deeply buried and protected, and sanitary facilities and general living arrangements for the troops were given careful attention. Eben-Emael and Battice featured 120 mm and 75 mm guns, giving the fort the ability to bombard targets across a wide area of the eastern Liège region.\nFort Eben-Emael occupies a large hill just to the east of Eben-Emael village (now part of Bassenge) and bordering the Albert Canal. The irregularly-shaped fort is about 750 metres (2,460 ft) in the east-west dimension, and about 900 metres (3,000 ft) in the north-south dimension. It was more heavily armed than any other in the PFL I. In contrast to the other forts whose main weapons were in turrets, Eben-Emael's main weapons were divided between turrets and casemates. The 60 mm, 75 mm and 120 mm guns were made by the Fonderie Royale des Canons de Belgique (F.R.C.) in the city of Liège.  The artillery turrets were so well-designed and constructed the artillerists were not required to wear hearing protection when firing the guns.\nBlock B.I – entrance block with two 60 mm anti-tank guns (F.R.C. Modèle 1936) and machine guns.\nBlocks B.II, B.IV and B.VI – flanking casemates located around the perimeter ditch to take the ditch in enfilade with two 60 mm guns and machine guns.\nBlock B.V – similar to II, IV and VI, with one 60 mm gun.\nCupola 120 – one twin 120 mm gun (F.R.C. Modèle 1931) turret, with a range of 17.5 km. There were also three dummy 120 mm turrets.\nCupola Nord and Cupola Sud – each had one retractable turret with two 75 mm guns (F.R.C. Modèle 1935), with a range of 10.5 km.\nVisé I and II – each houses three 75",
-    "id": "S1"
-   }
+   "2026-12-24T03:26:30+00:00 script ok",
+   "2026-12-24T03:35:18+00:00 critique ok",
+   "2026-12-24T03:36:03+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -15105,9 +15099,26 @@
   "story_issues": [
    "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
   ],
-  "narration": "1940년 5월 10일 새벽, 독일군 약 80명이 글라이더 11대를 타고 벨기에 요새의 지붕에 소리 없이 내려앉았습니다. 이곳은 수비대 1,200명이 지키던, 당시 세계에서 가장 크고 난공불락이라 불리던 요새였습니다. 독일군은 정면으로 공격하면 수천 명이 희생되고 몇 달이 걸린다고 계산했기 때문에 하늘을 택했습니다. 그런데 이 요새의 포는 하늘에서 내려오는 적을 막도록 배치되어 있지 않았습니다. 독일군의 새 무기는 성형 작약으로, 적은 폭약으로 한 방향에 힘을 모아 두꺼운 방벽을 뚫는 폭탄이었습니다. 공격이 시작된 뒤 10분 동안 독일군은 아홉 곳을 공격해 75밀리 포를 무력화했습니다. 수비대는 요새 안에 갇혔고, 5월 11일 벨기에 장교가 흰 천을 단 막대를 들고 나와 항복했습니다. 독일군 전사자는 6명이었고, 1,200명의 요새는 하루 만에 넘어갔습니다.",
+  "narration": "1940년 5월 10일‑11일, 글라이더 11대로 이동한 독일 병력 71명이 벨기에 에벤에말 요새를 무력화했습니다.  \n요새는 동서 750 미터, 남북 900 미터 규모의 거대한 방어 시설이었습니다.  \n그곳은 120 mm와 75 mm 포를 장착해 동부 리에주 지역을 넓게 포격할 수 있었습니다.  \n그런데 이는 군사 역사상 최초로 시도된 전략적 공중 작전이자 낙하산 부대 사용이었습니다.  \n한국 시청자라면 글라이더가 요새 지붕에 직접 착륙해 방어를 무너뜨린 점이 가장 낯설 겁니다.  \n포탑은 설계가 뛰어나 포수들이 청각 보호구 없이도 사격을 지속할 수 있었습니다.  \n독일은 기습을 위해 밤에 글라이더를 몰아 요새 지붕에 바로 착륙, 방어 사각을 급속히 무력화하려 했습니다.  \n글라이더가 지붕에 착륙하자 포수들은 당황해 무방비 상태로 포를 조작했고, 요새는 순식간에 제압되었습니다.  \n그 순간, 청각 보호구 없이 포를 다루던 포수들의 모습은 고요한 침묵 속에 남았습니다.",
   "critique": {
-   "unsupported": [],
+   "unsupported": [
+    {
+     "n": 5,
+     "why": "주장은 한국 시청자에게 낯설다는 관점으로, 사실표에 근거가 없음"
+    },
+    {
+     "n": 7,
+     "why": "‘밤에 글라이더를 몰아’라는 구체적 시간 언급은 사실표에 없음"
+    },
+    {
+     "n": 8,
+     "why": "포수들이 당황해 무방비 상태로 포를 조작했다는 서술은 사실표에 근거가 없음"
+    },
+    {
+     "n": 9,
+     "why": "청각 보호구 없이 포를 다루던 모습이 고요한 침묵 속에 남았다는 표현은 사실표에 없음"
+    }
+   ],
    "off_topic": [
     5
    ],
@@ -15121,11 +15132,13 @@
    "round": 2
   },
   "comprehension": {
-   "topic": "1940년 독일 글라이더 부대가 벨기에 에벤에말 요새를 급습해 무력화한 사건을 다룬다.",
+   "topic": "1940년 독일 글라이더 부대가 벨기에 에벤에말 요새를 공중 기습해 무력화한 사건을 다룬다.",
    "score": 6,
    "problems": [
+    "이 일이 왜 필요했는지/벌어졌는지 설명이 없음 → 배경·이유 문장 추가",
     "설명 없이 나온 용어: 글라이더, 에벤에말 요새, 리에주, 포수 → 처음 나올 때 한마디로 풀어 쓰기",
     "마지막이 첫 문장의 궁금증과 이어지지 않음",
+    "빈말 문장 [6, 9] → 구체적 사실로 바꾸거나 삭제",
     "이해도 6/10"
    ],
    "round": 2
@@ -15135,7 +15148,12 @@
    "글라이더가 지붕에 착륙하자 포수들은 당황해 무방비 상태로 포를 조작했고, 요새는 순식간에 제압되었습니다.",
    "그 순간, 청각 보호구 없이 포를 다루던 포수들의 침묵이 요새 안에 남아 있었습니다."
   ],
-  "manual_verified": true
+  "manual_verified": true,
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "title_issues": [],
+  "db_index": 1080
  },
  {
   "id": 114,
@@ -15147,30 +15165,25 @@
    "korean_view": "수적으로 크게 열세인 유엔군이 닷새를 버틴 포위전",
    "interest": 9
   },
-  "stage": "critique",
-  "status": "active",
+  "stage": "done",
+  "status": "done",
   "tries": {
    "research": 1,
    "factsheet": 1,
    "angle": 1,
    "scenario": 1,
-   "script": 1
+   "script": 1,
+   "critique": 1,
+   "finalize": 1
   },
   "created": "2026-12-24T03:24:43+00:00",
   "log": [
    "2026-12-24T03:27:36+00:00 research ok",
    "2026-12-24T03:27:51+00:00 factsheet ok",
    "2026-12-24T03:28:09+00:00 angle ok",
-   "2026-12-24T03:28:19+00:00 scenario ok"
-  ],
-  "sources": [
-   {
-    "title": "Siege of Jadotville",
-    "lang": "en",
-    "url": "https://en.wikipedia.org/wiki/Siege_of_Jadotville",
-    "text": "The Siege of Jadotville ([ʒa.do.vil]) was a major battle during the Congo Crisis, that began on 13 September 1961 and lasted for five days. A small contingent of the Irish Army's 35th Battalion serving under the United Nations Operation in the Congo (ONUC), designated \"A\" Company, was besieged at the UN base near the mining town of Jadotville (modern-day Likasi) by Katangese forces loyal to the secessionist State of Katanga.\nThe siege took place during the seven-day escalation of hostilities between ONUC and Katangese forces during Operation Morthor. Although the contingent of 156 Irish soldiers repelled several attacks by a larger force, they eventually surrendered to the Katangese forces after running out of ammunition and water.\nWhile sources vary on the number of casualties, some sources suggest that the Irish company inflicted several hundred casualties on the Katangese force, with no deaths amongst the Irish \"A\" Company. A relief column of approximately 500 Indian, Irish, and Swedish UN troops, sent to break the siege, was unsuccessful and suffered several casualties (including at least five killed).\nThe captured Irish company was held as prisoners of war for approximately one month, before being released on 15 October as part of a prisoner exchange.\n== Background ==\n=== Congo Crisis ===\nFrom 1908 to 1960, the Congo was a Belgian colony, having previously been the personal possession of Leopold II of Belgium between 1885 and 1908.\nThe Congo's economy was dominated by Belgian and British business firms, the most powerful of which were the Belgian-owned Société Générale de Belgique and the Union Minière du Haut Katanga.\nFollowing the Congolese declaration of independence in June 1960, in pursuit of retaining economic benefits, the Belgian government supported the secession of the Katanga Province under Moise Tshombe, which began the Congo Crisis.\nDue to this intervention in the Congo's sovereignty, Prime Minister Patrice Lumumba and President Joseph Kasavubu petitioned the United Nations (UN) for assistance in \"protect[ing] the national territory of the Congo\". The United Nations Operation in the Congo commenced shortly afterwards.\nThe UN's attempts to remove the Belgian presence from the Katanga Province proved difficult due to Belgian soldiers transitioning into mercenaries while they continued to head the Katangese gendarmerie. This made it more challenging to link them to the Belgian state, and to apply political pressure on Belgium to force their removal from the theatre.\nThe already politically complex position of Belgium was further complicated by Tshombe's appointment to America of a Belgian civil servant, Michel Struelens, to promote the international reputation of Katanga and its independence through propaganda.\nFollowing the torture and killing of Lumumba on 17 January 1961 under orders from Tshombe and with indirect assistance of the Belgian state, the UN Security Council passed Resolution 161A a month later on 21 February 1961.\nIn the pursuit of reintegrating the seceded provinces into the Congo, this resolution gave permission for the use of force, if required. However, it was not utilised for another seven months, until Conor Cruise O'Brien was sent to Elisabethville as the Special Representative for UN Secretary-general Dag Hammarskjöld.\nFollowing Resolution 161A, four battalions were sent into Katanga who, at the demand of the Congolese government, were from non-colonial powers. However, these troops were under-equipped and outnumbered by the approximately 5,000 members of the Katanga gendarmerie. For instance, only the Swedish battalion had armoured transportation that could not be pierced by high-velocity ammunition and modern weaponry, whereas the force they were facing had heavy weaponry (mortars and artillery) and three Fouga jets at their disposal.\n=== Operation Rumpunch ===\nPrior to being deployed to Katanga in June 1961 as part of the ONUC mission, O'Brien was an Irish diplomat within the UN foreign office in the Republic of Ireland. Upon arrival in Elisabethville, he planned and executed Operation Rumpunch in an attempt to remove the mercenaries within the area.\nBy August 1961, tensions between the UN and Katangan leadership had deteriorated due to the arrival of both O'Brien and an Indian battalion (who both believed, following the February Security Council Resolution, that their goal was to crush the resistance in Katanga) and the breakdown of negotiations between the Katangan and Congolese governments in May of that year.\nOperation Rumpunch was ordered by O'Brien and the UN Civilian Operations Chief, Mahmoud Khairi on 28 August 1961, with the aim to take non-Katangan members of the state into their custody. Prior to its start, on 24 August, both Kasavubu and newly appointed Prime Minister Cyrille Adoula issued orders for the removal of \"all non-Congolese officers and mercenaries\", and for UN assistance in this action. Operation Rumpunch began at 04:30 and was deemed largely ",
-    "id": "S1"
-   }
+   "2026-12-24T03:28:19+00:00 scenario ok",
+   "2026-12-24T03:36:45+00:00 critique ok",
+   "2026-12-24T03:37:28+00:00 finalize ok"
   ],
   "claims": [
    {
@@ -15367,6 +15380,29 @@
    "첫 문장에 숫자·연도·규모가 없음 — '누가 무엇을 해서 어떤 결과' + 숫자 하나로 시작"
   ],
   "narration": "1961년 9월 13일 아침, 미사를 올리던 아일랜드 유엔 평화유지군 150여 명이 약 3,000명에게 공격을 받았습니다. 공격한 쪽은 외국 용병들이 이끄는 카탕가 군대였고, 전투기까지 동원됐습니다. 아일랜드 병사들은 소형 화기와 낡은 기관총, 박격포 몇 문으로 닷새를 버텼습니다. 그동안 아일랜드 병사 가운데 전사자는 한 명도 없었습니다. 그런데 구출하러 간 유엔군 500명 규모의 구호대는 포위를 풀지 못했고, 물과 탄약은 바닥나고 있었습니다. 9월 17일, 중대장은 부상병 5명과 병사들의 목숨을 지키기 위해 항복을 택했습니다. 일부 자료는 이 중대가 적에게 수백 명의 사상자를 냈다고 전합니다. 150여 명은 한 달 넘게 포로로 지낸 뒤 풀려났고, 닷새를 버티고도 오랫동안 항복했다는 평가를 받았습니다.",
-  "manual_verified": true
+  "manual_verified": true,
+  "critique": {
+   "unsupported": [],
+   "off_topic": [],
+   "flow": 8,
+   "weak": [
+    8
+   ],
+   "score": 8,
+   "round": 1
+  },
+  "comprehension": {
+   "topic": "아일랜드 유엔 평화유지군이 포위된 상황에서 항복하고 이후 석방되는 과정을 다룬다.",
+   "score": 7,
+   "problems": [
+    "이 일이 왜 필요했는지/벌어졌는지 설명이 없음 → 배경·이유 문장 추가",
+    "설명 없이 나온 용어: 카탕가 군대, 중대장, 유엔군 → 처음 나올 때 한마디로 풀어 쓰기",
+    "주체가 헷갈리는 문장 [1, 2, 5, 6] → 누가 한 일인지 명시",
+    "이해도 7/10"
+   ],
+   "round": 2
+  },
+  "title_issues": [],
+  "db_index": 1081
  }
 ]
