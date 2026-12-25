@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-24 19:59:38 (KST) · 기록 2892건 · 소재 1083개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-25 11:13:26 (KST) · 기록 2893건 · 소재 1084개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 96 | 25 | 10시간 15분 |
-| 쇼츠 | 197 | 12 | 12시간 17분 |
+| 쇼츠 | 198 | 12 | 12시간 17분 |
 | 코드업데이트 | 171 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-25
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 11:13 | Actions | 쇼츠 | culture-shorts-pipeline #210 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/51705920665 |
 
 ### 2026-12-24
 
@@ -873,28 +879,3 @@
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
 | 17:38 | Actions | 쇼츠 | culture-shorts-pipeline #135 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/45780747016 |
-
-### 2026-11-25
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 21:06 | PC | upload_to_youtube | upload_to_youtube.py --indexes 541 --daily-max 20 | ✅ | 2분 26초 |  |
-| 21:04 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 541 | ✅ | 1초 |  |
-| 20:49 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 0 | ✅ | 1초 |  |
-| 20:49 | PC | build_video | build_video.py --limit 1 --start 0 --channel gonmauY --handle @gonmauY | ✅ | 9분 29초 |  |
-| 20:39 | PC | generate_tts | generate_tts.py --limit 1 --start 0 | ✅ | 6초 |  |
-| 20:39 | PC | fetch_images | fetch_images.py --limit 1 --start 0 --any | ✅ | 47초 |  |
-| 20:38 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 0 | ✅ | 1초 |  |
-| 20:38 | PC | generate_script | generate_script.py --limit 1 --start 0 | ✅ | 24초 |  |
-| 20:38 | PC | export_review | export_review.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 20:38 | PC | approve | approve.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 20:38 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 20:38 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 20:28 | PC | generate_tts | generate_tts.py --limit 1 --start 0 | ✅ | 13초 |  |
-| 20:27 | PC | fetch_images | fetch_images.py --limit 1 --start 0 --any | ✅ | 1분 29초 |  |
-| 20:26 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 0 | ✅ | 1초 |  |
-| 20:26 | PC | export_review | export_review.py --limit 1 --start 0 | ✅ | 0초 |  |
-| 20:26 | PC | generate_script | generate_script.py --limit 1 --start 0 | ✅ | 1분 57초 |  |
-| 20:24 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 20:24 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 20:24 | PC | approve | approve.py --limit 1 --start 0 | ✅ | 0초 |  |
