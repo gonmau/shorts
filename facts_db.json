@@ -129563,5 +129563,82 @@
     "youtube_publish_at": "",
     "yt_title": "프랑스 폭약 4.5톤 실은 구축함 도크 문을 들이받은 새벽",
     "yt_missing": false
+  },
+  {
+    "country": "미국",
+    "topic": "유나이티드항공 232편, 조종 장치를 잃고 엔진 출력만으로 착륙한 여객기",
+    "theme": "문화",
+    "hook": "1989년 7월 19일, 승객과 승무원 296명을 태운 여객기의 꼬리 엔진이 하늘에서 폭발했습니다.",
+    "twist": "승객으로 타고 있던 비행 교관 데니스 피치가 무릎을 꿇고 엔진 출력 레버를 조작했습니다.",
+    "body": "1989년 7월 19일 유나이티드항공 232편 DC-10의 꼬리 엔진이 고장 났고, 탑승자는 승객과 승무원 296명이었습니다. 엔진 파편이 유압 계통 세 개를 모두 끊어 조종 장치를 잃었습니다. 비행기는 오른쪽으로만 돌 수 있었습니다. 승객으로 타고 있던 비행 교관 데니스 피치가 무릎을 꿇고 엔진 출력 레버를 조작했습니다. 비행기는 약 45분 동안 크게 돌며 아이오와주 수시티 공항으로 향했습니다. 착륙 때 기체가 부서져 112명이 숨지고 184명이 살아남았습니다.",
+    "caveat": "사고 원인을 단정적으로 과장하지 않음",
+    "wiki_title": "United Airlines Flight 232",
+    "source_url": "https://en.wikipedia.org/wiki/United_Airlines_Flight_232",
+    "source_excerpt": "Of the 296 passengers and crew on board, 112 died during the accident, while 184 people survived. A catastrophic failure of its tail-mounted engine resulted in the loss of many flight controls.",
+    "verify_note": "품질 파이프라인: 손수 대조한 사실 7개 / 자료 Wikipedia, NPR, Sioux City Journal",
+    "confidence": "source",
+    "created_at": "2026-12-25T02:00:06.979143+00:00",
+    "narration": "1989년 7월 19일, 승객과 승무원 296명을 태운 여객기의 꼬리 엔진이 하늘에서 폭발했습니다. 파편이 유압 장치 세 계통을 모두 끊어 놓아 조종간이 말을 듣지 않았습니다. 비행기는 오른쪽으로만 돌 수 있었습니다. 기장 알 헤인스는 훗날 남은 것은 엔진과 바퀴뿐이었다고 말했습니다. 그때 승객으로 타고 있던 비행 교관 데니스 피치가 조종석으로 들어와 무릎을 꿇고 엔진 출력 레버만으로 기체를 움직였습니다. 비행기는 약 45분 동안 오른쪽으로 크게 돌며 아이오와주 수시티 공항을 향해 내려갔습니다. 착륙할 때 기체는 여러 조각으로 부서졌고 112명이 숨졌지만 184명이 살아남았습니다. 훗날 시뮬레이터로 같은 상황을 재현한 숙련 조종사들도 살아남는 착륙은 해내지 못했습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "사고·생존 이야기를 즐기는 시청자에게 불가능에 가까운 조종과 결과를 전달한다",
+    "feeling": "경외",
+    "human_detail": "무릎을 꿇고 출력 레버를 잡은 비행 교관",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 120,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "조종 불능 여객기 296명",
+    "title_line2": "엔진 레버로 착륙한 45분",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*296명* 꼬리 엔진"
+      },
+      {
+        "s": 2,
+        "text": "유압 *세 계통*"
+      },
+      {
+        "s": 6,
+        "text": "*184명* 생존"
+      }
+    ],
+    "hashtags": [
+      "유나이티드232편",
+      "수시티",
+      "DC10",
+      "항공사고",
+      "기장알헤인즈"
+    ],
+    "image_queries": [
+      "United Airlines Flight 232",
+      "McDonnell Douglas DC-10",
+      "DC-10 tail engine",
+      "Sioux City Gateway Airport",
+      "Sioux City Iowa",
+      "DC-10 cockpit",
+      "airliner throttle levers",
+      "hydraulic system aircraft",
+      "aircraft engine fan disk",
+      "Denver Stapleton Airport",
+      "Chicago O'Hare airport",
+      "airplane emergency landing",
+      "Iowa cornfield",
+      "fire rescue ambulance",
+      "airplane wreckage",
+      "airport runway fire trucks"
+    ],
+    "scene_count": 16
   }
 ]
