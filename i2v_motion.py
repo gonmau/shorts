@@ -14,6 +14,7 @@ NEG = "low quality, blurry, text, watermark, subtitles, deformed, extra limbs, m
 
 def _mk_client(sid):
     """HF_TOKEN 이 있으면 로그인해서 쓰고(최신: token=, 구버전: hf_token=), 없으면 익명."""
+    from gradio_client import Client
     tok = os.environ.get("HF_TOKEN", "").strip()
     if not tok:
         return Client(sid, verbose=False)
