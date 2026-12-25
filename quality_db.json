@@ -17147,5 +17147,24 @@
   "manual_verified": true,
   "manual": true,
   "db_index": 1088
+ },
+ {
+  "id": 126,
+  "seed": {
+   "country": "우루과이·아르헨티나",
+   "subject": "1972년 안데스 항공기 추락 후 살아남은 이야기",
+   "wiki_title": "1972_Andes_crash_survivors",
+   "ko_title": "",
+   "korean_view": "눈 덮인 안데스 산맥에 추락한 비행기에서 살아남기 위해 극단적인 선택을 한 생존자들의 이야기가 충격적입니다.",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-25T23:52:37+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 '1972_Andes_crash_survivors' 문서가 없음 (지어낸 소재일 수 있음)"
  }
 ]
