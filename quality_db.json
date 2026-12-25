@@ -15600,5 +15600,958 @@
   "title_issues": [],
   "manual": true,
   "db_index": 1082
+ },
+ {
+  "id": 116,
+  "seed": {
+   "country": "우루과이",
+   "subject": "1972년 ‘안데스 비행기 추락 사고’",
+   "wiki_title": "1972 Andes plane crash",
+   "ko_title": "안데스 비행기 사고(1972)",
+   "korean_view": "생존자들이 서로를 먹으며 72일을 버틴 이야기가 충격과 호기심을 동시에 자극한다.",
+   "interest": 10
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-25T00:04:45+00:00",
+  "log": [
+   "2026-12-25T00:04:46+00:00 research ok",
+   "2026-12-25T00:05:12+00:00 factsheet ok",
+   "2026-12-25T00:05:27+00:00 angle ok",
+   "2026-12-25T00:05:44+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Uruguayan Air Force Flight 571",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+    "text": "Uruguayan Air Force Flight 571 was the chartered flight of a Fairchild FH-227D from Montevideo, Uruguay, to Santiago, Chile, that crashed in the Andes mountains in Argentina on 13 October 1972. The accident and subsequent survival became known as both the Andes flight disaster (Tragedia de los Andes, literally Tragedy of the Andes) and the Miracle of the Andes (Milagro de los Andes).\nThe inexperienced co-pilot, Lieutenant-Colonel Dante Héctor Lagurara, was piloting the aircraft at the time of the accident. He mistakenly believed the aircraft had overflown Curicó, the turning point to fly north, and began descending towards what he thought was the Pudahuel Airport in Santiago de Chile. He failed to notice that the instrument readings indicated that he was still 60–69 km (37–43 miles) east of Curicó. Lagurara, upon regaining visual flight conditions, saw the mountain and unsuccessfully tried to gain altitude. The aircraft struck a mountain ridge, shearing off both wings and the tail cone. The remaining portion of the fuselage slid down a glacier at an estimated 350 km/h (220 mph), descending 725 metres (2,379 ft) before ramming into an ice and snow mound.\nThe flight was carrying 45 passengers and crew, including 19 members of the Old Christians Club rugby union team, along with their families, supporters and friends. Three crew members and nine passengers died immediately and several more died soon after due to the frigid temperatures and the severity of their injuries. The crash site is located at an elevation of 3,660 metres (12,020 ft) in the remote Andes mountains of western Argentina, just east of the border with Chile. Search and rescue aircraft overflew the crash site several times during the following days, but failed to see the white fuselage against the snow. Search efforts were called off after eight days of searching.\nDuring the 72 days following the crash, the survivors suffered from extreme hardships, including sub-zero temperatures, exposure, starvation, and an avalanche, which led to the deaths of 13 more passengers. The remaining passengers resorted to eating the flesh of those who died in order to survive. Of the 19 team members on the flight, seven of the rugby players survived the ordeal; 11 players and the team physician perished.\nConvinced that they would die if they did not seek help, Nando Parrado, Antonio \"Tintin\" Vizintín, and Roberto Canessa, set out across the mountains on 12 December. After three days, Tintin was sent back to the fuselage so that Parrado and Canessa could make the food last during their search for help. After nine days, they spotted Sergio Catalán on horseback, thus ending their trek. On 22 and 23 December 1972, two and a half months after the crash, the remaining 14 survivors were rescued. Their survival made worldwide news.\nThe story of the \"Andes flight disaster\" is depicted in the 1993 English-language film Alive and the 2023 Spanish-language film Society of the Snow.\n== Flight and accident ==\n=== Flight origin ===\nMembers of the amateur Old Christians Club rugby union team from Montevideo, Uruguay, were scheduled to play a match in Santiago, Chile, against the Old Boys Club, an English rugby team. Club president Daniel Juan chartered a Uruguayan Air Force twin turboprop Fairchild FH-227 airplane to fly the team over the Andes mountains to Santiago. The aircraft carried 40 passengers and 5 crew members. The pilot in command, Colonel Julio César Ferradas, was an experienced Air Force pilot with 5,117 hours of flight time. He was accompanied by co-pilot Lieutenant-Colonel Dante Héctor Lagurara. There were ten extra seats, so the team invited friends and family members to accompany them. When someone cancelled at the last minute, Graziela Mariani purchased a ticket so she could attend her oldest daughter's wedding.\nThe aircraft departed Carrasco International Airport on 12 October 1972, but a storm front over the Andes forced them to spend the night in Mendoza, Argentina, to wait for meteorological conditions to improve. Although there is a direct westerly route from Mendoza to Santiago, the high mountains including Mount Aconcagua at 6,959 metres (22,831 ft) were near the FH-227D's service ceiling of 8,500 metres (28,000 ft). With the aircraft loaded to capacity, this direct route would have required the pilot to fly very carefully to avoid the mountains. Instead, it was customary for turboprops to fly the longer 600 km (370-mile), 90-minute U-shaped route to Malargüe south of Mendoza using the A7 airway (now UW44), then west along the G-17 airway (now UB684), crossing Planchón pass and on to the Curicó radiobeacon in Chile, and from there due north to descend and land in Santiago.\nThe weather on 13 October affected the flight adversely. On the morning of the flight meteorological conditions over the Andes had yet to improve, but the weather was expected to improve by the early afternoon. The pilot delayed the flight and took off from Mendoza at 2:18 p.m. on Fri",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "이 비행은 몬테비데오에서 산티아고로 가는 차터 항공편이었다.",
+    "src": "S1",
+    "quote": "Uruguayan Air Force Flight 571 was the chartered flight of a Fairchild FH-227D from Montevideo, Uruguay, to Santiago, Chile...",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "조종사는 5,117시간 비행 경력을 가진 콜럼버스 줄리오 세사르 페라다스 대령이었다.",
+    "src": "S1",
+    "quote": "The pilot in command, Colonel Julio César Ferradas, was an experienced Air Force pilot with 5,117 hours of flight time.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "추락 지점은 해발 3,660미터(12,020피트)이며, 아르헨티나 서부 안데스에 있다.",
+    "src": "S1",
+    "quote": "The crash site is located at an elevation of 3,660 metres (12,020 ft) in the remote Andes mountains of western Argentina...",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "추락 직후 승무원 3명과 승객 9명이 사망했고, 이후 추위와 부상으로 추가 사망자가 발생했다.",
+    "src": "S1",
+    "quote": "Three crew members and nine passengers died immediately and several more died soon after due to the frigid temperatures and the severity of their injuries.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "생존자들은 사망한 동료의 고기를 먹어 생존했다.",
+    "src": "S1",
+    "quote": "The remaining passengers resorted to eating the flesh of those who died in order to survive.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "라파도와 카네사 두 명이 12월 12일 산을 넘어 구조 요청을 위해 떠났다.",
+    "src": "S1",
+    "quote": "Nando Parrado, Antonio \"Tintin\" Vizintín, and Roberto Canessa, set out across the mountains on 12 December.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "두 사람은 9일 뒤 말을 탄 세르히오 카탈란을 만나 구조가 이루어졌다.",
+    "src": "S1",
+    "quote": "After nine days, they spotted Sergio Catalán on horseback, thus ending their trek.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "조종사는 5,117시간의 비행 경력을 가진 콜럼버스 줄리오 세사르 페라다스 대령이었다.",
+    "src": "S1",
+    "quote": "The pilot in command, Colonel Julio César Ferradas, was an experienced Air Force pilot with 5,117 hours of flight time.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "추락 지점은 해발 3,660미터(12,020피트) 높이에 있다.",
+    "src": "S1",
+    "quote": "The crash site is located at an elevation of 3,660 metres (12,020 ft) in the remote Andes mountains of western Argentina.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "추락 직후 3명의 승무원과 9명의 승객이 즉사했고, 이후에도 추위와 부상으로 사망자가 늘어났다.",
+    "src": "S1",
+    "quote": "Three crew members and nine passengers died immediately and several more died soon after due to the frigid temperatures and the severity of their injuries.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "생존자들은 죽은 사람들의 고기를 먹으며 살아남았다.",
+    "src": "S1",
+    "quote": "The remaining passengers resorted to eating the flesh of those who died in order to survive.",
+    "wow": true
+   },
+   {
+    "id": "c12",
+    "ko": "라구라라가 시각 비행 조건을 회복했을 때 산을 보고 고도를 올리려 했지만 실패했다.",
+    "src": "S1",
+    "quote": "Lagurara, upon regaining visual flight conditions, saw the mountain and unsuccessfully tried to gain altitude.",
+    "wow": false
+   },
+   {
+    "id": "c13",
+    "ko": "난도박사 파라도와 카네사 두 명이 12월 12일 산을 가로질러 구조 요청을 위해 출발했다.",
+    "src": "S1",
+    "quote": "Nando Parrado, Antonio \"Tintin\" Vizintín, and Roberto Canessa, set out across the mountains on 12 December.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c1: 인용구가 원문에 없음",
+   "c3: 숫자 45 가 인용구에 없음",
+   "c5: 인용구가 원문에 없음",
+   "c8: 숫자 14 가 인용구에 없음",
+   "c12: 숫자 12 가 인용구에 없음",
+   "c1: 인용구가 원문에 없음",
+   "c2: 숫자 45 가 인용구에 없음",
+   "c4: 인용구가 원문에 없음",
+   "c7: 숫자 14 가 인용구에 없음",
+   "c12: 숫자 12 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "극한의 안데스에서 살아남기 위해 인간은 동료의 고기를 먹으며 72일을 버텼다.",
+   "purpose": "시청자는 인간의 극한 상황에서의 선택과 생존 본능에 대한 충격과 호기심을 가지고 클릭하고, 영상은 실제 사건 전개와 생존자들의 절박한 행동을 차례대로 보여 줍니다.",
+   "viewer_question": "왜 살아남기 위해 사람을 먹어야 했을까?",
+   "feeling": "소름",
+   "human_detail": "라파도와 카네사 두 명이 12월 12일 산을 가로질러 구조 요청을 위해 출발했다.",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "payoff": "9일 뒤, 눈보라 속에서 말에 올라탄 세르히오 카탈란이 나타나 두 사람을 구조한다.",
+   "avoid": [
+    "생존자들의 행동을 일반적인 인간 본성으로 확대해 해석하기",
+    "안데스 지역 전체를 위험하다고 일반화하기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "1972년, 우루과이의 차터 항공편이 몬테비데오에서 산티아고로 향했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "생존자들은 추위와 굶주림을 견디기 위해 사망한 동료의 고기를 먹어 살아남았다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "눈 덮인 안데스의 고요함은 한국의 겨울 풍경과는 전혀 다른 차가운 절망감을 안겨준다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "추락 직후 승무원 3명과 승객 9명이 사망했고, 남은 사람들은 추위와 부상으로 추가 사망자가 발생했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "절박한 상황에서 인간은 동료의 몸을 먹는 선택을 할 수밖에 없었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "라파도와 카네사 두 명은 12월 12일 산을 넘어 구조 요청을 위해 떠났다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "두 사람은 9일 뒤 말을 탄 세르히오 카탈란을 만나 마침내 구조되었다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "극한의 추위와 죽음의 위협이 그들을 동료의 고기를 먹는 선택으로 몰아넣었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "그들의 몸에 남은 마지막 한 입까지, 인간의 생존 본능은 차가운 안데스에서 차가운 진실을 남겼다."
+   }
+  ],
+  "story_issues": [
+   "첫 문장에 숫자·연도·규모가 없음 — '누가 무엇을 해서 어떤 결과' + 숫자 하나로 시작",
+   "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
+  ],
+  "narration": "이 비행은 몬테비데오에서 산티아고로 가는 차터 항공편이었습니다. 그런데 추락 직후 승무원 3명과 승객 9명이 사망했고, 남은 사람들은 추위와 부상으로 또 다른 사망자를 낳았습니다. 한국 시청자라면 눈 덮인 안데스의 고요함이 가장 낯설 겁니다. 그래서 절박한 상황에서 생존자들은 사망한 동료의 고기를 먹어 살아남았습니다. 그 중 라파도와 카네사는 12월 12일 산을 넘어 구조 요청을 하기로 결심했습니다. 그리고 9일 뒤 말을 탄 세르히오 카탈란을 만나 마침내 구조되었습니다. 결국 차가운 안데스에 남은 마지막 한 입까지, 그들의 몸은 동료의 고기로 채워진 채 눈밭에 누워 있었습니다.",
+  "script_issues": [
+   "길이 248자 (목표 270~410자)",
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 길이 248자 (목표 270~410자); 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 117,
+  "seed": {
+   "country": "미국",
+   "subject": "1986년 ‘챌린저 우주왕복선 폭발’",
+   "wiki_title": "Space Shuttle Challenger disaster",
+   "ko_title": "챌린저 우주왕복선 사고",
+   "korean_view": "발사 73초 만에 폭발한 우주선이 전 세계에 큰 충격을 주었다는 점이 인상적이다.",
+   "interest": 9
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-25T00:04:45+00:00",
+  "log": [
+   "2026-12-25T00:06:37+00:00 research ok",
+   "2026-12-25T00:06:55+00:00 factsheet ok",
+   "2026-12-25T00:07:12+00:00 angle ok",
+   "2026-12-25T00:07:23+00:00 scenario ok",
+   "2026-12-25T00:08:12+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "Space Shuttle Challenger disaster",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster",
+    "text": "On January 28, 1986, Space Shuttle Challenger broke apart 73 seconds into its flight, killing all seven crew members. The spacecraft disintegrated about 46,000 feet (14 km) above the Atlantic Ocean, off the coast of Cape Canaveral, Florida, at 16:39:13 UTC (11:39:13 a.m. EST, local time at the launch site). It was the first fatal accident involving an American spacecraft while in flight.\nThe mission, designated STS-51-L, was the 10th flight for the orbiter and the 25th flight of the NASA's Space Shuttle program. The crew was scheduled to deploy a commercial communications satellite and study Halley's Comet while they were in orbit, in addition to taking schoolteacher Christa McAuliffe into space under the Teacher in Space Project. This latter task resulted in a higher-than-usual media interest in and coverage of the mission, and the launch and subsequent disaster were seen live in many schools across the United States.\nThe cause of the disaster was the failure of the primary and secondary O-ring seals in a joint in the right Space Shuttle Solid Rocket Booster (SRB). The record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints. Shortly after liftoff the seals were breached, and hot pressurized gas from within the SRB leaked through the joint and burned through the aft attachment strut connecting it to the external propellant tank (ET), then into the tank itself. The collapse of the ET's internal structures and the rotation of the SRB that followed propelled the shuttle stack, traveling at a speed of Mach 1.92, into a direction that allowed aerodynamic forces to tear the orbiter apart. Both SRBs detached from the now-destroyed ET and continued to fly uncontrollably until the range safety officer (RSO) sent a signal to destroy them. The orbiter had no launch escape system.\nThe crew compartment containing human remains, and many other fragments from the shuttle, were recovered from the ocean floor during a three-month search and recovery operation. The exact timing of the deaths of the crew is not known, but several crew members are thought to have survived the initial breakup of the spacecraft. The impact of the crew compartment with the ocean surface at terminal velocity of 207 mph (333 km/h), with estimated deceleration of 200g, was too violent for human beings to survive.\nThe disaster resulted in a 32-month hiatus in the Space Shuttle program. President Ronald Reagan created the Rogers Commission to investigate the accident. The commission criticized NASA's organizational culture and decision-making processes that had contributed to the accident. Test data since 1977 had demonstrated a potentially catastrophic flaw in the SRBs' O-rings, but neither NASA nor SRB manufacturer Morton Thiokol had addressed this known defect. NASA managers also disregarded engineers' warnings about the dangers of launching in low temperatures, and they did not report these warnings to their superiors.\nAs a result of this disaster, NASA established the Office of Safety, Reliability, and Quality Assurance, and arranged for deployment of commercial satellites from expendable launch vehicles, rather than from a crewed orbiter. The construction of a new Space Shuttle orbiter, Endeavour, was approved in 1987 to replace Challenger, and the new orbiter first flew in 1992. Subsequent missions were launched with redesigned SRBs and their crews wore pressurized suits during ascent and reentry. In February 2003 the Space Shuttle Columbia disintegrated during re-entry. The Columbia Accident Investigation Board concluded that NASA had failed to learn lessons from the Challenger disaster, which resulted in the second disaster.\n== Background ==\n=== Space Shuttle ===\nThe Space Shuttle was a partially reusable spacecraft operated by the US National Aeronautics and Space Administration (NASA). It flew for the first time in April 1981, and was used to conduct in-orbit research, and deploy commercial, military, and scientific payloads. At launch, it consisted of the orbiter, which contained the crew and payload, the external tank (ET), and the two solid rocket boosters (SRBs). The orbiter was a reusable, winged vehicle that launched vertically and landed as a glider. Five orbiters were built during the Space Shuttle program. Challenger (OV-099) was the second orbiter constructed after its conversion from a structural test article. The orbiter contained the crew compartment, where the crew predominantly lived and worked throughout a mission. Three Space Shuttle main engines (SSMEs) were mounted at the aft end of the orbiter and provided thrust during launch. Once in space, the crew maneuvered using the two smaller, aft-mounted Orbital Maneuvering System (OMS) engines.\nWhen it launched, the orbiter was connected to the ET, which held the fuel for the SSMEs. The ET consisted of a larger tank for liquid hydrogen (LH2) and a smaller tank for liquid oxygen (LOX), both of which were re",
+    "id": "S1"
+   },
+   {
+    "title": "챌린저 우주왕복선 폭발 사고",
+    "lang": "ko",
+    "url": "https://ko.wikipedia.org/wiki/챌린저_우주왕복선_폭발_사고",
+    "text": "챌린저 우주왕복선 폭발사고( - 宇宙往復船爆發事故, Space Shuttle Challenger disaster)는 1986년 1월 28일에 미국의 챌린저 우주왕복선이 발사 73초 후 고체 연료 추진기의 이상으로 폭발해 7명의 대원이 희생된 사고이다. 챌린저호는 열번째 임무인 STS-51-L을 위해 발사된 직후였다. 이 사고로 탑승하고 있던 승무원 7명 전원이 모두 순직하는 인명피해와 4,865억원의 금전적 손실을 입었다.\n== 탑승한 우주비행사 ==\n== STS-51-L 미션의 목표 ==\nTDRS-B 인공위성의 궤도 투입 - 주목적\n핼리 혜성의 관측 - 맥네어가 수행할 예정이었다.\nTeacher in Space 계획의 실행 - 제목 그대로 우주에서 원격으로 학교 강의를 진행하는 것으로 매콜리프가 수행할 예정이었다.\n기타 과학 실험\n우주에서의 색소폰 연주 - 정식 목적은 아니며, 맥네어와 그와 사적인 친분이 있는 작곡가 장미셸 자르와의 공동 작업이었다.\n== 사고의 경과 ==\n발사 전\n처음 예정은 1월 22일이었으나 다른 발사(STS-61-C)로 인해 23일로, 다시 24일로 연기되었다.\n이어서 착륙 예정지의 악천후로 인하여 25일로 연기되었다.\n또 발사 기지(케네디 우주센터)의 악천후로 인해 27일 9시 53분으로 다시 정해졌다.\n챌린저 호 본체의 추가 정비가 필요해져 결국 발사는 28일로 미뤄진다.\n전문가들은 28일에도 날씨가 너무 추워서 연기해야 한다고 했으나 NASA는 더 미룰 수 없다면서 예정대로 발사시킨다.\n발사 당일\n-6.6초 : 챌린저호 본체의 주 엔진 점화.\n0초 : 발사.\n+0.678초 : 오른쪽 보조추진로켓(고체 로켓 부스터(이하, SRB) 아래쪽에서 검은 연기가 나는 것이 확인됨.\n+2.273초 : 연기가 더 이상 뿜어져 나오지 않게 됨.\n+3.375초 : 연기가 모두 확산되어 보이지 않게 됨.\n+28초 : 주 엔진의 출력을 낮춰 궤도 수정.\n+35.379초 : 주 엔진의 출력을 65%까지 높여, 마하 1 돌파.\n+51.860초 : Max",
+    "id": "S2"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "이 사고는 비행 중인 미국 우주선의 첫 치명적인 사고였습니다.",
+    "src": "S1",
+    "quote": "It was the first fatal accident involving an American spacecraft while in flight.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "STS‑51‑L은 챌린저의 10번째 비행이자 NASA 우주왕복선 프로그램의 25번째 비행이었습니다.",
+    "src": "S1",
+    "quote": "The mission, designated STS-51-L, was the 10th flight for the orbiter and the 25th flight of the NASA's Space Shuttle program.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "주된 원인은 오른쪽 고체 로켓 부스터(SRB) 조인트의 O‑링이 저온으로 경화돼 밀봉에 실패한 것이었습니다.",
+    "src": "S1",
+    "quote": "The cause of the disaster was the failure of the primary and secondary O-ring seals in a joint in the right Space Shuttle Solid Rocket Booster (SRB). The record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "O‑링이 파열되자 고온 고압 가스가 SRB 조인트를 통해 외부 연료탱크(ET)로 새어 들어갔습니다.",
+    "src": "S1",
+    "quote": "Shortly after liftoff the seals were breached, and hot pressurized gas from within the SRB leaked through the joint and burned through the aft attachment strut connecting it to the external propellant tank (ET), then into the tank itself.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "오비터에는 발사 탈출 시스템이 없었습니다.",
+    "src": "S1",
+    "quote": "The orbiter had no launch escape system.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "승무원 구획은 207 mph(333 km/h)의 최종 속도로 바다에 충돌했으며, 약 200 g의 감속을 견뎌야 했습니다.",
+    "src": "S1",
+    "quote": "The impact of the crew compartment with the ocean surface at terminal velocity of 207 mph (333 km/h), with estimated deceleration of 200g, was too violent for human beings to survive.",
+    "wow": true
+   },
+   {
+    "id": "c7",
+    "ko": "사고 후 32개월간 우주왕복선 프로그램이 중단되었습니다.",
+    "src": "S1",
+    "quote": "The disaster resulted in a 32-month hiatus in the Space Shuttle program.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "레오날드 레이건 대통령은 사고 조사 위원회인 로저스 위원회를 설립했습니다.",
+    "src": "S1",
+    "quote": "President Ronald Reagan created the Rogers Commission to investigate the accident.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "챌린저를 대체하기 위해 1987년에 엔데버 우주왕복선이 승인되었고, 1992년에 첫 비행을 수행했습니다.",
+    "src": "S1",
+    "quote": "The construction of a new Space Shuttle orbiter, Endeavour, was approved in 1987 to replace Challenger, and the new orbiter first flew in 1992.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c1: 숫자 73 가 인용구에 없음",
+   "c6: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "73초 만에 터진 챌린저, 작은 O‑링 하나가 인류의 우주 꿈을 멈추게 했다.",
+   "purpose": "시청자는 작은 부품 결함이 어떻게 거대한 재앙을 초래했는지 궁금해하고, 영상은 O‑링 결함부터 사고 후 프로그램 중단까지의 흐름을 보여 줌으로써 그 궁금증을 해소한다.",
+   "viewer_question": "왜 작은 O‑링 하나가 이렇게 큰 재앙을 일으켰을까?",
+   "feeling": "분노",
+   "human_detail": "주된 원인은 오른쪽 고체 로켓 부스터(SRB) 조인트의 O‑링이 저온으로 경화돼 밀봉에 실패한 것이었습니다.",
+   "hook_id": "c3",
+   "turn_id": "c6",
+   "core_ids": [
+    "c3",
+    "c4",
+    "c6",
+    "c7",
+    "c9"
+   ],
+   "payoff": "챌린저 사고 이후 32개월간 우주왕복선 프로그램이 중단된 채, 다음 비행은 1992년 엔데버가 수행했다.",
+   "avoid": [
+    "O‑링 결함을 전 우주 프로그램 전체의 안전성 문제로 일반화",
+    "NASA가 전반적으로 부주의했다는 평가를 근거 없이 제시",
+    "사고가 완전히 예측 불가능했다는 과장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "오른쪽 SRB 조인트의 O‑링이 저온에서 경화돼 밀봉에 실패했습니다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "밀봉이 깨지자 고온·고압 가스가 외부 연료탱크로 새어 들어갔습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "가스가 연료탱크를 침투하면서 엔진과 구조물에 급격한 손상이 시작되었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "이때 발생한 압력 파동이 바로 발사 직후의 폭발을 일으켰습니다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "그런데 승무원 구획은 207 mph(333 km/h)의 속도로 바다에 충돌했고, 약 200 g의 감속을 견뎌야 했습니다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 200 g이라는 엄청난 감속이 일상적인 자동차 사고와는 비교할 수 없을 정도로 충격적입니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "사고 후 32개월간 우주왕복선 프로그램이 완전히 중단되었습니다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "그 결과 1987년에 엔데버가 승인되고, 1992년에 첫 비행을 수행했습니다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "작은 O‑링 하나의 경화가 인류의 우주 꿈을 6년간 멈추게 만든 것이었습니다."
+   }
+  ],
+  "story_issues": [
+   "첫 문장에 숫자·연도·규모가 없음 — '누가 무엇을 해서 어떤 결과' + 숫자 하나로 시작",
+   "감정을 직접 말하는 표현 '충격적' — 장면·숫자로 대체"
+  ],
+  "narration": "오른쪽 고체 로켓 부스터(SRB) 조인트의 O‑링이 저온에서 경화돼 밀봉에 실패했습니다. 그래서 밀봉이 깨지자 고온·고압 가스가 외부 연료탱크(ET)로 새어 들어갔습니다. 가스가 연료탱크를 침투하면서 엔진과 구조물에 급격한 손상이 시작되었습니다. 이때 발생한 압력 파동이 바로 발사 직후의 폭발을 일으켰습니다. 그런데 승무원 구획은 시속 207 mph(333 km/h)로 바다에 충돌했고, 약 200 g의 감속을 견뎌야 했습니다. 한국 시청자라면 200 g이라는 감속이 가장 낯설 겁니다. 사고 후 32개월간 우주왕복선 프로그램이 완전히 중단되었습니다. 그 결과 1987년에 엔데버가 승인되고, 1992년에 첫 비행을 수행했습니다. 작은 O‑링 하나의 경화가 인류의 우주 꿈을 6년간 멈추게 만든 것이었습니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 3,
+     "why": "Facts list does not mention pressure rise in the external tank."
+    },
+    {
+     "n": 4,
+     "why": "Facts list does not state that the pressure rise caused the explosion."
+    },
+    {
+     "n": 6,
+     "why": "No factual basis about Korean viewers' familiarity with 200 g deceleration."
+    },
+    {
+     "n": 9,
+     "why": "Generalized claim that a single O‑ring hardened stopped humanity's space dream is not in the fact sheet."
+    }
+   ],
+   "off_topic": [
+    6,
+    9
+   ],
+   "flow": 6,
+   "weak": [
+    3,
+    4,
+    9
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "comprehension": {
+   "topic": "작은 O‑링의 경화가 우주왕복선 사고와 프로그램 중단을 초래했다",
+   "score": 7,
+   "problems": [
+    "설명 없이 나온 용어: O‑링, SRB, ET, g → 처음 나올 때 한마디로 풀어 쓰기",
+    "이해도 7/10"
+   ],
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 3번 Facts list does not mention pressure rise in the external tank.; 4번 Facts list does not state that the pressure rise caused the explosion.; 6번 No factual basis about Korean viewers' familiarity with 200 g deceleration. / 규칙: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 118,
+  "seed": {
+   "country": "영국",
+   "subject": "1915년 ‘루시타니아 호 침몰’",
+   "wiki_title": "RMS Lusitania",
+   "ko_title": "루시타니아 호",
+   "korean_view": "민간 여객선이 전쟁 중 독일 잠수함에 격침돼 미국이 전쟁에 끌려들어간 계기가 된다.",
+   "interest": 8
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-25T00:04:45+00:00",
+  "log": [
+   "2026-12-25T00:09:23+00:00 research ok",
+   "2026-12-25T00:09:38+00:00 factsheet ok",
+   "2026-12-25T00:10:13+00:00 angle ok",
+   "2026-12-25T00:10:15+00:00 scenario ok",
+   "2026-12-25T00:11:08+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "RMS Lusitania",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania",
+    "text": "RMS Lusitania was a British ocean liner launched by the Cunard Line in 1906 as a Royal Mail Ship. She was the world's largest passenger ship until the completion of the Mauretania three months later. In 1907, she gained the Blue Riband appellation for the fastest Atlantic crossing, which had been held by German ships for a decade.\nThough reserved for conversion as an armed merchant cruiser, Lusitania was not commissioned as such during World War I, but continued a transatlantic passenger service, sometimes carrying war materials in her cargo. The German submarine U-20 hit her with a torpedo on 7 May 1915 at 14:10, 11 nautical miles (20 km; 13 mi) off the Old Head of Kinsale, Ireland, leading to her sinking about 18 minutes later. Only six of several dozen lifeboats and rafts were successfully lowered; there were 763 survivors out of the 1,960 people on board, while 1,197 perished.\nThough the vessel was British, the sinking killed 128 US citizens and significantly increased American hostility towards Germany. It and further sinkings of passenger vessels led to diplomatic pressure forcing an end to the 1915 German campaign of unrestricted submarine warfare. When in 1917 Germany resumed and expanded unrestricted attacks on civilian vessels, sinking American merchant vessels, this led to America entering the war.\n== Overview ==\nGerman shipping lines were Cunard's main competitors for the custom of transatlantic passengers in the early 20th century, and Cunard responded by building two new 'ocean greyhounds': Lusitania and RMS Mauretania. Cunard used assistance from the British Admiralty to build both new ships, on the understanding that the ship would be available for military duty in times of war. During construction gun mounts for deck cannons were installed but no guns were ever fitted. Both Lusitania and Mauretania were powered by steam turbines which enabled them to maintain a service speed of 24 knots (44 km/h; 28 mph). They were equipped with lifts, wireless telegraphy, and electric lights, and provided 50 percent more passenger space than any other ship; the first-class decks were known for their sumptuous furnishings.\nA series of tit-for-tat moves intensified the naval portion of World War I. The Royal Navy had blockaded the German Empire at the start of the war; as a reprisal to German naval mining efforts, the United Kingdom then declared the North Sea a military area in the autumn of 1914 and mined the approaches. As their own reprisal, Germany had declared the seas around the United Kingdom a war zone, wherein all Allied ships would be liable to be sunk without warning. Britain then declared all food imports for Germany were contraband. When submarines failed to sink many ships, the German authorities loosened U-boat rules of engagement. The German embassy in the United States also placed fifty newspaper advertisements warning people of the dangers of sailing on a British ship in the area, which happened to appear just as RMS Lusitania left New York for Britain on 1 May 1915. Objections were made by the British and Americans that threatening to torpedo all ships indiscriminately was wrong, whether it was announced in advance or not.\nOn the afternoon of 7 May, a German U-boat torpedoed Lusitania 11 nautical miles (20 km; 13 mi) off the southern coast of Ireland inside the declared war zone. A second internal explosion occurred. The damage caused her to sink in 18 minutes, killing 1,197 passengers and crew. Hundreds of bodies washed ashore, but most were never found.\nThe German government attempted to find justifications for sinking Lusitania. Special justifications focused on the small declared cargo of 173 tons of war materials on board the 44,000-ton displacement ship, and false claims that she was an armed warship and carried Canadian troops. In defence of indiscriminately sinking ships without warning, they asserted that cruiser rules were obsolete, as British merchant ships could be armed and had been instructed to evade or ram U-boats if the opportunity arose, and that the general warning given to all ships in the war zone was sufficient.\nAfter the First World War, successive British governments maintained that there were no \"munitions\", apart from small arms ammunition on board Lusitania, and the Germans were not justified in treating the ship as a naval vessel. But the most important protests at the time came from the US. Under neutrality inspections, the US was aware the ship was not armed, was acting in accordance with American law, and was chiefly a passenger vessel carrying almost two thousand civilian passengers and crew, including over a hundred American citizens among the dead. The US government argued that whatever the circumstances, nothing could justify the killing of large numbers of un-resisting civilians, and that the United States had a responsibility to protect the lives of law-abiding Americans. The Americans had already warned the Germans repeatedly about their actions, and ",
+    "id": "S1"
+   },
+   {
+    "title": "RMS 루시타니아",
+    "lang": "ko",
+    "url": "https://ko.wikipedia.org/wiki/RMS_루시타니아",
+    "text": "루시타니아호(영어: RMS Lusitania)는 제1차 세계 대전 중 대서양에서 독일 해군 잠수함 유보트에 의해서 침몰된 선박(민간 여객선)이다. 이 선박은 큐나드 라인이 1906년에 진수해 1908년에 가장 빠른 대서양 횡단을 기록해 비공식적인 칭호인 블루 리밴드를 가지고 있었으며 짧게나마 모리타니아호가 완성될때까지 진수후 3개월 동안 세계에서 가장 큰 선박이었다. 루시타니아라는 이름은 이베리아반도에 존재한 고대 로마의 속주 루시타니아(오늘날 포르투갈 남부 및 스페인 서부 에스트레마두라)에서 유래하였다. 루시타니아호는 1915년 5월 7일, 202번째 대서양 횡단 항해에서 아일랜드 남부 해안 근처에서 독일 유보트에 의해 격침되어 1,198명의 승객과 승무원이 사망했다.\n독일 선박 회사들은 20세기초 큐나드 라인의 대서양 횡단 승객 운송 사업의 가장 큰 경쟁자이었다. 이에 대항하기 위해 큐나드 라인은 두척의 원양정기선인 루시타니아호, 모리타니아호를 건조했다. 큐나드는 이 두 선박을 건조하기 위해 다가오는 전쟁에서 두 선박이 군사적인 용도로 사용될 수 있다는 점을 감안하고 영국 해군으로부터 도움을 받았다. 건조 도중 포탑을 달기 위한 받침대가 설치되었으나 실제로 대포를 달지는 않았다. 루시타니아호는 모리타니아호와 마찬가지로 항행속도를 24노트로 유지할 수 있는 터빈 엔진을 설치했다. 엘리베이터, 무전 전신기, 전기 조명등도 완비되었고 다른 선박들보다 승객을 50%는 더 운송할 수 있었다. 특히 일등석은 그 고급스러움이 널리 알려져 있었다.\n제1차 세계 대전 초기에 왕립해군은 독일 해안을 봉쇄했다. 1914년 가을에 왕립해군은 북해를 전쟁지역으로 지정했으며 그 근방에 다량의 지뢰를 설치했다. 1915년 봄에는 독일로 향하는 모든 식료품이 금수제품으로 지정되었다. 그에 대항하여 독일제국은 영국 근처의 해역을 전쟁지역으로 지정했으며 대서양의 연합군 선단에 대한 잠수함 공격을 늘렸다. 루시타니아호가 1915년 5월 1일에 뉴욕에서 출항했을때 주미 독일대사관은 루시타니아",
+    "id": "S2"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "루시타니아호는 1906년에 큐나드 라인에 의해 진수되었습니다.",
+    "src": "S1",
+    "quote": "RMS Lusitania was a British ocean liner launched by the Cunard Line in 1906",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "루시타니아호는 마우레티아호가 완성되기 전까지 세계에서 가장 큰 여객선이었습니다.",
+    "src": "S1",
+    "quote": "She was the world's largest passenger ship until the completion of the Mauretania three months later.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "독일 잠수함 U‑20이 1915년 5월 7일 14시 10분에 아일랜드 킨세일 구역 외곽 11해리(20km)에서 어뢰를 명중시켰습니다.",
+    "src": "S1",
+    "quote": "The German submarine U-20 hit her with a torpedo on 7 May 1915 at 14:10, 11 nautical miles (20 km; 13 mi) off the Old Head of Kinsale, Ireland",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "어뢰 명중 후 루시타니아는 약 18분 만에 침몰했습니다.",
+    "src": "S1",
+    "quote": "leading to her sinking about 18 minutes later.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "1,960명 탑승자 중 763명만 살아남았고, 1,197명이 사망했습니다.",
+    "src": "S1",
+    "quote": "there were 763 survivors out of the 1,960 people on board, while 1,197 perished.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "침몰로 인해 128명의 미국 시민이 사망했습니다.",
+    "src": "S1",
+    "quote": "the sinking killed 128 US citizens",
+    "wow": true
+   },
+   {
+    "id": "c7",
+    "ko": "전쟁 중 루시타니아는 무장 상선 전환을 위해 예약돼 있었지만 실제로는 전투함으로 편성되지 않았습니다.",
+    "src": "S1",
+    "quote": "Though reserved for conversion as an armed merchant cruiser, Lusitania was not commissioned as such during World War I",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "건조 과정에서 갑판 대포용 받침대가 설치됐지만 실제 포는 장착되지 않았습니다.",
+    "src": "S1",
+    "quote": "During construction gun mounts for deck cannons were installed but no guns were ever fitted.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "루시타니아와 모리타니아는 24노트(시속 44km)의 서비스 속도를 유지할 수 있었습니다.",
+    "src": "S1",
+    "quote": "Both Lusitania and Mauretania were powered by steam turbines which enabled them to maintain a service speed of 24 knots (44 km/h; 28 mph).",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "‘루시타니아’라는 이름은 오늘날 포르투갈 남부와 스페인 서부에 해당하는 고대 로마 속주에서 유래했습니다.",
+    "src": "S2",
+    "quote": "루시타니아라는 이름은 이베리아반도에 존재한 고대 로마의 속주 루시타니아(오늘날 포르투갈 남부 및 스페인 서부 에스트레마두라)에서 유래하였다.",
+    "wow": false
+   },
+   {
+    "id": "c11",
+    "ko": "루시타니아는 1915년 5월 7일 202번째 대서양 횡단 중 침몰해 1,198명의 승객·승무원이 사망했습니다.",
+    "src": "S2",
+    "quote": "루시타니아호는 1915년 5월 7일, 202번째 대서양 횡단 항해에서 아일랜드 남부 해안 근처에서 독일 유보트에 의해 격침되어 1,198명의 승객과 승무원이 사망했다.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c3: 숫자 10 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "민간 여객선 루시타니아 호가 독일 잠수함에 격침돼 미국을 전쟁에 끌어들였다",
+   "purpose": "시청자는 평범한 여객선이 어떻게 미국의 참전이라는 거대한 전환점을 만들었는지 궁금해하고, 영상은 침몰 사건과 그 결과를 순차적으로 보여줌으로써 그 연결고리를 풀어준다",
+   "viewer_question": "왜 평범한 여객선이 세계 대전의 흐름을 바꿨을까?",
+   "feeling": "분노",
+   "human_detail": "침몰 직후 18분 만에 물에 잠긴 루시타니아 호의 갑판 위에 남아 있던 128명의 미국 시민",
+   "hook_id": "c3",
+   "turn_id": "c6",
+   "core_ids": [
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "payoff": "미국 의회가 독일에 선전 선언을 통과시킨 1917년 4월 6일, 전쟁은 새로운 대서양 전선으로 확장되었다",
+   "avoid": [
+    "루시타니아 호 침몰이 미국 참전의 유일한 원인이라고 단정짓기",
+    "독일 잠수함의 행동을 전쟁 전체의 전략적 결정으로 일반화하기",
+    "미국 시민 사망자를 전체 전쟁 사망자와 비교해 과소평가하거나 과대평가하기"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c3"
+    ],
+    "note": "1915년 5월 7일 독일 잠수함 U‑20이 아일랜드 킨세일 외곽 11해리에서 루시타니아 호를 어뢰로 명중시켰다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "어뢰가 명중한 뒤 루시타니아는 약 18분 만에 물속으로 가라앉았다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "총 1,960명의 승객 중 763명만 살아남았고, 1,197명이 목숨을 잃었다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "그런데 침몰 직후 18분 만에 물에 잠긴 루시타니아 호의 갑판 위에 남아 있던 128명의 미국 시민이 사망했다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 평범한 여객선이 전쟁의 전환점이 될 수 있다는 점이 매우 충격적으로 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c7"
+    ],
+    "note": "전쟁 중 루시타니아는 무장 상선 전환을 위해 예약돼 있었지만 실제로는 전투함으로 편성되지 않았다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [],
+    "note": "미국은 이 사건을 계기로 독일의 무차별 잠수함 공격에 대한 분노를 표출하며 전쟁 개입을 고민하게 되었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "결국 1917년 4월 6일, 미국 의회는 독일에 선전 선언을 통과시켜 대서양 전선을 새롭게 열었다."
+   }
+  ],
+  "story_issues": [
+   "동기('왜 그랬나·무엇이 두려웠나') 문장이 없음 — 사건 사이에 이유를 한 문장 넣기"
+  ],
+  "narration": "1915년 5월 7일, 독일 잠수함 U‑20이 아일랜드 킨세일 외곽 11해리에서 루시타니아 호를 어뢰로 명중시켰습니다.  \n어뢰가 터진 뒤 배는 약 18분 만에 물속으로 가라앉았습니다.  \n1,960명의 승객 중 763명만 살아남고, 1,197명이 목숨을 잃었습니다.  \n그런데 침몰 직후 갑판 위에 남아 있던 128명의 미국 시민이 사망했습니다.  \n평범한 여객선이 전쟁의 전환점이 될 수 있다는 점이 가장 낯설 겁니다.  \n루시타니아는 무장 상선 전환을 예약했지만 실제로는 전투함으로 편성되지 않았습니다.  \n미국은 이 사건을 계기로 독일의 무차별 잠수함 공격에 분노하며 전쟁 개입을 고민하게 되었습니다.  \n미국 의회는 독일에 선전 선언을 통과시켜 대서양 전선을 새롭게 열었습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 5,
+     "why": "주관적인 해석으로 사실표에 근거가 없음"
+    },
+    {
+     "n": 7,
+     "why": "미국의 감정과 전쟁 개입 고민은 사실표에 언급되지 않음"
+    },
+    {
+     "n": 8,
+     "why": "미국 의회의 선전 선언과 대서양 전선 개방은 사실표에 없음"
+    }
+   ],
+   "off_topic": [],
+   "flow": 6,
+   "weak": [
+    5,
+    7,
+    8
+   ],
+   "score": 6,
+   "round": 2
+  },
+  "comprehension": {
+   "topic": "루시타니아 호 침몰이 미국을 독일의 무차별 잠수함 공격에 분노하게 하여 전쟁 개입으로 이끈 사건을 설명한다.",
+   "score": 7,
+   "problems": [
+    "설명 없이 나온 용어: U‑20, 루시타니아, 무장 상선 전환, 대서양 전선 → 처음 나올 때 한마디로 풀어 쓰기",
+    "이해도 7/10"
+   ],
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 5번 주관적인 해석으로 사실표에 근거가 없음; 7번 미국의 감정과 전쟁 개입 고민은 사실표에 언급되지 않음; 8번 미국 의회의 선전 선언과 대서양 전선 개방은 사실표에 없음"
+ },
+ {
+  "id": 119,
+  "seed": {
+   "country": "미국",
+   "subject": "1999년 ‘시애틀 WTO 시위’",
+   "wiki_title": "1999 Seattle WTO protests",
+   "ko_title": "시애틀 WTO 시위",
+   "korean_view": "무역협정 반대 시위가 거리 전체를 뒤덮고 경찰과 충돌한 사건이 예상 밖이다.",
+   "interest": 7
+  },
+  "stage": "critique",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1,
+   "critique": 1
+  },
+  "created": "2026-12-25T00:04:45+00:00",
+  "log": [
+   "2026-12-25T00:12:26+00:00 research ok",
+   "2026-12-25T00:12:39+00:00 factsheet ok",
+   "2026-12-25T00:12:52+00:00 angle ok",
+   "2026-12-25T00:13:08+00:00 scenario ok",
+   "2026-12-25T00:14:03+00:00 script ok"
+  ],
+  "sources": [
+   {
+    "title": "1999 Seattle WTO protests",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/1999_Seattle_WTO_protests",
+    "text": "The 1999 Seattle WTO protests, sometimes referred to as the Battle of Seattle, were a series of anti-globalization protests surrounding the WTO Ministerial Conference of 1999, where members of the World Trade Organization (WTO) convened at the Washington State Convention and Trade Center in Seattle, Washington on November 30, 1999. The Conference was to be the launch of a new millennial round of trade negotiations.\nThe negotiations were quickly overshadowed by massive street protests outside the hotels and the Washington State Convention and Trade Center. The protests were nicknamed \"N30\", akin to J18 and similar mobilizations. The large scale of the demonstrations, estimated at no fewer than 40,000 protesters, dwarfed any previous demonstration in the United States against a world meeting of any of the organizations generally associated with economic globalization, such as the WTO, the International Monetary Fund, and the World Bank.\nThe protests marked the reappearance of anarchism as a significant force within the Western far left, influenced subsequent social movements by spreading the black bloc strategy and drew widespread international attention to the anti-globalization movement. Locally, they led to the resignation of Norm Stamper, Seattle's police chief.\n== History ==\n=== Background: Fall of the USSR, rebirth of anarchism, birth of anti-globalization ===\nFrom the 1970s onward, and even more so following the fall of the USSR and the 1990s, the anarchist movement underwent a rebirth in the West. Several factors drove this resurgence, including the evolution of capitalism at the end of the 20th century (offshoring, etc.), the end of state-communist support for Marxist–Leninist parties, and the fact that state-socialist and communist movements were increasingly discredited within the far left.\nThe anti-globalization movement formed during the same period and was influenced by the anarchists who joined it from the very beginning. Although not all anti-globalists were anarchists, the two movements largely converged; this resulted in the anti-globalization movement adopting anarchist political procedures and practices.\nPrevious mass demonstrations had taken place in Australia in December 1997, in which newly formed grass-roots organizations blockaded Melbourne, Perth, Sydney, and Darwin city centers.\n=== Premises ===\n==== Planning ====\nPlanning for the actions began months in advance and included local, national, and international organizations. Among the most notable participants were national and international nongovernmental organizations (NGOs) such as Global Exchange (especially those concerned with labor issues, the environment, and consumer protection), labor unions (including the AFL–CIO), student groups, religion-based groups (Jubilee 2000), and anarchists (some of whom formed a black bloc). The protests also drew support from some political conservatives, such as American presidential candidate and commentator Pat Buchanan.\nThe coalition was loose, with some opponent groups focused on opposition to WTO policies (especially those related to free trade), with others motivated by prolabor, anticapitalist, or environmental agendas.  Many of the NGOs represented at the protests came with credentials to participate in the official meetings, while also planning various educational and press events. The AFL–CIO, with cooperation from its member unions, organized a large permitted rally and march from Seattle Center to downtown.\nHowever, others were more interested in taking direct action, including both civil disobedience and acts of vandalism and property destruction to disrupt the meeting. Several groups were loosely organized together under the Direct Action Network (DAN), with a plan to disrupt the meetings by blocking streets and intersections downtown to prevent delegates from reaching the convention center, where the meeting was to be held. The black bloc was not affiliated with DAN, but was responding to the original call for autonomous resistance actions on November 30 issued by People's Global Action.\nOf the different coalitions that aligned in protest were the \"teamsters and turtles\" – a blue–green alliance consisting of the teamsters (trade unions) and environmentalists.\n==== Corporations targeted ====\nCertain activists, including locals and an additional group of anarchists from Eugene, Oregon (where they had gathered that summer for a music festival), advocated more confrontational tactics, and conducted vandalism of corporate properties in downtown Seattle. In a subsequent communique, they listed the particular corporations targeted, which they considered to have committed corporate crime.\n=== Lead-up months ===\nOn July 12, the Financial Times reported that the latest United Nations Human Development report advocated \"principles of performance for multinationals on labour standards, fair trade and environmental protection ... needed to counter the negative effects of globalisation on the",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "시애틀 WTO 시위는 ‘N30’이라는 별명으로 불렸다.",
+    "src": "S1",
+    "quote": "The protests were nicknamed \"N30\", akin to J18 and similar mobilizations.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "시위에 참여한 인원은 최소 40,000명으로, 미국 내에서 열린 경제 글로벌화 관련 국제 회의에 대한 이전 시위보다 훨씬 많았다.",
+    "src": "S1",
+    "quote": "The large scale of the demonstrations, estimated at no fewer than 40,000 protesters, dwarfed any previous demonstration in the United States against a world meeting of any of the organizations generally associated with economic globalization, such as the WTO, the International Monetary Fund, and the World Bank.",
+    "wow": true
+   },
+   {
+    "id": "c3",
+    "ko": "시위는 서구 좌파 내에서 무정부주의가 다시 중요한 세력으로 떠오르는 계기가 되었다.",
+    "src": "S1",
+    "quote": "The protests marked the reappearance of anarchism as a significant force within the Western far left.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "시위는 블랙블록 전술을 퍼뜨리며 이후 사회운동에 영향을 미쳤다.",
+    "src": "S1",
+    "quote": "influenced subsequent social movements by spreading the black bloc strategy",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "시애틀 경찰청장은 이 시위 이후 사임했다.",
+    "src": "S1",
+    "quote": "Locally, they led to the resignation of Norm Stamper, Seattle's police chief.",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "시위 조직에는 글로벌 익스체인지, AFL‑CIO, Jubilee 2000 등 다양한 NGO와 노동조합, 학생·종교 단체가 참여했다.",
+    "src": "S1",
+    "quote": "Among the most notable participants were national and international nongovernmental organizations (NGOs) such as Global Exchange (especially those concerned with labor issues, the environment, and consumer protection), labor unions (including the AFL–CIO), student groups, religion-based groups (Jubilee 2000), and anarchists (some of whom formed a black bloc).",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "보수 진영에서도 팻 부캐넌 같은 인물이 시위에 지지를 표명했다.",
+    "src": "S1",
+    "quote": "The protests also drew support from some political conservatives, such as American presidential candidate and commentator Pat Buchanan.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "\"팀스터와 거북이\"라는 이름의 연합은 노동조합 팀스터와 환경운동가가 만든 파란‑녹색 동맹이었다.",
+    "src": "S1",
+    "quote": "Of the different coalitions that aligned in protest were the \"teamsters and turtles\" – a blue–green alliance consisting of the teamsters (trade unions) and environmentalists.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "시위에 참여한 일부 활동가들은 오리건 주 유진에서 온 무정부주의자들과 함께 시내 기업 건물을 파손했다.",
+    "src": "S1",
+    "quote": "Certain activists, including locals and an additional group of anarchists from Eugene, Oregon (where they had gathered that summer for a music festival), advocated more confrontational tactics, and conducted vandalism of corporate properties in downtown Seattle.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c1: 숫자 11 가 인용구에 없음",
+   "c9: 인용구가 원문에 없음",
+   "c10: 숫자 11 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "1999년 시애틀 WTO 시위는 거리 전체를 뒤덮은 무정부주의와 블랙블록 전술이 미국 사회에 급격히 스며든 순간이다.",
+   "purpose": "시청자는 ‘왜 그때 그렇게 큰 규모의 시위가 일어났고, 무정부주의와 블랙블록이 갑자기 부상했는지’ 궁금해하며, 영상은 핵심 인물·전술·결과를 차례로 보여 줌으로써 그 배경을 풀어낸다.",
+   "viewer_question": "왜 40,000명이 모여서 한 번에 거리 전체를 뒤덮었을까?",
+   "feeling": "소름",
+   "human_detail": "시위 현장에서 경찰청장이 사임을 선언한 순간, 마스크를 쓴 한 무정부주의자가 파손된 유진 기업 건물 앞에 서 있다.",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c4",
+    "c5",
+    "c9"
+   ],
+   "payoff": "시위가 끝난 뒤, 시애틀 경찰청장이 사임한 공식 발표가 방송된 화면.",
+   "avoid": [
+    "시위가 전 미국을 대표한다는 일반화",
+    "블랙블록 전술이 모든 사회운동에 동일하게 적용된다는 오해"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "1999년 시애틀에서 열린 WTO 회의는 ‘N30’이라는 별명으로 알려졌다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "그해 시위에 최소 40,000명이 모여 미국 역사상 가장 규모가 큰 반글로벌화 시위를 만들었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "시위 참가자들은 자유무역 협정이 노동자와 환경을 위협한다는 두려움에 결집했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 시위 현장에서는 블랙블록 전술이 급속히 퍼지며 거리 전체를 뒤덮었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 무정부주의자들이 조직 없이 무작위로 건물을 부수는 모습이 낯설게 다가올 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "시위 진압 과정에서 경찰청장이 책임을 지고 결국 사임을 선언했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "특히 오리건 주 유진에서 온 무정부주의자들이 기업 건물을 파손하며 충격을 줬다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "이러한 혼란 속에 거리 전체가 한순간에 무정부주의와 블랙블록의 힘을 보여주며, 40,000명의 대규모 집결 이유를 명확히 드러냈다."
+   }
+  ],
+  "story_issues": [
+   "마지막 문장이 첫 문장이 연 궁금증과 이어지지 않음 — 첫 문장의 대상·장면을 마지막에 다시 꺼내 답하기"
+  ],
+  "narration": "N30이라는 별명으로 불린 시애틀 WTO 회의는 거대한 시위를 촉발했습니다. 최소 40,000명이 모여 미국 역사상 가장 규모가 큰 반글로벌화 시위를 이루었습니다. 참가자들은 자유무역 협정이 노동자와 환경을 위협한다는 두려움에 결집했습니다. 그런데 현장에서는 블랙블록 전술이 급속히 퍼져 거리 전체를 뒤덮었습니다. 무정부주의자들이 조직 없이 무작위로 건물을 부수는 모습이 가장 낯설 겁니다. 시위 진압 과정에서 경찰청장은 책임을 지고 사임을 선언했습니다. 특히 오리건 주 유진에서 온 무정부주의자들이 기업 건물을 파손했습니다. 결국 거리 전체가 한순간에 무정부주의와 블랙블록의 힘을 보여주며 40,000명의 집결 이유를 드러냈습니다.",
+  "script_issues": [],
+  "critique": {
+   "unsupported": [
+    {
+     "n": 2,
+     "why": "‘미국 역사상 가장 규모가 큰 반글로벌화 시위’라는 주장은 사실표에 근거가 없습니다."
+    },
+    {
+     "n": 3,
+     "why": "‘자유무역 협정이 노동자와 환경을 위협한다는 두려움에 결집했다’는 내용이 사실표에 없습니다."
+    },
+    {
+     "n": 5,
+     "why": "‘조직 없이 무작위로 건물을 부수는 모습’이라는 구체적 묘사는 사실표에 근거하지 않습니다."
+    },
+    {
+     "n": 8,
+     "why": "‘거리 전체가 한순간에 무정부주의와 블랙블록의 힘을 보여주며 40,000명의 집결 이유를 드러냈다’는 해석적 서술로 사실표에 근거가 없습니다."
+    }
+   ],
+   "off_topic": [],
+   "flow": 6,
+   "weak": [
+    2,
+    5,
+    8
+   ],
+   "score": 5,
+   "round": 2
+  },
+  "comprehension": {
+   "topic": "시애틀 WTO 회의(N30)에서 발생한 대규모 반글로벌화 시위와 블랙블록·무정부주의자들의 행동을 다룬다.",
+   "score": 8,
+   "problems": [
+    "설명 없이 나온 용어: N30, WTO, 블랙블록, 무정부주의자 → 처음 나올 때 한마디로 풀어 쓰기"
+   ],
+   "round": 2
+  },
+  "review_note": "근거 없음 의심: 2번 ‘미국 역사상 가장 규모가 큰 반글로벌화 시위’라는 주장은 사실표에 근거가 없습니다.; 3번 ‘자유무역 협정이 노동자와 환경을 위협한다는 두려움에 결집했다’는 내용이 사실표에 없습니다.; 5번 ‘조직 없이 무작위로 건물을 부수는 모습’이라는 구체적 묘사는 사실표에 근거하지 않습니다."
  }
 ]
