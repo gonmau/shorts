@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25 04:14",
- "channel_videos": 315,
- "normal": 252,
+ "updated": "2026-12-26 03:59",
+ "channel_videos": 318,
+ "normal": 255,
  "rap": 30,
  "both": 26,
  "privacy": {
-  "public": 275,
+  "public": 278,
   "private": 5,
   "?": 4
  },
@@ -691,7 +691,7 @@
     "privacy": "public",
     "date": "2026-10-14",
     "views": 5,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1107,7 +1107,7 @@
     "privacy": "public",
     "date": "2026-10-30",
     "views": 9,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1239,7 +1239,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 16,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1263,7 +1263,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 3,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2043,7 +2043,7 @@
     "privacy": "public",
     "date": "2026-12-03",
     "views": 345,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2131,7 +2131,7 @@
     "privacy": "public",
     "date": "2026-11-24",
     "views": 49,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -3289,13 +3289,51 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1083,
+   "title": "조종 불능 여객기 296명 엔진 레버로 착륙한 45분",
+   "normal": {
+    "idx": 1083,
+    "id": "yh3nXVMmDSY",
+    "privacy": "public",
+    "date": "2026-12-25",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1084,
+   "title": "21명 대 1만 명 사라가르히 초소 7시간",
+   "normal": {
+    "idx": 1084,
+    "id": "V00x-U0GAv0",
+    "privacy": "public",
+    "date": "2026-12-25",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1085,
+   "title": "동굴에 갇힌 13명 18일 만의 탈출",
+   "normal": {
+    "idx": 1085,
+    "id": "rrLcTUFGWGI",
+    "privacy": "public",
+    "date": "2026-12-25",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   328,
+   125,
+   398,
+   400,
    550,
-   628,
+   655,
    919,
    1022,
    1026,
