@@ -129852,8 +129852,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 7개 / 자료 Wikipedia 및 뉴스·역사 자료",
     "confidence": "source",
     "created_at": "2026-12-25T03:17:11.095134+00:00",
-    "narration": "1897년 9월 12일 아침, 지금의 파키스탄 북서쪽 국경 사라가르히 초소에 병사 21명이 있었습니다. 시크교도로 이뤄진 영국령 인도군 36연대 소속이었습니다. 이 초소는 두 요새 사이의 연락을 이어 주는 곳이었습니다. 그들 앞에 아프리디족과 오라크자이족 1만 명가량이 몰려왔습니다. 항복하라는 요구를 받았지만 하사관 이샤르 싱은 거절하고 초소를 지켰습니다. 이들은 약 7시간을 버티며 근처 요새들이 방어를 준비할 시간을 벌었습니다. 결국 21명은 모두 전사했습니다. 구원군이 도착했을 때 초소 주변에는 쓰러진 공격자가 수백 명이었다고 전해집니다. 21명 전원에게는 인도 공로 훈장이 수여됐습니다. 9월 12일은 지금도 사라가르히 기념일로 기억됩니다.",
-    "status": "scripted",
+    "narration": "1897년 9월 12일 아침, 지금의 파키스탄 북서쪽 국경 사라가르히 초소에 병사 21명이 있었습니다. 시크교도로 이뤄진 영국령 인도군 36연대 소속이었습니다. 이 초소는 두 요새 사이의 연락을 이어 주는 곳이었습니다. 그들 앞에 아프리디족과 오라크자이족 1만 명가량이 몰려왔습니다. 항복하라는 요구를 받았지만 하사관 이샤르 싱은 거절하고 초소를 지켰습니다. 이들은 약 7시간을 버티며 근처 요새들이 방어를 준비할 시간을 벌었습니다. 결국 21명은 모두 전사했습니다. 구원군이 도착했을 때 초소 주변에는 쓰러진 공격자가 수백 명이었다고 전해집니다. 21명 전원에게는 인도 공로 훈장이 수여됐습니다. 9월 12일은 지금도 사라가르히 기념일로 기억됩니다. 사건 파일, 스물다섯 번째 기록이었습니다. 다음 기록은 “동굴에 갇힌 13명 18일 만의 탈출”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -129913,7 +129913,205 @@
       "frontier fort Pakistan",
       "Havildar Ishar Singh"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 25,
+    "series_base": "1897년 9월 12일 아침, 지금의 파키스탄 북서쪽 국경 사라가르히 초소에 병사 21명이 있었습니다. 시크교도로 이뤄진 영국령 인도군 36연대 소속이었습니다. 이 초소는 두 요새 사이의 연락을 이어 주는 곳이었습니다. 그들 앞에 아프리디족과 오라크자이족 1만 명가량이 몰려왔습니다. 항복하라는 요구를 받았지만 하사관 이샤르 싱은 거절하고 초소를 지켰습니다. 이들은 약 7시간을 버티며 근처 요새들이 방어를 준비할 시간을 벌었습니다. 결국 21명은 모두 전사했습니다. 구원군이 도착했을 때 초소 주변에는 쓰러진 공격자가 수백 명이었다고 전해집니다. 21명 전원에게는 인도 공로 훈장이 수여됐습니다. 9월 12일은 지금도 사라가르히 기념일로 기억됩니다.",
+    "series_next": "동굴에 갇힌 13명 18일 만의 탈출",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1084_인도_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1084_인도_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A misty early morning landscape of the Saragarhi outpost on the northwestern frontier of present‑day Pakistan, with a line of 21 British Indian soldiers in Sikh uniforms standing beside a stone watchtower, viewed from a low angle.",
+      "A wide aerial view of the Saragarhi frontier post at sunrise, showing 21 Sikh soldiers in red coats arranged in a semicircle around a wooden barricade, with rugged hills in the background.",
+      "From behind the soldiers, a panoramic shot of the Saragarhi outpost at dawn, 21 Sikh troops in uniform facing east toward the horizon, the early light casting long shadows on the dusty ground.",
+      "A distant scene of a British Indian Army regiment camp, with Sikh soldiers in distinct turbans and red uniforms marching in formation, flags of the British Raj fluttering, set in a 19th‑century colonial military base.",
+      "An illustration of two stone forts on a barren ridge connected by a narrow trail, with a small wooden outpost nestled between them, indicating the communication link on the frontier.",
+      "A sweeping view of a massive tribal encampment on the plains below the outpost, dozens of Afghani and Orakzai warriors gathered, banners and spears visible, stretching toward the horizon.",
+      "From a higher hilltop, a crowd of roughly ten thousand tribal fighters in traditional attire advancing toward the Saragarhi post, dust swirling around their feet under a bright sky.",
+      "A dramatic scene of a lone sergeant standing defiantly at the outpost gate, refusing a surrender flag held by an unseen enemy, with the 21 defenders behind him, under a stormy sky.",
+      "A twilight tableau of the outpost under fire, with smoke rising and the 21 soldiers holding the line, while distant forts prepare defenses, the scene illuminated by flickering lanterns.",
+      "A somber dusk scene showing the outpost after the battle, the 21 fallen soldiers lying on the ground, their uniforms stained, while the nearby forts glow with readiness, indicating the cost of their sacrifice.",
+      "A wide shot of a relief column arriving at the ruined outpost, surrounded by the bodies of hundreds of fallen tribal attackers scattered across the dusty ground.",
+      "From a distance, a rescue force on horseback approaches the devastated outpost, the battlefield strewn with the corpses of hundreds of attackers, under a cloudy sky.",
+      "A solemn ceremony at a memorial site with rows of Indian military medals displayed on a stone plinth, each medal representing one of the 21 fallen soldiers, set against a sunrise backdrop.",
+      "A modern-day commemorative gathering at the Saragarhi site, with a crowd of people in traditional dress and military uniforms standing before a memorial plaque, under a clear September sky.",
+      "An old leather‑bound archival file opened to page 25, showing handwritten Korean‑style notes and faded ink detailing the Saragarhi incident, placed on a wooden desk with a quill.",
+      "A dimly lit cave entrance with a faint torchlight revealing a group of 13 exhausted figures, hinting at a future record titled “13 trapped in a cave, escape after 18 days,” with shadows suggesting hope."
+    ],
+    "ai_prompts_done": [
+      "A misty early morning landscape of the Saragarhi outpost on the northwestern frontier of present‑day Pakistan, with a line of 21 British Indian soldiers in Sikh uniforms standing beside a stone watchtower, viewed from a low angle.",
+      "A wide aerial view of the Saragarhi frontier post at sunrise, showing 21 Sikh soldiers in red coats arranged in a semicircle around a wooden barricade, with rugged hills in the background.",
+      "From behind the soldiers, a panoramic shot of the Saragarhi outpost at dawn, 21 Sikh troops in uniform facing east toward the horizon, the early light casting long shadows on the dusty ground.",
+      "A distant scene of a British Indian Army regiment camp, with Sikh soldiers in distinct turbans and red uniforms marching in formation, flags of the British Raj fluttering, set in a 19th‑century colonial military base.",
+      "An illustration of two stone forts on a barren ridge connected by a narrow trail, with a small wooden outpost nestled between them, indicating the communication link on the frontier.",
+      "A sweeping view of a massive tribal encampment on the plains below the outpost, dozens of Afghani and Orakzai warriors gathered, banners and spears visible, stretching toward the horizon.",
+      "From a higher hilltop, a crowd of roughly ten thousand tribal fighters in traditional attire advancing toward the Saragarhi post, dust swirling around their feet under a bright sky.",
+      "A dramatic scene of a lone sergeant standing defiantly at the outpost gate, refusing a surrender flag held by an unseen enemy, with the 21 defenders behind him, under a stormy sky.",
+      "A twilight tableau of the outpost under fire, with smoke rising and the 21 soldiers holding the line, while distant forts prepare defenses, the scene illuminated by flickering lanterns.",
+      "A somber dusk scene showing the outpost after the battle, the 21 fallen soldiers lying on the ground, their uniforms stained, while the nearby forts glow with readiness, indicating the cost of their sacrifice.",
+      "A wide shot of a relief column arriving at the ruined outpost, surrounded by the bodies of hundreds of fallen tribal attackers scattered across the dusty ground.",
+      "From a distance, a rescue force on horseback approaches the devastated outpost, the battlefield strewn with the corpses of hundreds of attackers, under a cloudy sky.",
+      "A solemn ceremony at a memorial site with rows of Indian military medals displayed on a stone plinth, each medal representing one of the 21 fallen soldiers, set against a sunrise backdrop.",
+      "A modern-day commemorative gathering at the Saragarhi site, with a crowd of people in traditional dress and military uniforms standing before a memorial plaque, under a clear September sky.",
+      "An old leather‑bound archival file opened to page 25, showing handwritten Korean‑style notes and faded ink detailing the Saragarhi incident, placed on a wooden desk with a quill.",
+      "A dimly lit cave entrance with a faint torchlight revealing a group of 13 exhausted figures, hinting at a future record titled “13 trapped in a cave, escape after 18 days,” with shadows suggesting hope."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A misty early morning landscape of the Saragarhi outpost on the northwestern fro"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the Saragarhi frontier post at sunrise, showing 21 Sikh so"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From behind the soldiers, a panoramic shot of the Saragarhi outpost at dawn, 21 "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant scene of a British Indian Army regiment camp, with Sikh soldiers in di"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An illustration of two stone forts on a barren ridge connected by a narrow trail"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping view of a massive tribal encampment on the plains below the outpost, "
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From a higher hilltop, a crowd of roughly ten thousand tribal fighters in tradit"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic scene of a lone sergeant standing defiantly at the outpost gate, refu"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A twilight tableau of the outpost under fire, with smoke rising and the 21 soldi"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber dusk scene showing the outpost after the battle, the 21 fallen soldiers"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of a relief column arriving at the ruined outpost, surrounded by the"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From a distance, a rescue force on horseback approaches the devastated outpost, "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn ceremony at a memorial site with rows of Indian military medals display"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern-day commemorative gathering at the Saragarhi site, with a crowd of peop"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An old leather‑bound archival file opened to page 25, showing handwritten Korean"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit cave entrance with a faint torchlight revealing a group of 13 exhaus"
+      }
+    ],
+    "image_queries_done": [
+      "Battle of Saragarhi",
+      "36th Sikhs",
+      "Samana Ridge",
+      "Fort Lockhart",
+      "Fort Gulistan",
+      "Tirah Campaign",
+      "British Indian Army 1897",
+      "Martini-Henry rifle",
+      "North-West Frontier Province",
+      "Khyber Pass",
+      "Sikh soldier turban",
+      "Saragarhi Gurdwara",
+      "Orakzai tribesmen",
+      "heliograph signalling",
+      "frontier fort Pakistan",
+      "Havildar Ishar Singh"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "Painting of the Battle of Saragarhi, Popular Sikh, Punjab, circa early 20th century (cropp",
+        "page": "https://commons.wikimedia.org/wiki/File:Painting_of_the_Battle_of_Saragarhi,_Popular_Sikh,_Punjab,_circa_early_20th_century_(cropped).png",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "Painting of the Battle of Saragarhi, Popular Sikh, Punjab, circa early 20th century (cropp",
+        "page": "https://commons.wikimedia.org/wiki/File:Painting_of_the_Battle_of_Saragarhi,_Popular_Sikh,_Punjab,_circa_early_20th_century_(cropped).png",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "Photograph with the caption 'Fort Saragarhi (Saragarhi) in Ruins, Showing the Main Entranc",
+        "page": "https://commons.wikimedia.org/wiki/File:Photograph_with_the_caption_%27Fort_Saragarhi_(Saragarhi)_in_Ruins,_Showing_the_Main_Entrance_and_Fort_Lockhart_in_the_Distance%27.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1084_인도.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1084_인도.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "V00x-U0GAv0",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-25T12:35:03.656599+09:00"
   },
   {
     "country": "태국",
@@ -129929,8 +130127,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 7개 / 자료 Wikipedia 및 뉴스·역사 자료",
     "confidence": "source",
     "created_at": "2026-12-25T03:17:11.095134+00:00",
-    "narration": "2018년 6월 23일, 태국 북부 탐루엉 동굴에 축구팀 소년 12명과 코치가 들어갔다가 쏟아진 장맛비에 길이 막혔습니다. 소년들은 11살에서 16살이었습니다. 코치는 25살이었습니다. 수색은 9일이나 이어졌고, 7월 2일 영국 잠수부 두 명이 입구에서 4킬로미터 넘게 들어간 곳에서 13명을 찾아냈습니다. 문제는 잠수 경험이 없는 아이들을 물이 찬 좁은 통로로 데리고 나와야 한다는 것이었습니다. 구조는 사흘에 걸쳐 진행됐고, 아이마다 잠수부 두 명이 붙어 나왔고, 첫 이틀에만 잠수부 18명이 투입됐습니다. 그사이 전직 해군 특수부대원 사만 쿠난이 산소통을 나르다 숨졌습니다. 7월 10일, 18일 만에 13명 모두가 동굴 밖으로 나왔습니다.",
-    "status": "scripted",
+    "narration": "2018년 6월 23일, 태국 북부 탐루엉 동굴에 축구팀 소년 12명과 코치가 들어갔다가 쏟아진 장맛비에 길이 막혔습니다. 소년들은 11살에서 16살이었습니다. 코치는 25살이었습니다. 수색은 9일이나 이어졌고, 7월 2일 영국 잠수부 두 명이 입구에서 4킬로미터 넘게 들어간 곳에서 13명을 찾아냈습니다. 문제는 잠수 경험이 없는 아이들을 물이 찬 좁은 통로로 데리고 나와야 한다는 것이었습니다. 구조는 사흘에 걸쳐 진행됐고, 아이마다 잠수부 두 명이 붙어 나왔고, 첫 이틀에만 잠수부 18명이 투입됐습니다. 그사이 전직 해군 특수부대원 사만 쿠난이 산소통을 나르다 숨졌습니다. 7월 10일, 18일 만에 13명 모두가 동굴 밖으로 나왔습니다. 사건 파일, 스물여섯 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -129990,6 +130188,203 @@
       "cave divers",
       "stretcher rescue"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 26,
+    "series_base": "2018년 6월 23일, 태국 북부 탐루엉 동굴에 축구팀 소년 12명과 코치가 들어갔다가 쏟아진 장맛비에 길이 막혔습니다. 소년들은 11살에서 16살이었습니다. 코치는 25살이었습니다. 수색은 9일이나 이어졌고, 7월 2일 영국 잠수부 두 명이 입구에서 4킬로미터 넘게 들어간 곳에서 13명을 찾아냈습니다. 문제는 잠수 경험이 없는 아이들을 물이 찬 좁은 통로로 데리고 나와야 한다는 것이었습니다. 구조는 사흘에 걸쳐 진행됐고, 아이마다 잠수부 두 명이 붙어 나왔고, 첫 이틀에만 잠수부 18명이 투입됐습니다. 그사이 전직 해군 특수부대원 사만 쿠난이 산소통을 나르다 숨졌습니다. 7월 10일, 18일 만에 13명 모두가 동굴 밖으로 나왔습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1085_태국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1085_태국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide view of the dark entrance of Tham Luang cave in northern Thailand, heavy rain pouring down, a small football team and their coach silhouetted as they step inside, 2018 summer sky.",
+      "A distant shot of the flooded entrance corridor of Tham Luang cave, water rushing over rocks, the football team's jerseys visible in the misty rain, early evening light.",
+      "A panoramic view of the swollen river outside Tham Luang cave, rain-soaked terrain, the team's backpacks and a lone coach's silhouette standing at the blocked entrance.",
+      "A group of boys aged 11 to 16 standing on a rocky ledge inside the dimly lit cave, wearing colorful football shirts, seen from behind as they look ahead into the darkness.",
+      "A lone young coach, age 25, wearing a khaki jacket and a whistle, standing at the cave mouth, his back to the camera, rain droplets glistening on his shoulders.",
+      "Two British divers in full gear descending into a narrow underwater tunnel, lanterns casting beams ahead, the cave walls stretching beyond four kilometers, July 2, 2018.",
+      "A side view of the same two divers navigating a tight submerged passage, bubbles trailing, faint outlines of the rescued boys visible further down the tunnel.",
+      "A cramped, water-filled passage inside the cave, illuminated by a diver's lamp, showing a narrow channel where a child in a football shirt is being guided by a diver's hand from behind.",
+      "An overhead view of the narrow, icy-water tunnel with divers forming a human chain, each child supported from behind, the cave walls glistening with condensation.",
+      "Three divers emerging from a dark chamber carrying a rescued boy, the cave ceiling dripping, the scene captured from a low angle showing the teamwork over a three‑day operation.",
+      "A wide shot of multiple divers in orange suits moving through a cavern, each pair escorting a child, the cavern illuminated by floodlights, emphasizing the scale of the rescue effort.",
+      "An aerial perspective of the cave system showing diver teams positioned at various junctions, each pair attached to a child, the complex network of tunnels spreading below.",
+      "A solemn scene of a former navy special forces member, Samran Kun, carrying an oxygen tank, his figure silhouetted against a dimly lit tunnel, a faint light indicating his tragic fall.",
+      "A bright daylight scene at the cave exit where all thirteen rescued individuals emerge, smiling and hugging, the surrounding jungle clearing visible, July 10, 2018.",
+      "A celebratory moment outside the cave mouth with the rescued group and rescuers waving, the Thai flag fluttering, sunlight breaking through clouds after the 18‑day ordeal.",
+      "An abstract representation of a thick file folder labeled 'Record 26' stacked among other documents, a faint glow suggesting continuation, no text visible."
+    ],
+    "ai_prompts_done": [
+      "A wide view of the dark entrance of Tham Luang cave in northern Thailand, heavy rain pouring down, a small football team and their coach silhouetted as they step inside, 2018 summer sky.",
+      "A distant shot of the flooded entrance corridor of Tham Luang cave, water rushing over rocks, the football team's jerseys visible in the misty rain, early evening light.",
+      "A panoramic view of the swollen river outside Tham Luang cave, rain-soaked terrain, the team's backpacks and a lone coach's silhouette standing at the blocked entrance.",
+      "A group of boys aged 11 to 16 standing on a rocky ledge inside the dimly lit cave, wearing colorful football shirts, seen from behind as they look ahead into the darkness.",
+      "A lone young coach, age 25, wearing a khaki jacket and a whistle, standing at the cave mouth, his back to the camera, rain droplets glistening on his shoulders.",
+      "Two British divers in full gear descending into a narrow underwater tunnel, lanterns casting beams ahead, the cave walls stretching beyond four kilometers, July 2, 2018.",
+      "A side view of the same two divers navigating a tight submerged passage, bubbles trailing, faint outlines of the rescued boys visible further down the tunnel.",
+      "A cramped, water-filled passage inside the cave, illuminated by a diver's lamp, showing a narrow channel where a child in a football shirt is being guided by a diver's hand from behind.",
+      "An overhead view of the narrow, icy-water tunnel with divers forming a human chain, each child supported from behind, the cave walls glistening with condensation.",
+      "Three divers emerging from a dark chamber carrying a rescued boy, the cave ceiling dripping, the scene captured from a low angle showing the teamwork over a three‑day operation.",
+      "A wide shot of multiple divers in orange suits moving through a cavern, each pair escorting a child, the cavern illuminated by floodlights, emphasizing the scale of the rescue effort.",
+      "An aerial perspective of the cave system showing diver teams positioned at various junctions, each pair attached to a child, the complex network of tunnels spreading below.",
+      "A solemn scene of a former navy special forces member, Samran Kun, carrying an oxygen tank, his figure silhouetted against a dimly lit tunnel, a faint light indicating his tragic fall.",
+      "A bright daylight scene at the cave exit where all thirteen rescued individuals emerge, smiling and hugging, the surrounding jungle clearing visible, July 10, 2018.",
+      "A celebratory moment outside the cave mouth with the rescued group and rescuers waving, the Thai flag fluttering, sunlight breaking through clouds after the 18‑day ordeal.",
+      "An abstract representation of a thick file folder labeled 'Record 26' stacked among other documents, a faint glow suggesting continuation, no text visible."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of the dark entrance of Tham Luang cave in northern Thailand, heavy "
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant shot of the flooded entrance corridor of Tham Luang cave, water rushin"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of the swollen river outside Tham Luang cave, rain-soaked terra"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A group of boys aged 11 to 16 standing on a rocky ledge inside the dimly lit cav"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lone young coach, age 25, wearing a khaki jacket and a whistle, standing at th"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Two British divers in full gear descending into a narrow underwater tunnel, lant"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of the same two divers navigating a tight submerged passage, bubbles"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A cramped, water-filled passage inside the cave, illuminated by a diver's lamp, "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead view of the narrow, icy-water tunnel with divers forming a human cha"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Three divers emerging from a dark chamber carrying a rescued boy, the cave ceili"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of multiple divers in orange suits moving through a cavern, each pai"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial perspective of the cave system showing diver teams positioned at vario"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn scene of a former navy special forces member, Samran Kun, carrying an o"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bright daylight scene at the cave exit where all thirteen rescued individuals "
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A celebratory moment outside the cave mouth with the rescued group and rescuers "
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An abstract representation of a thick file folder labeled 'Record 26' stacked am"
+      }
+    ],
+    "image_queries_done": [
+      "Tham Luang cave rescue",
+      "Tham Luang Nang Non",
+      "Mae Sai Chiang Rai",
+      "Thai Navy SEAL",
+      "cave diving",
+      "flooded cave",
+      "Wild Boars football team",
+      "diving cylinder",
+      "rescue helicopter ambulance",
+      "monsoon flood Thailand",
+      "cave entrance Thailand",
+      "water pump hose",
+      "rescue operation center",
+      "Chiang Rai province",
+      "cave divers",
+      "stretcher rescue"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NBT",
+        "license": "CC BY 3.0",
+        "title": "Rescue equipment in Tham Luang entrance chamber (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rescue_equipment_in_Tham_Luang_entrance_chamber_(cropped).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "U.S. Air Force Capt. Jessica Tait 353rd Special Operations Group Public Affairs",
+        "license": "Public domain",
+        "title": "4547274 Thai rescue workers positioning a pipe for the pumping operation in the Tham Luang",
+        "page": "https://commons.wikimedia.org/wiki/File:4547274_Thai_rescue_workers_positioning_a_pipe_for_the_pumping_operation_in_the_Tham_Luang_cave.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "U.S. Air Force Capt. Jessica Tait 353rd Special Operations Group Public Affairs",
+        "license": "Public domain",
+        "title": "4547292 Cave rescue divers prepare dive equipment at Tham Luang cave.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:4547292_Cave_rescue_divers_prepare_dive_equipment_at_Tham_Luang_cave.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1085_태국.srt",
+    "bgm_mood_used": "relief",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1085_태국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "rrLcTUFGWGI",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-25T12:36:45.001259+09:00"
   }
 ]
