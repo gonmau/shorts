@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26 03:59",
- "channel_videos": 318,
- "normal": 255,
+ "updated": "2026-12-27 02:50",
+ "channel_videos": 320,
+ "normal": 259,
  "rap": 30,
  "both": 26,
  "privacy": {
-  "public": 278,
-  "private": 5,
+  "public": 283,
+  "private": 4,
   "?": 4
  },
  "rows": [
@@ -691,7 +691,7 @@
     "privacy": "public",
     "date": "2026-10-14",
     "views": 5,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -703,7 +703,7 @@
     "privacy": "public",
     "date": "2026-10-14",
     "views": 4,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1215,7 +1215,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 2,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1227,7 +1227,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 2,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2815,9 +2815,9 @@
    "title": "연료 없이 활공한 여객기 김리 글라이더",
    "normal": {
     "idx": 1037,
-    "id": "YTsDJWZskQs",
-    "privacy": "private",
-    "date": "2026-12-16",
+    "id": "SDap6khfdic",
+    "privacy": "public",
+    "date": "2026-12-11",
     "views": null,
     "missing": false
    }
@@ -3325,11 +3325,61 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1086,
+   "title": "복엽기 14대가 멈춘 전함 비스마르크 최후의 3일",
+   "normal": {
+    "idx": 1086,
+    "id": "5NI7a5mQbVk",
+    "privacy": "public",
+    "date": "2026-12-26",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1087,
+   "title": "대포를 산 위로 올린 군대 디엔비엔푸 56일 포위전",
+   "normal": {
+    "idx": 1087,
+    "id": "cvrR5cLJNKE",
+    "privacy": "public",
+    "date": "2026-12-26",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1088,
+   "title": "활주로의 43센티미터 조각 콩코드를 추락시킨 5분",
+   "normal": {
+    "idx": 1088,
+    "id": "XtdVtD0pyNw",
+    "privacy": "public",
+    "date": "2026-12-26",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1089,
+   "title": "비료 2,300톤이 항구를 날린 아침",
+   "normal": {
+    "idx": 1089,
+    "id": "JCUTqvhsB9Y",
+    "privacy": "public",
+    "date": "2026-12-26",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   125,
+   128,
+   396,
+   397,
    398,
    400,
    550,
@@ -3342,6 +3392,11 @@
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "SgtbNr87SfM",
+    "title": "🕺 Freestyle Vibes Meet Street Dance Beat",
+    "privacy": "public"
+   },
    {
     "id": "QT1qPvd1okE",
     "title": "핵을 하늘에, 병사 손에 둔 냉전 — 터질 뻔한 5장면",
@@ -3363,24 +3418,9 @@
     "privacy": "public"
    },
    {
-    "id": "SDap6khfdic",
-    "title": "캐나다 연료 없이 활공한 여객기 김리 글라이더",
-    "privacy": "public"
-   },
-   {
     "id": "LpMOIQca-5I",
     "title": "한 뼘짜리 땅에 세계가 맞선 이유? 돼지·술병·무인도·쿠릴·세우타…",
     "privacy": "public"
-   },
-   {
-    "id": "iPJiL_q_K6E",
-    "title": "세계 문화 상식돼지 한 마리가 전쟁 직전까지? 작은 땅 하나로 세계가 맞",
-    "privacy": "private"
-   },
-   {
-    "id": "CvP5NIG1HAc",
-    "title": "돼지 한 마리가 전쟁 직전까지? 작은 땅 하나로 세계가 맞선 6가지 순간",
-    "privacy": "private"
    },
    {
     "id": "l4UaXwvmgWw",
