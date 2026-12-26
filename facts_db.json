@@ -131237,8 +131237,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 10개 / 자료 Wikipedia 및 뉴스·역사 자료",
     "confidence": "source",
     "created_at": "2026-12-26T12:01:23.973412+00:00",
-    "narration": "1947년 4월 16일 아침, 미국 텍사스시티 항구에 정박한 화물선 그랑캉호의 선창에서 연기가 올라왔습니다. 배에는 비료 원료인 질산암모늄 2,300톤가량이 실려 있었습니다. 불을 끄려고 소방대가 달려오자 구경꾼들도 부두로 몰려들었습니다. 오전 9시 12분, 화물이 폭발했습니다. 폭발은 약 4.5미터 높이의 해일을 일으켰고, 2톤짜리 닻은 2킬로미터 넘게 날아갔습니다. 근처 공장과 건물 1,000채가량이 부서졌습니다. 출동한 자원 소방대원은 한 명만 빼고 모두 숨졌습니다. 이튿날에는 근처에 있던 또 다른 배 하이플라이어호가 마저 폭발했습니다. 사망자는 최소 581명, 부상자는 5,000명이 넘었습니다. 미국 산업 재해 역사상 가장 큰 참사였습니다.",
-    "status": "scripted",
+    "narration": "1947년 4월 16일 아침, 미국 텍사스시티 항구에 정박한 화물선 그랑캉호의 선창에서 연기가 올라왔습니다. 배에는 비료 원료인 질산암모늄 2,300톤가량이 실려 있었습니다. 불을 끄려고 소방대가 달려오자 구경꾼들도 부두로 몰려들었습니다. 오전 9시 12분, 화물이 폭발했습니다. 폭발은 약 4.5미터 높이의 해일을 일으켰고, 2톤짜리 닻은 2킬로미터 넘게 날아갔습니다. 근처 공장과 건물 1,000채가량이 부서졌습니다. 출동한 자원 소방대원은 한 명만 빼고 모두 숨졌습니다. 이튿날에는 근처에 있던 또 다른 배 하이플라이어호가 마저 폭발했습니다. 사망자는 최소 581명, 부상자는 5,000명이 넘었습니다. 미국 산업 재해 역사상 가장 큰 참사였습니다. 사건 파일, 서른 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -131298,6 +131298,212 @@
       "Texas City refinery",
       "Red Cross disaster 1947"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 30,
+    "series_base": "1947년 4월 16일 아침, 미국 텍사스시티 항구에 정박한 화물선 그랑캉호의 선창에서 연기가 올라왔습니다. 배에는 비료 원료인 질산암모늄 2,300톤가량이 실려 있었습니다. 불을 끄려고 소방대가 달려오자 구경꾼들도 부두로 몰려들었습니다. 오전 9시 12분, 화물이 폭발했습니다. 폭발은 약 4.5미터 높이의 해일을 일으켰고, 2톤짜리 닻은 2킬로미터 넘게 날아갔습니다. 근처 공장과 건물 1,000채가량이 부서졌습니다. 출동한 자원 소방대원은 한 명만 빼고 모두 숨졌습니다. 이튿날에는 근처에 있던 또 다른 배 하이플라이어호가 마저 폭발했습니다. 사망자는 최소 581명, 부상자는 5,000명이 넘었습니다. 미국 산업 재해 역사상 가장 큰 참사였습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1089_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1089_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide view of the early morning Texas City harbor in 1947, showing the cargo ship Grand Kangho docked with smoke billowing from its deck amid a foggy sunrise.",
+      "From a low angle across the water, the Grand Kangho's smokestack releases a plume of gray smoke while dock workers in period uniforms watch from the pier.",
+      "A distant aerial perspective of Texas City port at dawn, highlighting the Grand Kangho surrounded by other vessels, with a thick column of smoke rising from its deck.",
+      "The cargo hold of the Grand Kangho open, revealing stacked sacks labeled with ammonium nitrate symbols, indicating roughly 2,300 tons of fertilizer material.",
+      "A crowd of 1940s onlookers in period clothing gathers on the dock as a vintage fire engine rushes toward the smoking ship, the scene captured from behind the crowd.",
+      "From the side of the pier, a line of fire trucks and volunteers sprint toward the Grand Kangho while spectators stand on railings, their silhouettes against the smoky sky.",
+      "An early 1940s street view of Texas City at 9:12 AM, showing a massive explosion plume erupting from the Grand Kangho, with shockwaves rippling across the harbor water.",
+      "A panoramic shot of the explosion's aftermath, displaying a 4.5‑meter high water surge and a massive 2‑ton anchor soaring over the water toward distant shoreline.",
+      "From a high shoreline viewpoint, the towering wave and flying anchor from the Grand Kangho blast are captured mid‑air, with debris scattering over the harbor.",
+      "A devastated cityscape of Texas City showing roughly one thousand ruined brick buildings and factories, smoke still rising, under a cloudy 1947 sky.",
+      "A somber scene of the volunteer fire crew gathered near the wreckage, all but one firefighter lying motionless, their uniforms stained, viewed from a respectful distance.",
+      "A second cargo ship, the Highflyer, listed in the harbor the next day, its hull engulfed in flames as another explosion erupts, observed from across the water.",
+      "From a distant pier, the Highflyer’s second blast creates a fireball and smoke column, with emergency lights flickering on nearby vessels.",
+      "A solemn memorial tableau showing rows of 1940s-era caskets and a crowd of mourners in period attire, representing over 581 dead and thousands injured.",
+      "A historic newspaper office scene with journalists crowded around a typewriter, drafting headlines about the largest industrial disaster in U.S. history.",
+      "An archival file cabinet opened to a thick, labeled folder marked 'Record 30', with a faint glow suggesting the continuation of the investigation."
+    ],
+    "ai_prompts_done": [
+      "A wide view of the early morning Texas City harbor in 1947, showing the cargo ship Grand Kangho docked with smoke billowing from its deck amid a foggy sunrise.",
+      "From a low angle across the water, the Grand Kangho's smokestack releases a plume of gray smoke while dock workers in period uniforms watch from the pier.",
+      "A distant aerial perspective of Texas City port at dawn, highlighting the Grand Kangho surrounded by other vessels, with a thick column of smoke rising from its deck.",
+      "",
+      "",
+      "From the side of the pier, a line of fire trucks and volunteers sprint toward the Grand Kangho while spectators stand on railings, their silhouettes against the smoky sky.",
+      "",
+      "",
+      "From a high shoreline viewpoint, the towering wave and flying anchor from the Grand Kangho blast are captured mid‑air, with debris scattering over the harbor.",
+      "",
+      "A somber scene of the volunteer fire crew gathered near the wreckage, all but one firefighter lying motionless, their uniforms stained, viewed from a respectful distance.",
+      "",
+      "",
+      "A solemn memorial tableau showing rows of 1940s-era caskets and a crowd of mourners in period attire, representing over 581 dead and thousands injured.",
+      "A historic newspaper office scene with journalists crowded around a typewriter, drafting headlines about the largest industrial disaster in U.S. history."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide view of the early morning Texas City harbor in 1947, showing the cargo sh"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From a low angle across the water, the Grand Kangho's smokestack releases a plum"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant aerial perspective of Texas City port at dawn, highlighting the Grand "
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "pen_ash",
+        "page": "https://pixabay.com/photos/bike-bicycle-street-urban-pavement-8337261/",
+        "id": 8337261
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "chris_muschard",
+        "page": "https://pixabay.com/photos/ocean-street-sea-harbor-city-7359035/",
+        "id": 7359035
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From the side of the pier, a line of fire trucks and volunteers sprint toward th"
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Tszrkx",
+        "license": "Public domain",
+        "title": "Ammonium nitrate CN.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Ammonium_nitrate_CN.JPG",
+        "id": "c:11294579"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "SeashellGypsy",
+        "page": "https://pixabay.com/photos/sunset-bay-tropical-island-dock-4648386/",
+        "id": 4648386
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From a high shoreline viewpoint, the towering wave and flying anchor from the Gr"
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "11912373",
+        "page": "https://pixabay.com/photos/statue-houston-texas-monument-4088499/",
+        "id": 4088499
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber scene of the volunteer fire crew gathered near the wreckage, all but on"
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "851878",
+        "page": "https://pixabay.com/photos/sunset-ship-sails-boat-sea-ocean-675847/",
+        "id": 675847
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/architecture-buildings-city-1846657/",
+        "id": 1846657
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn memorial tableau showing rows of 1940s-era caskets and a crowd of mourn"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A historic newspaper office scene with journalists crowded around a typewriter, "
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "tourifee",
+        "page": "https://pixabay.com/photos/fire-conflagration-destruction-1629975/",
+        "id": 1629975
+      }
+    ],
+    "image_queries_done": [
+      "Texas City disaster",
+      "SS Grandcamp",
+      "Texas City explosion 1947",
+      "Monsanto plant Texas City",
+      "Texas City port",
+      "Texas City fire",
+      "ammonium nitrate",
+      "Galveston Bay",
+      "Grandcamp anchor Texas City",
+      "Texas City memorial",
+      "SS High Flyer",
+      "Wilson B. Keene ship",
+      "Texas City aerial 1947",
+      "volunteer firefighters 1947",
+      "Texas City refinery",
+      "Red Cross disaster 1947"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Public domain / CC0",
+        "license": "Public domain",
+        "title": "Txcitydisasterboat.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Txcitydisasterboat.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Jim Evans",
+        "license": "CC BY-SA 4.0",
+        "title": "Grandcamp Anchor.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Grandcamp_Anchor.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Jim Evans",
+        "license": "CC BY-SA 4.0",
+        "title": "Texas City Disaster Firemen Memorial.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Texas_City_Disaster_Firemen_Memorial.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1089_미국.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1089_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "JCUTqvhsB9Y",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-26T21:18:25.840467+09:00"
   }
 ]
