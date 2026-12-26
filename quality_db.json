@@ -17272,5 +17272,249 @@
   "manual_verified": true,
   "manual": true,
   "db_index": 1089
+ },
+ {
+  "id": 128,
+  "seed": {
+   "country": "미국",
+   "subject": "1983년 스탠리 포트로프의 핵경보 오경보, 전쟁을 막다",
+   "wiki_title": "Stanislav_Petrov",
+   "ko_title": "스탄리시 포트로프",
+   "korean_view": "소련 조기경보 시스템이 미국 핵탄두 발사를 잘못 감지했지만, 한 사람의 판단으로 세계 전쟁이 일어나지 않은 드라마틱한 사건이다.",
+   "interest": 9
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-26T23:34:18+00:00",
+  "log": [
+   "2026-12-26T23:34:18+00:00 research ok",
+   "2026-12-26T23:34:20+00:00 factsheet ok",
+   "2026-12-26T23:34:35+00:00 angle ok",
+   "2026-12-26T23:34:45+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Stanislav Petrov",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Stanislav_Petrov",
+    "text": "Stanislav Yevgrafovich Petrov (Russian: Станислав Евграфович Петров; 7 September 1939 – 19 May 2017) was a Russian lieutenant colonel of the Soviet Air Defence Forces who played a key role in the 1983 Soviet nuclear false alarm incident. On 26 September 1983, Petrov was the duty officer at the command center for the Oko nuclear early-warning system when the system reported that a missile had been launched from the United States, followed by up to four more. Petrov correctly judged the reports to be a false alarm.\nHis subsequent decision to disobey orders, against Soviet military protocol, is credited with having prevented an erroneous retaliatory nuclear attack on the United States and its NATO allies that would have likely resulted in a large-scale nuclear war. An investigation later confirmed that the Soviet satellite warning system had indeed malfunctioned. Because his decision may have averted a retaliatory nuclear strike, Petrov is often credited as having \"saved the world\".\n== Early life and military career ==\nPetrov was born on 7 September 1939 to a Russian family near Vladivostok. His father, Yevgraf, flew fighter aircraft during World War II. His mother was a nurse.\nPetrov enrolled at the Kiev Military Aviation Engineering Academy of the Soviet Air Forces, and after graduating in 1972 he joined the Soviet Air Defence Forces. In the early 1970s, he was assigned to the organization that oversaw the new early warning system intended to detect ballistic missile attacks from NATO countries.\nPetrov was married to Raisa, and had a son, Dmitri, and a daughter, Yelena. His wife died of cancer in 1997.\n== 1983 Soviet nuclear false alarm incident ==\nOn 26 September 1983, during the Cold War, the Soviet nuclear early warning system Oko reported the launch of one intercontinental ballistic missile with four more missiles behind it from the United States. Petrov, suspecting a false alarm, decided to wait for a confirmation that never came. According to the Permanent Mission of the Russian Federation to the UN, nuclear retaliation requires that multiple sources confirm an attack. In any case, the incident exposed a serious flaw in the Soviet early warning system.\nHad Petrov reported incoming American missiles, his superiors might have launched an assault against the United States, precipitating a corresponding nuclear response from the United States. Petrov declared the system's indication a false alarm. Later, it was apparent that he was right: no missiles were approaching and the computer detection system was malfunctioning. It was subsequently determined that the false alarm had been created by a rare alignment of sunlight on high-altitude clouds above North Dakota and the Molniya orbits of the satellites, an error later corrected by cross-referencing a geostationary satellite.\nPetrov later indicated multiple influences for his judgment: that he had been told a U.S. strike would be all-out, so a mere five missiles seemed an illogical start; that the launch detection system was new and, in his view, not yet wholly trustworthy; that the message passed through 30 layers of verification too quickly; and that ground radar failed to pick up corroborating evidence, even after minutes of delay. However, in a 2013 interview, Petrov said at the time he was never sure that the alarm was erroneous. He felt that his civilian training helped him make the right decision. He said that his colleagues were all professional soldiers with purely military training and, following instructions, would have reported a missile launch if they had been on his shift.\nPetrov later said \"I had obviously never imagined that I would ever face that situation. It was the first and, as far as I know, also the last time that such a thing had happened, except for simulated practice scenarios.\"\n=== Significance ===\nIn a later interview, Petrov stated that the famous red button was never made operational, as military psychologists did not want to put the decision of initiating a nuclear war into the hands of one single person.\nThere is some confusion as to precisely what Petrov's military role was in this incident. Petrov, as an individual, was not in a position where he could have single-handedly launched any of the Soviet missile arsenal. His sole duty was to monitor satellite surveillance equipment and report missile attack warnings up the chain of command; top Soviet leadership would have decided whether to launch a retaliatory attack against the West. But Petrov's role was crucial in providing information to make that decision. According to Bruce G. Blair, a Cold War nuclear strategies expert and nuclear disarmament advocate, formerly with the Center for Defense Information, \"The top leadership, given only a couple of minutes to decide, told that an attack had been launched, would make a decision to retaliate.\" In contrast, nuclear security scholar Pavel Podvig argues that, while Petrov did the right thing, \"there were at least three assessment",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "스탠리시프 포트로프는 1983년 9월 26일 소련의 조기경보 체제인 Oko가 미국에서 미사일이 발사됐다고 보고했을 때, 이를 허위 경보로 판단했다.",
+    "src": "S1",
+    "quote": "On 26 September 1983, Petrov was the duty officer at the command center for the Oko nuclear early-warning system when the system reported that a missile had been launched from the United States, followed by up to four more. Petrov correctly judged the reports to be a false alarm.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "포트로프는 명령을 어겨 소련 군사 규정에 위배되는 결정을 내렸으며, 이는 미국과 NATO에 대한 오류 핵 공격을 막는 데 기여했다.",
+    "src": "S1",
+    "quote": "His subsequent decision to disobey orders, against Soviet military protocol, is credited with having prevented an erroneous retaliatory nuclear attack on the United States and its NATO allies that would have likely resulted in a large-scale nuclear war.",
+    "wow": true
+   },
+   {
+    "id": "c3",
+    "ko": "조사 결과, 소련 위성 경보 시스템이 실제로 오작동했음이 확인되었다.",
+    "src": "S1",
+    "quote": "An investigation later confirmed that the Soviet satellite warning system had indeed malfunctioned.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "오경보는 고도 구름 위에 비친 햇빛과 Molniya 위성 궤도의 드문 정렬 때문에 발생했다.",
+    "src": "S1",
+    "quote": "It was subsequently determined that the false alarm had been created by a rare alignment of sunlight on high-altitude clouds above North Dakota and the Molniya orbits of the satellites, an error later corrected by cross-referencing a geostationary satellite.",
+    "wow": true
+   },
+   {
+    "id": "c5",
+    "ko": "당시 소련의 핵 보복 절차는 여러 소스가 공격을 확인해야만 실행될 수 있었다.",
+    "src": "S1",
+    "quote": "According to the Permanent Mission of the Russian Federation to the UN, nuclear retaliation requires that multiple sources confirm an attack.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "포트로프는 지상 레이더가 몇 분간 추가 증거를 포착하지 못한 점을 판단 근거로 삼았다.",
+    "src": "S1",
+    "quote": "ground radar failed to pick up corroborating evidence, even after minutes of delay.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "그는 새로 도입된 발사 탐지 시스템이 아직 완전히 신뢰할 수 없다고 판단했다.",
+    "src": "S1",
+    "quote": "the launch detection system was new and, in his view, not yet wholly trustworthy;",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "포트로프는 2013년 인터뷰에서 당시 경보가 오류인지 확신할 수 없었다고 밝혔다.",
+    "src": "S1",
+    "quote": "However, in a 2013 interview, Petrov said at the time he was never sure that the alarm was erroneous.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "그는 “그런 상황을 마주할 줄은 상상도 못했다”며 이번 사건이 최초이자 마지막이라고 말했다.",
+    "src": "S1",
+    "quote": "Petrov later said \"I had obviously never imagined that I would ever face that situation. It was the first and, as far as I know, also the last time that such a thing had happened, except for simulated practice scenarios.\"",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "소련의 핵 발사 ‘빨간 버튼’은 실제 작동되지 않았으며, 이는 한 사람에게 핵전쟁 결정을 맡기고 싶지 않은 군사 심리학자들의 판단이었다.",
+    "src": "S1",
+    "quote": "In a later interview, Petrov stated that the famous red button was never made operational, as military psychologists did not want to put the decision of initiating a nuclear war into the hands of one single person.",
+    "wow": true
+   },
+   {
+    "id": "c11",
+    "ko": "포트로프는 위성 감시 장비를 모니터링하고 경보를 상부에 보고하는 것이 유일한 임무였으며, 실제 미사일 발사를 직접 명령할 권한은 없었다.",
+    "src": "S1",
+    "quote": "His sole duty was to monitor satellite surveillance equipment and report missile attack warnings up the chain of command; top Soviet leadership would have decided whether to launch a retaliatory attack against the West.",
+    "wow": false
+   },
+   {
+    "id": "c12",
+    "ko": "그 사건 이후, 소련은 위성 경보 시스템의 오류를 교정하기 위해 정지궤도 위성과 교차 확인하는 방식을 도입했다.",
+    "src": "S1",
+    "quote": "an error later corrected by cross-referencing a geostationary satellite.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [],
+  "angle": {
+   "story_line": "한 사람의 냉정한 판단이 세계를 핵전쟁의 위기에서 구했다",
+   "purpose": "시청자는 ‘핵전쟁이 한 순간에 일어날 수도 있다’는 충격에 호기심을 갖고, 스탠리 포트로프가 어떻게 그 위기를 막았는지 알아보며 인간의 판단력과 시스템 오류의 위험성을 체감한다",
+   "viewer_question": "핵전쟁을 막은 그 순간, 포트로프는 어떤 근거로 경보를 무시했을까?",
+   "feeling": "소름",
+   "human_detail": "포트로프가 지상 레이더가 미사일 발사를 포착하지 못했다는 점을 근거로 경보를 무시한 장면",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c2",
+    "c5",
+    "c6"
+   ],
+   "payoff": "결국 소련은 ‘빨간 버튼’에 실제 발사 명령을 내리지 못했고, 포트로프의 판단 덕분에 전 세계는 평화롭게 하루를 맞이했다",
+   "avoid": [
+    "소련 전체가 포트로프의 판단에만 의존했다는 오해",
+    "핵전쟁 위험이 현재와 동일하다고 일반화"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "1983년 9월 26일, 소련 조기경보 체제는 미국에서 미사일 발사가 감지됐다고 보고했다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "당시 핵 보복 절차는 여러 독립적인 소스가 공격을 확인해야만 실행될 수 있었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "포트로프는 지상 레이더가 몇 분간 추가 발사 증거를 포착하지 못한 점을 근거로 경보를 의심했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 오경보는 고도 구름 위에 비친 햇빛과 Molniya 위성 궤도의 드문 정렬 때문에 발생한 것이었다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 위성 궤도와 구름 반사까지가 핵 경보 오류를 만든다는 점이 낯설게 다가온다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "포트로프는 명령을 어겨 소련 군사 규정에 위배되는 결정을 내렸고, 이는 오류 핵 공격을 막는 데 결정적이었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "다중 확인 절차 덕분에 소련은 실제 발사 명령을 내리지 못하고 경보를 무효화할 수 있었다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "그 순간 포트로프의 냉정한 판단이 세계를 한 순간의 파멸에서 구했다."
+   }
+  ],
+  "story_issues": [],
+  "narration": "1983년 9월 26일, 소련 조기경보 체제는 미국에서 미사일이 발사됐다고 보고했습니다. 그런데 당시 핵 보복 절차는 여러 독립적인 소스가 공격을 확인해야만 실행될 수 있었습니다. 그래서 포트로프는 지상 레이더가 몇 분간 추가 발사 증거를 포착하지 못한 점을 근거로 경보를 의심했습니다. 그런데 오경보는 고도 구름 위에 비친 햇빛과 Molniya 위성 궤도의 드문 정렬 때문에 발생했습니다. 한국 시청자라면 위성 궤도와 구름 반사가 핵 경보 오류를 만든다는 점이 가장 낯설 겁니다. 그래서 포트로프는 명령을 어겨 소련 군사 규정에 위배되는 결정을 내렸고, 이는 오류 핵 공격을 막는 데 결정적이었습니다. 그 결과 다중 확인 절차 덕분에 소련은 실제 발사 명령을 내리지 못하고 경보를 무효화했습니다. 결국 그 순간, 포트로프가 “발사되지 않았다”고 판단한 화면이 전 세계를 파멸의 위기에서 구했습니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 129,
+  "seed": {
+   "country": "베네수엘라",
+   "subject": "1908년 ‘오로라 사건’, 해군 함선이 바다에서 사라진 미스터리",
+   "wiki_title": "SS_Orion_(1908)",
+   "ko_title": "",
+   "korean_view": "대서양 한가운데서 갑자기 사라진 선박과 그 원인을 둘러싼 미스터리가 한국 시청자들의 호기심을 자극한다.",
+   "interest": 7
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-26T23:34:18+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'SS_Orion_(1908)' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 130,
+  "seed": {
+   "country": "스페인",
+   "subject": "1974년 마드리드에서 발생한 ‘베르가라 폭탄 테러’",
+   "wiki_title": "1974_Madrid_bombing",
+   "ko_title": "",
+   "korean_view": "스페인 수도에서 일어난 대규모 폭탄 테러가 당시 유럽 전체에 미친 충격을 한국 시청자들이 쉽게 상상하기 힘들다.",
+   "interest": 7
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-26T23:34:18+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 '1974_Madrid_bombing' 문서가 없음 (지어낸 소재일 수 있음)"
  }
 ]
