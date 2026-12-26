@@ -130413,8 +130413,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 7개 / 자료 Wikipedia 및 뉴스·역사 자료",
     "confidence": "source",
     "created_at": "2026-12-25T06:52:15.789975+00:00",
-    "narration": "1941년 5월 24일, 독일 전함 비스마르크의 일제 사격에 영국 순양전함 후드가 두 동강 났습니다. 승조원 1,400명이 넘는 배에서 살아남은 사람은 3명뿐이었습니다. 영국 해군은 40척이 넘는 군함을 동원해 비스마르크를 쫓았습니다. 하지만 비스마르크는 프랑스 항구를 향해 거의 다 가고 있었습니다. 5월 26일 저녁, 항공모함에서 날아오른 구식 복엽기 소드피시 14대가 어뢰를 쐈고, 한 발이 방향타를 맞혀 움직이지 않게 만들었습니다. 배는 제자리를 맴돌 수밖에 없었고, 다음 날 영국 전함들의 포격을 받았습니다. 비스마르크는 27일 오전 10시 40분쯤 가라앉았습니다. 승조원 2,200명 가운데 영국 군함이 건져 낸 사람은 110명가량이었습니다.",
-    "status": "scripted",
+    "narration": "1941년 5월 24일, 독일 전함 비스마르크의 일제 사격에 영국 순양전함 후드가 두 동강 났습니다. 승조원 1,400명이 넘는 배에서 살아남은 사람은 3명뿐이었습니다. 영국 해군은 40척이 넘는 군함을 동원해 비스마르크를 쫓았습니다. 하지만 비스마르크는 프랑스 항구를 향해 거의 다 가고 있었습니다. 5월 26일 저녁, 항공모함에서 날아오른 구식 복엽기 소드피시 14대가 어뢰를 쐈고, 한 발이 방향타를 맞혀 움직이지 않게 만들었습니다. 배는 제자리를 맴돌 수밖에 없었고, 다음 날 영국 전함들의 포격을 받았습니다. 비스마르크는 27일 오전 10시 40분쯤 가라앉았습니다. 승조원 2,200명 가운데 영국 군함이 건져 낸 사람은 110명가량이었습니다. 사건 파일, 스물일곱 번째 기록이었습니다. 다음 기록은 “대포를 산 위로 올린 군대 디엔비엔푸 56일 포위전”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -130474,7 +130474,205 @@
       "sailors in lifeboat",
       "Royal Navy destroyer"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 27,
+    "series_base": "1941년 5월 24일, 독일 전함 비스마르크의 일제 사격에 영국 순양전함 후드가 두 동강 났습니다. 승조원 1,400명이 넘는 배에서 살아남은 사람은 3명뿐이었습니다. 영국 해군은 40척이 넘는 군함을 동원해 비스마르크를 쫓았습니다. 하지만 비스마르크는 프랑스 항구를 향해 거의 다 가고 있었습니다. 5월 26일 저녁, 항공모함에서 날아오른 구식 복엽기 소드피시 14대가 어뢰를 쐈고, 한 발이 방향타를 맞혀 움직이지 않게 만들었습니다. 배는 제자리를 맴돌 수밖에 없었고, 다음 날 영국 전함들의 포격을 받았습니다. 비스마르크는 27일 오전 10시 40분쯤 가라앉았습니다. 승조원 2,200명 가운데 영국 군함이 건져 낸 사람은 110명가량이었습니다.",
+    "series_next": "대포를 산 위로 올린 군대 디엔비엔푸 56일 포위전",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1086_독일_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1086_독일_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A dramatic night naval battle scene in the North Sea, German battleship Bismarck firing a massive salvo at the split British cruiser HMS Hood, with smoke and fire illuminating the water, seen from a distant aerial viewpoint.",
+      "A wide-angle view of the shattered hull of HMS Hood floating amid flames and debris after Bismarck's shells hit, with distant silhouettes of other warships on the horizon under a stormy sky.",
+      "An overhead perspective of the sea littered with burning wreckage of HMS Hood, Bismarck looming in the background, clouds of smoke rising, and rescue boats approaching the chaos.",
+      "A bleak, foggy ocean scene showing a lone lifeboat amidst a sea of wreckage, with only three tiny human figures visible far away, emphasizing the survival of three out of 1,400 crew.",
+      "A massive formation of over 40 Allied warships arrayed in a sweeping line across the sea, heading toward the distant silhouette of Bismarck, under a gray dawn sky.",
+      "The sleek silhouette of Bismarck cutting through choppy waters toward a distant French harbor, with coastal cliffs faintly visible and a setting sun casting long shadows.",
+      "A low-angle view of Bismarck nearing the French port, its massive guns glinting, while distant shore defenses are barely discernible against the twilight horizon.",
+      "Fourteen vintage Swordfish torpedo bombers soaring low over a dark sea at dusk, releasing torpedoes toward a massive battleship, with one torpedo striking the ship's rudder causing a spray of water.",
+      "A side view of a Swordfish aircraft diving toward Bismarck, torpedo released, the torpedo hitting the rudder, while other planes circle overhead against a smoky sky.",
+      "An aerial shot of the fleet of Swordfish bombers in formation over the ocean, one torpedo impacting the Bismarck's steering gear, creating a plume of water and fire.",
+      "The crippled Bismarck drifting aimlessly in rough seas, surrounded by a ring of British battleships preparing to open fire, clouds of smoke gathering above.",
+      "The sinking Bismarck at 10:40 AM on May 27, capsizing dramatically with a massive wave crashing over its deck, distant rescue ships visible on the horizon.",
+      "A somber scene of lifeboats and rescue vessels picking up survivors from the icy sea, with only about 110 rescued figures among the wreckage of Bismarck's hull.",
+      "A distant view of rescue ships pulling survivors from the water, showing a small group of rescued crew against the vast, darkened ocean surrounding the sunken Bismarck.",
+      "An old, leather-bound archival file opened on a wooden desk, the 27th page highlighted, with faded ink and a faint watermark of a naval emblem.",
+      "A dimly lit war room map showing a mountainous terrain with artillery positions labeled 'Dien Bien Phu 56-day siege', the next record entry written in a meticulous handwritten style."
+    ],
+    "ai_prompts_done": [
+      "A dramatic night naval battle scene in the North Sea, German battleship Bismarck firing a massive salvo at the split British cruiser HMS Hood, with smoke and fire illuminating the water, seen from a distant aerial viewpoint.",
+      "A wide-angle view of the shattered hull of HMS Hood floating amid flames and debris after Bismarck's shells hit, with distant silhouettes of other warships on the horizon under a stormy sky.",
+      "An overhead perspective of the sea littered with burning wreckage of HMS Hood, Bismarck looming in the background, clouds of smoke rising, and rescue boats approaching the chaos.",
+      "A bleak, foggy ocean scene showing a lone lifeboat amidst a sea of wreckage, with only three tiny human figures visible far away, emphasizing the survival of three out of 1,400 crew.",
+      "A massive formation of over 40 Allied warships arrayed in a sweeping line across the sea, heading toward the distant silhouette of Bismarck, under a gray dawn sky.",
+      "The sleek silhouette of Bismarck cutting through choppy waters toward a distant French harbor, with coastal cliffs faintly visible and a setting sun casting long shadows.",
+      "A low-angle view of Bismarck nearing the French port, its massive guns glinting, while distant shore defenses are barely discernible against the twilight horizon.",
+      "Fourteen vintage Swordfish torpedo bombers soaring low over a dark sea at dusk, releasing torpedoes toward a massive battleship, with one torpedo striking the ship's rudder causing a spray of water.",
+      "A side view of a Swordfish aircraft diving toward Bismarck, torpedo released, the torpedo hitting the rudder, while other planes circle overhead against a smoky sky.",
+      "An aerial shot of the fleet of Swordfish bombers in formation over the ocean, one torpedo impacting the Bismarck's steering gear, creating a plume of water and fire.",
+      "The crippled Bismarck drifting aimlessly in rough seas, surrounded by a ring of British battleships preparing to open fire, clouds of smoke gathering above.",
+      "The sinking Bismarck at 10:40 AM on May 27, capsizing dramatically with a massive wave crashing over its deck, distant rescue ships visible on the horizon.",
+      "A somber scene of lifeboats and rescue vessels picking up survivors from the icy sea, with only about 110 rescued figures among the wreckage of Bismarck's hull.",
+      "A distant view of rescue ships pulling survivors from the water, showing a small group of rescued crew against the vast, darkened ocean surrounding the sunken Bismarck.",
+      "An old, leather-bound archival file opened on a wooden desk, the 27th page highlighted, with faded ink and a faint watermark of a naval emblem.",
+      "A dimly lit war room map showing a mountainous terrain with artillery positions labeled 'Dien Bien Phu 56-day siege', the next record entry written in a meticulous handwritten style."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic night naval battle scene in the North Sea, German battleship Bismarck"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle view of the shattered hull of HMS Hood floating amid flames and deb"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead perspective of the sea littered with burning wreckage of HMS Hood, B"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bleak, foggy ocean scene showing a lone lifeboat amidst a sea of wreckage, wit"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A massive formation of over 40 Allied warships arrayed in a sweeping line across"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The sleek silhouette of Bismarck cutting through choppy waters toward a distant "
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A low-angle view of Bismarck nearing the French port, its massive guns glinting,"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Fourteen vintage Swordfish torpedo bombers soaring low over a dark sea at dusk, "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of a Swordfish aircraft diving toward Bismarck, torpedo released, th"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial shot of the fleet of Swordfish bombers in formation over the ocean, on"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The crippled Bismarck drifting aimlessly in rough seas, surrounded by a ring of "
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The sinking Bismarck at 10:40 AM on May 27, capsizing dramatically with a massiv"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber scene of lifeboats and rescue vessels picking up survivors from the icy"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of rescue ships pulling survivors from the water, showing a small"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An old, leather-bound archival file opened on a wooden desk, the 27th page highl"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit war room map showing a mountainous terrain with artillery positions "
+      }
+    ],
+    "image_queries_done": [
+      "Bismarck battleship",
+      "HMS Hood",
+      "Fairey Swordfish",
+      "HMS Ark Royal",
+      "Denmark Strait",
+      "HMS Prince of Wales",
+      "Prinz Eugen cruiser",
+      "battleship firing guns",
+      "torpedo bomber biplane",
+      "Atlantic Ocean storm",
+      "Brest France harbor",
+      "HMS King George V battleship",
+      "HMS Rodney battleship",
+      "ship rudder",
+      "sailors in lifeboat",
+      "Royal Navy destroyer"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Lt. J.H. Smith, Royal Navy official photographer.",
+        "license": "Public domain",
+        "title": "Battleship Bismarck burning and sinking 1941.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Battleship_Bismarck_burning_and_sinking_1941.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Lt. J.H. Smith, Royal Navy official photographer.",
+        "license": "Public domain",
+        "title": "Battleship Bismarck burning and sinking 1941.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Battleship_Bismarck_burning_and_sinking_1941.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Royal Navy official photographer",
+        "license": "Public domain",
+        "title": "British Warships of the Second World War FL1657.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:British_Warships_of_the_Second_World_War_FL1657.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1086_독일.srt",
+    "bgm_mood_used": "suspense",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1086_독일.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "5NI7a5mQbVk",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-26T10:14:06.595817+09:00"
   },
   {
     "country": "베트남",
@@ -130490,8 +130688,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 9개 / 자료 Wikipedia 및 뉴스·역사 자료",
     "confidence": "source",
     "created_at": "2026-12-25T06:52:15.789975+00:00",
-    "narration": "1954년 3월 13일, 베트남 북서쪽 디엔비엔푸 골짜기에 있던 프랑스군 1만 명이 넘는 병력 위로 포탄이 쏟아졌습니다. 이 골짜기는 하노이에서 250킬로미터 떨어진 라오스 국경 가까이에 있었습니다. 프랑스군은 상대가 산 위로 무거운 대포를 끌고 올라올 수 없다고 믿었습니다. 그러나 베트민은 몇 달 동안 대포를 산 위로 끌어올려 골짜기를 빙 둘러싸고 있었습니다. 병력은 프랑스군의 4배였습니다. 포격으로 활주로가 못 쓰게 되면서 보급과 구원이 막혔습니다. 프랑스군은 56일을 버텼지만 5월 7일 항복했습니다. 포로가 된 프랑스군은 1만 1천 명이 넘었습니다. 이 패배로 프랑스는 인도차이나에서 물러나게 됩니다. 프랑스 정부도 이 일로 물러났습니다.",
-    "status": "scripted",
+    "narration": "1954년 3월 13일, 베트남 북서쪽 디엔비엔푸 골짜기에 있던 프랑스군 1만 명이 넘는 병력 위로 포탄이 쏟아졌습니다. 이 골짜기는 하노이에서 250킬로미터 떨어진 라오스 국경 가까이에 있었습니다. 프랑스군은 상대가 산 위로 무거운 대포를 끌고 올라올 수 없다고 믿었습니다. 그러나 베트민은 몇 달 동안 대포를 산 위로 끌어올려 골짜기를 빙 둘러싸고 있었습니다. 병력은 프랑스군의 4배였습니다. 포격으로 활주로가 못 쓰게 되면서 보급과 구원이 막혔습니다. 프랑스군은 56일을 버텼지만 5월 7일 항복했습니다. 포로가 된 프랑스군은 1만 1천 명이 넘었습니다. 이 패배로 프랑스는 인도차이나에서 물러나게 됩니다. 프랑스 정부도 이 일로 물러났습니다. 사건 파일, 스물여덟 번째 기록이었습니다. 다음 기록은 “활주로의 43센티미터 조각 콩코드를 추락시킨 5분”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -130551,7 +130749,205 @@
       "Vietnam highlands",
       "prisoners of war march"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 28,
+    "series_base": "1954년 3월 13일, 베트남 북서쪽 디엔비엔푸 골짜기에 있던 프랑스군 1만 명이 넘는 병력 위로 포탄이 쏟아졌습니다. 이 골짜기는 하노이에서 250킬로미터 떨어진 라오스 국경 가까이에 있었습니다. 프랑스군은 상대가 산 위로 무거운 대포를 끌고 올라올 수 없다고 믿었습니다. 그러나 베트민은 몇 달 동안 대포를 산 위로 끌어올려 골짜기를 빙 둘러싸고 있었습니다. 병력은 프랑스군의 4배였습니다. 포격으로 활주로가 못 쓰게 되면서 보급과 구원이 막혔습니다. 프랑스군은 56일을 버텼지만 5월 7일 항복했습니다. 포로가 된 프랑스군은 1만 1천 명이 넘었습니다. 이 패배로 프랑스는 인도차이나에서 물러나게 됩니다. 프랑스 정부도 이 일로 물러났습니다.",
+    "series_next": "활주로의 43센티미터 조각 콩코드를 추락시킨 5분",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1087_베트남_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1087_베트남_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of the Dien Bien Phu valley in March 1954, dark clouds of artillery shells raining down over thousands of French soldiers entrenched on the hillside, early morning mist.",
+      "From a low angle behind the French trench line, silhouetted soldiers watch massive explosions arc over the valley, distant mountains framing the scene.",
+      "A distant panoramic shot of the valley floor showing smoke plumes and shattered artillery, French uniforms scattered among the debris under a stormy sky.",
+      "A top‑down map‑style illustration of the Dien Bien Phu valley, highlighting its location 250 km northwest of Hanoi near the Laos border, with rugged terrain and river winding through.",
+      "A distant landscape view from the Laos border looking southeast toward the valley, mist‑covered hills and the faint outline of French positions visible.",
+      "A side view of French artillery crews on a ridge, looking skeptical as they stare at steep, forested slopes where no heavy guns are present.",
+      "A group of Viet Minh laborers dragging a massive cannon up a narrow mountain trail, clouds of dust rising, seen from a rear perspective showing determination.",
+      "An overhead shot of multiple cannons being positioned on high ground surrounding the valley, Viet Minh flags fluttering, sunrise casting long shadows.",
+      "A scale comparison illustration showing French troops as a small group beside a much larger crowd of Viet Minh fighters, emphasizing a 1:4 ratio.",
+      "A ruined makeshift runway in the valley, smoke and wreckage blocking any aircraft, with abandoned supply crates scattered, under a gloomy sky.",
+      "A dusk scene of exhausted French soldiers huddled in foxholes after 56 days of siege, the horizon lit by distant artillery fire, indicating impending surrender.",
+      "A distant view of a crowded prison camp behind barbed wire, rows of French POWs in uniform, seen from behind, with the valley’s mountains in the background.",
+      "A solemn battlefield at sunset with French flags lowered, empty trenches, and the vast valley stretching beyond, symbolizing withdrawal from Indochina.",
+      "A muted interior of a French government office, empty chairs and a discarded treaty document on a desk, illuminated by a single window light.",
+      "An aged, leather‑bound military file opened to page 28, the paper yellowed, with faint ink marks and a faded photograph of the valley in the background.",
+      "A dramatic close‑up of a cracked runway segment, a small Concorde model lying beside it, with a stopwatch showing 5 minutes, set against a smoky battlefield sky."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of the Dien Bien Phu valley in March 1954, dark clouds of artillery shells raining down over thousands of French soldiers entrenched on the hillside, early morning mist.",
+      "From a low angle behind the French trench line, silhouetted soldiers watch massive explosions arc over the valley, distant mountains framing the scene.",
+      "A distant panoramic shot of the valley floor showing smoke plumes and shattered artillery, French uniforms scattered among the debris under a stormy sky.",
+      "A top‑down map‑style illustration of the Dien Bien Phu valley, highlighting its location 250 km northwest of Hanoi near the Laos border, with rugged terrain and river winding through.",
+      "A distant landscape view from the Laos border looking southeast toward the valley, mist‑covered hills and the faint outline of French positions visible.",
+      "A side view of French artillery crews on a ridge, looking skeptical as they stare at steep, forested slopes where no heavy guns are present.",
+      "A group of Viet Minh laborers dragging a massive cannon up a narrow mountain trail, clouds of dust rising, seen from a rear perspective showing determination.",
+      "An overhead shot of multiple cannons being positioned on high ground surrounding the valley, Viet Minh flags fluttering, sunrise casting long shadows.",
+      "A scale comparison illustration showing French troops as a small group beside a much larger crowd of Viet Minh fighters, emphasizing a 1:4 ratio.",
+      "A ruined makeshift runway in the valley, smoke and wreckage blocking any aircraft, with abandoned supply crates scattered, under a gloomy sky.",
+      "A dusk scene of exhausted French soldiers huddled in foxholes after 56 days of siege, the horizon lit by distant artillery fire, indicating impending surrender.",
+      "A distant view of a crowded prison camp behind barbed wire, rows of French POWs in uniform, seen from behind, with the valley’s mountains in the background.",
+      "A solemn battlefield at sunset with French flags lowered, empty trenches, and the vast valley stretching beyond, symbolizing withdrawal from Indochina.",
+      "A muted interior of a French government office, empty chairs and a discarded treaty document on a desk, illuminated by a single window light.",
+      "An aged, leather‑bound military file opened to page 28, the paper yellowed, with faint ink marks and a faded photograph of the valley in the background.",
+      "A dramatic close‑up of a cracked runway segment, a small Concorde model lying beside it, with a stopwatch showing 5 minutes, set against a smoky battlefield sky."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the Dien Bien Phu valley in March 1954, dark clouds of art"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From a low angle behind the French trench line, silhouetted soldiers watch massi"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant panoramic shot of the valley floor showing smoke plumes and shattered "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A top‑down map‑style illustration of the Dien Bien Phu valley, highlighting its "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant landscape view from the Laos border looking southeast toward the valle"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of French artillery crews on a ridge, looking skeptical as they star"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A group of Viet Minh laborers dragging a massive cannon up a narrow mountain tra"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead shot of multiple cannons being positioned on high ground surrounding"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scale comparison illustration showing French troops as a small group beside a "
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A ruined makeshift runway in the valley, smoke and wreckage blocking any aircraf"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dusk scene of exhausted French soldiers huddled in foxholes after 56 days of s"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of a crowded prison camp behind barbed wire, rows of French POWs "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn battlefield at sunset with French flags lowered, empty trenches, and th"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A muted interior of a French government office, empty chairs and a discarded tre"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aged, leather‑bound military file opened to page 28, the paper yellowed, with"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic close‑up of a cracked runway segment, a small Concorde model lying be"
+      }
+    ],
+    "image_queries_done": [
+      "Battle of Dien Bien Phu",
+      "Dien Bien Phu valley",
+      "Vo Nguyen Giap",
+      "Viet Minh artillery",
+      "howitzer on mountain",
+      "French paratroopers 1954",
+      "French Foreign Legion",
+      "Dien Bien Phu airstrip",
+      "Indochina war 1954",
+      "jungle hills Vietnam",
+      "trench warfare siege",
+      "Geneva Conference 1954",
+      "French C-47 transport plane",
+      "soldiers pulling cannon",
+      "Vietnam highlands",
+      "prisoners of war march"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Vietnam People's Army",
+        "license": "Public domain",
+        "title": "Victory in Battle of Dien Bien Phu.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Victory_in_Battle_of_Dien_Bien_Phu.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0",
+        "title": "Contemporary Photo of Vietnminh Storming across Muong Thanh Bridge (1954) - Dien Bien Phu ",
+        "page": "https://commons.wikimedia.org/wiki/File:Contemporary_Photo_of_Vietnminh_Storming_across_Muong_Thanh_Bridge_(1954)_-_Dien_Bien_Phu_Victory_Museum_-_Dien_Bien_Phu_-_Vietnam_(48159225792).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Pilip from Hanoi, Vietnam",
+        "license": "CC BY-SA 2.0",
+        "title": "Dien Bien Phu, statue.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dien_Bien_Phu,_statue.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1087_베트남.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1087_베트남.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "cvrR5cLJNKE",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-26T10:15:46.919262+09:00"
   },
   {
     "country": "프랑스",
@@ -130567,8 +130963,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 7개 / 자료 Wikipedia 및 뉴스·역사 자료",
     "confidence": "source",
     "created_at": "2026-12-25T06:52:15.789975+00:00",
-    "narration": "2000년 7월 25일, 프랑스 파리 샤를드골 공항에서 초음속 여객기 콩코드가 뉴욕을 향해 이륙을 시작했습니다. 승객 100명과 승무원 9명이 타고 있었습니다. 5분 전 같은 활주로를 떠난 다른 비행기가 길이 약 43센티미터의 티타늄 금속 조각을 떨어뜨렸습니다. 콩코드의 타이어가 그 조각을 밟고 터졌고, 타이어 파편이 날개 아래를 때려 연료 탱크가 찢어졌습니다. 이미 이륙 속도를 넘긴 뒤여서 멈출 수도 없었습니다. 불길을 단 채 비행기는 속도를 더 올리지 못했습니다. 이륙 직후 근처 호텔로 추락해 탑승자 109명과 지상의 4명이 숨졌습니다. 콩코드가 27년 동안 운항하며 낸 유일한 사망 사고였고, 이 사고 뒤 콩코드 전 기종이 운항을 멈췄습니다.",
-    "status": "scripted",
+    "narration": "2000년 7월 25일, 프랑스 파리 샤를드골 공항에서 초음속 여객기 콩코드가 뉴욕을 향해 이륙을 시작했습니다. 승객 100명과 승무원 9명이 타고 있었습니다. 5분 전 같은 활주로를 떠난 다른 비행기가 길이 약 43센티미터의 티타늄 금속 조각을 떨어뜨렸습니다. 콩코드의 타이어가 그 조각을 밟고 터졌고, 타이어 파편이 날개 아래를 때려 연료 탱크가 찢어졌습니다. 이미 이륙 속도를 넘긴 뒤여서 멈출 수도 없었습니다. 불길을 단 채 비행기는 속도를 더 올리지 못했습니다. 이륙 직후 근처 호텔로 추락해 탑승자 109명과 지상의 4명이 숨졌습니다. 콩코드가 27년 동안 운항하며 낸 유일한 사망 사고였고, 이 사고 뒤 콩코드 전 기종이 운항을 멈췄습니다. 사건 파일, 스물아홉 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -130628,6 +131024,203 @@
       "Paris airport 2000",
       "airplane wreckage"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 29,
+    "series_base": "2000년 7월 25일, 프랑스 파리 샤를드골 공항에서 초음속 여객기 콩코드가 뉴욕을 향해 이륙을 시작했습니다. 승객 100명과 승무원 9명이 타고 있었습니다. 5분 전 같은 활주로를 떠난 다른 비행기가 길이 약 43센티미터의 티타늄 금속 조각을 떨어뜨렸습니다. 콩코드의 타이어가 그 조각을 밟고 터졌고, 타이어 파편이 날개 아래를 때려 연료 탱크가 찢어졌습니다. 이미 이륙 속도를 넘긴 뒤여서 멈출 수도 없었습니다. 불길을 단 채 비행기는 속도를 더 올리지 못했습니다. 이륙 직후 근처 호텔로 추락해 탑승자 109명과 지상의 4명이 숨졌습니다. 콩코드가 27년 동안 운항하며 낸 유일한 사망 사고였고, 이 사고 뒤 콩코드 전 기종이 운항을 멈췄습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1088_프랑스_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1088_프랑스_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A wide aerial view of Charles de Gaulle Airport runway at sunset on July 25, 2000, showing the sleek Concorde beginning its takeoff roll toward the sky.",
+      "A distant ground perspective of the Concorde's nose lifting off the runway at Charles de Gaulle, with airport terminal buildings in the background under a clear summer sky.",
+      "An overhead drone-like shot of the Concorde accelerating on the runway, clouds of vapor trailing behind, with control towers visible far away.",
+      "A panoramic view of the Concorde cabin interior from the back, showing rows of seats filled with passengers and crew members silhouetted against the windows.",
+      "A side view of a smaller aircraft on the same runway minutes earlier, shedding a shiny 43‑centimeter titanium fragment that glints on the tarmac.",
+      "A close‑up from a low angle of the runway surface where the titanium piece lies, reflecting sunlight as another plane passes overhead.",
+      "A dynamic angle showing the Concorde's left tire hitting the metallic fragment, sparks flying and the wheel beginning to burst.",
+      "A rear‑quarter view of the Concorde with tire debris scattering onto the wing, the metal fragment visible near the fuel tank area.",
+      "A high‑angle shot of the Concorde's wing under the damaged tire, fuel leaking from a torn tank as flames start to lick the surface.",
+      "A dramatic low‑angle view of the Concorde soaring above the runway, engines roaring, unable to decelerate after surpassing takeoff speed.",
+      "A distant silhouette of the burning Concorde against a dusky sky, flames trailing from the wing as the aircraft struggles to gain altitude.",
+      "A wide shot of the Concorde descending toward a nearby hotel rooftop, smoke plumes rising, with emergency lights flashing on the ground.",
+      "An aerial perspective of the crash site on the hotel roof, showing wreckage scattered and rescue personnel gathering around.",
+      "A solemn view of a memorial plaque at the airport, honoring the 109 passengers and 4 ground victims, with candles flickering nearby.",
+      "A quiet museum exhibit displaying the Concorde model suspended in air, accompanied by a timeline highlighting its 27‑year service and the 2000 accident.",
+      "An archival style image of a stack of incident files labeled 'Record 29' on a wooden desk, with a faint glow suggesting the continuation of the story."
+    ],
+    "ai_prompts_done": [
+      "A wide aerial view of Charles de Gaulle Airport runway at sunset on July 25, 2000, showing the sleek Concorde beginning its takeoff roll toward the sky.",
+      "A distant ground perspective of the Concorde's nose lifting off the runway at Charles de Gaulle, with airport terminal buildings in the background under a clear summer sky.",
+      "An overhead drone-like shot of the Concorde accelerating on the runway, clouds of vapor trailing behind, with control towers visible far away.",
+      "A panoramic view of the Concorde cabin interior from the back, showing rows of seats filled with passengers and crew members silhouetted against the windows.",
+      "A side view of a smaller aircraft on the same runway minutes earlier, shedding a shiny 43‑centimeter titanium fragment that glints on the tarmac.",
+      "A close‑up from a low angle of the runway surface where the titanium piece lies, reflecting sunlight as another plane passes overhead.",
+      "A dynamic angle showing the Concorde's left tire hitting the metallic fragment, sparks flying and the wheel beginning to burst.",
+      "A rear‑quarter view of the Concorde with tire debris scattering onto the wing, the metal fragment visible near the fuel tank area.",
+      "A high‑angle shot of the Concorde's wing under the damaged tire, fuel leaking from a torn tank as flames start to lick the surface.",
+      "A dramatic low‑angle view of the Concorde soaring above the runway, engines roaring, unable to decelerate after surpassing takeoff speed.",
+      "A distant silhouette of the burning Concorde against a dusky sky, flames trailing from the wing as the aircraft struggles to gain altitude.",
+      "A wide shot of the Concorde descending toward a nearby hotel rooftop, smoke plumes rising, with emergency lights flashing on the ground.",
+      "An aerial perspective of the crash site on the hotel roof, showing wreckage scattered and rescue personnel gathering around.",
+      "A solemn view of a memorial plaque at the airport, honoring the 109 passengers and 4 ground victims, with candles flickering nearby.",
+      "A quiet museum exhibit displaying the Concorde model suspended in air, accompanied by a timeline highlighting its 27‑year service and the 2000 accident.",
+      "An archival style image of a stack of incident files labeled 'Record 29' on a wooden desk, with a faint glow suggesting the continuation of the story."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of Charles de Gaulle Airport runway at sunset on July 25, 200"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant ground perspective of the Concorde's nose lifting off the runway at Ch"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead drone-like shot of the Concorde accelerating on the runway, clouds o"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of the Concorde cabin interior from the back, showing rows of s"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of a smaller aircraft on the same runway minutes earlier, shedding a"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up from a low angle of the runway surface where the titanium piece lies,"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dynamic angle showing the Concorde's left tire hitting the metallic fragment, "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rear‑quarter view of the Concorde with tire debris scattering onto the wing, t"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A high‑angle shot of the Concorde's wing under the damaged tire, fuel leaking fr"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic low‑angle view of the Concorde soaring above the runway, engines roar"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant silhouette of the burning Concorde against a dusky sky, flames trailin"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of the Concorde descending toward a nearby hotel rooftop, smoke plum"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial perspective of the crash site on the hotel roof, showing wreckage scat"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn view of a memorial plaque at the airport, honoring the 109 passengers a"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A quiet museum exhibit displaying the Concorde model suspended in air, accompani"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An archival style image of a stack of incident files labeled 'Record 29' on a wo"
+      }
+    ],
+    "image_queries_done": [
+      "Concorde supersonic airliner",
+      "Air France Concorde",
+      "Charles de Gaulle Airport",
+      "Concorde takeoff",
+      "Concorde cockpit",
+      "DC-10 Continental Airlines",
+      "titanium metal strip runway",
+      "aircraft tyre burst",
+      "Gonesse France",
+      "fire trucks airport",
+      "airport runway",
+      "airplane fuel tank",
+      "Concorde engine Olympus",
+      "airliner on fire",
+      "Paris airport 2000",
+      "airplane wreckage"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Passet Laurent",
+        "license": "CC BY-SA 4.0",
+        "title": "F-BTSC Aircraft.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:F-BTSC_Aircraft.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Turkmenistan.airlines.frontview.arp.jpg : elfuser derivative work: Elfuser ( tal",
+        "license": "Public domain",
+        "title": "Aviacionavion.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Aviacionavion.png",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Project Kei",
+        "license": "CC BY-SA 4.0",
+        "title": "Continental Airlines DC10 at Oita Airport 1996.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Continental_Airlines_DC10_at_Oita_Airport_1996.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1088_프랑스.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1088_프랑스.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "XtdVtD0pyNw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-26T10:17:27.762314+09:00"
   }
 ]
