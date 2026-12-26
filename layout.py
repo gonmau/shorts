@@ -127,6 +127,10 @@ def make_template(title1, title2, credit, out_path=None, *, channel_name="채널
     max_w = W - 100
     f1 = _fit_font(d, title1, max_w, 104, font_path=title_font)     # 핸드폰에서 첫 화면 제목이 작아 보이지 않게 88 → 104
     f2 = _fit_font(d, title2, max_w, 104, font_path=title_font)
+    if f1.size != f2.size:                                              # 두 줄 글씨 크기를 맞춤(작은 쪽 기준)
+        _m = min(f1.size, f2.size)
+        f1 = _fit_font(d, title1, max_w, _m, font_path=title_font)
+        f2 = _fit_font(d, title2, max_w, _m, font_path=title_font)
     to = title_opts or {}
     c1 = _hex_rgb(to.get("color1"), TITLE_COLOR_1) if to.get("color1") else TITLE_COLOR_1
     c2 = _hex_rgb(to.get("color2"), title_color_2) if to.get("color2") else title_color_2

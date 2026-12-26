@@ -411,7 +411,7 @@ def validate_narration(text):
 # 화면 상단 제목 2줄 (title_line1 / title_line2)
 # ============================================================
 
-TITLE_MAX_CHARS = 14  # 프롬프트는 10자 이내를 요청하되, 14자까지 허용 (썸네일 글자를 크게 키우기 위해)
+TITLE_MAX_CHARS = 11  # 한 줄 10자 안팎(공백 포함)이어야 썸네일 글씨가 줄지 않음 (14자면 92pt 이하로 작아짐)
 
 
 def purpose_block(fact, kind):
