@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27 02:50",
- "channel_videos": 320,
- "normal": 259,
- "rap": 30,
- "both": 26,
+ "updated": "2026-12-28 03:13",
+ "channel_videos": 325,
+ "normal": 261,
+ "rap": 33,
+ "both": 29,
  "privacy": {
-  "public": 283,
+  "public": 288,
   "private": 4,
   "?": 4
  },
@@ -703,7 +703,7 @@
     "privacy": "public",
     "date": "2026-10-14",
     "views": 4,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1215,7 +1215,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 2,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1227,7 +1227,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 2,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1239,7 +1239,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 16,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2131,7 +2131,7 @@
     "privacy": "public",
     "date": "2026-11-24",
     "views": 49,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -2880,6 +2880,14 @@
     "date": "2026-12-15",
     "views": null,
     "missing": false
+   },
+   "rap": {
+    "idx": 1090,
+    "id": "eLhr9XDQCUs",
+    "privacy": "public",
+    "date": "2026-12-27",
+    "views": null,
+    "missing": false
    }
   },
   {
@@ -2922,6 +2930,14 @@
     "id": "lD42HBhziFk",
     "privacy": "public",
     "date": "2026-12-12",
+    "views": null,
+    "missing": false
+   },
+   "rap": {
+    "idx": 1091,
+    "id": "ndkDcqkuG2k",
+    "privacy": "public",
+    "date": "2026-12-27",
     "views": null,
     "missing": false
    }
@@ -2971,7 +2987,7 @@
     "privacy": "public",
     "date": "2026-12-15",
     "views": null,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -3312,6 +3328,14 @@
     "date": "2026-12-25",
     "views": null,
     "missing": false
+   },
+   "rap": {
+    "idx": 1092,
+    "id": "KqgZ595poc0",
+    "privacy": "public",
+    "date": "2026-12-27",
+    "views": null,
+    "missing": false
    }
   },
   {
@@ -3373,20 +3397,40 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1093,
+   "title": "1,196명 중 316명만 구조",
+   "normal": {
+    "idx": 1093,
+    "id": "d9ZrX8gZoJw",
+    "privacy": "public",
+    "date": "2026-12-27",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1094,
+   "title": "항모에서 날아간 폭격기 16대",
+   "normal": {
+    "idx": 1094,
+    "id": "VvUi_rN8aWc",
+    "privacy": "public",
+    "date": "2026-12-27",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   128,
-   396,
-   397,
-   398,
    400,
    550,
-   655,
    919,
    1022,
    1026,
+   1050,
    1063,
    1068
   ],
