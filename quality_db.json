@@ -17716,5 +17716,62 @@
   "manual_verified": true,
   "manual": true,
   "db_index": 1094
+ },
+ {
+  "id": 133,
+  "seed": {
+   "country": "러시아",
+   "subject": "1939년 스몰라노프 작전",
+   "wiki_title": "Operation Smolensk",
+   "ko_title": "",
+   "korean_view": "소련이 독일 침공 직전 ‘스몰라노프 작전’이라는 기습 전투를 벌였다는 이야기가 낯설고 흥미롭습니다.",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-27T23:42:47+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Operation Smolensk' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 134,
+  "seed": {
+   "country": "이탈리아",
+   "subject": "1944년 ‘아르마다 무기 고장’ 사건",
+   "wiki_title": "Arma della‑Rivista",
+   "ko_title": "",
+   "korean_view": "전쟁 중 이탈리아 전차가 자체 무기 고장으로 전투를 포기한 일화가 드문 사례라 흥미롭습니다.",
+   "interest": 6
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-27T23:42:47+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Arma della‑Rivista' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 135,
+  "seed": {
+   "country": "캐나다",
+   "subject": "1919년 ‘노스웨스트 항로의 ‘얼음 비행기’ 실험",
+   "wiki_title": "Ice aircraft",
+   "ko_title": "",
+   "korean_view": "극지방에서 연료 없이 얼음 위를 미끄러지듯 비행한 실험이 믿기 힘들어 궁금해집니다.",
+   "interest": 9
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-27T23:42:47+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Ice aircraft' 문서가 없음 (지어낸 소재일 수 있음)"
  }
 ]
