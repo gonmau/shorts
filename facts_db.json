@@ -132104,7 +132104,7 @@
     "confidence": "source",
     "created_at": "2026-12-25T03:17:11.095134+00:00",
     "narration": "천팔백구십칠년 구월 십이일 아침, 국경 초소에 병사들이 있었어.\n시크교도 스물한 명이 총을 들고 섰었어.\n영국령 인도군 삼십육연대, 두 요새 사이 길목을 지켰어.\n그 앞에 일만 명이 한꺼번에 덮쳤어.\n초소 안엔 총알과 병사뿐이었어.\n도망칠 길은 처음부터 없었어.\n항복하라는 요구에 이샤르 싱은 거절했어.\n하사관 한 명이 끝까지 버텨냈어.\n일곱 시간 동안 총소리는 계속됐어.\n근처 요새들은 그사이 방어를 준비했어.\n한 명이 쓰러져도 총소리는 이어졌어.\n마지막 한 명이 쓰러질 때까지 버텼어.\n구원군은 제때 닿지 못했어.\n그래도 그 시간은 요새들을 살려 냈어.\n스물한 명은 결국 모두 쓰러졌어.\n적들도 수백 명이 쓰러졌다 전해졌어.\n스물한 명 전원이 인도 공로 훈장을 받았어.\n구월 십이일은 지금도 기념일로 남았어.\n스물한 명 대 일만 명, 숫자는 너무 달랐어.\n그래도 그들은 끝내 물러서지 않았어.",
-    "status": "scripted",
+    "status": "video_done",
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
     "human_detail": "항복 요구를 거절하고 초소를 지킨 하사관",
@@ -132262,6 +132262,134 @@
       "M3",
       "M3",
       "M3"
-    ]
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A misty early morning landscape of the Saragarhi outpost on the northwestern fro"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the Saragarhi frontier post at sunrise, showing 21 Sikh so"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From behind the soldiers, a panoramic shot of the Saragarhi outpost at dawn, 21 "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant scene of a British Indian Army regiment camp, with Sikh soldiers in di"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An illustration of two stone forts on a barren ridge connected by a narrow trail"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sweeping view of a massive tribal encampment on the plains below the outpost, "
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From a higher hilltop, a crowd of roughly ten thousand tribal fighters in tradit"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic scene of a lone sergeant standing defiantly at the outpost gate, refu"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A twilight tableau of the outpost under fire, with smoke rising and the 21 soldi"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber dusk scene showing the outpost after the battle, the 21 fallen soldiers"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of a relief column arriving at the ruined outpost, surrounded by the"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From a distance, a rescue force on horseback approaches the devastated outpost, "
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn ceremony at a memorial site with rows of Indian military medals display"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern-day commemorative gathering at the Saragarhi site, with a crowd of peop"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An old leather‑bound archival file opened to page 25, showing handwritten Korean"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit cave entrance with a faint torchlight revealing a group of 13 exhaus"
+      }
+    ],
+    "image_queries_done": [
+      "Battle of Saragarhi",
+      "36th Sikhs",
+      "Samana Ridge",
+      "Fort Lockhart",
+      "Fort Gulistan",
+      "Tirah Campaign",
+      "British Indian Army 1897",
+      "Martini-Henry rifle",
+      "North-West Frontier Province",
+      "Khyber Pass",
+      "Sikh soldier turban",
+      "Saragarhi Gurdwara",
+      "Orakzai tribesmen",
+      "heliograph signalling",
+      "frontier fort Pakistan",
+      "Havildar Ishar Singh"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio/1092_rap_v2.mp3",
+    "timing_path_v2": "audio/1092_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1092_인도.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1092_인도_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/1092_인도.mp4",
+    "youtube_id": "KqgZ595poc0",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-27T13:01:36.884672+09:00"
   }
 ]
