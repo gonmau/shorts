@@ -131809,7 +131809,7 @@
     "confidence": "source",
     "created_at": "2026-12-12T07:38:13+00:00",
     "narration": "천구백구십구년 구월 이십삼일, 화성에 다가가던 탐사선이 사라졌어.\n궤도에 들어가던 순간, 교신이 그대로 끊어졌어.\n나사가 쏘아 올린 화성 기후 궤도선이었어.\n화성의 날씨와 기후를 살피는 게 일이었어.\n실패의 원인은 거창하지 않았어, 바로 단위였어.\n숫자가 아니라, 숫자 옆의 말이 문제였어.\n나사는 미터법 에스아이 단위를 썼고,\n록히드 마틴은 미국 관습 단위를 쓰고 있었고.\n두 쪽 측정값이 어긋난 채로 궤도에 닿았어.\n그 차이를 모른 채로 곧장 들어갔어.\n탐사선 무게는 육백삼십팔 킬로그램이야.\n파운드로 읽으면 천사백칠, 같은 무게의 다른 숫자이야.\n주 엔진은 육백사십 뉴턴 추력을 뿜었어.\n태양 전지는 평균 오백 와트를 얻었어.\n맡은 일은 화성의 물이 어디 있나 밝히는 거였어.\n얼음과 물 분포를 지도로 그리는 게 목표였어.\n그러나 궤도에 들어가던 그 순간, 통신이 끊겼어.\n영영 돌아오지 않았고, 임무는 막을 내렸어.\n원인은 한 줄, 측정 단위의 불일치였어.\n작은 단위 하나가 우주선을 날려 버렸어.",
-    "status": "scripted",
+    "status": "video_done",
     "curate_top": true,
     "quality": true,
     "quality_id": 48,
@@ -131930,6 +131930,163 @@
       "M3",
       "M3",
       "M3"
-    ]
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of the dark Martian horizon at dusk with a faint, ghostly spacecr"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead perspective of the empty Martian orbit showing a lone probe drifting"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide-angle shot of the Martian surface below a silent, motionless spacecraft, "
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A futuristic NASA control room filled with large screens displaying a red error "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A split-scene showing NASA engineers in metric-calibrated labs on one side and L"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of a metric ruler beside a foot-long tape measure on a workbench, hig"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a conference table where NASA and Lockheed Martin teams sit "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An illustration of two orbital trajectory charts overlapping, one in kilometers "
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scale model of the Mars Climate Orbiter on a table, with a weight label showin"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of the orbiter suspended in a mock‑up chamber, a digital readout dis"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic scene of the orbiter's main engine igniting, thrusting 640 N, while s"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of the spacecraft in deep space with bright solar arrays unfurled, a"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scientific illustration of the orbiter's instruments scanning the Martian surf"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic vista of the orbiter's radar mapping the polar ice caps, with transl"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber view of the empty mission control room at night, red warning lights fla"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An artistic rendering of mismatched unit symbols (meters vs. feet) colliding and"
+      }
+    ],
+    "image_queries_done": [
+      "lost Mars probe",
+      "Mars climate orbiter spacecraft",
+      "engineering unit error",
+      "unit mismatch",
+      "orbit insertion measurement",
+      "spacecraft weight 638 kg",
+      "rocket engine thrust 640 newtons",
+      "Mars water distribution map",
+      "communication blackout space",
+      "failure cause unit",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "audio/1091_rap_v2.mp3",
+    "timing_path_v2": "audio/1091_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NASA/JPL/Corby Waste",
+        "license": "Public domain",
+        "title": "Mars Climate Orbiter 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NASA/JPL/Corby Waste",
+        "license": "Public domain",
+        "title": "2001 mars odyssey wizja.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2001_mars_odyssey_wizja.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NASA JPL",
+        "license": "Public domain",
+        "title": "M98patch.png",
+        "page": "https://commons.wikimedia.org/wiki/File:M98patch.png",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1091_미국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1091_미국_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/1091_미국.mp4",
+    "youtube_id": "ndkDcqkuG2k",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-27T12:48:12.157324+09:00"
   }
 ]
