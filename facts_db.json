@@ -132406,8 +132406,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 9개 / 자료 Wikipedia 및 미 해군·정부 자료",
     "confidence": "source",
     "created_at": "2026-12-27T09:27:17.144711+00:00",
-    "narration": "1945년 7월 30일 자정 직후, 미국 순양함 인디애나폴리스호가 일본 잠수함 I-58이 쏜 어뢰 두 발을 맞았습니다. 이 배는 며칠 전 원자폭탄 리틀 보이의 부품을 티니안 섬에 내려놓고 돌아오는 길이었습니다. 승조원 1,196명을 태운 배는 약 12분 만에 가라앉았습니다. 구명조끼나 뗏목이 있는 사람은 일부였고, 800여 명이 그대로 바다에 떠 있었습니다. 그런데 배가 도착하지 않았다는 사실을 아무도 문제 삼지 않았고, 수색대도 나가지 않았습니다. 4일째인 8월 2일 오후, 순찰하던 해군 초계기가 우연히 기름띠를 보고 바다 위의 생존자들을 발견했습니다. 생존자들은 물과 식량 없이 나흘 동안 상어와 탈수에 시달렸습니다. 끝내 구조된 사람은 316명이었습니다. 미국 해군 역사상 단일 함선에서 가장 많은 목숨을 잃은 사고로 기록됩니다.",
-    "status": "scripted",
+    "narration": "1945년 7월 30일 자정 직후, 미국 순양함 인디애나폴리스호가 일본 잠수함 I-58이 쏜 어뢰 두 발을 맞았습니다. 이 배는 며칠 전 원자폭탄 리틀 보이의 부품을 티니안 섬에 내려놓고 돌아오는 길이었습니다. 승조원 1,196명을 태운 배는 약 12분 만에 가라앉았습니다. 구명조끼나 뗏목이 있는 사람은 일부였고, 800여 명이 그대로 바다에 떠 있었습니다. 그런데 배가 도착하지 않았다는 사실을 아무도 문제 삼지 않았고, 수색대도 나가지 않았습니다. 4일째인 8월 2일 오후, 순찰하던 해군 초계기가 우연히 기름띠를 보고 바다 위의 생존자들을 발견했습니다. 생존자들은 물과 식량 없이 나흘 동안 상어와 탈수에 시달렸습니다. 끝내 구조된 사람은 316명이었습니다. 미국 해군 역사상 단일 함선에서 가장 많은 목숨을 잃은 사고로 기록됩니다. 사건 파일, 서른한 번째 기록이었습니다. 다음 기록은 “항모에서 날아간 폭격기 16대”입니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -132467,7 +132467,205 @@
       "PV-1 Ventura",
       "Little Boy atomic bomb"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 31,
+    "series_base": "1945년 7월 30일 자정 직후, 미국 순양함 인디애나폴리스호가 일본 잠수함 I-58이 쏜 어뢰 두 발을 맞았습니다. 이 배는 며칠 전 원자폭탄 리틀 보이의 부품을 티니안 섬에 내려놓고 돌아오는 길이었습니다. 승조원 1,196명을 태운 배는 약 12분 만에 가라앉았습니다. 구명조끼나 뗏목이 있는 사람은 일부였고, 800여 명이 그대로 바다에 떠 있었습니다. 그런데 배가 도착하지 않았다는 사실을 아무도 문제 삼지 않았고, 수색대도 나가지 않았습니다. 4일째인 8월 2일 오후, 순찰하던 해군 초계기가 우연히 기름띠를 보고 바다 위의 생존자들을 발견했습니다. 생존자들은 물과 식량 없이 나흘 동안 상어와 탈수에 시달렸습니다. 끝내 구조된 사람은 316명이었습니다. 미국 해군 역사상 단일 함선에서 가장 많은 목숨을 잃은 사고로 기록됩니다.",
+    "series_next": "항모에서 날아간 폭격기 16대",
+    "series_stamped": true,
+    "cta_text": "다음 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1093_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1093_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A night view of the USS Indianapolis cruiser illuminated by distant stars, torpedo wakes streaking toward its hull in the Pacific Ocean, 1945, seen from a low angle over the water.",
+      "The USS Indianapolis listing heavily after impact, with smoke billowing from its deck, silhouetted against a dark sky, viewed from a side perspective near the horizon.",
+      "A distant view of the torpedo explosion rippling the sea surface near the USS Indianapolis, with bright fireballs and shattered water, night of July 30, 1945.",
+      "A small cargo boat unloading components of the Little Boy atomic bomb onto a tropical island shore, early morning light, 1945, seen from a high aerial viewpoint.",
+      "The USS Indianapolis sinking rapidly, a massive plume of water and debris rising, the ship disappearing beneath the waves within minutes, captured from a wide oceanic perspective.",
+      "A panoramic scene of the ocean where the USS Indianapolis vanished, with only faint outlines of the sinking hull and scattered debris visible on the surface.",
+      "Survivors clinging to makeshift rafts and floating debris, a handful wearing life jackets, while the majority drift helplessly in the dark sea, viewed from a distant overhead angle.",
+      "An empty, calm sea under a cloudy sky where the USS Indianapolis should have arrived, with no rescue vessels in sight, emphasizing the silence of the missing ship.",
+      "A wide shot of the same quiet ocean horizon, showing the absence of any search boats or aircraft, underscoring the lack of rescue effort.",
+      "A navy patrol aircraft flying low over the ocean, its spotlight catching a thin oil sheen on the water, revealing scattered survivors in the distance, August 2, 1945.",
+      "The same patrol plane from a side angle, its crew spotting the glimmering oil trail and the tiny silhouettes of men on rafts amidst the sea.",
+      "A bleak scene of exhausted survivors on makeshift rafts, sunken faces, surrounded by sharks circling, with a desolate sky indicating four days without food or water.",
+      "A solemn rescue scene with a navy ship pulling 316 emaciated survivors aboard, their faces weary, set against a sunrise over the Pacific.",
+      "A solemn memorial plaque in a navy museum displaying the USS Indianapolis tragedy, with a single candle lit, evoking the highest loss of life on a single ship.",
+      "An archival naval file spread on a wooden table, showing the 30th incident report entry, aged paper and ink, with a faint background of ship schematics.",
+      "A dramatic illustration of sixteen B-24 bombers taking off from an aircraft carrier deck, clouds of smoke, and the carrier's deck bustling with activity, representing the next record."
+    ],
+    "ai_prompts_done": [
+      "A night view of the USS Indianapolis cruiser illuminated by distant stars, torpedo wakes streaking toward its hull in the Pacific Ocean, 1945, seen from a low angle over the water.",
+      "The USS Indianapolis listing heavily after impact, with smoke billowing from its deck, silhouetted against a dark sky, viewed from a side perspective near the horizon.",
+      "A distant view of the torpedo explosion rippling the sea surface near the USS Indianapolis, with bright fireballs and shattered water, night of July 30, 1945.",
+      "A small cargo boat unloading components of the Little Boy atomic bomb onto a tropical island shore, early morning light, 1945, seen from a high aerial viewpoint.",
+      "The USS Indianapolis sinking rapidly, a massive plume of water and debris rising, the ship disappearing beneath the waves within minutes, captured from a wide oceanic perspective.",
+      "A panoramic scene of the ocean where the USS Indianapolis vanished, with only faint outlines of the sinking hull and scattered debris visible on the surface.",
+      "Survivors clinging to makeshift rafts and floating debris, a handful wearing life jackets, while the majority drift helplessly in the dark sea, viewed from a distant overhead angle.",
+      "An empty, calm sea under a cloudy sky where the USS Indianapolis should have arrived, with no rescue vessels in sight, emphasizing the silence of the missing ship.",
+      "A wide shot of the same quiet ocean horizon, showing the absence of any search boats or aircraft, underscoring the lack of rescue effort.",
+      "A navy patrol aircraft flying low over the ocean, its spotlight catching a thin oil sheen on the water, revealing scattered survivors in the distance, August 2, 1945.",
+      "The same patrol plane from a side angle, its crew spotting the glimmering oil trail and the tiny silhouettes of men on rafts amidst the sea.",
+      "A bleak scene of exhausted survivors on makeshift rafts, sunken faces, surrounded by sharks circling, with a desolate sky indicating four days without food or water.",
+      "A solemn rescue scene with a navy ship pulling 316 emaciated survivors aboard, their faces weary, set against a sunrise over the Pacific.",
+      "A solemn memorial plaque in a navy museum displaying the USS Indianapolis tragedy, with a single candle lit, evoking the highest loss of life on a single ship.",
+      "An archival naval file spread on a wooden table, showing the 30th incident report entry, aged paper and ink, with a faint background of ship schematics.",
+      "A dramatic illustration of sixteen B-24 bombers taking off from an aircraft carrier deck, clouds of smoke, and the carrier's deck bustling with activity, representing the next record."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A night view of the USS Indianapolis cruiser illuminated by distant stars, torpe"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The USS Indianapolis listing heavily after impact, with smoke billowing from its"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of the torpedo explosion rippling the sea surface near the USS In"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A small cargo boat unloading components of the Little Boy atomic bomb onto a tro"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The USS Indianapolis sinking rapidly, a massive plume of water and debris rising"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic scene of the ocean where the USS Indianapolis vanished, with only fa"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Survivors clinging to makeshift rafts and floating debris, a handful wearing lif"
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An empty, calm sea under a cloudy sky where the USS Indianapolis should have arr"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide shot of the same quiet ocean horizon, showing the absence of any search b"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A navy patrol aircraft flying low over the ocean, its spotlight catching a thin "
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same patrol plane from a side angle, its crew spotting the glimmering oil tr"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bleak scene of exhausted survivors on makeshift rafts, sunken faces, surrounde"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn rescue scene with a navy ship pulling 316 emaciated survivors aboard, t"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A solemn memorial plaque in a navy museum displaying the USS Indianapolis traged"
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An archival naval file spread on a wooden table, showing the 30th incident repor"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic illustration of sixteen B-24 bombers taking off from an aircraft carr"
+      }
+    ],
+    "image_queries_done": [
+      "USS Indianapolis CA-35",
+      "USS Indianapolis 1945",
+      "Mare Island Navy Yard",
+      "Tinian island 1945",
+      "Japanese submarine I-58",
+      "Indianapolis survivors rescued",
+      "PBY Catalina rescue 1945",
+      "Guam 1945 harbor",
+      "Charles B. McVay III",
+      "heavy cruiser Portland class",
+      "US Navy life raft 1945",
+      "Leyte Gulf 1945",
+      "Pacific Ocean sunset",
+      "Indianapolis crew 1945",
+      "PV-1 Ventura",
+      "Little Boy atomic bomb"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "USS Indianapolis (CA-35) underway at sea on 27 September 1939 (80-G-425615).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_underway_at_sea_on_27_September_1939_(80-G-425615).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Public domain / CC0",
+        "license": "Public domain",
+        "title": "Atombombe Little Boy.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Atombombe_Little_Boy.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Public domain / CC0",
+        "license": "Public domain",
+        "title": "USS Indianapolis-survivors on Guam.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:USS_Indianapolis-survivors_on_Guam.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1093_미국.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1093_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "d9ZrX8gZoJw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-27T18:54:30.400767+09:00"
   },
   {
     "country": "미국",
@@ -132483,8 +132681,8 @@
     "verify_note": "품질 파이프라인: 손수 대조한 사실 9개 / 자료 Wikipedia 및 미 해군·정부 자료",
     "confidence": "source",
     "created_at": "2026-12-27T09:27:17.144711+00:00",
-    "narration": "1942년 4월 18일 아침, 일본 본토에서 약 650마일 떨어진 바다에서 항공모함 호닛호가 일본 감시선에 발각됐습니다. 계획대로면 더 가까이 다가가 띄워야 했지만, 지체할 시간이 없었습니다. 육군 B-25 폭격기 16대가 흔들리는 갑판에서 차례로 날아올랐습니다. 한 대에 5명씩, 모두 80명이 탔고 호위 전투기는 없었습니다. 이륙에 쓸 수 있는 갑판은 약 467피트뿐이었습니다. 폭격기들은 도쿄, 요코하마, 요코스카, 나고야, 고베를 폭격했습니다. 연료가 모자라 폭격기 16대는 모두 돌아오지 못했고, 대부분 중국 쪽에 불시착하거나 탈출했습니다. 80명 가운데 71명이 살아남았습니다. 피해는 크지 않았지만, 진주만 이후 넉 달 만의 반격이라 미국의 사기를 크게 끌어올렸습니다.",
-    "status": "scripted",
+    "narration": "1942년 4월 18일 아침, 일본 본토에서 약 650마일 떨어진 바다에서 항공모함 호닛호가 일본 감시선에 발각됐습니다. 계획대로면 더 가까이 다가가 띄워야 했지만, 지체할 시간이 없었습니다. 육군 B-25 폭격기 16대가 흔들리는 갑판에서 차례로 날아올랐습니다. 한 대에 5명씩, 모두 80명이 탔고 호위 전투기는 없었습니다. 이륙에 쓸 수 있는 갑판은 약 467피트뿐이었습니다. 폭격기들은 도쿄, 요코하마, 요코스카, 나고야, 고베를 폭격했습니다. 연료가 모자라 폭격기 16대는 모두 돌아오지 못했고, 대부분 중국 쪽에 불시착하거나 탈출했습니다. 80명 가운데 71명이 살아남았습니다. 피해는 크지 않았지만, 진주만 이후 넉 달 만의 반격이라 미국의 사기를 크게 끌어올렸습니다. 사건 파일, 서른두 번째 기록이었습니다. 다음 기록도 이어집니다.",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -132544,6 +132742,203 @@
       "Halsey Mitscher Hornet",
       "B-25B bomber"
     ],
-    "scene_count": 16
+    "scene_count": 16,
+    "series_no": 32,
+    "series_base": "1942년 4월 18일 아침, 일본 본토에서 약 650마일 떨어진 바다에서 항공모함 호닛호가 일본 감시선에 발각됐습니다. 계획대로면 더 가까이 다가가 띄워야 했지만, 지체할 시간이 없었습니다. 육군 B-25 폭격기 16대가 흔들리는 갑판에서 차례로 날아올랐습니다. 한 대에 5명씩, 모두 80명이 탔고 호위 전투기는 없었습니다. 이륙에 쓸 수 있는 갑판은 약 467피트뿐이었습니다. 폭격기들은 도쿄, 요코하마, 요코스카, 나고야, 고베를 폭격했습니다. 연료가 모자라 폭격기 16대는 모두 돌아오지 못했고, 대부분 중국 쪽에 불시착하거나 탈출했습니다. 80명 가운데 71명이 살아남았습니다. 피해는 크지 않았지만, 진주만 이후 넉 달 만의 반격이라 미국의 사기를 크게 끌어올렸습니다.",
+    "series_stamped": true,
+    "cta_text": "다음 사건 기록도 이어집니다",
+    "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1094_미국_v2.mp3",
+    "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1094_미국_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "ai_prompts": [
+      "A misty early morning Pacific Ocean scene in 1942, with the silhouette of the USS Hornet aircraft carrier spotted by a distant Japanese patrol boat on the horizon, viewed from a low angle.",
+      "A wide aerial view of the same 1942 Pacific dawn, showing the Hornet's dark hull emerging from the fog while a Japanese scout ship circles nearby, clouds scattered across the sky.",
+      "From the perspective of the Japanese patrol boat, the 1942 Hornet appears as a faint outline on the sea surface, with sunrise glint on the water and distant islands in the background.",
+      "The Hornet's flight deck crowded with crew hurriedly preparing for launch, seen from a side angle showing the cramped deck and looming clouds above, emphasizing urgency.",
+      "A top-down view of the Hornet's deck as crew scramble, with launch catapults ready and aircraft lined up, conveying the lack of time for closer approach.",
+      "Sixteen B-25 bombers taking off sequentially from the Hornet's short deck, captured from a rear perspective showing the planes lifting into the sunrise sky.",
+      "A distant view of the Hornet's deck with rows of B-25s, each carrying five crew members, highlighting the total of 80 personnel without any escort fighters overhead.",
+      "A close-up of the Hornet's limited 467‑foot runway, measured by a marked line on the deck, with a B-25 poised for takeoff against a cloudy backdrop.",
+      "An overhead shot of the Hornet's deck showing the 467‑foot length marked by painted numbers, with a bomber ready to launch amid swirling sea mist.",
+      "A map‑style illustration of Japan’s major cities—Tokyo, Yokohama, Yokosuka, Nagoya, Kobe—highlighted with smoke plumes indicating the B-25 bombing paths.",
+      "A dramatic scene of B-25 bombers low over the Chinese coastline, some crashing into fields while others eject, under a dusky sky, illustrating fuel shortage aftermath.",
+      "A wide landscape of Chinese terrain with wrecked B-25s scattered among rice paddies and mountains, smoke rising, showing the fate of the fuel‑starved aircraft.",
+      "A somber group of survivors gathered on a remote beach, 71 men standing amid wreckage, viewed from behind, with the ocean horizon at sunrise.",
+      "A panoramic view of a US Navy base with cheering sailors and flags, symbolizing the morale boost after the first major counter‑strike since Pearl Harbor.",
+      "An expansive crowd of American civilians and servicemen watching newsreel footage in a 1942 theater, their faces unseen, reflecting rising national spirit.",
+      "A dimly lit archival room with a wooden filing cabinet opened to a folder labeled \"Record 32\", dust motes floating, suggesting the continuation of the story."
+    ],
+    "ai_prompts_done": [
+      "A misty early morning Pacific Ocean scene in 1942, with the silhouette of the USS Hornet aircraft carrier spotted by a distant Japanese patrol boat on the horizon, viewed from a low angle.",
+      "A wide aerial view of the same 1942 Pacific dawn, showing the Hornet's dark hull emerging from the fog while a Japanese scout ship circles nearby, clouds scattered across the sky.",
+      "From the perspective of the Japanese patrol boat, the 1942 Hornet appears as a faint outline on the sea surface, with sunrise glint on the water and distant islands in the background.",
+      "The Hornet's flight deck crowded with crew hurriedly preparing for launch, seen from a side angle showing the cramped deck and looming clouds above, emphasizing urgency.",
+      "A top-down view of the Hornet's deck as crew scramble, with launch catapults ready and aircraft lined up, conveying the lack of time for closer approach.",
+      "Sixteen B-25 bombers taking off sequentially from the Hornet's short deck, captured from a rear perspective showing the planes lifting into the sunrise sky.",
+      "A distant view of the Hornet's deck with rows of B-25s, each carrying five crew members, highlighting the total of 80 personnel without any escort fighters overhead.",
+      "A close-up of the Hornet's limited 467‑foot runway, measured by a marked line on the deck, with a B-25 poised for takeoff against a cloudy backdrop.",
+      "An overhead shot of the Hornet's deck showing the 467‑foot length marked by painted numbers, with a bomber ready to launch amid swirling sea mist.",
+      "A map‑style illustration of Japan’s major cities—Tokyo, Yokohama, Yokosuka, Nagoya, Kobe—highlighted with smoke plumes indicating the B-25 bombing paths.",
+      "A dramatic scene of B-25 bombers low over the Chinese coastline, some crashing into fields while others eject, under a dusky sky, illustrating fuel shortage aftermath.",
+      "A wide landscape of Chinese terrain with wrecked B-25s scattered among rice paddies and mountains, smoke rising, showing the fate of the fuel‑starved aircraft.",
+      "A somber group of survivors gathered on a remote beach, 71 men standing amid wreckage, viewed from behind, with the ocean horizon at sunrise.",
+      "A panoramic view of a US Navy base with cheering sailors and flags, symbolizing the morale boost after the first major counter‑strike since Pearl Harbor.",
+      "An expansive crowd of American civilians and servicemen watching newsreel footage in a 1942 theater, their faces unseen, reflecting rising national spirit.",
+      "A dimly lit archival room with a wooden filing cabinet opened to a folder labeled \"Record 32\", dust motes floating, suggesting the continuation of the story."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A misty early morning Pacific Ocean scene in 1942, with the silhouette of the US"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide aerial view of the same 1942 Pacific dawn, showing the Hornet's dark hull"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "From the perspective of the Japanese patrol boat, the 1942 Hornet appears as a f"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The Hornet's flight deck crowded with crew hurriedly preparing for launch, seen "
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A top-down view of the Hornet's deck as crew scramble, with launch catapults rea"
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Sixteen B-25 bombers taking off sequentially from the Hornet's short deck, captu"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A distant view of the Hornet's deck with rows of B-25s, each carrying five crew "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close-up of the Hornet's limited 467‑foot runway, measured by a marked line on"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An overhead shot of the Hornet's deck showing the 467‑foot length marked by pain"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A map‑style illustration of Japan’s major cities—Tokyo, Yokohama, Yokosuka, Nago"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic scene of B-25 bombers low over the Chinese coastline, some crashing i"
+      },
+      {
+        "scene": 12,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A wide landscape of Chinese terrain with wrecked B-25s scattered among rice padd"
+      },
+      {
+        "scene": 13,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A somber group of survivors gathered on a remote beach, 71 men standing amid wre"
+      },
+      {
+        "scene": 14,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of a US Navy base with cheering sailors and flags, symbolizing "
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An expansive crowd of American civilians and servicemen watching newsreel footag"
+      },
+      {
+        "scene": 16,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dimly lit archival room with a wooden filing cabinet opened to a folder labele"
+      }
+    ],
+    "image_queries_done": [
+      "Doolittle Raid",
+      "USS Hornet CV-8",
+      "B-25 Mitchell takeoff Hornet",
+      "Jimmy Doolittle",
+      "Doolittle Raiders",
+      "B-25 flight deck 1942",
+      "Tokyo 1942",
+      "Task Force 16 1942",
+      "Nitto Maru patrol boat",
+      "USS Enterprise CV-6 1942",
+      "B-25 crash China 1942",
+      "Yokosuka naval base",
+      "Nagoya 1942",
+      "Kobe 1942",
+      "Halsey Mitscher Hornet",
+      "B-25B bomber"
+    ],
+    "image_source": "commons",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Anonymous Unknown author",
+        "license": "Public domain",
+        "title": "B-25 bomber by James Doolittle took off from the USS Hornet for Doolittle Raid in 1942.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:B-25_bomber_by_James_Doolittle_took_off_from_the_USS_Hornet_for_Doolittle_Raid_in_1942.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "USAAF",
+        "license": "Public domain",
+        "title": "060217-F-1234P-002 Doolittle Raid Crew 15.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:060217-F-1234P-002_Doolittle_Raid_Crew_15.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "USAAF",
+        "license": "Public domain",
+        "title": "060217-F-1234P-003 Doolittle Raid Crew 14.png",
+        "page": "https://commons.wikimedia.org/wiki/File:060217-F-1234P-003_Doolittle_Raid_Crew_14.png",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1094_미국.srt",
+    "bgm_mood_used": "tension_high",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1094_미국.mp4",
+    "status_v6": "video_done",
+    "youtube_id": "VvUi_rN8aWc",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-27T18:56:12.274926+09:00"
   }
 ]
