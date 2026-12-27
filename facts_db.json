@@ -131793,5 +131793,143 @@
     "youtube_id": "eLhr9XDQCUs",
     "thumb_ok": true,
     "uploaded_at": "2026-12-27T12:31:13.448199+09:00"
+  },
+  {
+    "country": "미국",
+    "topic": "화성 기후 궤도선",
+    "theme": "문화",
+    "hook": "1999년 9월 23일, 화성 궤도에 들어가던 탐사선이 교신이 끊긴 채 영영 사라졌습니다.",
+    "twist": "궤도 삽입을 위해 640 N(140 lbf)의 추력을 제공하는 LEROS 1B 메인 엔진을 탑재했습니다.",
+    "body": "1999년 9월 23일, 궤도 삽입 중 통신이 영구적으로 끊기면서 탐사는 실패했습니다. 실패 원인은 NASA가 사용한 SI 단위와 로키드 마틴이 사용한 미국 관습 단위 사이의 측정 불일치였습니다. 궤도 삽입을 위해 640 N(140 lbf)의 추력을 제공하는 LEROS 1B 메인 엔진을 탑재했습니다. 우주선은 2.1 m 높이, 1.6 m 너비, 2.0 m 깊이의 버스를 가지고 있었습니다. 자세 제어는 22 N 추력의 4개 트러스터와 0.9 N 추력의 4개 트러스터, 그리고 3개의 반작용 휠을 이용했습니다.",
+    "caveat": "단위 혼동이 모든 우주 임무에 동일하게 적용된다고 일반화; NASA와 로키드 마틴의 책임을 과도하게 비난",
+    "wiki_title": "Mars Climate Orbiter",
+    "source_url": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+    "source_excerpt": "The Mars Climate Orbiter (formerly the Mars Surveyor '98 Orbiter) was a robotic space probe launched by NASA on December 11, 1998, to study the Martian climate, Martian atmosphere, and surface changes and to act as the communications relay in the Mars Surveyor '98 program for Mars Polar Lander. Howe",
+    "verify_note": "품질 파이프라인: 위키 인용구 대조 통과 사실 11개 / 자료 Mars Climate Orbiter",
+    "confidence": "source",
+    "created_at": "2026-12-12T07:38:13+00:00",
+    "narration": "천구백구십구년 구월 이십삼일, 화성에 다가가던 탐사선이 사라졌어.\n궤도에 들어가던 순간, 교신이 그대로 끊어졌어.\n나사가 쏘아 올린 화성 기후 궤도선이었어.\n화성의 날씨와 기후를 살피는 게 일이었어.\n실패의 원인은 거창하지 않았어, 바로 단위였어.\n숫자가 아니라, 숫자 옆의 말이 문제였어.\n나사는 미터법 에스아이 단위를 썼고,\n록히드 마틴은 미국 관습 단위를 쓰고 있었고.\n두 쪽 측정값이 어긋난 채로 궤도에 닿았어.\n그 차이를 모른 채로 곧장 들어갔어.\n탐사선 무게는 육백삼십팔 킬로그램이야.\n파운드로 읽으면 천사백칠, 같은 무게의 다른 숫자이야.\n주 엔진은 육백사십 뉴턴 추력을 뿜었어.\n태양 전지는 평균 오백 와트를 얻었어.\n맡은 일은 화성의 물이 어디 있나 밝히는 거였어.\n얼음과 물 분포를 지도로 그리는 게 목표였어.\n그러나 궤도에 들어가던 그 순간, 통신이 끊겼어.\n영영 돌아오지 않았고, 임무는 막을 내렸어.\n원인은 한 줄, 측정 단위의 불일치였어.\n작은 단위 하나가 우주선을 날려 버렸어.",
+    "status": "scripted",
+    "curate_top": true,
+    "quality": true,
+    "quality_id": 48,
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "단위 때문에 사라진",
+    "title_line2": "랩으로 듣는 이야기",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "화성 탐사선 *실종*"
+      },
+      {
+        "s": 5,
+        "text": "범인은 *단위*"
+      },
+      {
+        "s": 13,
+        "text": "추력 *640뉴턴*"
+      },
+      {
+        "s": 19,
+        "text": "단위 *불일치*"
+      }
+    ],
+    "image_queries": [
+      "lost Mars probe",
+      "Mars climate orbiter spacecraft",
+      "engineering unit error",
+      "unit mismatch",
+      "orbit insertion measurement",
+      "spacecraft weight 638 kg",
+      "rocket engine thrust 640 newtons",
+      "Mars water distribution map",
+      "communication blackout space",
+      "failure cause unit",
+      "품질 파이프라인: 위키 인용구",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline"
+    ],
+    "scene_count": 16,
+    "hashtags": [
+      "화성기후궤도선",
+      "NASA",
+      "록히드마틴",
+      "단위불일치",
+      "1999년9월23일"
+    ],
+    "narration_user_edited": true,
+    "ai_prompts": [
+      "A distant view of the dark Martian horizon at dusk with a faint, ghostly spacecraft silhouette fading into the sky, emphasizing loss of contact.",
+      "An overhead perspective of the empty Martian orbit showing a lone probe drifting away from the planet, its antenna trailing into darkness.",
+      "A wide-angle shot of the Martian surface below a silent, motionless spacecraft, the planet's thin atmosphere swirling around it.",
+      "A futuristic NASA control room filled with large screens displaying a red error symbol, while engineers stare at empty data graphs.",
+      "A split-scene showing NASA engineers in metric-calibrated labs on one side and Lockheed Martin technicians with imperial measuring tapes on the other.",
+      "A close-up of a metric ruler beside a foot-long tape measure on a workbench, highlighting the contrast between SI and US customary units.",
+      "A panoramic view of a conference table where NASA and Lockheed Martin teams sit opposite each other, their laptops displaying mismatched unit tables.",
+      "An illustration of two orbital trajectory charts overlapping, one in kilometers and one in miles, misaligned as they converge on Mars.",
+      "A scale model of the Mars Climate Orbiter on a table, with a weight label showing both 638 kg and 1,407 lb, illuminated by soft studio lighting.",
+      "A side view of the orbiter suspended in a mock‑up chamber, a digital readout displaying its mass in both metric and imperial units.",
+      "A dramatic scene of the orbiter's main engine igniting, thrusting 640 N, while solar panels glint under a simulated sun, casting long shadows.",
+      "A wide shot of the spacecraft in deep space with bright solar arrays unfurled, a faint 500 W power indicator hovering nearby.",
+      "A scientific illustration of the orbiter's instruments scanning the Martian surface, highlighting water vapor signatures in blue tones.",
+      "A panoramic vista of the orbiter's radar mapping the polar ice caps, with translucent water distribution maps overlaying the terrain.",
+      "A somber view of the empty mission control room at night, red warning lights flashing as the communication link is permanently lost.",
+      "An artistic rendering of mismatched unit symbols (meters vs. feet) colliding and shattering, symbolizing the fatal measurement error."
+    ],
+    "ai_prompts_done": [
+      "A distant view of the dark Martian horizon at dusk with a faint, ghostly spacecraft silhouette fading into the sky, emphasizing loss of contact.",
+      "An overhead perspective of the empty Martian orbit showing a lone probe drifting away from the planet, its antenna trailing into darkness.",
+      "A wide-angle shot of the Martian surface below a silent, motionless spacecraft, the planet's thin atmosphere swirling around it.",
+      "A futuristic NASA control room filled with large screens displaying a red error symbol, while engineers stare at empty data graphs.",
+      "A split-scene showing NASA engineers in metric-calibrated labs on one side and Lockheed Martin technicians with imperial measuring tapes on the other.",
+      "A close-up of a metric ruler beside a foot-long tape measure on a workbench, highlighting the contrast between SI and US customary units.",
+      "A panoramic view of a conference table where NASA and Lockheed Martin teams sit opposite each other, their laptops displaying mismatched unit tables.",
+      "An illustration of two orbital trajectory charts overlapping, one in kilometers and one in miles, misaligned as they converge on Mars.",
+      "A scale model of the Mars Climate Orbiter on a table, with a weight label showing both 638 kg and 1,407 lb, illuminated by soft studio lighting.",
+      "A side view of the orbiter suspended in a mock‑up chamber, a digital readout displaying its mass in both metric and imperial units.",
+      "A dramatic scene of the orbiter's main engine igniting, thrusting 640 N, while solar panels glint under a simulated sun, casting long shadows.",
+      "A wide shot of the spacecraft in deep space with bright solar arrays unfurled, a faint 500 W power indicator hovering nearby.",
+      "A scientific illustration of the orbiter's instruments scanning the Martian surface, highlighting water vapor signatures in blue tones.",
+      "A panoramic vista of the orbiter's radar mapping the polar ice caps, with translucent water distribution maps overlaying the terrain.",
+      "A somber view of the empty mission control room at night, red warning lights flashing as the communication link is permanently lost.",
+      "An artistic rendering of mismatched unit symbols (meters vs. feet) colliding and shattering, symbolizing the fatal measurement error."
+    ],
+    "narration_original": "1999년 9월 23일, 화성 궤도에 들어가던 탐사선이 교신이 끊긴 채 영영 사라졌습니다. NASA의 화성 기후 궤도선이었습니다. 실패의 원인은 단위였습니다. NASA는 미터법 기준의 SI 단위를 썼고, 록히드 마틴은 미국 관습 단위를 썼습니다. 두 쪽의 측정값이 맞지 않은 채로 궤도 삽입에 들어간 것입니다. 우주선의 무게는 638kg, 1,407파운드였습니다. 궤도 삽입에는 640뉴턴 추력의 주 엔진을 썼고, 전력은 태양 전지로 평균 500와트를 공급했습니다. 주요 과학 목표 중 하나는 화성의 물 분포를 파악하는 것이었습니다. 하지만 이 임무는 궤도 삽입 중 통신이 영구적으로 끊기면서 실패했습니다. 측정 단위의 불일치가 실패의 원인이었습니다.",
+    "rap": true,
+    "rap_of": 1045,
+    "review_ok": true,
+    "rap_voices": [
+      "M3",
+      "M3",
+      "M3",
+      "M3",
+      "F2",
+      "F2",
+      "F2",
+      "F2",
+      "M3",
+      "M3",
+      "M3",
+      "M3",
+      "F2",
+      "F2",
+      "F2",
+      "F2",
+      "M3",
+      "M3",
+      "M3",
+      "M3"
+    ]
   }
 ]
