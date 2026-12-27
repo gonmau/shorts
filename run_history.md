@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-26 21:18:32 (KST) · 기록 2897건 · 소재 1090개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-27 18:56:23 (KST) · 기록 2898건 · 소재 1095개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 96 | 25 | 10시간 15분 |
-| 쇼츠 | 201 | 13 | 12시간 17분 |
+| 쇼츠 | 202 | 13 | 12시간 17분 |
 | 코드업데이트 | 171 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-27
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 18:56 | Actions | 쇼츠 | culture-shorts-pipeline #215 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/52088101877 |
 
 ### 2026-12-26
 
@@ -788,97 +794,3 @@
 | 10:16 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 6초 |  |
 | 10:15 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 23초 |  |
 | 10:04 | PC | trend_research | trend_research.py --yt 세계 역사, 이색 기록, 핫 --days 30 --reddit todayilearned,travel,Damnthatsinteresting --wiki --analyze --max-units 3000 | ✅ | 24초 |  |
-
-### 2026-11-27
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 22:49 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 5초 |  |
-| 22:37 | PC | upload_to_youtube | upload_to_youtube.py --indexes 747 --daily-max 20 | ✅ | 2분 23초 |  |
-| 22:34 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 747 | ✅ | 1초 |  |
-| 22:31 | PC | rap_short | rap_short.py beat --index 747 --bpm 92 --style auto | ✅ | 5초 |  |
-| 22:31 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 747 | ✅ | 1초 |  |
-| 22:31 | PC | build_video | build_video.py --index 747 --channel gonmauY --handle @gonmauY | ✅ | 9분 5초 |  |
-| 22:22 | PC | rap_short | rap_short.py flow --index 747 --bpm 92 | ✅ | 1분 24초 |  |
-| 22:20 | PC | fetch_images | fetch_images.py --index 747 | ✅ | 43초 |  |
-| 22:20 | PC | rap_short | rap_short.py make --index 659 | ✅ | 6초 |  |
-| 22:18 | PC | rap_short | rap_short.py make --index 659 | ✅ | 12초 |  |
-| 22:17 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 3초 |  |
-| 22:14 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, rap_short.py) | ✅ |  |  |
-| 22:12 | PC | rap_short | rap_short.py beat --index 745 --bpm 92 --style trap | ✅ | 5초 |  |
-| 22:11 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 745 | ✅ | 1초 |  |
-| 22:11 | PC | build_video | build_video.py --index 745 --channel gonmauY --handle @gonmauY | ✅ | 6분 21초 |  |
-| 22:05 | PC | rap_short | rap_short.py flow --index 745 --bpm 92 | ✅ | 51초 |  |
-| 22:04 | PC | fetch_images | fetch_images.py --index 745 | ✅ | 51초 |  |
-| 22:03 | PC | rap_short | rap_short.py make --index 658 | ✅ | 6초 |  |
-| 22:02 | PC | 코드업데이트 | gonmau/shorts: 2개 (img_cache.py, rap_short.py) | ✅ |  |  |
-| 21:58 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, rap_short.py) | ✅ |  |  |
-| 21:55 | PC | rap_short | rap_short.py beat --index 744 --bpm 92 | ✅ | 3초 |  |
-| 21:55 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 744 | ✅ | 1초 |  |
-| 21:55 | PC | build_video | build_video.py --index 744 --channel gonmauY --handle @gonmauY | ✅ | 4분 46초 |  |
-| 21:50 | PC | rap_short | rap_short.py flow --index 744 --bpm 92 | ✅ | 42초 |  |
-| 21:49 | PC | fetch_images | fetch_images.py --index 744 | ✅ | 51초 |  |
-| 21:48 | PC | rap_short | rap_short.py make --index 658 | ✅ | 12초 |  |
-| 13:32 | PC | upload_to_youtube | upload_to_youtube.py --indexes 743 | ✅ | 11초 |  |
-| 13:32 | PC | rap_short | rap_short.py beat --index 743 --bpm 102 | ✅ | 4초 |  |
-| 13:32 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 743 | ✅ | 1초 |  |
-| 13:32 | PC | build_video | build_video.py --index 743 --channel gonmauY --handle @gonmauY | ✅ | 5분 33초 |  |
-| 13:26 | PC | rap_short | rap_short.py flow --index 743 --bpm 102 | ✅ | 47초 |  |
-| 13:26 | PC | fetch_images | fetch_images.py --index 743 | ✅ | 55초 |  |
-| 13:25 | PC | rap_short | rap_short.py make --index 658 | ✅ | 12초 |  |
-| 13:24 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 13:17 | PC | upload_to_youtube | upload_to_youtube.py --indexes 742 | ✅ | 17초 |  |
-| 13:17 | PC | rap_short | rap_short.py beat --index 742 --bpm 102 | ✅ | 5초 |  |
-| 13:17 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 742 | ✅ | 1초 |  |
-| 13:17 | PC | build_video | build_video.py --index 742 --channel gonmauY --handle @gonmauY | ✅ | 9분 29초 |  |
-| 13:07 | PC | rap_short | rap_short.py flow --index 742 --bpm 102 | ✅ | 1분 15초 |  |
-| 13:06 | PC | fetch_images | fetch_images.py --index 742 | ✅ | 45초 |  |
-| 13:05 | PC | rap_short | rap_short.py make --index 663 | ✅ | 19초 |  |
-| 13:05 | PC | 코드업데이트 | gonmau/shorts: 2개 (build_video.py, subtitles.py) | ✅ |  |  |
-| 13:00 | PC | 코드업데이트 | gonmau/shorts: 6개 (local_ui.py, pipeline_settings.py, playlist.py, rap_short.py, thumb_hook.py, upload_to_youtube.py) | ✅ |  |  |
-| 12:15 | PC | upload_to_youtube | upload_to_youtube.py --indexes 741 | ✅ | 11초 |  |
-| 12:15 | PC | rap_short | rap_short.py beat --index 741 --bpm 92 | ✅ | 4초 |  |
-| 12:15 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 741 | ✅ | 1초 |  |
-| 12:15 | PC | build_video | build_video.py --index 741 --channel gonmauY --handle @gonmauY | ✅ | 6분 49초 |  |
-| 12:08 | PC | rap_short | rap_short.py flow --index 741 --bpm 92 | ✅ | 52초 |  |
-| 12:07 | PC | fetch_images | fetch_images.py --index 741 | ✅ | 30초 |  |
-| 12:07 | PC | rap_short | rap_short.py make --index 527 | ✅ | 12초 |  |
-| 11:27 | PC | upload_to_youtube | upload_to_youtube.py --indexes 740 | ✅ | 13초 |  |
-| 11:27 | PC | rap_short | rap_short.py beat --index 740 --bpm 92 | ✅ | 4초 |  |
-| 11:27 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 740 | ✅ | 1초 |  |
-| 11:27 | PC | build_video | build_video.py --index 740 --channel gonmauY --handle @gonmauY | ✅ | 5분 53초 |  |
-| 11:21 | PC | rap_short | rap_short.py flow --index 740 --bpm 92 | ✅ | 49초 |  |
-| 11:20 | PC | fetch_images | fetch_images.py --index 740 | ✅ | 55초 |  |
-| 11:20 | PC | rap_short | rap_short.py make --index 658 | ✅ | 7초 |  |
-| 11:18 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 08:21 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 649 | ✅ | 1초 |  |
-| 08:21 | PC | build_video | build_video.py --index 649 --channel gonmauY --handle @gonmauY | ✅ | 8분 29초 |  |
-| 08:12 | PC | generate_tts | generate_tts.py --index 649 | ✅ | 2초 |  |
-| 08:12 | PC | generate_script | generate_script.py --extras-only --index 649 | ✅ | 1초 |  |
-| 08:12 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 08:12 | PC | redo_videos | redo_videos.py --indexes 649 | ✅ | 0초 |  |
-| 08:12 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 08:12 | PC | update_description | update_description.py --indexes 649 | ✅ | 3초 |  |
-| 08:12 | PC | -c | -c import os,requests;import fetch_images as F;from common import load_db,save_db;db=load_db();F.fetch_item(requests.Session(),os.environ['PIXABAY_API | ✅ | 1분 0초 |  |
-| 08:10 | PC | update_description | update_description.py --indexes 0 | ❌ failed | 2초 | 0: 유튜브에서 영상을 찾지 못함 (cD_h8nRRCrc) |
-| 08:10 | PC | fetch_images | fetch_images.py --index 0 --force | ✅ | 19초 |  |
-| 08:08 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 649 | ✅ | 0초 |  |
-| 08:08 | PC | build_video | build_video.py --index 649 --channel gonmauY --handle @gonmauY | ✅ | 1초 |  |
-| 08:08 | PC | generate_tts | generate_tts.py --index 649 | ✅ | 2초 |  |
-| 08:08 | PC | generate_script | generate_script.py --extras-only --index 649 | ✅ | 1초 |  |
-| 08:08 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 08:08 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 08:08 | PC | redo_videos | redo_videos.py --indexes 649 | ✅ | 0초 |  |
-| 08:06 | PC | fetch_images | fetch_images.py --limit 1 --start 0 --any | ✅ | 1분 2초 |  |
-| 08:05 | PC | generate_script | generate_script.py --extras-only --limit 1 --start 0 | ✅ | 3초 |  |
-| 08:04 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 08:04 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 08:04 | PC | redo_videos | redo_videos.py --indexes 649 | ✅ | 0초 |  |
-| 08:01 | PC | build_video | build_video.py --index 649 --channel gonmauY --handle @gonmauY | ✅ | 2초 |  |
-| 08:01 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 649 | ✅ | 0초 |  |
-| 08:01 | PC | generate_tts | generate_tts.py --index 649 | ✅ | 10초 |  |
-| 08:01 | PC | generate_script | generate_script.py --extras-only --index 649 | ✅ | 2초 |  |
-| 08:01 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 08:01 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 08:01 | PC | redo_videos | redo_videos.py --indexes 649 | ✅ | 0초 |  |
-| 07:49 | PC | 코드업데이트 | gonmau/shorts: 3개 (build_video.py, rap_short.py, subtitles.py) | ✅ |  |  |
