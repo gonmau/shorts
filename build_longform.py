@@ -462,7 +462,7 @@ def make_title(db, members, theme, custom):
     return base[:95]
 
 
-def make_description(db, members, durations, intro_len, title, extra=None):
+def make_description(db, members, durations, intro_len, title, extra=None, names=None):
     import common
     lines = []
     t = intro_len
@@ -470,7 +470,9 @@ def make_description(db, members, durations, intro_len, title, extra=None):
     for no, (idx, dur) in enumerate(zip(members, durations), start=1):
         it = db[idx]
         t1, t2 = (it.get("title_line1") or "", it.get("title_line2") or "")
-        if it.get("status") == "deep_part":          # 심층편: 챕터 이름은 소주제만 (나라 이름 반복 X)
+        if names and names.get(idx):                   # 직접 정한 챕터 이름(대본의 head)이 있으면 그대로
+            name = f"{no}. {names[idx]}"
+        elif it.get("status") == "deep_part":          # 심층편: 챕터 이름은 소주제만 (나라 이름 반복 X)
             name = f"{no}. {t1 or it.get('topic', '')}"
         else:
             name = f"{no}. {DISP(it.get('country', ''))} - {(t1 + ' ' + t2).strip() or it.get('topic', '')}"
@@ -960,7 +962,7 @@ def run_rich(args, db, lf_db, members):
             print(f"배경음악 합성: {' > '.join(m for _, _, m in tl)}", flush=True)
         except Exception as e_:
             print(f"배경음악 건너뜀: {type(e_).__name__}: {e_}", flush=True)
-    desc = make_description(db, members, durs, intro_len, title, extra=([(recap_start, "요약" if not IS_EN else "Recap")] if recap_start is not None else None))
+    desc = make_description(db, members, durs, intro_len, title, extra=([(recap_start, "요약" if not IS_EN else "Recap")] if recap_start is not None else None), names={i: str(recs[i].get("head") or "").strip() for i in members if recs.get(i) and str(recs[i].get("head") or "").strip()} if isinstance(recs, dict) else None)
     if clips_on:
         try:
             import longform_clips as LC

@@ -683,6 +683,7 @@ _ORD_START = re.compile(r"^\s*(하나|둘|셋|넷|다섯|여섯|일곱|여덟|�
 def _agenda_marks(text, n, dur, timing_path=None, sent_map=None):
     """소개 멘트에서 목차 항목('하나, …' 문장)의 [시작, 끝) 시각. 음성 타이밍 파일이 있으면 실제 문장 시간, 없으면 글자 수 비례.
     -> [(start, end)] * n"""
+    import build_video as B
     sents = [x.strip() for x in re.split(r"(?<=[.!?。！？])\s+", str(text or "").strip()) if x.strip()]
     lens = [max(1, len(re.sub(r"\s", "", x))) for x in sents]
     tot = float(sum(lens)) or 1.0
@@ -724,6 +725,7 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
     """목차형 인트로: 위쪽에 점이 순서대로 이어지고, 멘트가 소개하는 소재만 밝고 크게(대표 이미지+짧은 이름) 나온다.
     지난 소재는 작고 흐리게, 다음 소재는 작은 점으로만 보인다. 소개 시각은 실제 음성 문장 시간 기준.
     agenda = [{'label': 이름, 'img': PIL.Image}]"""
+    import build_video as B
     from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip
     audio = AudioFileClip(exact_audio(audio_path)) if audio_path and Path(audio_path).exists() else None
     n = len(agenda)

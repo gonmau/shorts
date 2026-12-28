@@ -97,9 +97,14 @@ def longform_kit(lid, out, work, clip):
     r = next(x for x in d if str(x["id"]) == str(lid))
     yid = r.get("youtube_id"); url = f"https://www.youtube.com/watch?v={yid}"
     title = r["title"]; mins = round(float(r.get("duration_sec") or 0) / 60)
-    intro = " ".join(re.split(r"(?<=[.!?])\s+", r.get("description", ""))[:2])
+    desc_ = r.get("description", "")
+    names_ = [m_.group(1).strip() for m_ in re.finditer(r"^\d\d:\d\d \d+\.\s*(.+)$", desc_, re.M)]
+    if names_:      # 설명란이 챕터 목록으로 시작하면 문장 대신 챕터 이름으로 소개 문구를 만든다
+        intro = "다룬 이야기\n" + "\n".join("· " + n_ for n_ in names_[:5])
+    else:
+        intro = " ".join(re.split(r"(?<=[.!?])\s+", desc_)[:2])
     post = f"{title}\n\n{intro}".strip()
-    while x_len(post) > 270 and " " in post: post = post.rsplit(" ", 1)[0]
+    while x_len(post) > 270 and " " in post: post = post.rsplit(" ", 1)[0].rstrip(" ·\n")
     reply = f"전체 영상({mins}분) ▶ {url}"
     ig = f"{title}\n\n{intro}\n\n전체 영상은 프로필 링크의 유튜브 {HANDLE} 에서 볼 수 있어요."
     vname = ""
