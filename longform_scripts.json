@@ -4587,19 +4587,25 @@
   "tts_hash": "c3e449d5b494"
  },
  "1093": {
-  "narration": "1945년 7월 30일 자정 직후, 순양함 인디애나폴리스호가 일본 잠수함 I-58이 쏜 어뢰 두 발을 맞았습니다. 이 배는 며칠 전 원자폭탄 리틀 보이의 부품을 티니안 섬에 내려놓고 돌아오는 길이었습니다. 승조원은 1,196명이었고, 배는 약 12분 만에 가라앉았습니다. 구명조끼나 뗏목이 있는 사람은 일부였고, 800여 명이 그대로 바다에 떠 있었습니다. 수색대는 나가지 않았습니다. 8월 2일 오후, 안테나를 손보던 해군 초계기 승무원이 바다 위의 기름띠를 우연히 보았고, 그 아래에서 생존자들이 발견됐습니다. 이들은 나흘 동안 물과 식량 없이 상어와 탈수에 시달렸고, 끝내 구조된 사람은 316명이었습니다. 전쟁이 끝나고 2년 뒤, 이번에는 화물선 한 척의 불이 항구 하나를 통째로 흔들었습니다.",
+  "narration": "1945년 7월 30일 자정 직후, 순양함 인디애나폴리스호가 일본 잠수함 I-58이 쏜 어뢰 두 발을 맞았습니다. 이 배는 며칠 전 원자폭탄 리틀 보이의 부품을 티니안 섬에 내려놓고 필리핀 레이테로 가던 길이었습니다. 승조원은 1,196명이었고, 배는 약 12분 만에 가라앉았습니다. 구명조끼나 뗏목이 있는 사람은 일부였고, 800여 명이 그대로 바다에 떠 있었습니다. 수색대는 나가지 않았습니다. 8월 2일 오후, 안테나를 손보던 해군 초계기 승무원이 바다 위의 기름띠를 우연히 보았고, 그 아래에서 생존자들이 발견됐습니다. 이들은 나흘 동안 물과 식량 없이 상어와 탈수에 시달렸고, 끝내 구조된 사람은 316명이었습니다. 전쟁이 끝나고 2년 뒤, 이번에는 화물선 한 척의 불이 항구 하나를 통째로 흔들었습니다.",
   "keywords": [
    {
-    "sentence": 1,
-    "text": "인디애나폴리스호"
+    "sentence": 3,
+    "text": "1,196명 탑승",
+    "en": "1,196 aboard",
+    "at": "1,196명"
    },
    {
-    "sentence": 2,
-    "text": "리틀 보이"
+    "sentence": 4,
+    "text": "바다 위 800여 명",
+    "en": "800 in the water",
+    "at": "800여 명"
    },
    {
     "sentence": 7,
-    "text": "316명 구조"
+    "text": "316명 구조",
+    "en": "316 rescued",
+    "at": "316명"
    }
   ],
   "compare": null,
@@ -4631,22 +4637,112 @@
   "head_short": "기름띠 하나 → 316명 구조",
   "sub_q": "바다에 남겨진 승조원들은 어떻게 발견됐을까?",
   "locked": true,
-  "edited": "2026-12-28 10:16"
+  "edited": "2026-12-28 10:16",
+  "title_en": "One Oil Slick Saved 316 Men",
+  "terms": [
+   {
+    "sentence": 1,
+    "term": "I-58",
+    "desc": "일본 해군 잠수함",
+    "term_en": "I-58",
+    "desc_en": "a Japanese submarine",
+    "at": "I-58"
+   },
+   {
+    "sentence": 2,
+    "term": "리틀 보이",
+    "desc": "히로시마에 투하된 원자폭탄",
+    "term_en": "Little Boy",
+    "desc_en": "the atomic bomb dropped on Hiroshima",
+    "at": "리틀 보이"
+   },
+   {
+    "sentence": 6,
+    "term": "초계기",
+    "desc": "바다를 돌며 살피는 정찰 항공기",
+    "term_en": "Patrol aircraft",
+    "desc_en": "flies over the sea to look for ships",
+    "at": "초계기"
+   }
+  ],
+  "visuals": [
+   {
+    "type": "inset",
+    "sentence": 1,
+    "wiki": "USS_Indianapolis_(CA-35)",
+    "caption": "순양함 인디애나폴리스호",
+    "dur": 4.2,
+    "at": "순양함"
+   }
+  ],
+  "anim": [
+   {
+    "kind": "route",
+    "title": "인디애나폴리스호 항로",
+    "points": [
+     {
+      "name": "티니안",
+      "lat": 15.0,
+      "lon": 145.6
+     },
+     {
+      "name": "피격 지점",
+      "lat": 12.0,
+      "lon": 134.8
+     },
+     {
+      "name": "레이테",
+      "lat": 11.0,
+      "lon": 125.0
+     }
+    ],
+    "label": "1945년 7월 30일 피격",
+    "pad": 0.3,
+    "s": 1,
+    "e": 2
+   },
+   {
+    "kind": "counter",
+    "title": "승조원과 구조된 사람",
+    "rows": [
+     {
+      "label": "승조원",
+      "value": 1196,
+      "unit": "명",
+      "text": ""
+     },
+     {
+      "label": "구조",
+      "value": 316,
+      "unit": "명",
+      "text": ""
+     }
+    ],
+    "s": 7,
+    "e": 7
+   }
+  ]
  },
  "1094": {
   "narration": "1942년 4월 18일 아침, 일본 본토에서 약 650마일 떨어진 바다에서 항공모함 호닛호가 일본 감시선에 발각됐습니다. 감시선은 곧바로 무전을 보냈고, 계획했던 지점까지 더 다가갈 시간은 없었습니다. 미군은 기다리지 않고 바로 출격시키기로 했고, 육군 B-25 폭격기 16대가 흔들리는 갑판에서 차례로 날아올랐습니다. 한 대에 5명씩 모두 80명이 탔고, 호위 전투기는 없었습니다. 이륙에 쓸 수 있는 갑판은 약 467피트뿐이었습니다. 폭격기들은 도쿄, 요코하마, 요코스카, 나고야, 고베를 폭격했습니다. 하지만 돌아올 연료가 모자라 16대 모두 귀환하지 못했고, 대부분 중국 쪽에 불시착하거나 탈출했습니다. 80명 가운데 71명이 살아남았습니다. 피해는 크지 않았지만, 진주만 이후 넉 달 만의 반격이라 미국의 사기를 크게 끌어올렸습니다. 그로부터 3년 뒤, 전쟁 막바지의 태평양에서는 반대로 아무도 찾아오지 않아 바다에 남겨진 배가 있었습니다.",
   "keywords": [
    {
     "sentence": 1,
-    "text": "650마일"
+    "text": "650마일",
+    "en": "650 miles",
+    "at": "650마일"
    },
    {
     "sentence": 3,
-    "text": "B-25 16대"
+    "text": "B-25 16대",
+    "en": "16 B-25s",
+    "at": "B-25 폭격기 16대"
    },
    {
-    "sentence": 7,
-    "text": "71명 생존"
+    "sentence": 8,
+    "text": "71명 생존",
+    "en": "71 survived",
+    "at": "71명"
    }
   ],
   "compare": null,
@@ -4678,22 +4774,100 @@
   "head_short": "감시선 한 척 → 도쿄 공습",
   "sub_q": "들킨 항공모함은 어떻게 했을까?",
   "locked": true,
-  "edited": "2026-12-28 10:16"
+  "edited": "2026-12-28 10:16",
+  "title_en": "One Picket Boat Changed the Doolittle Raid",
+  "terms": [
+   {
+    "sentence": 1,
+    "term": "호닛호",
+    "desc": "폭격기를 띄운 미국 항공모함",
+    "term_en": "USS Hornet",
+    "desc_en": "the carrier that launched the bombers",
+    "at": "호닛호"
+   },
+   {
+    "sentence": 3,
+    "term": "B-25",
+    "desc": "미 육군의 쌍발 중형 폭격기",
+    "term_en": "B-25 Mitchell",
+    "desc_en": "a twin-engine medium bomber",
+    "at": "B-25 폭격기"
+   },
+   {
+    "sentence": 5,
+    "term": "467피트",
+    "desc": "약 142미터, 이륙에 쓴 갑판 길이",
+    "term_en": "467 ft",
+    "desc_en": "about 142 m of flight deck",
+    "at": "467피트"
+   }
+  ],
+  "visuals": [
+   {
+    "type": "inset",
+    "sentence": 1,
+    "wiki": "USS_Hornet_(CV-8)",
+    "caption": "항공모함 호닛호",
+    "dur": 4.2,
+    "at": "항공모함 호닛호가"
+   },
+   {
+    "type": "inset",
+    "sentence": 3,
+    "wiki": "Doolittle_Raid",
+    "caption": "호닛호를 이륙하는 B-25",
+    "dur": 4.2,
+    "at": "흔들리는 갑판"
+   }
+  ],
+  "anim": [
+   {
+    "kind": "route",
+    "title": "도쿄 공습 경로",
+    "points": [
+     {
+      "name": "발진",
+      "lat": 35.7,
+      "lon": 153.4
+     },
+     {
+      "name": "도쿄",
+      "lat": 35.68,
+      "lon": 139.69
+     },
+     {
+      "name": "중국",
+      "lat": 28.9,
+      "lon": 118.9
+     }
+    ],
+    "label": "일본에서 약 650마일",
+    "pad": 0.3,
+    "s": 6,
+    "e": 7
+   }
+  ]
  },
  "1089": {
   "narration": "1947년 4월 16일 아침, 텍사스시티 항구에 정박한 화물선 그랑캉호의 선창에서 연기가 올라왔습니다. 배에는 비료 원료인 질산암모늄 2,300톤가량이 실려 있었습니다. 소방대가 달려오자 구경꾼들도 부두로 몰려들었습니다. 오전 9시 12분, 화물이 폭발했습니다. 폭발은 약 4.5미터 높이의 해일을 일으켰고, 2톤짜리 닻은 2킬로미터 넘게 날아갔습니다. 출동한 자원 소방대원은 한 명만 빼고 모두 숨졌습니다. 이튿날에는 근처의 또 다른 배 하이플라이어호도 폭발했습니다. 사망자는 최소 581명, 부상자는 5,000명이 넘었고, 미국 산업 재해 역사상 가장 큰 참사로 기록됩니다. 시작은 작은 불 하나였습니다. 작은 차이 하나가 화성으로 가던 탐사선을 사라지게 한 일도 있었습니다.",
   "keywords": [
    {
     "sentence": 2,
-    "text": "질산암모늄 2,300톤"
+    "text": "질산암모늄 2,300톤",
+    "en": "2,300 t of ammonium nitrate",
+    "at": "2,300톤"
    },
    {
     "sentence": 4,
-    "text": "오전 9시 12분"
+    "text": "오전 9시 12분",
+    "en": "9:12 a.m.",
+    "at": "9시 12분"
    },
    {
     "sentence": 8,
-    "text": "사망 581명"
+    "text": "사망 581명",
+    "en": "581 dead",
+    "at": "581명"
    }
   ],
   "compare": null,
@@ -4725,22 +4899,79 @@
   "head_short": "불씨 하나 → 항구 폭발",
   "sub_q": "화물선의 불은 왜 그렇게 커졌을까?",
   "locked": true,
-  "edited": "2026-12-28 10:16"
+  "edited": "2026-12-28 10:16",
+  "title_en": "One Spark Blew Up a Harbor",
+  "terms": [
+   {
+    "sentence": 2,
+    "term": "질산암모늄",
+    "desc": "비료와 폭약의 원료가 되는 물질",
+    "term_en": "Ammonium nitrate",
+    "desc_en": "used in fertilizer and explosives",
+    "at": "질산암모늄"
+   },
+   {
+    "sentence": 7,
+    "term": "하이플라이어호",
+    "desc": "이튿날 폭발한 또 다른 화물선",
+    "term_en": "SS High Flyer",
+    "desc_en": "another ship that exploded the next day",
+    "at": "하이플라이어호"
+   }
+  ],
+  "visuals": [
+   {
+    "type": "inset",
+    "sentence": 3,
+    "wiki": "Texas_City_disaster",
+    "caption": "텍사스시티 폭발 (1947)",
+    "dur": 4.2,
+    "at": "소방대가"
+   }
+  ],
+  "anim": [
+   {
+    "kind": "counter",
+    "title": "텍사스시티 폭발 피해",
+    "rows": [
+     {
+      "label": "사망 (최소)",
+      "value": 581,
+      "unit": "명",
+      "text": ""
+     },
+     {
+      "label": "부상 (이상)",
+      "value": 5000,
+      "unit": "명",
+      "text": ""
+     }
+    ],
+    "s": 8,
+    "e": 8
+   }
+  ]
  },
  "1045": {
   "narration": "1999년 9월 23일, 화성 궤도에 들어가던 NASA의 기후 궤도선과 교신이 끊겼습니다. 원인은 거창하지 않았습니다. 단위였습니다. NASA는 미터법 국제단위를 썼고, 록히드 마틴은 미국 관습 단위를 썼습니다. 두 쪽의 측정값이 어긋난 채로 궤도 진입이 이뤄졌습니다. 탐사선 무게는 약 638킬로그램, 주 엔진 추력은 640뉴턴이었습니다. 맡은 일은 화성의 얼음과 물 분포를 지도로 그리는 것이었지만, 궤도에 들어가던 순간 통신이 영영 끊겼고 임무는 끝났습니다. 편지 한 통, 감시선 한 척, 기름띠 하나, 불씨 하나, 단위 하나. 큰 사건의 방향은 이렇게 작은 것에서 갈렸습니다.",
   "keywords": [
    {
-    "sentence": 1,
-    "text": "1999년 9월"
-   },
-   {
-    "sentence": 2,
-    "text": "단위 하나"
+    "sentence": 3,
+    "text": "단위",
+    "en": "Units",
+    "at": "단위였습니다"
    },
    {
     "sentence": 4,
-    "text": "640뉴턴"
+    "text": "미터법 vs 관습 단위",
+    "en": "Metric vs customary units",
+    "at": "관습 단위"
+   },
+   {
+    "sentence": 6,
+    "text": "추력 640뉴턴",
+    "en": "Thrust: 640 N",
+    "at": "640뉴턴"
    }
   ],
   "compare": null,
@@ -4772,22 +5003,79 @@
   "head_short": "단위 하나 → 탐사선 실종",
   "sub_q": "무엇이 우주선을 사라지게 했을까?",
   "locked": true,
-  "edited": "2026-12-28 10:16"
+  "edited": "2026-12-28 10:16",
+  "title_en": "One Unit Erased a Mars Probe",
+  "terms": [
+   {
+    "sentence": 4,
+    "term": "관습 단위",
+    "desc": "파운드·피트처럼 미국에서 쓰는 단위",
+    "term_en": "Customary units",
+    "desc_en": "pounds and feet, used in the US",
+    "at": "관습 단위"
+   },
+   {
+    "sentence": 6,
+    "term": "뉴턴",
+    "desc": "힘의 국제단위",
+    "term_en": "Newton",
+    "desc_en": "the SI unit of force",
+    "at": "640뉴턴"
+   }
+  ],
+  "visuals": [
+   {
+    "type": "inset",
+    "sentence": 1,
+    "wiki": "Mars_Climate_Orbiter",
+    "caption": "화성 기후 궤도선",
+    "dur": 4.2,
+    "at": "교신이 끊겼습니다"
+   }
+  ],
+  "anim": [
+   {
+    "kind": "counter",
+    "title": "탐사선 제원",
+    "rows": [
+     {
+      "label": "무게",
+      "value": 638,
+      "unit": "킬로그램",
+      "text": ""
+     },
+     {
+      "label": "엔진 추력",
+      "value": 640,
+      "unit": "뉴턴",
+      "text": ""
+     }
+    ],
+    "s": 6,
+    "e": 6
+   }
+  ]
  },
  "1044": {
   "narration": "1942년 1월, 펜실베이니아의 한 치과 의사가 백악관에 편지 한 통을 보냈습니다. 릿틀 아담스라는 이 사람은 박쥐에 작은 소이탄을 달아 일본 도시 위에 풀어놓자고 제안했습니다. 나무와 종이로 지은 건물이 많은 도시라면, 박쥐가 지붕 밑에 숨어들어 곳곳에서 불이 날 거라는 계산이었습니다. 놀랍게도 이 제안은 받아들여졌고, 박쥐 폭탄 연구가 시작됐습니다. 후보 가운데 멕시코 자유꼬리박쥐가 선택됐고, 한 마리가 15에서 18그램까지 나를 수 있다는 실험 결과가 나왔습니다. 1943년 5월, 뉴멕시코의 시험장에서는 소이탄을 단 박쥐들이 풀려나 기지 건물들을 태워 버렸습니다. 그 뒤 계획은 육군에서 해군으로 넘어가 프로젝트 엑스레이라는 이름을 얻었지만, 1944년에 결국 중단됐습니다. 박쥐 폭탄이 구상되던 바로 그 1942년, 현실에서는 항공모함 한 척이 일본 본토로 다가가고 있었습니다.",
   "keywords": [
    {
-    "sentence": 4,
-    "text": "편지"
+    "sentence": 1,
+    "text": "편지 한 통",
+    "en": "One letter",
+    "at": "편지 한 통"
    },
    {
-    "sentence": 2,
-    "text": "치과 의사"
+    "sentence": 4,
+    "text": "박쥐 폭탄 연구 시작",
+    "en": "Bat bomb research begins",
+    "at": "박쥐 폭탄 연구"
    },
    {
     "sentence": 7,
-    "text": "엑스레이"
+    "text": "1944년 중단",
+    "en": "Cancelled, 1944",
+    "at": "1944년"
    }
   ],
   "compare": null,
@@ -4819,6 +5107,57 @@
   "head_short": "편지 한 통 → 박쥐 폭탄",
   "sub_q": "치과 의사의 편지는 어떻게 받아들여졌을까?",
   "locked": true,
-  "edited": "2026-12-28 10:16"
+  "edited": "2026-12-28 10:16",
+  "title_en": "The Letter That Started the Bat Bomb",
+  "terms": [
+   {
+    "sentence": 2,
+    "term": "소이탄",
+    "desc": "불을 내려고 쓰는 작은 폭탄",
+    "term_en": "Incendiary",
+    "desc_en": "a small bomb made to start fires",
+    "at": "소이탄"
+   },
+   {
+    "sentence": 7,
+    "term": "프로젝트 엑스레이",
+    "desc": "박쥐 폭탄 계획에 붙은 이름",
+    "term_en": "Project X-Ray",
+    "desc_en": "code name of the bat bomb plan",
+    "at": "프로젝트 엑스레이"
+   }
+  ],
+  "visuals": [
+   {
+    "type": "inset",
+    "sentence": 4,
+    "wiki": "Bat_bomb",
+    "caption": "박쥐 폭탄",
+    "dur": 4.2,
+    "at": "놀랍게도"
+   }
+  ],
+  "anim": [
+   {
+    "kind": "timeline",
+    "title": "박쥐 폭탄 계획",
+    "events": [
+     {
+      "when": "1942년 1월",
+      "text": "치과 의사의 편지"
+     },
+     {
+      "when": "1943년 5월",
+      "text": "시험장 건물 화재"
+     },
+     {
+      "when": "1944년",
+      "text": "계획 중단"
+     }
+    ],
+    "s": 6,
+    "e": 7
+   }
+  ]
  }
 }

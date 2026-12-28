@@ -496,6 +496,40 @@ def wide_cues(timings, dur):
     return out
 
 
+def chunk_cues(timings, dur, max_chars=10, max_words=3):
+    """[(시작, 끝, 텍스트)] 한 마디씩(2~3어절) 빠르게 넘기는 자막: 문장 시간을 글자 수 비율로 나눈다. 숫자·단위는 붙여서 끊지 않는다"""
+    cues = []
+    for t in timings:
+        st, en = float(t["start"]), float(t["end"])
+        text = str(t["text"]).strip()
+        if en <= st or not text:
+            continue
+        chunks, cur = [], []
+        for w in text.split():
+            trial = cur + [w]
+            if cur and (len(trial) > max_words or len(re.sub(r"\s+", "", "".join(trial))) > max_chars):
+                chunks.append(" ".join(cur))
+                cur = [w]
+            else:
+                cur = trial
+        if cur:
+            chunks.append(" ".join(cur))
+        if len(chunks) > 1 and len(re.sub(r"\s+", "", chunks[-1])) <= 2:     # 한두 글자만 남은 꼬리는 앞 조각에 붙인다
+            chunks[-2] += " " + chunks.pop()
+        wts = [max(2, len(re.sub(r"\s+", "", c))) for c in chunks]
+        total, acc = float(sum(wts)), 0.0
+        for c, wt in zip(chunks, wts):
+            cues.append([st + (en - st) * acc / total, st + (en - st) * (acc + wt) / total, c])
+            acc += wt
+    out = []
+    for k, c in enumerate(cues):
+        nxt = cues[k + 1][0] if k + 1 < len(cues) else dur
+        end = nxt if nxt - c[1] < 0.5 else min(nxt, c[1] + 0.25)
+        end = min(max(end, c[0] + 0.45), dur, nxt if nxt > c[0] + 0.3 else dur)
+        out.append((c[0], end, c[2]))
+    return out
+
+
 def caption_img(text):
     f = font(54)
     lines = _wrap(text, f, CAP_W)[:2] or [""]
@@ -646,7 +680,7 @@ def chapter_card(no, total, head, sub_q, bg_img, out_path, seconds=3.0, en=""):
 _ORD_START = re.compile(r"^\s*(하나|둘|셋|넷|다섯|여섯|일곱|여덟|아홉|열|열하나|열둘|첫|두|세|네|[0-9]+)\s*(번째)?\s*[,.:]")
 
 
-def _agenda_marks(text, n, dur, timing_path=None):
+def _agenda_marks(text, n, dur, timing_path=None, sent_map=None):
     """소개 멘트에서 목차 항목('하나, …' 문장)의 [시작, 끝) 시각. 음성 타이밍 파일이 있으면 실제 문장 시간, 없으면 글자 수 비례.
     -> [(start, end)] * n"""
     sents = [x.strip() for x in re.split(r"(?<=[.!?。！？])\s+", str(text or "").strip()) if x.strip()]
@@ -668,6 +702,12 @@ def _agenda_marks(text, n, dur, timing_path=None):
         fr = cum[k] / tot
         return B.time_at_fraction(fr, timings) if timings else fr * dur
 
+    if sent_map and len(sent_map) == n and max(sent_map) < len(sents):       # 번호 없이 흐르는 멘트: 소재별로 해당 문장이 시작되는 시각에 맞춰 전환
+        out = []
+        for j, i in enumerate(sent_map):
+            end = at(sent_map[j + 1]) if j + 1 < n else at(i + 1)
+            out.append((max(0.3, at(i) - 0.05), max(end, at(i) + 1.0)))
+        return out
     hits = [i for i, x in enumerate(sents) if _ORD_START.match(x)]
     if len(hits) == n:
         out = []
@@ -680,7 +720,7 @@ def _agenda_marks(text, n, dur, timing_path=None):
     return [(a + step * i, a + step * (i + 1)) for i in range(n)]
 
 
-def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path, timing_path=None, lead_img=None):
+def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path, timing_path=None, lead_img=None, sent_map=None, hook=None):
     """목차형 인트로: 위쪽에 점이 순서대로 이어지고, 멘트가 소개하는 소재만 밝고 크게(대표 이미지+짧은 이름) 나온다.
     지난 소재는 작고 흐리게, 다음 소재는 작은 점으로만 보인다. 소개 시각은 실제 음성 문장 시간 기준.
     agenda = [{'label': 이름, 'img': PIL.Image}]"""
@@ -689,7 +729,7 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
     n = len(agenda)
     adur = audio.duration if audio else 0
     dur = max(8.0, adur + 0.6)
-    marks = _agenda_marks(text, n, adur or dur, timing_path)
+    marks = _agenda_marks(text, n, adur or dur, timing_path, sent_map)
     bg = motion_clip([agenda[0]["img"]], dur, starts=[0], zoom=0.06, xfade=0.3)
     shade = np.zeros((H, W, 4), np.uint8)
     shade[..., 3] = 175
@@ -697,11 +737,12 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
 
     head = new_layer()
     d = ImageDraw.Draw(head)
+    brand_l = new_layer()      # 채널 아바타·이름: 처음 몇 초만 보이고 사라진다
     if BRAND.get("intro_logo", True):
         av = avatar(av_path, 64, channel)
-        head.paste(av, (60, 44), av)
+        brand_l.paste(av, (60, 44), av)
     if BRAND.get("intro_name", True) and channel:
-        d.text((140, 56), str(channel), font=font(34), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
+        ImageDraw.Draw(brand_l).text((140, 56), str(channel), font=font(34), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
     y = 130
     for j, t in enumerate(title_lines):
         f, ls = fit_lines(d, t, W - 260, 60, 40, 2)
@@ -709,6 +750,7 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
             text_c(d, W // 2, y, x, f, "white" if j == 0 else YELLOW, 5)
             y += f.getmetrics()[0] + f.getmetrics()[1] + 4
     clips.append(ImageClip(arr(head)).set_duration(dur).crossfadein(0.3))
+    clips.append(ImageClip(arr(brand_l)).set_duration(min(3.6, dur)).crossfadein(0.3).crossfadeout(0.6))
 
     dot_y = max(y + 70, 270)
     gap = min(190, int(1500 / max(1, n - 1))) if n > 1 else 0
@@ -735,10 +777,16 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
             else:                        # 아직 안 나온 소재: 작은 빈 점
                 r = 20
                 dd.ellipse((cx - r, dot_y - r, cx + r, dot_y + r), outline=(255, 255, 255, 110), width=3)
+        if k == -1 and hook:            # 첫 문장 동안: 이번 영상의 핵심 한 줄을 크게
+            hy = dot_y + 120
+            for j_, t_ in enumerate(hook):
+                hf_ = font(118 if j_ else 92)
+                text_c(dd, W // 2, hy, t_, hf_, YELLOW if j_ == 0 else "white", 9)
+                hy += 150
         if 0 <= k < n:
             a = agenda[k]
-            cw, ch = 880, 495
-            cx0, cy0 = (W - cw) // 2, dot_y + 90
+            cw, ch = 800, 450
+            cx0, cy0 = (W - cw) // 2, dot_y + 80
             if not dyn:
                 im = a["img"].convert("RGB")
                 sc = max(cw / im.width, ch / im.height)
@@ -749,9 +797,9 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
                 ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, ch - 1), 30, fill=255)
                 lay.paste(thumb, (cx0, cy0), m)
                 dd.rounded_rectangle((cx0, cy0, cx0 + cw, cy0 + ch), 30, outline=YELLOW, width=6)
-            f2, ls = fit_lines(dd, str(a["label"]), W - 200, 66, 36, 2)
+            f2, ls = fit_lines(dd, str(a["label"]), W - 200, 62, 34, 1)
             asc, desc = f2.getmetrics()
-            yy = cy0 + ch + 34
+            yy = cy0 + ch + 22
             for x in ls:
                 text_c(dd, W // 2, yy, x, f2, "white", 4)
                 yy += asc + desc
@@ -761,13 +809,13 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
     # 소개 전(제목만 + 점)
     clips.append(ImageClip(arr(state(-1))).set_start(0.3).set_duration(max(0.3, marks[0][0] - 0.3 + 0.15)).crossfadein(0.25))
     from moviepy.editor import VideoClip
-    cw_, ch_ = 880, 495
+    cw_, ch_ = 800, 450
     mask_arr = np.zeros((ch_, cw_), np.float32)
     _m = Image.new("L", (cw_, ch_), 0)
     ImageDraw.Draw(_m).rounded_rectangle((0, 0, cw_ - 1, ch_ - 1), 30, fill=255)
     mask_arr = np.asarray(_m, np.float32) / 255.0
     border_lay = new_layer()
-    ImageDraw.Draw(border_lay).rounded_rectangle(((W - cw_) // 2, dot_y + 90, (W - cw_) // 2 + cw_, dot_y + 90 + ch_), 30, outline=YELLOW, width=6)
+    ImageDraw.Draw(border_lay).rounded_rectangle(((W - cw_) // 2, dot_y + 80, (W - cw_) // 2 + cw_, dot_y + 80 + ch_), 30, outline=YELLOW, width=6)
     for i, (s_, e_) in enumerate(marks):
         nxt = marks[i + 1][0] if i + 1 < n else e_
         sd_ = max(0.5, min(dur, nxt) - s_ + 0.1)
@@ -786,7 +834,7 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
             box = (cx_ - ww / 2, cy_ - hh / 2, cx_ + ww / 2, cy_ + hh / 2)
             return np.asarray(big_.crop(tuple(int(v) for v in box)).resize((cw_, ch_), Image.BILINEAR))
 
-        tc_ = VideoClip(_tf, duration=sd_).set_mask(VideoClip(lambda t: mask_arr, ismask=True, duration=sd_)).set_start(s_).set_position(((W - cw_) // 2, dot_y + 90)).crossfadein(0.18)
+        tc_ = VideoClip(_tf, duration=sd_).set_mask(VideoClip(lambda t: mask_arr, ismask=True, duration=sd_)).set_start(s_).set_position(((W - cw_) // 2, dot_y + 80)).crossfadein(0.18)
         clips.append(tc_)
         clips.append(ImageClip(arr(border_lay)).set_start(s_).set_duration(sd_).crossfadein(0.18))
     if lead_img is not None:        # 첫 장면: 완성 썸네일을 화면 가득 보여 주며 후크 멘트 (이후 항목별 이미지로 전환)
@@ -807,6 +855,12 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
             clips.append(VideoClip(_lf, duration=ld_).set_start(0).crossfadeout(0.25))
         except Exception as e_:
             print(f"  인트로 썸네일 장면 실패: {type(e_).__name__}: {e_}", flush=True)
+    if timing_path and Path(str(timing_path)).exists() and os.environ.get("LF_CAP", "chunk") == "chunk":     # 인트로 자막도 한 마디씩 (소리 없이도 읽히게)
+        try:
+            for a_, b_, t_ in chunk_cues(B.load_timings(str(timing_path), adur or dur, text), adur or dur):
+                clips.append(ImageClip(caption_img(t_)).set_start(a_).set_duration(max(0.3, b_ - a_)).set_position((0, H - 36 - CAP_IMG_H)))
+        except Exception as e_:
+            print(f"  인트로 자막 실패: {type(e_).__name__}: {e_}", flush=True)
     clips.append(ImageClip(arr(state(n))).set_start(marks[-1][1]).set_duration(max(0.3, dur - marks[-1][1])).crossfadein(0.25))
     final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.3)
     final = final.set_audio(padded_audio(audio, dur, 0.3) if audio else silent(dur))
@@ -1112,6 +1166,15 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
     def sent_time(n_):
         return 0.0 if n_ <= 1 else B.time_at_fraction(cum[n_ - 1] / total_chars, timings)
 
+    def needle_time(n_, needle=""):
+        """n_번째 문장 안에서 needle(핵심 단어)이 말해지는 시각 (글자 수 비례). 못 찾으면 문장 시작"""
+        n_ = max(1, min(int(n_), len(sents)))
+        nd = re.sub(r"\s+", "", str(needle or ""))
+        pos = re.sub(r"\s+", "", sents[n_ - 1]).find(nd) if nd else -1
+        if pos < 0:
+            return sent_time(n_)
+        return B.time_at_fraction(min(0.999, (cum[n_ - 1] + pos) / total_chars), timings)
+
     if real < len(srcs):
         MISSING.append((idx, country, real, len(srcs)))
     clips = [c for c in (rec.get("clips") or []) if c.get("path") and Path(c["path"]).exists() and c.get("use", True) is not False]
@@ -1163,7 +1226,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
     hud_a = [hud[a:b, :, 3:4] / 255.0 for a, b in bands]
 
     ovs = [Ov(lower_third(t1, t2, _en_), 0.6, 0.6 + min(6.0, max(2.0, dur - 1)), fi=0.4, fo=0.4)]
-    if no == 1 and BRAND.get("hud", True):       # 채널 표시는 영상 첫머리에만 잠깐 (시작되면 가림)
+    if no == 1 and BRAND.get("hud", True) and os.environ.get("LF_PILL", "0") == "1":       # 채널 표시(인트로에서 처음에만 보여주므로 기본은 끔)
         ovs.append(Ov(make_hud(no, total, "", channel, handle, av_path, "", part="pill"), 0.0, min(7.0, max(2.0, dur - 1)), fi=0.3, fo=0.6))
     cmp_win = None
     cmp_ = rec.get("compare") if (os.environ.get("LF_COMPARE", "1") != "0" and not (rec.get("anim") or rec.get("deep"))) else None     # 비교 카드 전체 끄기
@@ -1208,7 +1271,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         import lf_visuals as VS
         for v_ in sorted(rec.get("visuals") or [], key=lambda v: int(v.get("sentence", 1) or 1)):
             n_ = max(1, min(int(v_.get("sentence", 1) or 1), len(sents)))
-            t0 = sent_time(n_) + 0.15
+            t0 = needle_time(n_, v_.get("at", "")) + 0.1
             vd = float(v_.get("dur") or (5.5 if v_.get("type") in ("versus", "split") else 3.6))
             vd = min(vd, max(2.0, dur - t0 - 0.8))
             if t0 > dur - 2.5 or any(a - 0.3 < t0 < b + 0.3 for a, b in vis_win + ([ig_win] if ig_win else []) + ([cmp_win] if cmp_win else [])):
@@ -1257,17 +1320,18 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
     for tm_ in sorted(rec.get("terms") or [], key=lambda x: int(x.get("sentence", 1) or 1)):    # 전문 용어 설명 카드: 어떤 그래픽과도 겹치지 않을 때만, 겹칠 구간은 잘라서
         try:
             n_ = max(1, min(int(tm_.get("sentence", 1)), len(sents)))
-            t0 = sent_time(n_) + 0.3
+            t0 = needle_time(n_, tm_.get("at", "")) + 0.1
             if any(a - 0.3 < t0 < b + 0.3 for a, b in busy_):
                 nb_ = [b for a, b in busy_ if a - 0.3 < t0 < b + 0.3]
                 t0 = max(nb_) + 0.4            # 그래픽이 끝난 직후로 미룸
-            t1 = min(t0 + 5.5, dur - 0.3)
+            _rd = min(9.0, max(4.0, 2.2 + 0.13 * len(re.sub(r"\s+", "", str(tm_.get('term', '')) + str(tm_.get('desc', ''))))))     # 글자 수에 맞춰 읽을 시간
+            t1 = min(t0 + _rd, dur - 0.3)
             nxt_ = [a for a, b in busy_ + term_win if a > t0]
             if nxt_:
                 t1 = min(t1, min(nxt_) - 0.4)
             if any(a - 0.3 < t0 < b + 0.3 for a, b in term_win):
                 t0 = max(b for a, b in term_win if a - 0.3 < t0 < b + 0.3) + 0.4
-            if t1 - t0 < 3.0 or t0 > dur - 3.0:
+            if t1 - t0 < 2.5 or t0 > dur - 2.5:
                 continue
             ovs.append(Ov(term_img(tm_["term"], tm_["desc"], tm_.get("term_en", ""), tm_.get("desc_en", "")), t0, t1, fi=0.3, fo=0.4, slide=80))
             term_win.append((t0, t1))
@@ -1286,8 +1350,9 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         n_ = int(kw["sentence"])
         if not (1 <= n_ <= len(sents)):
             continue
-        t0 = B.time_at_fraction(cum[n_ - 1] / total_chars, timings) + 0.25
-        if t0 < last_end + 3.0 or t0 > dur - 2.0:
+        _nd = kw.get("at") or max(re.split(r"\s+", str(kw["text"]).replace("*", "")), key=len)
+        t0 = max(0.0, needle_time(n_, _nd) - 0.15)       # 해당 단어가 말해지는 순간에 맞춰 띄움
+        if t0 < last_end + 2.2 or t0 > dur - 2.0:
             continue
         if cmp_win and cmp_win[0] - 1.0 < t0 < cmp_win[1] + 0.3:
             continue
@@ -1304,7 +1369,7 @@ def segment(idx, item, rec, no, total, out_path, channel, handle, av_path, burn=
         ovs.append(Ov(layer, t0, t0 + kd, fi=0.25, fo=0.3, slide=90))
         last_end = t0 + kd
 
-    cues = wide_cues(timings, dur)
+    cues = chunk_cues(timings, dur) if os.environ.get("LF_CAP", "chunk") == "chunk" else wide_cues(timings, dur)
     cap_y = H - 36 - CAP_IMG_H
     if burn:
         for a, b, text in cues:

@@ -559,6 +559,7 @@ def make_thumbnail(db, members, title, out_path, thumb=None):
     if thumb.get("mode") == "module":      # 소재 사진을 그대로 쓰는 전용 썸네일 (예: thumb_territory.make_hero)
         try:
             import importlib
+            import build_video as B
             mod = importlib.import_module(thumb["module"])
             paths = []
             for i in members:
@@ -888,7 +889,7 @@ def run_rich(args, db, lf_db, members):
                 _lead_img = _LI.open(WORK / "lead_thumb.png").convert("RGB")
         except Exception as _e:
             print(f"  인트로용 썸네일 실패: {type(_e).__name__}: {_e}", flush=True)
-        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path, timing_path=(intro_rec or {}).get("timing"), lead_img=_lead_img)
+        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path, timing_path=(intro_rec or {}).get("timing"), lead_img=_lead_img, sent_map=custom_.get("intro_sent_map"), hook=custom_.get("intro_hook"))
     else:
         intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
     parts.append(intro_path)
