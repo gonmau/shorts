@@ -209,6 +209,10 @@ jobs:
         continue-on-error: true
         run: python deep_persist.py restore
 
+      - name: 쇼츠 장면 이미지 복원 (캐시 -> visuals, 이미 있는 장면은 다시 만들지 않음)
+        continue-on-error: true
+        run: python img_cache.py restore
+
       - name: 롱폼 만들기
         if: ${{ env.PREVIEW == '' }}
         run: |
@@ -283,6 +287,18 @@ jobs:
         with:
           path: deep_cache
           key: deep-cache-${{ github.run_id }}
+
+      - name: 장면 이미지 보관 (visuals -> img_cache)
+        if: ${{ always() }}
+        continue-on-error: true
+        run: python img_cache.py save
+      - name: 쇼츠 장면 이미지 캐시 저장
+        if: ${{ always() }}
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: img_cache
+          key: shorts-images-${{ github.run_id }}
 
       - name: 롱폼 아티팩트
         id: art
