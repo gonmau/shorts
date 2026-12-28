@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28 03:13",
- "channel_videos": 325,
- "normal": 261,
+ "updated": "2026-12-29 07:57",
+ "channel_videos": 331,
+ "normal": 262,
  "rap": 33,
  "both": 29,
  "privacy": {
   "public": 288,
-  "private": 4,
+  "private": 5,
   "?": 4
  },
  "rows": [
@@ -1263,7 +1263,7 @@
     "privacy": "public",
     "date": "2026-10-31",
     "views": 3,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -1959,7 +1959,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 45,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2519,7 +2519,7 @@
     "privacy": "public",
     "date": "2026-12-05",
     "views": 101,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2734,6 +2734,18 @@
     "id": "I21JiWez5aY",
     "privacy": "public",
     "date": "2026-12-22",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1029,
+   "title": "거닝 세계 챔피언 19번 우승한 남자",
+   "normal": {
+    "idx": 1029,
+    "id": "j-EIITy5zok",
+    "privacy": "private",
+    "date": "2026-12-28",
     "views": null,
     "missing": false
    }
@@ -2987,7 +2999,7 @@
     "privacy": "public",
     "date": "2026-12-15",
     "views": null,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -3425,17 +3437,42 @@
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
-   400,
    550,
+   614,
+   868,
    919,
    1022,
    1026,
-   1050,
    1063,
    1068
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "B6YvS-Znan0",
+    "title": "작은 것 하나가 큰 사건을 바꿨다 | 박쥐 폭탄부터 화성 탐사선 실종까지",
+    "privacy": "private"
+   },
+   {
+    "id": "klwBOti29Z4",
+    "title": "작은 것 하나가 큰 사건을 바꿨다 | 박쥐 폭탄부터 화성 탐사선 실종까지",
+    "privacy": "public"
+   },
+   {
+    "id": "7rAHm4zl8ys",
+    "title": "편지 한 통, 감시선 한 척, 단위 하나 | 큰 사건을 바꾼 작은 것 5",
+    "privacy": "private"
+   },
+   {
+    "id": "k0PiDGBCOZY",
+    "title": "편지 한 통, 감시선 한 척, 단위 하나 | 큰 사건을 바꾼 작은 것 5",
+    "privacy": "private"
+   },
+   {
+    "id": "FfHYM-xYqPU",
+    "title": "미국이 겪은 5가지 사건 파일 | 인디애나폴리스호부터 박쥐 폭탄까지",
+    "privacy": "private"
+   },
    {
     "id": "SgtbNr87SfM",
     "title": "🕺 Freestyle Vibes Meet Street Dance Beat",
