@@ -879,7 +879,16 @@ def run_rich(args, db, lf_db, members):
     n_stage = total + 2
     R.stage("인트로", 1, n_stage)
     if agenda_:
-        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path, timing_path=(intro_rec or {}).get("timing"))
+        _lead_img = None
+        try:
+            _th = custom_.get("thumb") or {}
+            if _th:
+                make_thumbnail(db, members, title, WORK / "lead_thumb.png", thumb=_th)
+                from PIL import Image as _LI
+                _lead_img = _LI.open(WORK / "lead_thumb.png").convert("RGB")
+        except Exception as _e:
+            print(f"  인트로용 썸네일 실패: {type(_e).__name__}: {_e}", flush=True)
+        intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path, timing_path=(intro_rec or {}).get("timing"), lead_img=_lead_img)
     else:
         intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
     parts.append(intro_path)

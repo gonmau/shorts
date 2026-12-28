@@ -680,7 +680,7 @@ def _agenda_marks(text, n, dur, timing_path=None):
     return [(a + step * i, a + step * (i + 1)) for i in range(n)]
 
 
-def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path, timing_path=None):
+def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path, out_path, timing_path=None, lead_img=None):
     """목차형 인트로: 위쪽에 점이 순서대로 이어지고, 멘트가 소개하는 소재만 밝고 크게(대표 이미지+짧은 이름) 나온다.
     지난 소재는 작고 흐리게, 다음 소재는 작은 점으로만 보인다. 소개 시각은 실제 음성 문장 시간 기준.
     agenda = [{'label': 이름, 'img': PIL.Image}]"""
@@ -789,6 +789,24 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
         tc_ = VideoClip(_tf, duration=sd_).set_mask(VideoClip(lambda t: mask_arr, ismask=True, duration=sd_)).set_start(s_).set_position(((W - cw_) // 2, dot_y + 90)).crossfadein(0.18)
         clips.append(tc_)
         clips.append(ImageClip(arr(border_lay)).set_start(s_).set_duration(sd_).crossfadein(0.18))
+    if lead_img is not None:        # 첫 장면: 완성 썸네일을 화면 가득 보여 주며 후크 멘트 (이후 항목별 이미지로 전환)
+        try:
+            li_ = lead_img.convert("RGB")
+            sc_l = max(W * 1.12 / li_.width, H * 1.12 / li_.height)
+            li_ = li_.resize((max(1, int(li_.width * sc_l)), max(1, int(li_.height * sc_l))))
+            ld_ = max(1.5, marks[0][0] + 0.2)
+
+            def _lf(t, li_=li_, ld_=ld_):
+                p_ = min(max(t / ld_, 0.0), 1.0)
+                z = 1.12 + 0.10 * p_
+                ww, hh = li_.width * 1.0 / z * 1.0, li_.height * 1.0 / z * 1.0
+                cx_, cy_ = li_.width / 2, li_.height / 2
+                box = (cx_ - ww / 2, cy_ - hh / 2, cx_ + ww / 2, cy_ + hh / 2)
+                return np.asarray(li_.crop(tuple(int(v) for v in box)).resize((W, H), Image.BILINEAR))
+
+            clips.append(VideoClip(_lf, duration=ld_).set_start(0).crossfadeout(0.25))
+        except Exception as e_:
+            print(f"  인트로 썸네일 장면 실패: {type(e_).__name__}: {e_}", flush=True)
     clips.append(ImageClip(arr(state(n))).set_start(marks[-1][1]).set_duration(max(0.3, dur - marks[-1][1])).crossfadein(0.25))
     final = CompositeVideoClip([bg] + clips, size=(W, H)).set_duration(dur).fadeout(0.3)
     final = final.set_audio(padded_audio(audio, dur, 0.3) if audio else silent(dur))
