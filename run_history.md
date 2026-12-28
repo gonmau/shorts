@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-27 18:56:23 (KST) · 기록 2898건 · 소재 1095개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-28 10:06:21 (KST) · 기록 2899건 · 소재 1095개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -39,11 +39,17 @@
 | update_description | 7 | 1 | 22초 |
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
-| 롱폼 | 96 | 25 | 10시간 15분 |
+| 롱폼 | 97 | 25 | 10시간 15분 |
 | 쇼츠 | 202 | 13 | 12시간 17분 |
 | 코드업데이트 | 171 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-28
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 10:06 | Actions | 롱폼 | culture-longform #44 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/52196070426 |
 
 ### 2026-12-27
 
@@ -729,68 +735,3 @@
 | 14:28 | PC | rap_short | rap_short.py fill-gaps --index 767 | ✅ | 1초 |  |
 | 14:28 | PC | fetch_images | fetch_images.py --index 767 | ✅ | 34초 |  |
 | 14:27 | PC | rap_short | rap_short.py make --index 551 | ✅ | 11초 |  |
-
-### 2026-11-28
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 20:50 | PC | upload_to_youtube | upload_to_youtube.py --indexes 766 | ✅ | 10초 |  |
-| 20:50 | PC | rap_short | rap_short.py beat --index 766 --bpm 92 --style lofi | ✅ | 4초 |  |
-| 20:50 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 766 | ✅ | 1초 |  |
-| 20:50 | PC | build_video | build_video.py --index 766 --channel gonmauY --handle @gonmauY | ✅ | 6분 40초 |  |
-| 20:43 | PC | rap_short | rap_short.py flow --index 766 --bpm 92 | ✅ | 51초 |  |
-| 20:42 | PC | rap_short | rap_short.py fill-gaps --index 766 | ✅ | 1초 |  |
-| 20:42 | PC | fetch_images | fetch_images.py --index 766 | ✅ | 1분 8초 |  |
-| 20:41 | PC | rap_short | rap_short.py make --index 556 | ✅ | 5초 |  |
-| 20:38 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, rap_short.py) | ✅ |  |  |
-| 15:45 | PC | upload_to_youtube | upload_to_youtube.py --indexes 764 | ✅ | 10초 |  |
-| 15:45 | PC | rap_short | rap_short.py beat --index 764 --bpm 92 --style boombap | ✅ | 3초 |  |
-| 15:45 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 764 | ✅ | 1초 |  |
-| 15:45 | PC | build_video | build_video.py --index 764 --channel gonmauY --handle @gonmauY | ✅ | 4분 18초 |  |
-| 15:41 | PC | rap_short | rap_short.py flow --index 764 --bpm 92 | ✅ | 30초 |  |
-| 15:40 | PC | fetch_images | fetch_images.py --index 764 | ✅ | 12초 |  |
-| 15:40 | PC | rap_short | rap_short.py make --index 565 | ✅ | 4초 |  |
-| 15:19 | PC | upload_to_youtube | upload_to_youtube.py --indexes 763 | ✅ | 12초 |  |
-| 15:18 | PC | rap_short | rap_short.py beat --index 763 --bpm 92 --style dark | ✅ | 4초 |  |
-| 15:18 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 763 | ✅ | 1초 |  |
-| 15:18 | PC | build_video | build_video.py --index 763 --channel gonmauY --handle @gonmauY | ✅ | 6분 50초 |  |
-| 15:11 | PC | rap_short | rap_short.py flow --index 763 --bpm 92 | ✅ | 57초 |  |
-| 15:11 | PC | fetch_images | fetch_images.py --index 763 | ✅ | 1분 16초 |  |
-| 15:09 | PC | rap_short | rap_short.py make --index 563 | ✅ | 16초 |  |
-| 14:43 | PC | upload_to_youtube | upload_to_youtube.py --indexes 762 | ✅ | 15초 |  |
-| 14:42 | PC | rap_short | rap_short.py beat --index 762 --bpm 92 --style lofi | ✅ | 8초 |  |
-| 14:42 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 762 | ✅ | 1초 |  |
-| 14:42 | PC | build_video | build_video.py --index 762 --channel gonmauY --handle @gonmauY | ✅ | 13분 35초 |  |
-| 14:29 | PC | rap_short | rap_short.py flow --index 762 --bpm 92 | ✅ | 1분 39초 |  |
-| 14:27 | PC | fetch_images | fetch_images.py --index 762 | ✅ | 46초 |  |
-| 14:26 | PC | rap_short | rap_short.py make --index 319 | ✅ | 13초 |  |
-| 14:23 | PC | upload_to_youtube | upload_to_youtube.py --indexes 761 --daily-max 20 | ✅ | 2분 26초 |  |
-| 14:20 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 761 | ✅ | 1초 |  |
-| 14:11 | PC | rap_short | rap_short.py beat --index 761 --bpm 92 --style auto | ✅ | 6초 |  |
-| 14:11 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 761 | ✅ | 2초 |  |
-| 14:11 | PC | build_video | build_video.py --index 761 --channel gonmauY --handle @gonmauY | ✅ | 8분 54초 |  |
-| 14:02 | PC | rap_short | rap_short.py flow --index 761 --bpm 92 | ✅ | 46초 |  |
-| 14:01 | PC | fetch_images | fetch_images.py --index 761 | ✅ | 1초 |  |
-| 14:01 | PC | rap_short | rap_short.py make --index 622 | ✅ | 14초 |  |
-| 13:27 | PC | upload_to_youtube | upload_to_youtube.py --indexes 499,614,597,596,586 --daily-max 20 | ✅ | 11분 35초 |  |
-| 13:16 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 499,614,597,596,586 | ✅ | 4초 |  |
-| 11:37 | PC | generate_tts | generate_tts.py --limit 10 --start 0 | ✅ | 1분 47초 |  |
-| 11:35 | PC | fetch_images | fetch_images.py --limit 10 --start 0 --any | ✅ | 5분 57초 |  |
-| 11:29 | PC | generate_script | generate_script.py --extras-only --limit 10 --start 0 | ✅ | 2초 |  |
-| 11:29 | PC | export_review | export_review.py --limit 10 --start 0 | ✅ | 0초 |  |
-| 11:29 | PC | generate_script | generate_script.py --limit 10 --start 0 | ✅ | 15분 28초 |  |
-| 11:14 | PC | approve | approve.py --limit 10 --start 0 | ✅ | 0초 |  |
-| 11:14 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 11:14 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 11:10 | PC | export_review | export_review.py --limit 10 --start 0 | ✅ | 0초 |  |
-| 11:10 | PC | generate_script | generate_script.py --limit 10 --start 0 | ✅ | 25분 55초 |  |
-| 10:45 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 10:45 | PC | approve | approve.py --limit 10 --start 0 | ✅ | 0초 |  |
-| 10:44 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 10:43 | PC | yt_report | yt_report.py --days 28 --no-discord | ✅ | 11초 |  |
-| 10:40 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 10:34 | PC | curate | curate.py --cutoff 3 --top 10 --review-max 10 | ✅ | 12분 29초 |  |
-| 10:21 | PC | 코드업데이트 | gonmau/shorts: 2개 (common.py, curate.py) | ✅ |  |  |
-| 10:16 | PC | curate | curate.py --cutoff 7 --top 10 --review-max 10 --dry-run | ✅ | 6초 |  |
-| 10:15 | PC | generate_culture_facts | generate_culture_facts.py --count 12 | ✅ | 2분 23초 |  |
-| 10:04 | PC | trend_research | trend_research.py --yt 세계 역사, 이색 기록, 핫 --days 30 --reddit todayilearned,travel,Damnthatsinteresting --wiki --analyze --max-units 3000 | ✅ | 24초 |  |
