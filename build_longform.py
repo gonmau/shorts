@@ -882,7 +882,7 @@ def run_rich(args, db, lf_db, members):
         _lead_img = None
         try:
             _th = custom_.get("thumb") or {}
-            if _th:
+            if _th and _th.get("intro_lead"):
                 make_thumbnail(db, members, title, WORK / "lead_thumb.png", thumb=_th)
                 from PIL import Image as _LI
                 _lead_img = _LI.open(WORK / "lead_thumb.png").convert("RGB")
