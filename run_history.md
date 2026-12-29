@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-28 23:43:55 (KST) · 기록 2908건 · 소재 1095개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-29 09:36:33 (KST) · 기록 2909건 · 소재 1095개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -40,10 +40,16 @@
 | upload_to_youtube | 69 | 0 | 1시간 22분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 101 | 29 | 10시간 15분 |
-| 쇼츠 | 203 | 13 | 12시간 17분 |
+| 쇼츠 | 204 | 13 | 12시간 17분 |
 | 코드업데이트 | 171 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-29
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 09:36 | Actions | 쇼츠 | culture-shorts-pipeline #217 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/52416295574 |
 
 ### 2026-12-28
 
@@ -621,126 +627,3 @@
 | 20:44 | PC | 코드업데이트 | gonmau/shorts: 1개 (webtoon.py) | ✅ |  |  |
 | 20:31 | PC | 코드업데이트 | gonmau/shorts: 2개 (dashboard.py, webtoon.py) | ✅ |  |  |
 | 06:31 | Actions | 쇼츠 | culture-shorts-pipeline #136 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/46309833611 |
-
-### 2026-11-29
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 21:51 | PC | upload_to_youtube | upload_to_youtube.py --indexes 778 | ✅ | 9초 |  |
-| 21:50 | PC | rap_short | rap_short.py beat --index 778 --bpm 92 --style auto | ✅ | 4초 |  |
-| 21:50 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 778 | ✅ | 1초 |  |
-| 21:50 | PC | build_video | build_video.py --index 778 --channel gonmauY --handle @gonmauY | ✅ | 6분 1초 |  |
-| 21:44 | PC | rap_short | rap_short.py flow --index 778 --bpm 92 | ✅ | 54초 |  |
-| 21:43 | PC | rap_short | rap_short.py fill-gaps --index 778 | ✅ | 1초 |  |
-| 21:43 | PC | fetch_images | fetch_images.py --index 778 | ✅ | 45초 |  |
-| 21:43 | PC | rap_short | rap_short.py make --index 431 | ✅ | 17초 |  |
-| 21:34 | PC | upload_to_youtube | upload_to_youtube.py --indexes 777 | ✅ | 9초 |  |
-| 21:33 | PC | rap_short | rap_short.py beat --index 777 --bpm 92 --style auto | ✅ | 5초 |  |
-| 21:33 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 777 | ✅ | 1초 |  |
-| 21:33 | PC | build_video | build_video.py --index 777 --channel gonmauY --handle @gonmauY | ✅ | 7분 8초 |  |
-| 21:26 | PC | rap_short | rap_short.py flow --index 777 --bpm 92 | ✅ | 57초 |  |
-| 21:25 | PC | rap_short | rap_short.py fill-gaps --index 777 | ✅ | 1초 |  |
-| 21:25 | PC | fetch_images | fetch_images.py --index 777 | ✅ | 39초 |  |
-| 21:25 | PC | rap_short | rap_short.py make --index 555 | ✅ | 16초 |  |
-| 21:22 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 21:18 | PC | upload_to_youtube | upload_to_youtube.py --indexes 776 | ✅ | 13초 |  |
-| 21:18 | PC | rap_short | rap_short.py beat --index 776 --bpm 92 --style auto | ✅ | 6초 |  |
-| 21:18 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 776 | ✅ | 2초 |  |
-| 21:18 | PC | build_video | build_video.py --index 776 --channel gonmauY --handle @gonmauY | ✅ | 9분 38초 |  |
-| 21:08 | PC | rap_short | rap_short.py align --index 776 --bpm 92 | ✅ | 2초 |  |
-| 21:08 | PC | generate_tts | generate_tts.py --index 776 | ✅ | 10초 |  |
-| 21:08 | PC | rap_short | rap_short.py fill-gaps --index 776 | ✅ | 1초 |  |
-| 21:08 | PC | fetch_images | fetch_images.py --index 776 | ✅ | 31초 |  |
-| 21:07 | PC | rap_short | rap_short.py make --index 583 | ✅ | 4초 |  |
-| 21:03 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 21:00 | PC | 코드업데이트 | gonmau/shorts: 1개 (local_ui.py) | ✅ |  |  |
-| 20:48 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 20:44 | PC | rap_short | rap_short.py make --index 583 | ❌ failed | 9초 |   가사 시도 3/4: 숫자 누락 2024: Yo, 남중국해 8해협 지나 6조 4천억 달러   가사 시도 4/4: 숫자 누락 2024: Yo, 남중국해 8해협 지나 6조 4천억 달러 랩 가사 생성 실패 (숫자 누락  |
-| 20:41 | PC | 코드업데이트 | gonmau/shorts: 2개 (generate_tts.py, rap_short.py) | ✅ |  |  |
-| 18:54 | PC | upload_to_youtube | upload_to_youtube.py --indexes 775 | ✅ | 9초 |  |
-| 18:53 | PC | rap_short | rap_short.py beat --index 775 --bpm 92 --style boombap | ✅ | 4초 |  |
-| 18:53 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 775 | ✅ | 1초 |  |
-| 18:53 | PC | build_video | build_video.py --index 775 --channel gonmauY --handle @gonmauY | ✅ | 5분 27초 |  |
-| 18:48 | PC | rap_short | rap_short.py align --index 775 --bpm 92 | ✅ | 1초 |  |
-| 18:48 | PC | generate_tts | generate_tts.py --index 775 | ✅ | 2초 |  |
-| 18:48 | PC | rap_short | rap_short.py fill-gaps --index 775 | ✅ | 0초 |  |
-| 18:48 | PC | fetch_images | fetch_images.py --index 775 | ✅ | 34초 |  |
-| 18:44 | PC | rap_short | rap_short.py preview --index 775 --bpm 92 --style boombap | ✅ | 2초 |  |
-| 18:44 | PC | rap_short | rap_short.py align --index 775 --bpm 92 | ✅ | 2초 |  |
-| 18:44 | PC | generate_tts | generate_tts.py --index 775 | ✅ | 8초 |  |
-| 18:40 | PC | rap_short | rap_short.py make --index 505 | ✅ | 13초 |  |
-| 18:36 | PC | rap_short | rap_short.py preview --index 774 --bpm 92 --style boombap | ✅ | 2초 |  |
-| 18:36 | PC | rap_short | rap_short.py align --index 774 --bpm 92 | ✅ | 1초 |  |
-| 18:36 | PC | generate_tts | generate_tts.py --index 774 | ✅ | 12초 |  |
-| 18:34 | PC | rap_short | rap_short.py flow --index 774 --bpm 92 | ✅ | 56초 |  |
-| 18:31 | PC | rap_short | rap_short.py preview --index 774 --bpm 92 --style boombap | ✅ | 2초 |  |
-| 18:31 | PC | rap_short | rap_short.py flow --index 774 --bpm 92 | ✅ | 56초 |  |
-| 18:29 | PC | rap_short | rap_short.py make --index 649 | ✅ | 11초 |  |
-| 18:24 | PC | rap_short | rap_short.py preview --index 772 --bpm 92 --style boombap | ✅ | 2초 |  |
-| 18:24 | PC | rap_short | rap_short.py align --index 772 --bpm 92 | ✅ | 1초 |  |
-| 18:24 | PC | generate_tts | generate_tts.py --index 772 | ✅ | 2초 |  |
-| 18:23 | PC | rap_short | rap_short.py align --index 772 --bpm 92 | ✅ | 1초 |  |
-| 18:23 | PC | generate_tts | generate_tts.py --index 772 | ✅ | 2초 |  |
-| 18:20 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 18:19 | PC | rap_short | rap_short.py preview --index 772 --bpm 92 --style boombap | ❌ failed | 2초 |     mix = v if sty == "none" else np.clip(v + beat_track(dur, sr, a.bpm, rms, sty)[:, None], -1, 1).astype(np.float32)   |
-| 18:18 | PC | rap_short | rap_short.py align --index 772 --bpm 92 | ✅ | 2초 |  |
-| 18:18 | PC | generate_tts | generate_tts.py --index 772 | ✅ | 4초 |  |
-| 18:17 | PC | rap_short | rap_short.py make --index 649 | ✅ | 10초 |  |
-| 18:13 | PC | rap_short | rap_short.py flow --index 772 --bpm 92 | ✅ | 52초 |  |
-| 18:10 | PC | rap_short | rap_short.py preview --index 772 --bpm 92 --style trap | ✅ | 2초 |  |
-| 18:10 | PC | rap_short | rap_short.py flow --index 772 --bpm 92 | ✅ | 55초 |  |
-| 18:08 | PC | rap_short | rap_short.py flow --index 772 --bpm 92 | ✅ | 53초 |  |
-| 18:03 | PC | rap_short | rap_short.py preview --index 772 --bpm 92 --style dark | ✅ | 3초 |  |
-| 18:03 | PC | rap_short | rap_short.py preview --index 772 --bpm 92 --style lofi | ✅ | 3초 |  |
-| 18:03 | PC | rap_short | rap_short.py preview --index 772 --bpm 92 --style trap | ✅ | 2초 |  |
-| 18:03 | PC | rap_short | rap_short.py preview --index 772 --bpm 92 --style boombap | ✅ | 2초 |  |
-| 18:03 | PC | rap_short | rap_short.py flow --index 772 --bpm 92 | ✅ | 51초 |  |
-| 18:01 | PC | rap_short | rap_short.py flow --index 772 --bpm 92 | ✅ | 53초 |  |
-| 17:59 | PC | rap_short | rap_short.py make --index 649 | ✅ | 11초 |  |
-| 17:58 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style dark | ✅ | 3초 |  |
-| 17:57 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style lofi | ✅ | 4초 |  |
-| 17:57 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style trap | ✅ | 2초 |  |
-| 17:57 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style boombap | ✅ | 2초 |  |
-| 17:57 | PC | rap_short | rap_short.py flow --index 771 --bpm 92 | ✅ | 2분 48초 |  |
-| 17:53 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style dark | ✅ | 3초 |  |
-| 17:53 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style lofi | ✅ | 3초 |  |
-| 17:53 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style trap | ✅ | 2초 |  |
-| 17:52 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style boombap | ✅ | 2초 |  |
-| 17:52 | PC | rap_short | rap_short.py flow --index 771 --bpm 92 | ✅ | 45초 |  |
-| 17:50 | PC | rap_short | rap_short.py preview --index 771 --bpm 92 --style trap | ✅ | 2초 |  |
-| 17:50 | PC | rap_short | rap_short.py flow --index 771 --bpm 92 | ✅ | 53초 |  |
-| 17:49 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 17:47 | PC | rap_short | rap_short.py flow --index 771 --bpm 92 | ❌ failed | 10초 |     k = min((1, 2, 3), key=lambda k: abs(np.log(max(nat, 0.5) / (k * bar * 0.9))))        # 한 줄이 몇 마디(bar)를 쓸지: 말 속도가 가장 |
-| 17:46 | PC | rap_short | rap_short.py make --index 649 | ✅ | 9초 |  |
-| 17:43 | PC | rap_short | rap_short.py make --index 649 | ✅ | 12초 |  |
-| 17:41 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 17:36 | PC | generate_tts | generate_tts.py --index 769 | ✅ | 7초 |  |
-| 17:36 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 17:36 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:35 | PC | rap_short | rap_short.py make --index 649 | ✅ | 9초 |  |
-| 17:32 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, rap_short.py) | ✅ |  |  |
-| 17:05 | PC | generate_tts | generate_tts.py --index 768 | ✅ | 2초 |  |
-| 17:05 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 17:05 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:04 | PC | generate_tts | generate_tts.py --index 768 | ✅ | 2초 |  |
-| 17:04 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 17:04 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:03 | PC | generate_tts | generate_tts.py --index 768 | ✅ | 2초 |  |
-| 17:03 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 17:03 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 17:02 | PC | generate_tts | generate_tts.py --index 768 | ✅ | 2초 |  |
-| 17:02 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 17:02 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 16:56 | PC | generate_tts | generate_tts.py --index 768 | ✅ | 9초 |  |
-| 16:56 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
-| 16:56 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
-| 16:52 | PC | rap_short | rap_short.py make --index 505 | ✅ | 13초 |  |
-| 16:50 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, rap_short.py) | ✅ |  |  |
-| 14:39 | PC | upload_to_youtube | upload_to_youtube.py --indexes 767 | ✅ | 9초 |  |
-| 14:38 | PC | rap_short | rap_short.py beat --index 767 --bpm 92 --style auto | ✅ | 6초 |  |
-| 14:38 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 767 | ✅ | 1초 |  |
-| 14:38 | PC | build_video | build_video.py --index 767 --channel gonmauY --handle @gonmauY | ✅ | 9분 0초 |  |
-| 14:29 | PC | rap_short | rap_short.py flow --index 767 --bpm 92 | ✅ | 1분 15초 |  |
-| 14:28 | PC | rap_short | rap_short.py fill-gaps --index 767 | ✅ | 1초 |  |
-| 14:28 | PC | fetch_images | fetch_images.py --index 767 | ✅ | 34초 |  |
-| 14:27 | PC | rap_short | rap_short.py make --index 551 | ✅ | 11초 |  |
