@@ -108310,8 +108310,8 @@
     "hook_variant": "B",
     "source_text": "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres (where they took place): the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia.\nThe first stage of the wars broke out when Britain declared war on France on 18 May 1803. After minor campaigns, Britain allied with Austria, Russia, and minor powers, to form the Third Coalition in April 1805. Napoleon defeated the allied Russo-Austrian armies in the subsequent war which climaxed in French victories at Ulm and at Austerlitz, leading to the absolute dissolution of the Holy Roman Empire and Austria being forced to make peace. Britain and Russia remained at war with France. Concerned about increasing French power, Prussia joined Britain and Russia in the Fourth Coalition, which resumed war in October 1806. Napoleon defeated the Prussians at Jena-Auerstedt and the Russians at Friedland, bringing an uneasy peace to the continent by July 1807, and again leaving Britain as France's sole major enemy. Britain was unable to dispute French dominance on the continent but obtained hegemony over the seas after victories including Trafalgar. Russia used the interim peace to resolve wars with the Ottoman Turks, Swedes, and Iranians.\nHoping to isolate and weaken Britain economically through his Continental System, Napoleon launched an invasion of Portugal, the only remaining British ally in continental Europe. After occupying Lisbon in November 1807, and with the bulk of French troops present in Spain, Napoleon seized the opportunity to turn against his former ally, depose the reigning Spanish royal family, and declare his brother, Joseph I as the King of Spain in 1808, much to the disapproval of the Spanish populace. Spain joined Britain and Portugal, with the three powers engaging France in the Peninsular War. The diversion of French armies to the large new Anglo-Spanish front led to Austria reentering the conflict and forming the Fifth Coalition in April 1809, composed of Austria, Spain, and Britain. Austria won the Battle of Aspern–Essling but was defeated at Wagram, forcing the imposition of a harsh peace in October 1809. Britain, Spain, and Portugal remained at war with France.\nConcurrently Russia, unwilling to bear the economic consequences of reduced trade, violated the Continental System, prompting Napoleon to launch an invasion in June 1812. The resulting campaign was costly for both sides, but ultimately ended in disaster for France and the near-destruction of Napoleon's Grande Armée. French forces retreated from Russia by December 1812 and began reconstituting their lost strength. Encouraged by the defeat, Austria, Prussia, and several minor powers joined Russia, Britain, and Spain in a Sixth Coalition and began a campaign against France. The Sixth Coalition defeated Napoleon at Leipzig in October 1813. The allies then invaded France on two fronts: the Russians, Austrians, and Prussians invaded France from the east, while the British, Spanish, and Portuguese invaded France from the west. Coalition troops captured Paris in March 1814, forced Napoleon to abdicate in April, exiled him to the island of El",
     "scene_count": 10,
-    "prev_narration": "1803년, 프랑스가 오스트리아와 전쟁을 시작하면서 나폴레옹 전쟁이 시작되었습니다. 그 뒤 1815년 워털루 전투까지 일곱 차례의 충돌이 전 세계를 뒤흔들었습니다. 프랑스 제1공화국과 제1제국은 혁명 전쟁에서 파생된 이 전쟁을 연합군과 맞섰습니다. 전쟁은 연합군 이름으로 구분된 다섯 차례와 전장이름 두 차례, 총 일곱 차례로 나뉘어 기록됩니다. 그런데 전쟁을 어떻게 구분하느냐는 역사가마다 조금씩 다를 수 있습니다. 결국 나폴레옹은 1815년, 유럽 전역을 휩쓴 이 연속 전쟁을 마무리했으며, 그 복잡한 전투 구도는 오늘까지도 연구 대상이 되고 있습니다.",
-    "resolve_n": 1
+    "prev_narration": "프랑스와 영국, 그리고 워털루가 1815년에 맞섰습니다! 나폴레옹이 이끈 프랑스 제1공화국과 제1제국은 1803년부터 연합군과 일곱 차례의 전쟁을 벌였으며, 그 근원은 프랑스 혁명과 혁명 전쟁에 있습니다. 전쟁은 연합 이름으로 된 다섯 차례와 전장이름 두 차례, 총 일곱 차례로 구분됩니다. 그런데 역사가마다 전쟁 구분에 약간씩 차이가 있을 수 있다는 점을 기억해 주세요. 이렇게 복잡하게 얽힌 전쟁이 결국 1815년 워털루에서 막을 내리며 유럽의 판도를 바꾸었습니다.",
+    "resolve_n": 2
   },
   {
     "topic": "레히프치히 전투(Battle of Leipzig)는 1813년 10월 16~19일에 560,000명 규모로 치러진 대전",
@@ -117218,7 +117218,7 @@
     "bgm_mood_used": "mystery",
     "thumb_ok": true,
     "ai_key_scenes": 6,
-    "redo_ts": 1798508853.993363,
+    "redo_ts": 1798520045.2954204,
     "ai_prompts": [
       "A crowded outdoor stage at a quirky British contest, a man in a vintage tuxedo stands center stage holding a golden trophy, while a bewildered audience watches from the sides, shot from a low angle showing the whole arena.",
       "The same bustling contest hall, now viewed from a high balcony, the champion in a bright waistcoat raises his arms triumphantly as confetti falls, with rows of spectators seen as silhouettes below.",
@@ -117321,20 +117321,15 @@
       "Tommy Mattinson"
     ],
     "image_source": "commons",
-    "prev_youtube_id": "j-EIITy5zok",
+    "prev_youtube_id": "r4acO9ni8HQ",
     "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1029_영국_v2.mp3",
     "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1029_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/1029_영국.mp4",
     "status_v6": "video_done",
-    "youtube_id": "r4acO9ni8HQ",
-    "uploaded_at": "2026-12-29",
-    "youtube_privacy": "private",
-    "youtube_publish_at": "",
-    "yt_title": "영국 거닝 세계 챔피언 19번 우승한 남자",
-    "yt_missing": false,
-    "reupload": true
+    "youtube_id": "XbwZQW3FXOA",
+    "uploaded_at": "2026-12-29T14:08:02.246598+09:00"
   },
   {
     "country": "인도",
