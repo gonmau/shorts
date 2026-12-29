@@ -31,8 +31,8 @@ def enabled(item=None):
 def key_scenes(item):
     """AI_KEY_SCENES=N(>0)이면 AI로 만들 핵심 장면 번호 집합(훅=1, 전환·중반·후반, 마무리 직전). 0/미설정이면 None(전체)."""
     try:
-        k = int(os.environ.get("AI_KEY_SCENES", "0") or 0)
-    except ValueError:
+        k = int(item.get("ai_key_scenes") or os.environ.get("AI_KEY_SCENES", "0") or 0)   # 소재별 값이 있으면 그것을 우선
+    except (ValueError, TypeError, AttributeError):
         k = 0
     n = len(make_prompts(item))
     if k <= 0 or k >= n:
