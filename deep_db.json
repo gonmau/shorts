@@ -590,5 +590,278 @@
     ]
    }
   ]
+ },
+ "1047": {
+  "style": "story",
+  "n": 8,
+  "minutes": 7.0,
+  "created": "2026-12-29 17:32",
+  "instruction": "",
+  "sections": [
+   {
+    "title": "실패의 한 순간",
+    "narration": "1999년 9월, 화성 궤도에 들어가던 탐사선이 갑자기 사라집니다. 화면엔 불빛이 흔들리다 사라지는 작은 점이 남고, 우리는 ‘왜 이렇게 급작스럽게 사라졌을까?’라는 물음에 빠집니다. 그 순간을 만든 숨은 실수는 무엇이었을까요? 바로 두 팀이 서로 다른 단위를 사용했다는 사실. 이 작은 차이가 어떻게 거대한 우주선의 운명을 바꿨는지, 그리고 그 교훈이 오늘 우리에게 주는 의미는 무엇인지 궁금하지 않으신가요? 다음 장에서는 그 차이가 만든 정확한 오류와 그 파장이 어떻게 이어졌는지 살펴보겠습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "화성 궤도 진입",
+      "en": "Mars orbit entry"
+     },
+     {
+      "sentence": 2,
+      "text": "단위 차이",
+      "en": "Unit mismatch"
+     },
+     {
+      "sentence": 3,
+      "text": "교신 끊김",
+      "en": "Communication loss"
+     }
+    ],
+    "recap": "단위 차이가 화성 탐사를 좌절시킨 순간을 파헤친다.",
+    "image_queries": [
+     "Mars orbit insertion illustration",
+     "spacecraft disappearing into space",
+     "NASA mission control monitoring",
+     "metric versus imperial measurement chart",
+     "satellite engine thrust visualization",
+     "Mars surface with ice caps"
+    ],
+    "angle": "장면과 궁금증",
+    "locked": false,
+    "title_en": "A Moment of Failure"
+   },
+   {
+    "title": "시작의 실수",
+    "narration": "이전 장에서 보던 신비로운 물 탐사가 사라진 뒤, 왜 이런 일이 일어났는지 궁금해졌어요. 1999년 가을, NASA는 화성 기후 궤도선을 발사했고 목표는 물의 분포를 정확히 파악하는 것이었어요. 하지만 설계 단계에서 두 팀이 서로 다른 단위를 사용했다는 사실을 아무도 눈치채지 못했죠. 로키드 마틴은 파운드와 피트로 무게와 거리를 계산했고, NASA는 미터와 킬로그램을 고수했어요. 이 작은 차이가 궤도 삽입 시점에 엔진 추력을 과소·과대 계산하게 만들었고, 결국 통신이 끊기며 탐사선이 사라졌어요. 그때의 실수는 오늘도 우주 임무의 교훈이 되고 있죠. 다음 장에서는 이 오류가 어떻게 드러났는지 살펴볼게요.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "화성 기후 궤도선 발사",
+      "en": "Mars Climate Orbiter launch"
+     },
+     {
+      "sentence": 3,
+      "text": "단위 혼용 오류",
+      "en": "Unit mismatch error"
+     },
+     {
+      "sentence": 6,
+      "text": "통신 차단",
+      "en": "Communication loss"
+     }
+    ],
+    "recap": "단위 차이가 궤도 삽입 실패를 초래했다.",
+    "image_queries": [
+     "NASA launch pad night",
+     "engine thrust diagram illustration",
+     "metric and imperial ruler side by side",
+     "Mars surface water map concept",
+     "spacecraft lost signal icon",
+     "engineers reviewing blueprints"
+    ],
+    "angle": "그 시작",
+    "locked": false,
+    "title_en": "The Beginning Mistake"
+   },
+   {
+    "title": "단위 충돌",
+    "narration": "이전 장에서 물을 찾던 탐사선이 사라진 뒤, 왜 급작스럽게 궤도 삽입이 실패했는지 궁금합니다. NASA는 국제 단위계를, 로키드 마틴은 미국 관습 단위를 사용했어요. 두 팀의 계산 차이로 엔진 추력과 연료량이 맞지 않았습니다. 638kg(1,407파운드) 무게가 반영되지 않아 작은 각도 차이가 큰 궤도 이탈을 만들었죠. 결국 통신은 끊겼고, 이 실수가 앞으로의 우주 프로젝트에 교훈이 될까요?",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "단위 충돌",
+      "en": "Unit Clash"
+     },
+     {
+      "sentence": 3,
+      "text": "궤도 이탈",
+      "en": "Orbit Miss"
+     },
+     {
+      "sentence": 5,
+      "text": "교훈",
+      "en": "Lesson"
+     }
+    ],
+    "recap": "단위 차이로 궤도 삽입이 무너진 순간을 보여준다.",
+    "image_queries": [
+     "NASA mission control room",
+     "rocket engine thrust diagram",
+     "metric and imperial measurement tools",
+     "Mars orbit insertion simulation",
+     "lost spacecraft signal graphic",
+     "engineers reviewing calculations"
+    ],
+    "angle": "엇갈림과 긴장",
+    "locked": false,
+    "title_en": "Unit Clash"
+   },
+   {
+    "title": "단위의 함정",
+    "narration": "앞 장에서 로키드 마틴이 만든 궤도 삽입 명령이 전송됐지만, 실제 연료량을 계산한 사람은 다른 단위를 쓰고 있었다는 사실이 밝혀졌어요. 엔진은 640뉴턴의 힘을 내도록 설계됐지만, 실제는 파운드 단위로 적은 양을 쏘아 올렸죠. 결국 궤도 진입 직전, 추진력이 부족해 궤도를 벗어나며 통신이 끊겼습니다. 이 작은 실수가 어떻게 전체 미션을 무너뜨렸는지, 그리고 그 교훈이 오늘날 우주 탐사에 어떤 영향을 미치는지 살펴볼게요.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "640뉴턴",
+      "en": "640 N"
+     },
+     {
+      "sentence": 3,
+      "text": "파운드 단위",
+      "en": "pound units"
+     },
+     {
+      "sentence": 4,
+      "text": "통신이 끊겼습니다",
+      "en": "lost contact"
+     }
+    ],
+    "recap": "단위 차이로 추진력이 부족해 궤도 삽입에 실패했다.",
+    "image_queries": [
+     "spacecraft engine thrust diagram",
+     "NASA mission control room",
+     "rocket fuel measurement gauge",
+     "Mars orbit insertion simulation",
+     "unit conversion chart engineering",
+     "lost signal space background"
+    ],
+    "angle": "뜻밖의 전환",
+    "locked": false,
+    "title_en": "The Unit Trap"
+   },
+   {
+    "title": "단위 검증의 교훈",
+    "narration": "앞 장에서 로키드 마틴이 쓴 파운드 단위가 문제였다고 했죠. 그때 NASA 엔지니어들은 궤도 삽입 명령을 그대로 실행했어요. 엔진은 640뉴턴 힘을 내지만, 연료량은 파운드 기준으로 적게 계산돼 실제 추력이 부족했습니다. 결국 탐사선은 대기권에 스쳐 지나가며 통신이 끊겼고, 오늘도 그 자리엔 아무 흔적이 남지 않아요. 하지만 이 사건은 오늘날 우주 프로젝트에 ‘단위 검증’이라는 필수 절차를 만들게 했습니다. 다음엔 그 절차가 어떻게 적용됐는지 보겠습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "파운드 단위",
+      "en": "pound units"
+     },
+     {
+      "sentence": 2,
+      "text": "640뉴턴 엔진",
+      "en": "640‑newton engine"
+     },
+     {
+      "sentence": 4,
+      "text": "단위 검증",
+      "en": "unit verification"
+     }
+    ],
+    "recap": "단위 오류가 절차 개선을 이끌었다.",
+    "image_queries": [
+     "NASA control room 1990s",
+     "Mars Climate Orbiter model",
+     "rocket engine thrust illustration",
+     "spacecraft entering Martian atmosphere",
+     "engineers reviewing technical drawings",
+     "modern spacecraft unit verification process"
+    ],
+    "angle": "지금의 모습",
+    "locked": false,
+    "title_en": "Lesson of Unit Verification"
+   },
+   {
+    "title": "다른 시선",
+    "narration": "앞 장에서 NASA와 록히드 마틴 사이의 단위 차이를 알게 되니, 이제 전 세계가 이 실수를 어떻게 바라보는지 궁금해집니다. 유럽 엔지니어들은 미국식 파운드가 아닌 SI 단위가 국제 표준이라며 비판했고, 러시아 과학자들은 같은 실수를 반복하지 않겠다고 다짐했습니다. 일본에서는 이 사건을 교훈 삼아 우주 프로젝트 초기에 단위 검증 프로세스를 강화했죠. 이렇게 각국이 교훈을 얻으며 서로 다른 접근법을 시도하지만, 결국 모두가 같은 목표—화성의 물을 찾는 일—에 집중한다는 점이 아이러니합니다. 과연 그 목표는 다음 단계에서 어떻게 이어질까요?",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "유럽 엔지니어 비판",
+      "en": "European critique"
+     },
+     {
+      "sentence": 3,
+      "text": "러시아 교훈",
+      "en": "Russian lesson"
+     },
+     {
+      "sentence": 4,
+      "text": "일본 검증 강화",
+      "en": "Japanese verification"
+     }
+    ],
+    "recap": "각국이 단위 오류를 교훈 삼아 화성 물 탐사에 새로운 접근을 모색한다.",
+    "image_queries": [
+     "international engineers discussion",
+     "European space agency meeting",
+     "Russian scientists laboratory",
+     "Japanese aerospace testing",
+     "global satellite control room",
+     "Mars water research concept"
+    ],
+    "angle": "다른 시선",
+    "locked": false,
+    "title_en": "A Foreign View"
+   },
+   {
+    "title": "남는 질문",
+    "narration": "앞 장에서 파운드와 미터가 충돌한 걸 알았으니, 이제 그 실수가 우리에게 남긴 질문을 마주합니다. 같은 실수가 다시 일어나지 않을까 하는 두려움이 떠오릅니다. 과연 우리는 어떻게 단위를 통일하고 신뢰를 회복할 수 있을까요? 국제 협업의 기준을 다시 잡아야 한다는 교훈이 여기 있습니다. 다음엔 그 교훈이 실제 미션 설계에 어떻게 적용됐는지 살펴봅니다. NASA는 이후 검증 절차를 강화하고, 모든 파트너에게 SI 단위 사용을 의무화했습니다. 엔지니어들은 자동 변환 시스템을 도입해 인간 실수를 최소화했죠. 그러나 비용과 일정 압박 속에서 새로운 오류가 숨어 있을지도 모릅니다. 다음 장에서는 그 숨은 위험이 실제로 어떤 형태로 나타났는지 확인합니다.",
+    "keywords": [
+     {
+      "sentence": 3,
+      "text": "단위 통일",
+      "en": "unit unification"
+     },
+     {
+      "sentence": 6,
+      "text": "검증 강화",
+      "en": "enhanced verification"
+     },
+     {
+      "sentence": 8,
+      "text": "숨은 위험",
+      "en": "hidden risk"
+     }
+    ],
+    "recap": "실수 뒤 남은 질문과 미래 대비 방안을 탐구한다.",
+    "image_queries": [
+     "spacecraft engineering team",
+     "mission control room",
+     "unit conversion chart",
+     "satellite orbit diagram",
+     "NASA verification process",
+     "budget pressure illustration"
+    ],
+    "angle": "남는 질문",
+    "locked": false,
+    "title_en": "Lingering Questions"
+   },
+   {
+    "title": "여운 남은 마무리",
+    "narration": "앞 장에서 단위 차이가 궤도 삽입을 무너뜨렸다는 사실을 알게 되니, 이제 그 실수가 남긴 교훈이 궁금해집니다. NASA와 로키드 마틴은 이후 모든 계산에 SI 단위를 강제했고, 소프트웨어 검증 절차를 두 번씩 검토하게 되었습니다. 그 결과 오늘날 화성 탐사는 수십 번의 성공적인 궤도 진입을 기록하고 있습니다. 하지만 그때 사라진 궤도선이 남긴 작은 흔적, 바로 ‘우주에서도 작은 실수가 큰 손실을 만든다’는 경고는 여전히 우리에게 속삭입니다. 다음 이야기에서는 그 경고가 어떻게 새로운 탐사 전략을 바꾸었는지 살펴보겠습니다.",
+    "keywords": [
+     {
+      "sentence": 1,
+      "text": "단위 차이",
+      "en": "unit mismatch"
+     },
+     {
+      "sentence": 3,
+      "text": "SI 단위 강제",
+      "en": "SI enforcement"
+     },
+     {
+      "sentence": 5,
+      "text": "경고의 의미",
+      "en": "lesson reminder"
+     }
+    ],
+    "recap": "단위 실수는 교훈이 되고, 미래 탐사의 기준이 된다.",
+    "image_queries": [
+     "NASA mission control room",
+     "engineers reviewing software code",
+     "Mars orbiter illustration",
+     "spacecraft launch pad at dusk",
+     "astronauts calibrating instruments",
+     "Mars surface with orbiting satellite"
+    ],
+    "angle": "여운",
+    "locked": false,
+    "title_en": "A lingering closure"
+   }
+  ]
  }
 }
