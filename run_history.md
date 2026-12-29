@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-29 19:25:57 (KST) · 기록 2913건 · 소재 1116개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-29 23:43:37 (KST) · 기록 2914건 · 소재 1118개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -41,7 +41,7 @@
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 101 | 29 | 10시간 15분 |
 | 쇼츠 | 208 | 13 | 12시간 17분 |
-| 코드업데이트 | 171 | 0 | 0초 |
+| 코드업데이트 | 172 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -105,6 +105,7 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 21:38 | PC | 코드업데이트 | gonmau/shorts: 35개 (ai_images.py, build_longform.py, build_video.py, check_country.py, clip_coverage.py, clip_fetch.py) | ✅ |  |  |
 | 10:21 | Actions | 쇼츠 | culture-shorts-pipeline #204 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/51215294120 |
 
 ### 2026-12-22
