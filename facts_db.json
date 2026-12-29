@@ -117235,11 +117235,11 @@
       "A crowded outdoor stage at a quirky British contest, a man in a vintage tuxedo stands center stage holding a golden trophy, while a bewildered audience watches from the sides, shot from a low angle showing the whole arena.",
       "The same bustling contest hall, now viewed from a high balcony, the champion in a bright waistcoat raises his arms triumphantly as confetti falls, with rows of spectators seen as silhouettes below.",
       "A lively seaside fair in England, colorful tents and a banner reading \"World Gurning Championships\" flutter above a crowd of participants in eccentric costumes, captured from a wide panoramic angle.",
-      "An atmospheric medieval courtyard illuminated by torchlight, a stone plaque commemorates the 1267 charter of Henry III, with period-accurate guards and townsfolk gathered around, seen from a side view.",
+      "A wide view of a medieval English market town fair at dusk, colorful banners and lanterns hanging over a cobbled square, townsfolk in historical costume gathered around a carved stone monument with no writing or letters on it, warm torchlight, atmospheric, no text",
       "",
       "",
       "A dramatic side view of a contestant lifting his chin high, creating extra space above his jaw, with a faint outline of a missing tooth visible, the stage lights casting long shadows.",
-      "",
+      "An archival‑style photograph of a 2000‑era competitor seated in a wooden chair, his mouth wide open as he pulls out a false tooth, with vintage cameras and onlookers in the background.",
       "An elderly participant on a wooden platform, his lower lip stretched to cover his nostrils, the crowd gasping in amazement, captured from a low angle emphasizing the unusual facial expression."
     ],
     "image_credits": [
@@ -117265,21 +117265,25 @@
         "scene": 4,
         "source": "ai",
         "license": "AI-generated",
-        "title": "An atmospheric medieval courtyard illuminated by torchlight, a stone plaque comm"
+        "title": "A wide view of a medieval English market town fair at dusk, colorful banners and"
       },
       {
         "scene": 5,
-        "source": "pixabay",
-        "user": "gayulo",
-        "page": "https://pixabay.com/photos/skateboard-world-cup-competition-2399693/",
-        "id": 2399693
+        "source": "commons",
+        "user": "Ian Paterson",
+        "license": "CC BY-SA 2.0",
+        "title": "Y Gurn - geograph.org.uk - 1861524.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Y_Gurn_-_geograph.org.uk_-_1861524.jpg",
+        "id": "c:103186243"
       },
       {
         "scene": 6,
-        "source": "pixabay",
-        "user": "jeltevanoostrum",
-        "page": "https://pixabay.com/photos/woman-no-teeth-vietnamese-people-1162081/",
-        "id": 1162081
+        "source": "commons",
+        "user": "Ian Paterson",
+        "license": "CC BY-SA 2.0",
+        "title": "Y Gurn - geograph.org.uk - 1861524.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Y_Gurn_-_geograph.org.uk_-_1861524.jpg",
+        "id": "c:103186243"
       },
       {
         "scene": 7,
@@ -117289,10 +117293,9 @@
       },
       {
         "scene": 8,
-        "source": "pixabay",
-        "user": "Oliver_Seitz",
-        "page": "https://pixabay.com/photos/black-horse-arabian-horse-horse-10561321/",
-        "id": 10561321
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An archival‑style photograph of a 2000‑era competitor seated in a wooden chair, "
       },
       {
         "scene": 9,
@@ -117305,9 +117308,9 @@
         "source": "commons",
         "user": "Ian Paterson",
         "license": "CC BY-SA 2.0",
-        "title": "Y Gurn - geograph.org.uk - 1861524.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Y_Gurn_-_geograph.org.uk_-_1861524.jpg",
-        "id": "c:103186243"
+        "title": "Mountain Stream on Y Gurn - geograph.org.uk - 1861571.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mountain_Stream_on_Y_Gurn_-_geograph.org.uk_-_1861571.jpg",
+        "id": "c:103187859"
       }
     ],
     "image_queries_done": [
@@ -117322,7 +117325,7 @@
       "Egremont Crab Fair gurning",
       "Egremont Crab Fair"
     ],
-    "image_source": "pixabay",
+    "image_source": "commons",
     "prev_youtube_id": "j-EIITy5zok",
     "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1029_영국_v2.mp3",
     "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1029_영국_v2_timing.json",
