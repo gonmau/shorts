@@ -106,6 +106,10 @@ def main():
             f.pop(k, None)
         f["status"] = "scripted"
         f["redo_ts"] = time.time()
+        if f.pop("reupload", None) and f.get("youtube_id"):      # reupload=True: 이전 영상은 prev_youtube_id 로 남기고 새 영상을 비공개로 자동 업로드
+            f["prev_youtube_id"] = f.pop("youtube_id")
+            for k in ("uploaded_at", "youtube_privacy", "youtube_publish_at", "yt_title", "yt_missing"):
+                f.pop(k, None)
         note = " (이미 유튜브에 업로드된 소재: 새 영상은 수동 업로드)" if f.get("youtube_id") else ""
         print(f"  [{i}] {f.get('country', '')}: 다시 제작 대기열로{note}")
     save_db(db)
