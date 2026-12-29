@@ -133564,9 +133564,179 @@
       "high altitude clouds sunlight",
       "North Dakota prairie",
       "ICBM missile launch",
-      "Moscow 1983"
+      "Moscow 1983",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
     ],
     "scene_count": 16,
-    "ai_key_scenes": 6
+    "ai_key_scenes": 6,
+    "ai_prompts": [
+      "A Soviet early-warning command bunker interior at night, red alarm lights flashing over a wall of radar screens, silhouetted officers watching anxiously, wide-angle view.",
+      "Exterior view of a Soviet missile early-warning facility in a snowy forest, radar dish rotating under a cloudy sky, distant lights indicating an alert, low-angle shot.",
+      "A panoramic night scene of a Soviet communications tower with blinking warning beacons, cold mist surrounding the structure, seen from a distance across a frozen landscape.",
+      "A Soviet command room showing four additional missile alert indicators lighting up on a large console, officers turning toward the new warnings, overhead lighting casting shadows.",
+      "A portrait of Colonel Stanislav Petrov standing in uniform beside a massive Soviet map wall, back to camera, the room filled with technical equipment, early morning light through windows.",
+      "A side view of Colonel Stanislav Petrov walking down a long corridor lined with Soviet military insignia, his silhouette highlighted by dim hallway lights.",
+      "Colonel Petrov seated at a control panel, hand hovering over a red emergency switch, his expression thoughtful, the room bathed in muted blue light.",
+      "A Soviet strategic planning room with a large table displaying miniature missile models, five tiny missiles placed prominently, officers discussing, overhead map of the United States visible.",
+      "A wide-angle view of the same planning room from above, showing the five missile models scattered among maps and charts, indicating the perceived limited scale of a potential attack.",
+      "A modern satellite detection console with glowing screens showing empty radar sweeps, a lone technician glancing skeptically at the data, dimly lit control room.",
+      "An outdoor view of a Soviet radar installation under a clear sky, antennae standing tall, no aircraft or missiles detected on the horizon, distant mountains in background.",
+      "Colonel Petrov standing before a large red alarm button, his finger hovering indecisively, the room empty of incoming data, tension implied, wide shot from behind.",
+      "A high-altitude view of North Dakota with thick, bright white clouds reflecting sunlight, the sun low on the horizon, hinting at unusual optical conditions.",
+      "A close-up of the same cloud formation from a slightly lower angle, sunlight glinting off the tops, with a faint outline of a satellite orbit path drawn in the sky.",
+      "A scientific illustration style scene showing a satellite's path intersecting reflected sunlight from high clouds over North Dakota, rendered as a diagram against a muted sky.",
+      "An interview setting in 2013 with a middle-aged man in a modest studio, seated behind a microphone, his back to the camera, soft lighting, indicating a reflective conversation."
+    ],
+    "ai_prompts_done": [
+      "A Soviet early-warning command bunker interior at night, red alarm lights flashing over a wall of radar screens, silhouetted officers watching anxiously, wide-angle view.",
+      "Exterior view of a Soviet missile early-warning facility in a snowy forest, radar dish rotating under a cloudy sky, distant lights indicating an alert, low-angle shot.",
+      "A panoramic night scene of a Soviet communications tower with blinking warning beacons, cold mist surrounding the structure, seen from a distance across a frozen landscape.",
+      "",
+      "",
+      "A side view of Colonel Stanislav Petrov walking down a long corridor lined with Soviet military insignia, his silhouette highlighted by dim hallway lights.",
+      "",
+      "",
+      "",
+      "",
+      "An outdoor view of a Soviet radar installation under a clear sky, antennae standing tall, no aircraft or missiles detected on the horizon, distant mountains in background.",
+      "",
+      "",
+      "",
+      "A scientific illustration style scene showing a satellite's path intersecting reflected sunlight from high clouds over North Dakota, rendered as a diagram against a muted sky."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A Soviet early-warning command bunker interior at night, red alarm lights flashi"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "Exterior view of a Soviet missile early-warning facility in a snowy forest, rada"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic night scene of a Soviet communications tower with blinking warning b"
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "Pushok",
+        "page": "https://pixabay.com/photos/tank-machine-weapons-cannon-tower-3618383/",
+        "id": 3618383
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "rauschenberger",
+        "page": "https://pixabay.com/photos/plane-hunt-slovak-military-war-3677134/",
+        "id": 3677134
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A side view of Colonel Stanislav Petrov walking down a long corridor lined with "
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "rperucho",
+        "page": "https://pixabay.com/photos/mountain-snow-summit-huesca-clouds-10133583/",
+        "id": 10133583
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "jmrockeman",
+        "page": "https://pixabay.com/photos/wild-horse-mare-medora-north-dakota-1305739/",
+        "id": 1305739
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "geralt",
+        "page": "https://pixabay.com/photos/rocket-launch-sky-danger-2692779/",
+        "id": 2692779
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "User:Brandmeister (Togrul Safarov)",
+        "license": "Public domain",
+        "title": "Stanislav Petrov memorial stone.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Petrov_memorial_stone.jpg",
+        "id": "c:132050062"
+      },
+      {
+        "scene": 11,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An outdoor view of a Soviet radar installation under a clear sky, antennae stand"
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "marekr",
+        "page": "https://pixabay.com/photos/fifth-avenue-5824325/",
+        "id": 5824325
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "rperucho",
+        "page": "https://pixabay.com/photos/buildings-perspective-nyc-manhattan-10122850/",
+        "id": 10122850
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "jpeter2",
+        "page": "https://pixabay.com/photos/arab-face-orient-arabic-islam-618308/",
+        "id": 618308
+      },
+      {
+        "scene": 15,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A scientific illustration style scene showing a satellite's path intersecting re"
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "raghavb29",
+        "page": "https://pixabay.com/photos/tetons-wyoming-reflections-morning-10369482/",
+        "id": 10369482
+      }
+    ],
+    "image_queries_done": [
+      "Stanislav Petrov",
+      "Oko early warning system",
+      "Molniya orbit satellite",
+      "Cold War 1983 Soviet Union",
+      "Soviet Air Defence Forces",
+      "early warning radar",
+      "high altitude clouds sunlight",
+      "North Dakota prairie",
+      "ICBM missile launch",
+      "Moscow 1983",
+      "United States landmark",
+      "United States culture",
+      "United States street",
+      "United States people",
+      "United States skyline",
+      "United States nature"
+    ],
+    "image_source": "pixabay"
   }
 ]
