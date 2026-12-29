@@ -693,7 +693,7 @@ def _agenda_marks(text, n, dur, timing_path=None, sent_map=None):
     timings = None
     if timing_path and Path(str(timing_path)).exists():
         try:
-            timings = B.load_timings(str(timing_path), dur, " ".join(sents))
+            timings = B.load_timings(Path(str(timing_path)), dur, " ".join(sents))
         except Exception:
             timings = None
 
@@ -859,7 +859,7 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
             print(f"  인트로 썸네일 장면 실패: {type(e_).__name__}: {e_}", flush=True)
     if timing_path and Path(str(timing_path)).exists() and os.environ.get("LF_CAP", "chunk") == "chunk":     # 인트로 자막도 한 마디씩 (소리 없이도 읽히게)
         try:
-            for a_, b_, t_ in chunk_cues(B.load_timings(str(timing_path), adur or dur, text), adur or dur):
+            for a_, b_, t_ in chunk_cues(B.load_timings(Path(str(timing_path)), adur or dur, text), adur or dur):
                 clips.append(ImageClip(caption_img(t_)).set_start(a_).set_duration(max(0.3, b_ - a_)).set_position((0, H - 36 - CAP_IMG_H)))
         except Exception as e_:
             print(f"  인트로 자막 실패: {type(e_).__name__}: {e_}", flush=True)
