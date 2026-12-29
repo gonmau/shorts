@@ -108147,7 +108147,7 @@
     "verify_note": "Italian campaigns of the French Revolutionary Wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:23.683985+00:00",
-    "status": "verified",
+    "status": "rejected",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -108164,12 +108164,85 @@
     "curate_why": "나폴레옹·수적 대결",
     "rap_score": 6,
     "curate_top": true,
-    "need": "curiosity",
+    "need": "awe",
     "hook_variant": "B",
     "source_text": "The Italian campaigns of the French Revolutionary Wars (1792–1801) were a series of conflicts fought principally in Northern Italy between the French Revolutionary Army and a Coalition of Austria, Russia, Piedmont-Sardinia, and a number of other Italian states.\nThe campaign of 1796-1797 brought prominence to Napoleon Bonaparte, a young, largely unknown commander, who led French forces to victory over numerically superior Austrian and Sardinian armies.\n== First Coalition (1792–1797) ==\nThe War of the First Coalition broke out in autumn 1792, when several European powers formed an alliance against Republican France. The first major operation was the annexation of the County of Nice and the Duchy of Savoy (both states of the Kingdom of Piedmont-Sardinia) by 30,000 French troops. This was reversed in mid-1793, when the Republican forces were withdrawn to deal with a revolt in Lyon, triggering a counter-invasion of Savoy by the Kingdom of Piedmont-Sardinia (a member of the First Coalition). After the revolt in Lyon had been suppressed, the French under General Kellermann managed to push back the Piedmontese with just 12,000 troops, winning engagements at Argentines and St Maurice in September and October 1793.\nThe conflict soon escalated with Austrian and Neapolitan forces being mobilised for an invasion of southern France to recover Nice and strike into Provence. The Allied forces were bolstered by some 45,000 Austrians, Piedmontese, and Neapolitans, with additional support from the British Royal Navy. Before the Allies could launch this assault the French, under tactical command of André Masséna, launched the Saorgio Offensive (April, 1794), which was planned by the army's artillery commander, General Napoleon Bonaparte. This two-pronged French offensive drove back the Allied force, despite their strong positions, and firmly captured the mountain passes that led into Piedmont.\nA further offensive, also designed by General Bonaparte to exploit the victory at Saorgio, was called off under orders from war minister Carnot, who was concerned about supply lines being cut by rebels behind the front. The commanders in the field were unhappy about this decision, but appeals were interrupted by the overthrow of the Committee of Public Safety and its leader, Maximilien de Robespierre (28 July 1794). During the political chaos that ensued in the French army, the Allies launched an assault on Savona. Ignoring Carnot's orders, the commander of the French Army of Italy, André Masséna, launched a counter-offensive and secured supply routes to Genoa following victory at the First Battle of Dego. Following this the French consolidated the front and awaited further opportunities.\nThe main focus of the war then shifted north to the Rhine, until 29 June 1795, when the Austrians launched an attack against the depleted and poorly supplied Army of Italy. Nominally 107,000-strong, the Army of Italy could only manage to field an effective force of about 30,000. Kellermann, who had resumed command, appealed to Carnot for reinforcements. Instead, General Bonaparte was appointed to the general staff where he devised a third plan for an attack towards Vado and Ceva. Kellermann was replaced by General Schérer soon after and he carried out the attacks, gaining victory at Loano.\n=== Bonaparte's war ===\nBonaparte was appointed commander-in-chief on 2 March 1796. The motives for Bonaparte's appointment were most likely political. On 9 March, Bonaparte had married Joséphine de Beauharnais, who had shared her imprisonment (under Robespierre) with Thérésa Tallien, wife to Tallien, one of the then Directors of the French Republic. Josephine's letters claim Barras had promised the command to Bonaparte, before she'd consented to marry him.\nBarras is cited by his colleagues ",
     "scene_count": 10,
     "prev_narration": "1796년, 이탈리아 전역의 피에몬테‑사르디니아와 오스트리아 연합군을 상대로 프랑스 혁명군이 수적으로 두 배 이상 많은 적을 물리쳤습니다. 당시 무명 장군이었던 나폴레옹 보나파르트는 젊은 사령관으로서 전술적 기동과 포병 집중을 활용해 전투 흐름을 뒤바꿨습니다.  \n\n그런데 이 승리는 단순한 전술 성공에 그치지 않았습니다. 연합군을 격파한 뒤 나폴레옹은 유럽 전역에 이름을 알리게 되었고, 이후 그의 군사 경력에 결정적인 전환점이 되었습니다.  \n\n수적 열세를 극복한 그 순간, 나폴레옹은 역사의 한 페이지를 새로 썼습니다.",
-    "resolve_n": 2
+    "resolve_n": 2,
+    "emotion": "wonder",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 제목·썸네일이 약속한 내용을 대본이 지키지 않음(다른 이야기로 샘)",
+        "근거 없음/틀림: 구조 — 핵심 답을 앞부분에서 다 설명해 뒤가 늘어짐(궁금증 유지 실패)",
+        "근거 없음/틀림: 1번 문장 '1796년, 프랑스군이 이탈리아의 북부 도시 밀라노에서…' — 본문에 밀라노 전투·두 배 규모 언급 없음"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "1796년, 프랑스군이 이탈리아의 북부 도시 밀라노에서 수적으로 두 배 넘는 오스트리아·사르디니아 연합군을 물리쳤습니다.",
+      "sentences": 5
+    },
+    "review_needed": true,
+    "narration": "1796년, 프랑스군이 이탈리아의 북부 도시 밀라노에서 수적으로 두 배 넘는 오스트리아·사르디니아 연합군을 물리쳤습니다. 당시 프랑스 혁명 전쟁(1792‑1801) 중 이탈리아 전역에서 프랑스 혁명군과 오스트리아, 러시아, 피에몬테‑사르디니아 연합군이 맞섰습니다. 젊고 거의 무명이던 나폴레옹 보나파르트는 1796‑1797년 캠페인에서 열세를 딛고 오스트리아·사르디니아 군을 격파했습니다. 그런데 이 승리가 그의 이름을 유럽 전역에 알리는 계기가 되었고, 이후 군사 경력의 전환점이 되었습니다. 프랑스 혁명 전쟁 사료에 근거한 기록이며, 이 승리 덕분에 나폴레옹은 역사의 무대에 올라섰습니다.",
+    "title_line1": "밀라노전투1796",
+    "title_line2": "수배 적 격파",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "밀라노서 *승리*"
+      },
+      {
+        "s": 3,
+        "text": "무명 *나폴레옹*"
+      },
+      {
+        "s": 4,
+        "text": "유럽에 *이름*"
+      }
+    ],
+    "image_queries": [
+      "Milan battlefield",
+      "Italian Alps battlefield",
+      "unknown general",
+      "European map",
+      "French Revolutionary War documents"
+    ],
+    "hashtags": [
+      "프랑스혁명전쟁",
+      "나폴레옹보나파르트",
+      "밀라노전투",
+      "오스트리아연합군",
+      "이탈리아캠페인"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "전쟁 연표",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1796",
+          "value": null,
+          "text": "밀라노 전투"
+        },
+        {
+          "label": "1792‑1801",
+          "value": null,
+          "text": "혁명 전쟁"
+        },
+        {
+          "label": "1796‑1797",
+          "value": null,
+          "text": "캠페인"
+        }
+      ],
+      "none": false
+    },
+    "prev_status": "scripted",
+    "reject_reason": "자동 정리: 제목이 약속한 내용과 대본이 다름 — 새로 써도 점검 미통과(2회)"
   },
   {
     "topic": "첫 프랑스 제국(French Empire)은 나폴레옹 보나파르트(Napoleon Bonaparte)가 1804년에 세워 1815년까지 유지",
@@ -117145,56 +117218,58 @@
     "yt_title": "영국 거닝 세계 챔피언 19번 우승한 남자",
     "yt_missing": false,
     "ai_key_scenes": 6,
-    "redo_ts": 1798503816.6200044,
+    "redo_ts": 1798507975.7671971,
     "audio_path_v2": "/home/runner/work/shorts/shorts/audio/1029_영국_v2.mp3",
     "timing_path_v2": "/home/runner/work/shorts/shorts/audio/1029_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
     "ai_prompts": [
-      "A crowded stage at an international ugly-face contest, a middle‑aged man in a bright jacket stands on a podium receiving a gold medal, audience blurred in the background, wide angle from the side of the stage, modern day.",
-      "The same contest hall from a high angle, the champion man raising his arms triumphantly while judges in black robes hold up score cards, the crowd seen as a sea of silhouettes, early evening lighting.",
-      "A bustling British seaside fair called the Eggrement Crab Fair, colorful tents and stalls line a pier, a banner reads \"World Gurning Championships\" while crowds mingle, shot from across the water at sunset.",
-      "A historic town square in England with a stone monument bearing the year 1267, people in period costume reenact King Henry III presenting a royal charter, viewed from a low angle showing the monument and crowd.",
-      "A close‑up wide shot of a competitor on a wooden platform performing the gurning pose: jaw thrust forward and upward, lower lip covering upper lip, surrounded by onlookers in vintage clothing, early afternoon sun.",
-      "A group of contestants seated at a long table, several showing missing teeth, smiling with exaggerated gurn faces, the camera positioned behind them emphasizing the empty mouths, bright indoor lighting.",
-      "A side view of a contestant with a pronounced chin lift, space created by missing teeth visible as a gap, the audience's heads blurred in the background, early morning indoor arena.",
-      "A nostalgic 2000‑era photo‑style scene of a man in a leather jacket pulling out his last tooth with pliers, a dental clinic backdrop, the focus on the empty socket, soft focus, vintage lighting.",
-      "An elderly participant with a toothless grin, his lower lip stretched to cover his nostrils, standing beside a vintage fair sign, viewed from behind his shoulder, early dusk with warm fair lights.",
-      "A modern award ceremony stage with a spotlight on Tommy Mathison holding a trophy, banners showing 1986, 1987, and 2024, audience blurred, camera angled from the front left, contemporary setting."
+      "A crowded outdoor stage at a quirky British contest, a man in a vintage tuxedo stands center stage holding a golden trophy, while a bewildered audience watches from the sides, shot from a low angle showing the whole arena.",
+      "The same bustling contest hall, now viewed from a high balcony, the champion in a bright waistcoat raises his arms triumphantly as confetti falls, with rows of spectators seen as silhouettes below.",
+      "A lively seaside fair in England, colorful tents and a banner reading \"World Gurning Championships\" flutter above a crowd of participants in eccentric costumes, captured from a wide panoramic angle.",
+      "An atmospheric medieval courtyard illuminated by torchlight, a stone plaque commemorates the 1267 charter of Henry III, with period-accurate guards and townsfolk gathered around, seen from a side view.",
+      "A close-up of a participant's profile in a bright outdoor arena, his jaw thrust forward and upward, lower lip covering upper lip, captured from a side profile angle with the crowd blurred in the background.",
+      "A whimsical portrait of a smiling contestant without teeth, his mouth open showing a smooth gum line, the audience in the background reacting with surprise, shot from a three‑quarter angle.",
+      "A dramatic side view of a contestant lifting his chin high, creating extra space above his jaw, with a faint outline of a missing tooth visible, the stage lights casting long shadows.",
+      "An archival‑style photograph of a 2000‑era competitor seated in a wooden chair, his mouth wide open as he pulls out a false tooth, with vintage cameras and onlookers in the background.",
+      "An elderly participant on a wooden platform, his lower lip stretched to cover his nostrils, the crowd gasping in amazement, captured from a low angle emphasizing the unusual facial expression.",
+      "A modern outdoor arena at sunset, a jubilant older man in a retro tracksuit holding a trophy labeled 2024, with banners displaying his name Tommy Matthis, viewed from a wide angle with the crowd cheering."
     ],
-    "ai_prompts_done": [],
+    "ai_prompts_done": [
+      "A crowded outdoor stage at a quirky British contest, a man in a vintage tuxedo stands center stage holding a golden trophy, while a bewildered audience watches from the sides, shot from a low angle showing the whole arena.",
+      "The same bustling contest hall, now viewed from a high balcony, the champion in a bright waistcoat raises his arms triumphantly as confetti falls, with rows of spectators seen as silhouettes below.",
+      "A lively seaside fair in England, colorful tents and a banner reading \"World Gurning Championships\" flutter above a crowd of participants in eccentric costumes, captured from a wide panoramic angle.",
+      "An atmospheric medieval courtyard illuminated by torchlight, a stone plaque commemorates the 1267 charter of Henry III, with period-accurate guards and townsfolk gathered around, seen from a side view.",
+      "",
+      "",
+      "A dramatic side view of a contestant lifting his chin high, creating extra space above his jaw, with a faint outline of a missing tooth visible, the stage lights casting long shadows.",
+      "",
+      "An elderly participant on a wooden platform, his lower lip stretched to cover his nostrils, the crowd gasping in amazement, captured from a low angle emphasizing the unusual facial expression."
+    ],
     "image_credits": [
       {
         "scene": 1,
-        "source": "pixabay",
-        "user": "garten-gg",
-        "page": "https://pixabay.com/photos/soccer-world-championship-3374667/",
-        "id": 3374667
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A crowded outdoor stage at a quirky British contest, a man in a vintage tuxedo s"
       },
       {
         "scene": 2,
-        "source": "commons",
-        "user": "Ian Paterson",
-        "license": "CC BY-SA 2.0",
-        "title": "Y Gurn - geograph.org.uk - 1861524.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Y_Gurn_-_geograph.org.uk_-_1861524.jpg",
-        "id": "c:103186243"
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "The same bustling contest hall, now viewed from a high balcony, the champion in "
       },
       {
         "scene": 3,
-        "source": "commons",
-        "user": "Ian Paterson",
-        "license": "CC BY-SA 2.0",
-        "title": "Mountain Stream on Y Gurn - geograph.org.uk - 1861571.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Mountain_Stream_on_Y_Gurn_-_geograph.org.uk_-_1861571.jpg",
-        "id": "c:103187859"
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lively seaside fair in England, colorful tents and a banner reading \"World Gur"
       },
       {
         "scene": 4,
-        "source": "pixabay",
-        "user": "KateWilson1968",
-        "page": "https://pixabay.com/photos/castle-egremont-ruins-heritage-1112749/",
-        "id": 1112749
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An atmospheric medieval courtyard illuminated by torchlight, a stone plaque comm"
       },
       {
         "scene": 5,
@@ -117205,21 +117280,16 @@
       },
       {
         "scene": 6,
-        "source": "commons",
-        "user": "Eric Jones",
-        "license": "CC BY-SA 2.0",
-        "title": "View north-westwards towards the Gurn hills - geograph.org.uk - 1809327.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:View_north-westwards_towards_the_Gurn_hills_-_geograph.org.uk_-_1809327.jpg",
-        "id": "c:101566030"
+        "source": "pixabay",
+        "user": "jeltevanoostrum",
+        "page": "https://pixabay.com/photos/woman-no-teeth-vietnamese-people-1162081/",
+        "id": 1162081
       },
       {
         "scene": 7,
-        "source": "commons",
-        "user": "Ian Paterson",
-        "license": "CC BY-SA 2.0",
-        "title": "Towards Rhaeadr Gwy from Y Gurn - geograph.org.uk - 1861547.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Towards_Rhaeadr_Gwy_from_Y_Gurn_-_geograph.org.uk_-_1861547.jpg",
-        "id": "c:103187404"
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A dramatic side view of a contestant lifting his chin high, creating extra space"
       },
       {
         "scene": 8,
@@ -117230,17 +117300,18 @@
       },
       {
         "scene": 9,
-        "source": "pixabay",
-        "user": "12019",
-        "page": "https://pixabay.com/photos/crab-beach-sand-crawling-eyes-1990198/",
-        "id": 1990198
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An elderly participant on a wooden platform, his lower lip stretched to cover hi"
       },
       {
         "scene": 10,
-        "source": "pixabay",
-        "user": "jannonivergall",
-        "page": "https://pixabay.com/photos/road-street-london-traffic-city-5736078/",
-        "id": 5736078
+        "source": "commons",
+        "user": "Ian Paterson",
+        "license": "CC BY-SA 2.0",
+        "title": "Y Gurn - geograph.org.uk - 1861524.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Y_Gurn_-_geograph.org.uk_-_1861524.jpg",
+        "id": "c:103186243"
       }
     ],
     "image_queries_done": [
