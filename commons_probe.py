@@ -29,7 +29,7 @@ def _info(s, titles):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--idx", type=int, required=True)
-    ap.add_argument("--scene", type=int, required=True)
+    ap.add_argument("--scene", required=True, help="장면 번호 (쉼표로 여러 개)")
     ap.add_argument("--cats", default="")
     ap.add_argument("--files", default="", help="파일 이름(쉼표 구분, File: 없이)")
     ap.add_argument("--out", default="cuts_out")
@@ -37,6 +37,11 @@ def main():
     s = requests.Session()
     titles = []
     for c in [x.strip() for x in a.cats.split(",") if x.strip()]:
+        if c.startswith("s:"):      # s:검색어 -> 파일 제목/설명 검색 (최대 40개)
+            j = s.get(commons.API, params={"action": "query", "format": "json", "list": "search", "srsearch": c[2:] + " filetype:bitmap",
+                                           "srnamespace": 6, "srlimit": 40}, headers=HEAD, timeout=40).json()
+            titles += [m["title"] for m in (j.get("query") or {}).get("search", [])]
+            continue
         cm = ""
         while True:
             p = {"action": "query", "format": "json", "list": "categorymembers", "cmtitle": f"Category:{c}", "cmtype": "file", "cmlimit": 100}
@@ -71,13 +76,14 @@ def main():
     print(f"쓸 수 있는 후보 {len(cands)}개")
     MY.mkdir(exist_ok=True)
     man = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
-    man[cut_name(a.idx, a.scene)] = {"query": "commons probe", "cands": cands}
+    for sc_ in [int(x) for x in a.scene.split(",") if x.strip()]:
+        man[cut_name(a.idx, sc_)] = {"query": "commons probe", "cands": cands}
     MANIFEST.write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
     TW, TH, COLS = 330, 250, 6
     rows = (len(cands) + COLS - 1) // COLS or 1
     sh = Image.new("RGB", (COLS * TW, rows * (TH + 44) + 30), (22, 22, 28))
     d = ImageDraw.Draw(sh)
-    d.text((6, 6), f"장면 {a.scene} 후보 (pick: {a.idx}_{a.scene}=번호)", fill=(255, 226, 0))
+    d.text((6, 6), f"장면 {a.scene} 후보 (pick: {a.idx}_장면=번호)", fill=(255, 226, 0))
     for k, c in enumerate(cands):
         x, y = (k % COLS) * TW, 30 + (k // COLS) * (TH + 44)
         try:
@@ -92,7 +98,7 @@ def main():
         d.text((x + 3, y + TH + 20), f"{c['license']} · {c['user'][:24]}", fill=(150, 200, 255))
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    sh.save(out / f"probe_{a.idx}_{a.scene}.jpg", quality=82)
+    sh.save(out / f"probe_{a.idx}.jpg", quality=82)
 
 
 if __name__ == "__main__":
