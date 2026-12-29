@@ -1,0 +1,95 @@
+# 영상 렌더링 전에 장면 이미지만 먼저 받고 확인 시트를 'img-check' 브랜치에 올린다 (소량 고품질 제작용)
+# 1) index 만 넣고 실행 -> 이미지 받기 + 시트   2) 불합격 장면은 ai_scenes / stock_scenes 로 다시 받기   3) 합격하면 culture-shorts-pipeline 의 redo 로 렌더링(이미지는 캐시 재사용)
+name: culture-image-check
+on:
+  workflow_dispatch:
+    inputs:
+      index:
+        description: "소재 번호 (예: 1029)"
+        required: true
+      fetch:
+        description: "비어 있는 장면 이미지 받기 (AI + 검색 사진, 설정 기준)"
+        type: boolean
+        default: true
+      ai_scenes:
+        description: "AI로 다시 만들 장면 번호 (예: 2,5 / 프롬프트는 facts_db 의 ai_prompts)"
+        default: ""
+      stock_scenes:
+        description: "검색 사진으로 다시 받을 장면 (예: 5=commons,6=pixabay)"
+        default: ""
+concurrency:
+  group: culture-shorts-pipeline
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PYTHONUNBUFFERED: "1"
+      IDX: ${{ github.event.inputs.index }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 장면 이미지 캐시 복원
+        uses: actions/cache@v4
+        with:
+          path: img_cache
+          key: shorts-images-${{ github.run_id }}
+          restore-keys: shorts-images-
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: 한글 폰트
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+      - run: pip install -r requirements.txt
+      - name: 공유 설정 적용
+        run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"
+      - name: 캐시 이미지 복원
+        run: python img_cache.py restore
+      - name: 이미지 받기
+        if: ${{ github.event.inputs.fetch == 'true' }}
+        run: python fetch_images.py --index "$IDX"
+      - name: AI 장면 다시 만들기
+        if: ${{ github.event.inputs.ai_scenes != '' }}
+        run: |
+          for n in $(echo "${{ github.event.inputs.ai_scenes }}" | tr ',' ' '); do
+            python ai_images.py --index "$IDX" --scene "$n" --force || echo "장면 $n AI 재생성 실패"
+          done
+      - name: 검색 사진 다시 받기
+        if: ${{ github.event.inputs.stock_scenes != '' }}
+        run: |
+          for kv in $(echo "${{ github.event.inputs.stock_scenes }}" | tr ',' ' '); do
+            n="${kv%%=*}"; s="${kv#*=}"; [ "$s" = "$kv" ] && s=pixabay
+            python fetch_images.py --index "$IDX" --scene "$n" --source "$s" || echo "장면 $n 검색 사진 실패"
+          done
+      - name: 확인 시트 만들기
+        run: python image_sheet.py --index "$IDX" --out /tmp/img_check
+      - name: 이미지 캐시 저장
+        run: python img_cache.py save
+      - name: facts_db 저장 (이미지 출처·프롬프트)
+        run: |
+          git config user.name "culture-shorts-bot"; git config user.email "bot@users.noreply.github.com"
+          git add facts_db.json; git diff --cached --quiet || git commit -q -m "chore: image check facts_db [skip ci]"
+          B="${GITHUB_REF_NAME:-main}"; cp facts_db.json /tmp/mine_db.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$B" || { sleep 3; continue; }
+            if git merge-base --is-ancestor "origin/$B" HEAD; then git push && exit 0; fi
+            git show "origin/$B:facts_db.json" > /tmp/theirs_db.json 2>/dev/null || true
+            git pull --rebase -X theirs origin "$B" || { git rebase --abort 2>/dev/null || true; sleep 3; continue; }
+            python merge_remote_db.py /tmp/theirs_db.json /tmp/mine_db.json || true
+            git add facts_db.json; git diff --cached --quiet || git commit -q -m "chore: merge facts_db.json [skip ci]"
+            git push && exit 0; sleep 3
+          done
+          echo "push 실패"; exit 1
+      - name: img-check 브랜치에 시트 올리기
+        run: |
+          cd /tmp/img_check && git init -q -b img-check && git config user.name github-actions && git config user.email actions@github.com
+          git add -A && git commit -q -m "image check" && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git push -q -f origin img-check
