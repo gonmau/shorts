@@ -30,6 +30,16 @@ def restore():
     print(f"이미지 캐시 복원: {tot}장")
 
 
+def _changed(png, jpg):
+    """보관된 JPEG 와 현재 PNG 가 다른 그림인지 (작게 줄여 평균 차이 비교)"""
+    try:
+        a = Image.open(png).convert("L").resize((24, 24))
+        b = Image.open(jpg).convert("L").resize((24, 24))
+        return sum(abs(x - y) for x, y in zip(a.getdata(), b.getdata())) / 576 > 10
+    except Exception:
+        return False
+
+
 def save():
     from common import load_db, visual_dir
     db = load_db(); new = 0
@@ -39,11 +49,10 @@ def save():
         files = sorted(fol.glob("scene_*.png")) if fol.exists() else []
         if not files: continue
         d = CACHE / str(key)
-        if d.exists() and len(list(d.glob("scene_*.jpg"))) >= len(files): continue
         d.mkdir(parents=True, exist_ok=True)
         for f in files:
             out = d / (f.stem + ".jpg")
-            if not out.exists():
+            if not out.exists() or _changed(f, out):      # 장면 이미지를 새로 받아 바꾼 경우(이미지 검수 후 재생성)도 캐시에 덮어씀
                 Image.open(f).convert("RGB").save(out, "JPEG", quality=90); new += 1
     dirs = sorted((x for x in CACHE.glob("*") if x.is_dir()), key=lambda p: p.stat().st_mtime) if CACHE.exists() else []
     for old in dirs[:-KEEP]: shutil.rmtree(old, ignore_errors=True)
