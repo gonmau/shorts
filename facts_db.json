@@ -133496,5 +133496,77 @@
     "confidence": "source",
     "created_at": "2026-12-29T03:20:08.292678+00:00",
     "status": "unverified"
+  },
+  {
+    "country": "미국",
+    "topic": "스타니슬라프 페트로프, 1983년 핵 경보 오작동을 알아챈 소련 장교",
+    "theme": "문화",
+    "hook": "1983년 9월 26일, 소련의 핵 조기경보 시스템이 미국에서 대륙간 탄도미사일이 발사됐다고 경보를 울렸습니다.",
+    "twist": "페트로프는 경보가 오작동이라고 판단했습니다.",
+    "body": "1983년 9월 26일 소련의 핵 조기경보 시스템 오코가 미국에서 대륙간 탄도미사일이 발사됐다고 보고했습니다. 미사일 네 발이 더 뒤따르고 있다는 경보가 이어졌습니다. 그날 지휘소 당직 장교는 스타니슬라프 페트로프 중령이었습니다. 페트로프는 경보가 오작동이라고 판단했습니다. 미국의 공격은 전면전일 것이라고 들었기 때문에 미사일 다섯 발은 시작치고 논리에 맞지 않았습니다. 탐지 시스템은 새것이라 완전히 믿기 어려웠고 지상 레이더에서도 확인되는 것이 없었습니다.",
+    "caveat": "페트로프가 단독으로 미사일을 발사할 권한은 없었고, 공격 경보를 상부에 올리는 역할이었음",
+    "wiki_title": "Stanislav Petrov",
+    "source_url": "https://en.wikipedia.org/wiki/Stanislav_Petrov",
+    "source_excerpt": "On 26 September 1983, Petrov was the duty officer at the command center for the Oko nuclear early-warning system when the system reported that a missile had been launched from the United States, followed by up to four more. Petrov correctly judged the reports to be a false alarm.",
+    "verify_note": "품질 파이프라인: 손수 대조한 사실 9개 / 자료 Wikipedia 및 미 해군·정부 자료",
+    "confidence": "source",
+    "created_at": "2026-12-29T05:21:56.360893+00:00",
+    "narration": "1983년 9월 26일, 소련의 핵 조기경보 시스템이 미국에서 대륙간 탄도미사일이 발사됐다고 경보를 울렸습니다. 곧이어 미사일 네 발이 더 뒤따르고 있다는 경보가 이어졌습니다. 그날 지휘소 당직 장교는 스타니슬라프 페트로프 중령이었습니다. 그는 이 경보가 오작동이라고 판단했습니다. 미국이 공격한다면 전면전일 텐데, 미사일 다섯 발은 시작치고 너무 적다고 생각했기 때문입니다. 새로 들어온 탐지 시스템을 완전히 믿기도 어려웠고, 지상 레이더에서도 확인되는 것이 없었습니다. 그는 이를 오작동으로 보고했고, 끝내 미사일은 날아오지 않았습니다. 나중에 밝혀진 원인은 노스다코타 상공의 높은 구름에 반사된 햇빛이 위성 궤도와 드물게 겹친 것이었습니다. 2013년 인터뷰에서 그는 당시에도 경보가 틀렸다고 확신하지는 못했다고 말했습니다.",
+    "status": "scripted",
+    "review_ok": true,
+    "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
+    "feeling": "경외",
+    "human_detail": "경보가 울리는 지휘소에서 혼자 판단한 당직 장교",
+    "curate_top": true,
+    "curate_score": 9,
+    "quality": true,
+    "quality_id": 137,
+    "upload_kind": "normal",
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "미사일 5발 경보,",
+    "title_line2": "그는 기다렸다",
+    "highlights": [
+      {
+        "s": 2,
+        "text": "미사일 *5발* 경보"
+      },
+      {
+        "s": 5,
+        "text": "전면전치곤 *너무 적다*"
+      },
+      {
+        "s": 8,
+        "text": "원인은 *구름 반사광*"
+      }
+    ],
+    "hashtags": [
+      "페트로프",
+      "1983년",
+      "냉전",
+      "핵경보",
+      "오코"
+    ],
+    "image_queries": [
+      "Stanislav Petrov",
+      "Oko early warning system",
+      "Molniya orbit satellite",
+      "Cold War 1983 Soviet Union",
+      "Soviet Air Defence Forces",
+      "early warning radar",
+      "high altitude clouds sunlight",
+      "North Dakota prairie",
+      "ICBM missile launch",
+      "Moscow 1983"
+    ],
+    "scene_count": 16,
+    "ai_key_scenes": 6
   }
 ]
