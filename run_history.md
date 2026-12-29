@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-30 00:00:00 (KST) · 기록 2926건 · 소재 1118개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-30 00:06:54 (KST) · 기록 2928건 · 소재 1118개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -29,7 +29,7 @@
 | grounding | 4 | 0 | 3분 38초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
-| make_thumbnail | 157 | 0 | 4분 23초 |
+| make_thumbnail | 158 | 0 | 4분 25초 |
 | promote_ready | 244 | 0 | 58초 |
 | rap_short | 137 | 4 | 46분 38초 |
 | redo_videos | 43 | 0 | 15초 |
@@ -37,13 +37,20 @@
 | sync_uploads | 4 | 0 | 18초 |
 | trend_research | 4 | 3 | 2분 58초 |
 | update_description | 7 | 1 | 22초 |
-| upload_to_youtube | 69 | 0 | 1시간 22분 |
+| upload_to_youtube | 70 | 0 | 1시간 24분 |
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 101 | 29 | 10시간 15분 |
 | 쇼츠 | 208 | 13 | 12시간 17분 |
 | 코드업데이트 | 173 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
+
+### 2026-12-30
+
+| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
+|---|---|---|---|---|---|---|
+| 00:06 | PC | upload_to_youtube | upload_to_youtube.py --indexes 1030 --daily-max 20 | ✅ | 2분 0초 |  |
+| 00:04 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --only 1030 | ✅ | 1초 |  |
 
 ### 2026-12-29
 
@@ -589,58 +596,3 @@
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
 | 21:19 | Actions | 쇼츠 | culture-shorts-pipeline #137 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/46636784453 |
-
-### 2026-11-30
-
-| 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
-|---|---|---|---|---|---|---|
-| 22:16 | PC | upload_to_youtube | upload_to_youtube.py --indexes 785 | ✅ | 12초 |  |
-| 22:16 | PC | rap_short | rap_short.py beat --index 785 --bpm 92 --style auto | ✅ | 6초 |  |
-| 22:16 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 785 | ✅ | 1초 |  |
-| 22:16 | PC | build_video | build_video.py --index 785 --channel gonmauY --handle @gonmauY | ✅ | 5분 3초 |  |
-| 22:11 | PC | rap_short | rap_short.py flow --index 785 --bpm 92 --mix | ✅ | 37초 |  |
-| 22:10 | PC | rap_short | rap_short.py fill-gaps --index 785 | ✅ | 0초 |  |
-| 22:10 | PC | fetch_images | fetch_images.py --index 785 | ✅ | 1분 14초 |  |
-| 22:09 | PC | rap_short | rap_short.py make --index 495 | ✅ | 5초 |  |
-| 22:07 | PC | 코드업데이트 | gonmau/shorts: 1개 (webtoon.py) | ✅ |  |  |
-| 21:49 | PC | rap_short | rap_short.py flow --index 784 --bpm 92 --mix | ✅ | 43초 |  |
-| 21:46 | PC | 코드업데이트 | gonmau/shorts: 2개 (rap_short.py, webtoon.py) | ✅ |  |  |
-| 21:42 | PC | upload_to_youtube | upload_to_youtube.py --indexes 784 | ✅ | 10초 |  |
-| 21:42 | PC | rap_short | rap_short.py beat --index 784 --bpm 92 --style auto | ✅ | 7초 |  |
-| 21:42 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 784 | ✅ | 1초 |  |
-| 21:42 | PC | build_video | build_video.py --index 784 --channel gonmauY --handle @gonmauY | ✅ | 6분 21초 |  |
-| 21:36 | PC | rap_short | rap_short.py flow --index 784 --bpm 92 --mix | ✅ | 43초 |  |
-| 21:35 | PC | rap_short | rap_short.py fill-gaps --index 784 | ✅ | 1초 |  |
-| 21:35 | PC | fetch_images | fetch_images.py --index 784 | ✅ | 1분 50초 |  |
-| 21:33 | PC | rap_short | rap_short.py make --index 631 | ✅ | 10초 |  |
-| 21:31 | PC | 코드업데이트 | gonmau/shorts: 2개 (local_ui.py, rap_short.py) | ✅ |  |  |
-| 21:26 | PC | upload_to_youtube | upload_to_youtube.py --indexes 783 | ✅ | 11초 |  |
-| 21:26 | PC | rap_short | rap_short.py beat --index 783 --bpm 92 --style auto | ✅ | 8초 |  |
-| 21:26 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 783 | ✅ | 1초 |  |
-| 21:26 | PC | build_video | build_video.py --index 783 --channel gonmauY --handle @gonmauY | ✅ | 6분 15초 |  |
-| 21:19 | PC | rap_short | rap_short.py align --index 783 --bpm 92 | ✅ | 1초 |  |
-| 21:19 | PC | generate_tts | generate_tts.py --index 783 | ✅ | 9초 |  |
-| 21:19 | PC | rap_short | rap_short.py fill-gaps --index 783 | ✅ | 1초 |  |
-| 21:19 | PC | fetch_images | fetch_images.py --index 783 | ✅ | 48초 |  |
-| 21:18 | PC | rap_short | rap_short.py make --index 631 | ✅ | 6초 |  |
-| 21:11 | PC | upload_to_youtube | upload_to_youtube.py --indexes 782 | ✅ | 13초 |  |
-| 21:11 | PC | rap_short | rap_short.py beat --index 782 --bpm 92 --style auto | ✅ | 7초 |  |
-| 21:11 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 782 | ✅ | 1초 |  |
-| 21:11 | PC | build_video | build_video.py --index 782 --channel gonmauY --handle @gonmauY | ✅ | 5분 57초 |  |
-| 21:05 | PC | rap_short | rap_short.py flow --index 782 --bpm 92 | ✅ | 45초 |  |
-| 21:04 | PC | fetch_images | fetch_images.py --index 782 | ✅ | 49초 |  |
-| 21:04 | PC | rap_short | rap_short.py fill-gaps --index 782 | ✅ | 0초 |  |
-| 21:03 | PC | rap_short | rap_short.py make --index 631 | ✅ | 4초 |  |
-| 21:02 | PC | 코드업데이트 | gonmau/shorts: 4개 (build_longform.py, build_video.py, loudness.py, rap_short.py) | ✅ |  |  |
-| 20:57 | PC | 코드업데이트 | gonmau/shorts: 1개 (rap_short.py) | ✅ |  |  |
-| 20:54 | PC | upload_to_youtube | upload_to_youtube.py --indexes 781 | ✅ | 11초 |  |
-| 20:54 | PC | rap_short | rap_short.py beat --index 781 --bpm 92 --style auto | ✅ | 4초 |  |
-| 20:54 | PC | make_thumbnail | make_thumbnail.py --channel gonmauY --handle @gonmauY --start 781 | ✅ | 1초 |  |
-| 20:54 | PC | build_video | build_video.py --index 781 --channel gonmauY --handle @gonmauY | ✅ | 5분 59초 |  |
-| 20:48 | PC | rap_short | rap_short.py flow --index 781 --bpm 92 | ✅ | 52초 |  |
-| 20:47 | PC | rap_short | rap_short.py fill-gaps --index 781 | ✅ | 1초 |  |
-| 20:47 | PC | fetch_images | fetch_images.py --index 781 | ✅ | 56초 |  |
-| 20:46 | PC | rap_short | rap_short.py make --index 631 | ✅ | 4초 |  |
-| 20:44 | PC | 코드업데이트 | gonmau/shorts: 1개 (webtoon.py) | ✅ |  |  |
-| 20:31 | PC | 코드업데이트 | gonmau/shorts: 2개 (dashboard.py, webtoon.py) | ✅ |  |  |
-| 06:31 | Actions | 쇼츠 | culture-shorts-pipeline #136 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/46309833611 |
