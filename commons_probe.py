@@ -47,7 +47,7 @@ def main():
             cm = (j.get("continue") or {}).get("cmcontinue", "")
             if not cm or len(titles) > 150:
                 break
-    titles += ["File:" + x.strip() for x in a.files.split(",") if x.strip()]
+    titles = ["File:" + x.strip() for x in a.files.split(",") if x.strip()] + titles      # 직접 지정한 파일을 맨 앞에
     titles = list(dict.fromkeys(titles))
     print(f"파일 {len(titles)}개 조회")
     cands = []
