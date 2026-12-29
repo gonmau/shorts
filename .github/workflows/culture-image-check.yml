@@ -14,6 +14,13 @@ on:
       ai_scenes:
         description: "AI로 다시 만들 장면 번호 (예: 2,5 / 프롬프트는 facts_db 의 ai_prompts)"
         default: ""
+      cands:
+        description: "장면별 후보 사진 시트 만들기 (검색어는 facts_db 의 image_queries)"
+        type: boolean
+        default: false
+      pick:
+        description: "후보 시트에서 고른 사진 (예: 1029_5=3,1029_6=2)"
+        default: ""
       stock_scenes:
         description: "검색 사진으로 다시 받을 장면 (예: 5=commons,6=pixabay)"
         default: ""
@@ -53,6 +60,11 @@ jobs:
         run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"
       - name: 캐시 이미지 복원
         run: python img_cache.py restore
+      - name: 후보 사진 고르기 (pick)
+        if: ${{ github.event.inputs.pick != '' }}
+        run: |
+          python cuts.py --pick "${{ github.event.inputs.pick }}"
+          python fetch_images.py --index "$IDX"
       - name: 이미지 받기
         if: ${{ github.event.inputs.fetch == 'true' }}
         run: python fetch_images.py --index "$IDX"
@@ -71,12 +83,17 @@ jobs:
           done
       - name: 확인 시트 만들기
         run: python image_sheet.py --index "$IDX" --out /tmp/img_check
+      - name: 후보 사진 시트
+        if: ${{ github.event.inputs.cands == 'true' }}
+        run: |
+          python cuts.py --cands "$IDX"
+          cp cuts_out/cands_*.jpg /tmp/img_check/
       - name: 이미지 캐시 저장
         run: python img_cache.py save
       - name: facts_db 저장 (이미지 출처·프롬프트)
         run: |
           git config user.name "culture-shorts-bot"; git config user.email "bot@users.noreply.github.com"
-          git add facts_db.json; git diff --cached --quiet || git commit -q -m "chore: image check facts_db [skip ci]"
+          git add facts_db.json; [ -d my_images ] && git add my_images || true; git diff --cached --quiet || git commit -q -m "chore: image check facts_db [skip ci]"
           B="${GITHUB_REF_NAME:-main}"; cp facts_db.json /tmp/mine_db.json
           for i in 1 2 3 4 5; do
             git fetch -q origin "$B" || { sleep 3; continue; }
