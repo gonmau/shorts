@@ -108400,7 +108400,7 @@
     "verify_note": "Napoleonic Wars",
     "confidence": "source",
     "created_at": "2026-12-03T20:47:44.201452+00:00",
-    "status": "verified",
+    "status": "scripted",
     "grounding": {
       "v": 1,
       "at": "2026-12-03",
@@ -108422,7 +108422,94 @@
     "source_text": "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres (where they took place): the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia.\nThe first stage of the wars broke out when Britain declared war on France on 18 May 1803. After minor campaigns, Britain allied with Austria, Russia, and minor powers, to form the Third Coalition in April 1805. Napoleon defeated the allied Russo-Austrian armies in the subsequent war which climaxed in French victories at Ulm and at Austerlitz, leading to the absolute dissolution of the Holy Roman Empire and Austria being forced to make peace. Britain and Russia remained at war with France. Concerned about increasing French power, Prussia joined Britain and Russia in the Fourth Coalition, which resumed war in October 1806. Napoleon defeated the Prussians at Jena-Auerstedt and the Russians at Friedland, bringing an uneasy peace to the continent by July 1807, and again leaving Britain as France's sole major enemy. Britain was unable to dispute French dominance on the continent but obtained hegemony over the seas after victories including Trafalgar. Russia used the interim peace to resolve wars with the Ottoman Turks, Swedes, and Iranians.\nHoping to isolate and weaken Britain economically through his Continental System, Napoleon launched an invasion of Portugal, the only remaining British ally in continental Europe. After occupying Lisbon in November 1807, and with the bulk of French troops present in Spain, Napoleon seized the opportunity to turn against his former ally, depose the reigning Spanish royal family, and declare his brother, Joseph I as the King of Spain in 1808, much to the disapproval of the Spanish populace. Spain joined Britain and Portugal, with the three powers engaging France in the Peninsular War. The diversion of French armies to the large new Anglo-Spanish front led to Austria reentering the conflict and forming the Fifth Coalition in April 1809, composed of Austria, Spain, and Britain. Austria won the Battle of Aspern–Essling but was defeated at Wagram, forcing the imposition of a harsh peace in October 1809. Britain, Spain, and Portugal remained at war with France.\nConcurrently Russia, unwilling to bear the economic consequences of reduced trade, violated the Continental System, prompting Napoleon to launch an invasion in June 1812. The resulting campaign was costly for both sides, but ultimately ended in disaster for France and the near-destruction of Napoleon's Grande Armée. French forces retreated from Russia by December 1812 and began reconstituting their lost strength. Encouraged by the defeat, Austria, Prussia, and several minor powers joined Russia, Britain, and Spain in a Sixth Coalition and began a campaign against France. The Sixth Coalition defeated Napoleon at Leipzig in October 1813. The allies then invaded France on two fronts: the Russians, Austrians, and Prussians invaded France from the east, while the British, Spanish, and Portuguese invaded France from the west. Coalition troops captured Paris in March 1814, forced Napoleon to abdicate in April, exiled him to the island of El",
     "scene_count": 10,
     "prev_narration": "프랑스와 영국, 그리고 워털루가 1815년에 맞섰습니다! 나폴레옹이 이끈 프랑스 제1공화국과 제1제국은 1803년부터 연합군과 일곱 차례의 전쟁을 벌였으며, 그 근원은 프랑스 혁명과 혁명 전쟁에 있습니다. 전쟁은 연합 이름으로 된 다섯 차례와 전장이름 두 차례, 총 일곱 차례로 구분됩니다. 그런데 역사가마다 전쟁 구분에 약간씩 차이가 있을 수 있다는 점을 기억해 주세요. 이렇게 복잡하게 얽힌 전쟁이 결국 1815년 워털루에서 막을 내리며 유럽의 판도를 바꾸었습니다.",
-    "resolve_n": 2
+    "resolve_n": 2,
+    "emotion": "wonder",
+    "hook_check": {
+      "ok": false,
+      "issues": [
+        "근거 없음/틀림: 5번 문장 '결국 1815년 워털루 전투에서 최종 패배해 제국은 붕…' — 본문에 워털루 전투·1815년 내용 없음"
+      ],
+      "advice": [],
+      "rounds": 2,
+      "first": "1803년 5월 18일, 영국이 프랑스에 전쟁을 선포하면서 나폴레옹 전쟁이 시작되었습니다.",
+      "sentences": 6
+    },
+    "review_needed": true,
+    "narration": "1803년 5월 18일, 영국이 프랑스에 전쟁을 선포하면서 나폴레옹 전쟁이 시작되었습니다. 프랑스는 1804년 제1제국으로 전환하고, 연합군과 7차에 걸친 전쟁—세 차례 연합 전쟁(제3·4·5·6·7연합)과 페닌슐라 전쟁·러시아 침공—을 치렀습니다. 영국·오스트리아·러시아·프러시아·스페인 등은 차례로 연합을 결성했으며, 울름·아우스터리츠·예나·프리드란트·레히트스강 전투에서 나폴레옹은 연속 승리를 거두었습니다. 그러나 1812년 러시아 침공은 대규모 손실을 초래했고, 1813년 레히프에서 연합군에게 패배하면서 전세가 뒤바뀌었습니다. 결국 1815년 워털루 전투에서 최종 패배해 제국은 붕괴했습니다. 이 12년간의 전쟁은 유럽 전역을 뒤흔들며, 대륙의 정치 지형을 근본적으로 재편한 역사적 대격변이었습니다.",
+    "title_line1": "프랑스 1803전",
+    "title_line2": "워털루 최패",
+    "highlights": [
+      {
+        "s": 1,
+        "text": "*전쟁* 시작"
+      },
+      {
+        "s": 3,
+        "text": "*나폴레옹* 승리"
+      },
+      {
+        "s": 4,
+        "text": "러시아 침공, *패배*"
+      },
+      {
+        "s": 5,
+        "text": "워털루, *최종* 패배"
+      },
+      {
+        "s": 6,
+        "text": "*대격변* 유럽"
+      }
+    ],
+    "image_queries": [
+      "British war declaration 1803",
+      "Napoleonic Empire flag 1804",
+      "Napoleon battlefield victory",
+      "Russian campaign winter 1812",
+      "Waterloo battlefield 1815",
+      "European map 1815 reshaped"
+    ],
+    "hashtags": [
+      "워털루전투",
+      "울름전투",
+      "아우스터리츠전투",
+      "프랑스제1제국"
+    ],
+    "infographic": {
+      "on": true,
+      "kind": "timeline",
+      "title": "나폴레옹 전쟁 연대표",
+      "s": 1,
+      "dur": 5.0,
+      "unit": "",
+      "rows": [
+        {
+          "label": "1803‑5‑18",
+          "value": null,
+          "text": "전쟁 선포"
+        },
+        {
+          "label": "1804",
+          "value": null,
+          "text": "제1제국 전환"
+        },
+        {
+          "label": "1812",
+          "value": null,
+          "text": "러시아 침공"
+        },
+        {
+          "label": "1813",
+          "value": null,
+          "text": "레히프 패배"
+        },
+        {
+          "label": "1815",
+          "value": null,
+          "text": "워털루 패배"
+        }
+      ],
+      "none": false
+    }
   },
   {
     "topic": "레히프치히 전투(Battle of Leipzig)는 1813년 10월 16~19일에 560,000명 규모로 치러진 대전",
@@ -112278,7 +112365,7 @@
     "verify_note": "Military history of France",
     "confidence": "source",
     "created_at": "2026-12-07T13:34:01.299284+00:00",
-    "status": "unverified",
+    "status": "verified",
     "curate_score": 7,
     "curate_why": "전쟁 참여 숫자 가산, 전쟁·권력 연결",
     "rap_score": 6,
@@ -114154,7 +114241,7 @@
     "verify_note": "Joseon Navy",
     "confidence": "source",
     "created_at": "2026-12-08T07:12:43.192096+00:00",
-    "status": "unverified",
+    "status": "verified",
     "curate_score": 6,
     "curate_why": "조선 수군·일본 격파, 전쟁",
     "rap_score": 6,
@@ -114207,7 +114294,7 @@
     "verify_note": "Greater Poland Uprising (1846)",
     "confidence": "source",
     "created_at": "2026-12-08T07:13:02.337859+00:00",
-    "status": "unverified",
+    "status": "verified",
     "curate_score": 6,
     "curate_why": "1846년 3제국 반란, 숫자·전쟁",
     "rap_score": 6,
@@ -114300,7 +114387,7 @@
     "verify_note": "Passengers of the ships Anne and Little James 1623",
     "confidence": "source",
     "created_at": "2026-12-08T07:14:15.293992+00:00",
-    "status": "unverified",
+    "status": "verified",
     "curate_score": 6,
     "curate_why": "1623년 90명·3개월 항해, 전쟁",
     "rap_score": 6,
@@ -114395,7 +114482,7 @@
     "verify_note": "Italian Wars",
     "confidence": "source",
     "created_at": "2026-12-08T07:17:26.522084+00:00",
-    "status": "unverified",
+    "status": "verified",
     "curate_score": 6,
     "curate_why": "1492년 프랑스 침공·전쟁",
     "rap_score": 6,
@@ -114511,7 +114598,7 @@
     "verify_note": "Triple alliance negotiations",
     "confidence": "source",
     "created_at": "2026-12-08T07:17:55.762938+00:00",
-    "status": "unverified",
+    "status": "verified",
     "curate_score": 6,
     "curate_why": "1939년 삼각 동맹·배신, 전쟁",
     "rap_score": 6,
@@ -114543,7 +114630,7 @@
     "verify_note": "Laforey-class destroyer (1913)",
     "confidence": "source",
     "created_at": "2026-12-08T07:17:55.762938+00:00",
-    "status": "unverified",
+    "status": "verified",
     "curate_score": 6,
     "curate_why": "전쟁·제국·숫자·반전",
     "rap_score": 8,
@@ -114647,7 +114734,7 @@
     "verify_note": "Legal Metrology Act, 2009",
     "confidence": "source",
     "created_at": "2026-12-08T11:41:50.971274+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -114729,7 +114816,7 @@
     "verify_note": "Braucherei",
     "confidence": "source",
     "created_at": "2026-12-08T11:43:01.623552+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -114815,7 +114902,7 @@
     "verify_note": "Battle of Surabaya",
     "confidence": "source",
     "created_at": "2026-12-08T11:43:55.099440+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115104,7 +115191,7 @@
     "verify_note": "James Robert Conroy",
     "confidence": "source",
     "created_at": "2026-12-09T05:07:32.567204+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115130,7 +115217,7 @@
     "verify_note": "Battle of Rymnik",
     "confidence": "source",
     "created_at": "2026-12-09T05:07:32.567204+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115156,7 +115243,7 @@
     "verify_note": "ICGV Ægir",
     "confidence": "source",
     "created_at": "2026-12-09T05:07:38.542249+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115182,7 +115269,7 @@
     "verify_note": "Chile–Peru relations",
     "confidence": "source",
     "created_at": "2026-12-09T05:08:21.977319+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115208,7 +115295,7 @@
     "verify_note": "Henry Bartle Frere",
     "confidence": "source",
     "created_at": "2026-12-09T05:08:36.921186+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115236,7 +115323,7 @@
     "verify_note": "Battle of Kursk",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:02.940971+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115262,7 +115349,7 @@
     "verify_note": "Battle of Stiklestad",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:02.940971+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115288,7 +115375,7 @@
     "verify_note": "Battle of the Bulge",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:02.940971+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115316,7 +115403,7 @@
     "verify_note": "Battle of Cannae",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:38.635376+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115344,7 +115431,7 @@
     "verify_note": "Battle of Talas",
     "confidence": "source",
     "created_at": "2026-12-09T05:09:38.635376+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115372,7 +115459,7 @@
     "verify_note": "Battle of Thermopylae",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:05.726867+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115400,7 +115487,7 @@
     "verify_note": "Battle of Rorke's Drift",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:05.726867+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115428,7 +115515,7 @@
     "verify_note": "Battle of Chosin Reservoir",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:32.535197+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115454,7 +115541,7 @@
     "verify_note": "Battle of Lepanto",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:32.535197+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-15",
@@ -115482,7 +115569,7 @@
     "verify_note": "Battle of Agincourt",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:32.535197+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-18",
@@ -115510,7 +115597,7 @@
     "verify_note": "Battles of Khalkhin Gol",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:59.383817+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-18",
@@ -115538,7 +115625,7 @@
     "verify_note": "Battle of Vimy Ridge",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:59.383817+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-18",
@@ -115566,7 +115653,7 @@
     "verify_note": "Battle of Midway",
     "confidence": "source",
     "created_at": "2026-12-09T05:10:59.383817+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-18",
@@ -115594,7 +115681,7 @@
     "verify_note": "Battle of the Coral Sea",
     "confidence": "source",
     "created_at": "2026-12-09T05:11:21.487582+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-18",
@@ -115622,7 +115709,7 @@
     "verify_note": "Battle of Ypres",
     "confidence": "source",
     "created_at": "2026-12-09T05:11:38.089703+00:00",
-    "status": "unverified",
+    "status": "verified",
     "grounding": {
       "v": 1,
       "at": "2026-12-18",
@@ -117443,7 +117530,7 @@
     "confidence": "source",
     "created_at": "2026-12-10T01:32:10+00:00",
     "narration": "1890년, 남자 약 백 명이 뭄바이에서 점심 도시락 배달을 시작했습니다. 이들이 바로 '다바왈라'로, 인도 뭄바이와 파키스탄 카라치 같은 도시에서 집과 식당의 따뜻한 점심을 직장인에게 전해 줍니다. 도시락은 늦은 아침에 모아서 주로 자전거와 기차로 나르고, 오후에는 빈 통을 다시 거둬 갑니다. 그런데 수많은 도시락이 주인을 찾아가는 비결은 색깔 코드입니다. 이 색깔 코드가 목적지와 받는 사람을 구분해 줍니다. 요즘은 문자 메시지로도 배달 요청을 받습니다. 대부분 15세에서 20세 사이에 이 일을 시작합니다. 또 다바왈라 대부분은 서로 친척이고, 푸네 근처의 같은 작은 마을 출신입니다. 점심을 나르는 이 조직은 같은 마을의 가족들이 이어 가고 있습니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "curate_top": true,
     "curate_score": 9,
@@ -117488,7 +117575,8 @@
       "dabbawala white cap",
       "dabbawala sorting lunch boxes",
       "Mumbai suburban railway",
-      "Pune Maharashtra village"
+      "Pune Maharashtra village",
+      "Dabbawala"
     ],
     "scene_count": 10,
     "hashtags": [
@@ -117507,7 +117595,142 @@
       "reason": "다바왈라 시스템은 인도·파키스탄에 한정된 고유 현상이며, 연도·신탁명·색상코드 등 구체적 사실이 풍부하고 문서와 일치한다.",
       "avg": 8.0,
       "flags": []
-    }
+    },
+    "ai_prompts": [
+      "A bustling 1890s Mumbai street scene with a line of about one hundred men in simple colonial-era uniforms loading stacked lunchboxes onto wooden carts beside a railway platform, viewed from a wide street angle.",
+      "A panoramic view of 1890s Mumbai docks at sunrise, showing dozens of lunch carriers in loose shirts balancing lunchboxes on their heads as they march toward waiting trains, seen from a low angle behind the crowd.",
+      "A lively early 20th‑century Mumbai marketplace where Dabbawalas in modest attire hand sealed lunchboxes to office workers entering a grand colonial building, captured from a distance showing the crowd flow.",
+      "An evening silhouette of a Karachi street lined with colonial architecture, where Dabbawalas in matching caps pass lunchboxes to office windows, viewed from an elevated rooftop perspective.",
+      "A sunrise scene on a narrow Indian railway line, where Dabbawalas load colorful lunchboxes onto a slow‑moving freight train, with empty tin containers stacked on a platform in the background.",
+      "A close‑up wide shot of a colorful array of lunchboxes arranged on a wooden cart, each marked with distinct colored stickers, set against a bustling Mumbai street market.",
+      "A modern Dabbawala sorting area with rows of lunchboxes labeled by bright color codes, a simple handheld device displaying a text message notification, captured from a high angle overlooking the workspace.",
+      "A group of teenage Dabbawalas, ages 15‑20, standing together in front of a historic Mumbai railway station, their uniforms slightly worn, viewed from a side perspective showing their youthful stance.",
+      "A rustic village road near Pune, where several Dabbawalas, all wearing similar caps, walk together carrying lunchboxes, the background showing modest mud houses indicating a shared hometown.",
+      "An aerial view of a tightly knit network of Dabbawalas moving through Mumbai streets, their routes forming a pattern that connects a single small village to the city, emphasizing the familial chain of delivery."
+    ],
+    "ai_prompts_done": [
+      "A bustling 1890s Mumbai street scene with a line of about one hundred men in simple colonial-era uniforms loading stacked lunchboxes onto wooden carts beside a railway platform, viewed from a wide street angle.",
+      "A panoramic view of 1890s Mumbai docks at sunrise, showing dozens of lunch carriers in loose shirts balancing lunchboxes on their heads as they march toward waiting trains, seen from a low angle behind the crowd.",
+      "A lively early 20th‑century Mumbai marketplace where Dabbawalas in modest attire hand sealed lunchboxes to office workers entering a grand colonial building, captured from a distance showing the crowd flow.",
+      "An evening silhouette of a Karachi street lined with colonial architecture, where Dabbawalas in matching caps pass lunchboxes to office windows, viewed from an elevated rooftop perspective.",
+      "A sunrise scene on a narrow Indian railway line, where Dabbawalas load colorful lunchboxes onto a slow‑moving freight train, with empty tin containers stacked on a platform in the background.",
+      "A close‑up wide shot of a colorful array of lunchboxes arranged on a wooden cart, each marked with distinct colored stickers, set against a bustling Mumbai street market.",
+      "A modern Dabbawala sorting area with rows of lunchboxes labeled by bright color codes, a simple handheld device displaying a text message notification, captured from a high angle overlooking the workspace.",
+      "A group of teenage Dabbawalas, ages 15‑20, standing together in front of a historic Mumbai railway station, their uniforms slightly worn, viewed from a side perspective showing their youthful stance.",
+      "A rustic village road near Pune, where several Dabbawalas, all wearing similar caps, walk together carrying lunchboxes, the background showing modest mud houses indicating a shared hometown.",
+      "An aerial view of a tightly knit network of Dabbawalas moving through Mumbai streets, their routes forming a pattern that connects a single small village to the city, emphasizing the familial chain of delivery."
+    ],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A bustling 1890s Mumbai street scene with a line of about one hundred men in sim"
+      },
+      {
+        "scene": 2,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A panoramic view of 1890s Mumbai docks at sunrise, showing dozens of lunch carri"
+      },
+      {
+        "scene": 3,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A lively early 20th‑century Mumbai marketplace where Dabbawalas in modest attire"
+      },
+      {
+        "scene": 4,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An evening silhouette of a Karachi street lined with colonial architecture, wher"
+      },
+      {
+        "scene": 5,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A sunrise scene on a narrow Indian railway line, where Dabbawalas load colorful "
+      },
+      {
+        "scene": 6,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A close‑up wide shot of a colorful array of lunchboxes arranged on a wooden cart"
+      },
+      {
+        "scene": 7,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A modern Dabbawala sorting area with rows of lunchboxes labeled by bright color "
+      },
+      {
+        "scene": 8,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A group of teenage Dabbawalas, ages 15‑20, standing together in front of a histo"
+      },
+      {
+        "scene": 9,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "A rustic village road near Pune, where several Dabbawalas, all wearing similar c"
+      },
+      {
+        "scene": 10,
+        "source": "ai",
+        "license": "AI-generated",
+        "title": "An aerial view of a tightly knit network of Dabbawalas moving through Mumbai str"
+      }
+    ],
+    "image_queries_done": [
+      "dabbawala Mumbai",
+      "Mumbai dabbawalas lunch delivery",
+      "dabbawala bicycle tiffin",
+      "Mumbai tiffin boxes",
+      "dabbawala train Mumbai",
+      "dabbawala white cap",
+      "dabbawala sorting lunch boxes",
+      "Mumbai suburban railway",
+      "Pune Maharashtra village",
+      "Dabbawala"
+    ],
+    "image_source": "commons",
+    "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1030_인도_v2.mp3",
+    "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1030_인도_v2_timing.json",
+    "tts_voice_v2": "ko-KR-InJoonNeural",
+    "status_tts_v2": "done",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Joe Zachs from Pune, India",
+        "license": "CC BY 2.0",
+        "title": "Dabbawala1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dabbawala1.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Bernard Gagnon",
+        "license": "CC BY-SA 4.0",
+        "title": "Dabbawallah bicycle.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dabbawallah_bicycle.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Dennis G. Jarvis",
+        "license": "CC BY-SA 2.0",
+        "title": "India-7876 - Flickr - archer10 (Dennis).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:India-7876_-_Flickr_-_archer10_(Dennis).jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1030_인도.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1030_인도.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "이탈리아",
@@ -133510,7 +133733,7 @@
     "verify_note": "Overseas Patrol Squadron",
     "confidence": "source",
     "created_at": "2026-12-29T03:16:28.212680+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "일본 함대가 라바울에서 라에로 이동하려다 연합군 항공에 전멸당함",
@@ -133526,7 +133749,7 @@
     "verify_note": "Battle of the Bismarck Sea",
     "confidence": "source",
     "created_at": "2026-12-29T03:16:33.317700+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "전쟁 직후에 취역한 미드웨이급 3대 항공모함",
@@ -133542,7 +133765,7 @@
     "verify_note": "Midway-class aircraft carrier",
     "confidence": "source",
     "created_at": "2026-12-29T03:16:33.317700+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "소련·러시아 전략 핵잠수함의 주력, 델타급",
@@ -133558,7 +133781,7 @@
     "verify_note": "Delta-class submarine",
     "confidence": "source",
     "created_at": "2026-12-29T03:16:33.317700+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "1916년 7월 1일, 프랑스와 영국이 독일 2군을 향해 대규모 공격을 감행",
@@ -133574,7 +133797,7 @@
     "verify_note": "First day on the Somme",
     "confidence": "source",
     "created_at": "2026-12-29T03:16:55.732873+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "1876년 라코타·북부 체로키·아라파호 연합이 미군 7기병대를 격파",
@@ -133590,7 +133813,7 @@
     "verify_note": "Battle of the Little Bighorn",
     "confidence": "source",
     "created_at": "2026-12-29T03:16:55.732873+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "1836년 알라모 전투, 멕시코군이 1500명으로 텍사스 방어군을 압도",
@@ -133606,7 +133829,7 @@
     "verify_note": "Battle of the Alamo",
     "confidence": "source",
     "created_at": "2026-12-29T03:16:55.732873+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "테우토부르크 숲은 1616년에 전투 기념으로 이름이 바뀐 독일의 산림 지대",
@@ -133622,7 +133845,7 @@
     "verify_note": "Teutoburg Forest",
     "confidence": "source",
     "created_at": "2026-12-29T03:17:27.681716+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "버나드 코른웰은 역사 소설 끝에 현장 비교 주석을 실는다",
@@ -133638,7 +133861,7 @@
     "verify_note": "Bernard Cornwell",
     "confidence": "source",
     "created_at": "2026-12-29T03:17:27.681716+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "성 미헬 전투 (Battle of Saint-Mihiel)에서 미국이 ‘D-Day’와 ‘H-Hour’를 처음 사용함",
@@ -133654,7 +133877,7 @@
     "verify_note": "Battle of Saint-Mihiel",
     "confidence": "source",
     "created_at": "2026-12-29T03:17:56.578535+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "소므 전투 (Battle of the Somme)가 4개월 넘게 지속된 대규모 전투",
@@ -133670,7 +133893,7 @@
     "verify_note": "Battle of the Somme order of battle",
     "confidence": "source",
     "created_at": "2026-12-29T03:17:56.578535+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "보스워스 전투, 리처드 3세가 전장에서 사망한 마지막 영국 왕",
@@ -133686,7 +133909,7 @@
     "verify_note": "Battle of Bosworth Field",
     "confidence": "source",
     "created_at": "2026-12-29T03:18:07.651045+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "제1차 세계대전 중 카이로에서 일어난 연합군 병사들의 난동, ‘굿 프라이데이’",
@@ -133702,7 +133925,7 @@
     "verify_note": "Battle of the Wazzir",
     "confidence": "source",
     "created_at": "2026-12-29T03:18:07.651045+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "540년 코흐스루 1세가 다라 요새를 포위했지만, 이중 성벽 때문에 침입에 실패",
@@ -133718,7 +133941,7 @@
     "verify_note": "Siege of Dara (540)",
     "confidence": "source",
     "created_at": "2026-12-29T03:18:07.651045+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "1658년 덩케르크 모래언덕 전투를 그린 1837년 유화",
@@ -133734,7 +133957,7 @@
     "verify_note": "The Battle of the Dunes",
     "confidence": "source",
     "created_at": "2026-12-29T03:18:42.991938+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "451년 아틸라의 훈족을 저지한 카탈라우니안 평원 전투",
@@ -133750,7 +133973,7 @@
     "verify_note": "Battle of the Catalaunian Plains",
     "confidence": "source",
     "created_at": "2026-12-29T03:18:42.991938+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "1939년 남대서양에서 벌어진 최초의 영국 해전",
@@ -133766,7 +133989,7 @@
     "verify_note": "Battle of the River Plate",
     "confidence": "source",
     "created_at": "2026-12-29T03:18:42.991938+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "루덴도프 다리(Ludendorff Bridge)를 미군이 10일간 방어전 끝에 점령한 사건",
@@ -133782,7 +134005,7 @@
     "verify_note": "The Bridge at Remagen",
     "confidence": "source",
     "created_at": "2026-12-29T03:19:07.866373+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "고란 고원은 물은 풍부하지만 전쟁 후 인구가 3분의 2 사라졌다",
@@ -133798,7 +134021,7 @@
     "verify_note": "Golan Heights",
     "confidence": "source",
     "created_at": "2026-12-29T03:19:07.866373+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "topic": "산타 아나가 항복 제안했지만 트래비스가 총을 쏴 포위전이 시작된 알라모 전투",
@@ -133814,7 +134037,7 @@
     "verify_note": "Siege of the Alamo",
     "confidence": "source",
     "created_at": "2026-12-29T03:20:08.292678+00:00",
-    "status": "unverified"
+    "status": "verified"
   },
   {
     "country": "미국",
