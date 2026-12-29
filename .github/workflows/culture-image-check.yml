@@ -18,6 +18,9 @@ on:
         description: "장면별 후보 사진 시트 만들기 (검색어는 facts_db 의 image_queries)"
         type: boolean
         default: false
+      probe:
+        description: "Commons 후보 찾기: 장면=카테고리1|카테고리2=파일이름1|파일이름2 (예: 5=Gurning|Egremont Crab Fair=Wonderferret gurns (cropped).jpg)"
+        default: ""
       pick:
         description: "후보 시트에서 고른 사진 (예: 1029_5=3,1029_6=2)"
         default: ""
@@ -60,6 +63,13 @@ jobs:
         run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"
       - name: 캐시 이미지 복원
         run: python img_cache.py restore
+      - name: Commons 후보 찾기 (probe)
+        if: ${{ github.event.inputs.probe != '' }}
+        env:
+          PROBE: ${{ github.event.inputs.probe }}
+        run: |
+          IFS='=' read -r SC CATS FILES <<< "$PROBE"
+          python commons_probe.py --idx "$IDX" --scene "$SC" --cats "$(echo "$CATS" | tr '|' ',')" --files "$(echo "$FILES" | tr '|' ',')" --out /tmp/img_check_probe
       - name: 후보 사진 고르기 (pick)
         if: ${{ github.event.inputs.pick != '' }}
         run: |
@@ -88,6 +98,8 @@ jobs:
         run: |
           python cuts.py --cands "$IDX"
           cp cuts_out/cands_*.jpg /tmp/img_check/
+      - name: probe 시트 합치기
+        run: cp /tmp/img_check_probe/*.jpg /tmp/img_check/ 2>/dev/null || true
       - name: 이미지 캐시 저장
         run: python img_cache.py save
       - name: facts_db 저장 (이미지 출처·프롬프트)
