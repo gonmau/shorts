@@ -134493,7 +134493,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1119_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "ai_prompts_done": [],
+    "ai_prompts_done": null,
     "image_credits": [
       {
         "scene": 1,
@@ -135376,35 +135376,33 @@
       },
       {
         "scene": 5,
+        "source": "pixabay",
+        "user": "owendenge",
+        "page": "https://pixabay.com/photos/sydney-australia-sun-9295243/",
+        "id": 9295243
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "PeCre",
+        "page": "https://pixabay.com/photos/sydney-beach-skyline-city-526448/",
+        "id": 526448
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "RobertDychto",
+        "page": "https://pixabay.com/photos/opera-house-australia-architecture-3381786/",
+        "id": 3381786
+      },
+      {
+        "scene": 8,
         "source": "commons",
         "user": "Dietmar Rabich",
         "license": "CC BY-SA 4.0",
         "title": "Sydney (AU), Opera House -- 2019 -- 3054.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_3054.jpg",
         "id": "c:84651699"
-      },
-      {
-        "scene": 6,
-        "source": "pixabay",
-        "user": "jhsemmler",
-        "page": "https://pixabay.com/photos/woman-traditional-clothing-mountains-10576262/",
-        "id": 10576262
-      },
-      {
-        "scene": 7,
-        "source": "pixabay",
-        "user": "1564890",
-        "page": "https://pixabay.com/photos/opera-australia-sydney-sydney-opera-1048211/",
-        "id": 1048211
-      },
-      {
-        "scene": 8,
-        "source": "commons",
-        "user": "Tim Green from Bradford",
-        "license": "CC BY 2.0",
-        "title": "Bring Me The Head Of Ove Arup (28328745610).jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Bring_Me_The_Head_Of_Ove_Arup_(28328745610).jpg",
-        "id": "c:51784424"
       },
       {
         "scene": 9,
@@ -135423,9 +135421,9 @@
       {
         "scene": 11,
         "source": "pixabay",
-        "user": "pattyjansen",
-        "page": "https://pixabay.com/photos/sydney-opera-house-harbour-bridge-360220/",
-        "id": 360220
+        "user": "moremilu",
+        "page": "https://pixabay.com/photos/bridge-opera-house-sydney-opera-4337422/",
+        "id": 4337422
       },
       {
         "scene": 12,
@@ -135451,9 +135449,9 @@
       {
         "scene": 15,
         "source": "pixabay",
-        "user": "Atrueleo",
-        "page": "https://pixabay.com/photos/sydney-opera-sydney-opera-landmark-719780/",
-        "id": 719780
+        "user": "pattyjansen",
+        "page": "https://pixabay.com/photos/sydney-opera-house-sydney-354375/",
+        "id": 354375
       },
       {
         "scene": 16,
@@ -135481,7 +135479,39 @@
       "Sydney Opera House stairs",
       "Sydney skyline"
     ],
-    "image_source": "pixabay"
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Mfield , Matthew Field, http://www.photography.mattfield.com",
+        "license": "CC BY-SA 3.0",
+        "title": "Sydney opera house side view.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NSW Government",
+        "license": "CC BY 4.0",
+        "title": "2024 Royal Visit Sydney (2).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2024_Royal_Visit_Sydney_(2).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Phamthuathienvan ( thảo luận )",
+        "license": "CC BY-SA 3.0",
+        "title": "ANZ Stadium Sydney July 2015 (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ANZ_Stadium_Sydney_July_2015_(cropped).jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1122_호주.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1122_호주.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "독일",
@@ -135586,7 +135616,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1123_독일_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "ai_prompts_done": [],
+    "ai_prompts_done": null,
     "image_credits": [
       {
         "scene": 1,
