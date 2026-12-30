@@ -135016,7 +135016,155 @@
     "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1121_영국_v2.mp3",
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1121_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "commons",
+        "user": "DeFacto",
+        "license": "CC BY-SA 4.0",
+        "title": "Memorial Garden at the Lusitania Museum & Signal Tower, Old Head, Kinsale.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Memorial_Garden_at_the_Lusitania_Museum_%26_Signal_Tower,_Old_Head,_Kinsale.jpg",
+        "id": "c:103986080"
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "ed2456",
+        "page": "https://pixabay.com/photos/ferry-boat-ship-ocean-ferry-123059/",
+        "id": 123059
+      },
+      {
+        "scene": 3,
+        "source": "commons",
+        "user": "Rodhullandemu",
+        "license": "CC BY-SA 4.0",
+        "title": "Lusitania propellor 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lusitania_propellor_2.jpg",
+        "id": "c:64159088"
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "stevepb",
+        "page": "https://pixabay.com/photos/hammer-sledgehammer-mallet-tool-682767/",
+        "id": 682767
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "timajo",
+        "page": "https://pixabay.com/photos/liverpool-mersey-liver-building-1500885/",
+        "id": 1500885
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "jatocreate",
+        "page": "https://pixabay.com/photos/beach-sunrise-wallpaper-background-7436793/",
+        "id": 7436793
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "George Grantham Bain",
+        "license": "Public domain",
+        "title": "RMS Lusitania coming into port, possibly in New York, 1907-13-crop.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS_Lusitania_coming_into_port,_possibly_in_New_York,_1907-13-crop.jpg",
+        "id": "c:9587232"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "Canadian-Nature-Visions",
+        "page": "https://pixabay.com/photos/celebrity-summit-cruise-ship-sea-7138193/",
+        "id": 7138193
+      },
+      {
+        "scene": 9,
+        "source": "commons",
+        "user": "Library of Congress, Washington, DC New York : New York Times, Co., 1919.",
+        "license": "Public domain",
+        "title": "Lusitania Sinking, the Greatest of Ocean Tragedies.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lusitania_Sinking,_the_Greatest_of_Ocean_Tragedies.jpg",
+        "id": "c:117519411"
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "RMS Lusitania Wireless Room.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS_Lusitania_Wireless_Room.jpg",
+        "id": "c:98588103"
+      },
+      {
+        "scene": 11,
+        "source": "pixabay",
+        "user": "Hornet_Pictures",
+        "page": "https://pixabay.com/photos/ship-cruise-ship-cruise-boat-port-7140939/",
+        "id": 7140939
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "WorldInMyEyes",
+        "page": "https://pixabay.com/photos/second-world-war-concrete-u-boat-4852957/",
+        "id": 4852957
+      },
+      {
+        "scene": 13,
+        "source": "commons",
+        "user": "T. E. Powers",
+        "license": "Public domain",
+        "title": "Editorial cartoon by T E. Powers pertaining to incident with RMS Lusitania prior to its si",
+        "page": "https://commons.wikimedia.org/wiki/File:Editorial_cartoon_by_T_E._Powers_pertaining_to_incident_with_RMS_Lusitania_prior_to_its_sinking,_1915.jpg",
+        "id": "c:186379130"
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "makabera",
+        "page": "https://pixabay.com/photos/dolphin-ocean-atlantic-buzzer-8949505/",
+        "id": 8949505
+      },
+      {
+        "scene": 15,
+        "source": "commons",
+        "user": "The New York Times (newspaper)",
+        "license": "Public domain",
+        "title": "19150508 Lusitania Sunk By a Submarine - The New York Times.png",
+        "page": "https://commons.wikimedia.org/wiki/File:19150508_Lusitania_Sunk_By_a_Submarine_-_The_New_York_Times.png",
+        "id": "c:79566618"
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "zockfreund",
+        "page": "https://pixabay.com/photos/cliffs-of-moher-moher-landscape-sea-4207875/",
+        "id": 4207875
+      }
+    ],
+    "image_queries_done": [
+      "RMS Lusitania",
+      "Lusitania ocean liner",
+      "German submarine U-20",
+      "Old Head of Kinsale",
+      "Cunard Line Liverpool",
+      "Lusitania New York pier 1915",
+      "Lusitania painting",
+      "lifeboats ocean liner",
+      "Queenstown Cobh",
+      "Lusitania memorial",
+      "ocean liner list sinking",
+      "World War I U-boat",
+      "Lusitania passengers deck",
+      "Atlantic Ocean 1915",
+      "Lusitania medal",
+      "Irish coast cliffs"
+    ],
+    "image_source": "pixabay"
   },
   {
     "country": "호주",
