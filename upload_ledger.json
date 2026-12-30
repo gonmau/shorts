@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30 05:28",
- "channel_videos": 329,
- "normal": 264,
+ "updated": "2026-12-31 04:53",
+ "channel_videos": 334,
+ "normal": 269,
  "rap": 33,
  "both": 29,
  "privacy": {
-  "public": 291,
+  "public": 296,
   "private": 4,
   "?": 4
  },
@@ -1959,7 +1959,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 45,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -2323,7 +2323,7 @@
     "privacy": "public",
     "date": "2026-12-05",
     "views": 423,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -3091,7 +3091,7 @@
     "privacy": "public",
     "date": "2026-12-17",
     "views": null,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -3457,25 +3457,86 @@
     "views": null,
     "missing": false
    }
+  },
+  {
+   "idx": 1119,
+   "title": "11시간 5분짜리 1회전 한 경기",
+   "normal": {
+    "idx": 1119,
+    "id": "F7a7ULVf3tY",
+    "privacy": "public",
+    "date": "2026-12-30",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1120,
+   "title": "고무 링 하나가 챌린저를 무너뜨렸다",
+   "normal": {
+    "idx": 1120,
+    "id": "7KTcH5dqS-8",
+    "privacy": "public",
+    "date": "2026-12-30",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1121,
+   "title": "어뢰 한 발, 18분 만에 침몰",
+   "normal": {
+    "idx": 1121,
+    "id": "uhlsaKJc2zU",
+    "privacy": "public",
+    "date": "2026-12-30",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1122,
+   "title": "예산 14배 넘긴 시드니 오페라하우스",
+   "normal": {
+    "idx": 1122,
+    "id": "DDMmJCmhjKw",
+    "privacy": "public",
+    "date": "2026-12-30",
+    "views": null,
+    "missing": false
+   }
+  },
+  {
+   "idx": 1123,
+   "title": "말실수 한마디가 장벽을 열었다",
+   "normal": {
+    "idx": 1123,
+    "id": "evDymDVSA10",
+    "privacy": "public",
+    "date": "2026-12-30",
+    "views": null,
+    "missing": false
+   }
   }
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
    550,
+   614,
    782,
-   826,
    919,
    1022,
    1026,
+   1058,
    1065,
    1070
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
    {
-    "id": "B8aTwhJ_LKQ",
-    "title": "화성 기후 궤도선 | 그 뒤에 숨은 이야기",
-    "privacy": "private"
+    "id": "OrzVOT8I2PE",
+    "title": "화성 기후 궤도선 | 숫자는 맞았는데 단위가 달랐다",
+    "privacy": "public"
    },
    {
     "id": "klwBOti29Z4",
