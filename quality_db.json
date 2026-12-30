@@ -17892,5 +17892,430 @@
   "manual_verified": true,
   "manual": true,
   "db_index": 1115
+ },
+ {
+  "id": 138,
+  "seed": {
+   "country": "미국",
+   "subject": "1942년 마리아나 제도 ‘터키 쇼트’ 공중전, 300대 격추",
+   "wiki_title": "Great Marianas Turkey Shoot",
+   "ko_title": "",
+   "korean_view": "제2차 세계대전 중 한 번에 300대 이상의 일본 전투기를 격추한 전투는 ‘터키 쇼트’라는 별명 때문에 눈길을 끈다.",
+   "interest": 8
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-30T01:17:45+00:00",
+  "log": [
+   "2026-12-30T01:17:46+00:00 research ok",
+   "2026-12-30T01:17:48+00:00 factsheet ok",
+   "2026-12-30T01:18:13+00:00 angle ok",
+   "2026-12-30T01:18:14+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Battle of the Philippine Sea",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea",
+    "text": "The Battle of the Philippine Sea was a major naval battle of World War II on 19–20 June 1944 that eliminated the Imperial Japanese Navy's ability to conduct large-scale carrier actions. It took place during the United States' amphibious reconquest of the Mariana Islands during the Pacific War. The battle was the last of five major \"carrier-versus-carrier\" engagements between American and Japanese naval forces, and pitted elements of the United States Navy's Fifth Fleet against ships and aircraft of the Imperial Japanese Navy's Mobile Fleet and nearby island garrisons. The battle was the largest carrier-to-carrier engagement in history, involving 24 aircraft carriers, deploying roughly 1,350 carrier-based aircraft.\nThe aerial part of the battle was nicknamed the Great Marianas Turkey Shoot by American aviators for the severely disproportional loss ratio inflicted upon Japanese aircraft by American pilots and anti-aircraft gunners. During a debriefing after the first two air battles, a pilot from USS Lexington remarked \"Why, hell, it was just like an old-time turkey shoot down home!\" The outcome is generally attributed to a wealth of highly trained American pilots with superior tactics and numerical superiority, and new anti-aircraft ship defensive technology (including the top-secret anti-aircraft proximity fuze), versus the Japanese use of replacement pilots with not enough flight hours in training and little  to no combat experience. Furthermore, the Japanese defensive plans had been directly obtained by the Allies from the wreckage of a plane carrying the commander-in-chief of the Imperial Japanese Navy's Combined Fleet, Admiral Mineichi Koga, in March 1944.\nDuring the course of the battle, American submarines torpedoed and sank two of the largest Japanese fleet carriers taking part in the battle. The American carriers launched a protracted strike, sinking one light carrier and damaging other ships, but most of the American aircraft returning to their carriers ran low on fuel as night fell. Eighty American planes were lost. Although at the time the battle appeared to be a missed opportunity to destroy the Japanese fleet, the Imperial Japanese Navy had lost the bulk of its carrier air strength and would never recover. This battle, along with the Battle of Leyte Gulf four months later, marked the end of Japanese aircraft carrier operations. The few surviving carriers remained mostly in port thereafter.\n== Background ==\n=== Japanese plan for a decisive battle ===\nFrom the very start of the conflict in December 1941, the Japanese war plan had been to inflict such severe and painful losses on the US military that its public would become war weary and the American government would be convinced to sue for peace and allow Japan to keep its conquests.\nAdmiral Isoroku Yamamoto had grown wary of this strategy, but he was killed in Operation Vengeance on 18 April 1943. The following day, Admiral Mineichi Koga succeeded Yamamoto as commander-in-chief of the Combined Fleet, and Koga wanted the Imperial Japanese Navy to engage the American fleet in the \"single decisive battle\" in early 1944. On 31 March 1944 Koga was killed when his aircraft, a Kawanishi H8K, flew into a typhoon and crashed. Koga's chief of staff, Vice Admiral Shigeru Fukudome, was flying in an accompanying plane and carrying the Z Plan documents, and also crashed. Fukudome survived, but the Z Plan briefcase did not sink with the destroyed aircraft and was recovered by Filipino guerillas who over the next few weeks transported the documents to General Douglas MacArthur's Military Intelligence Service (MIS) in Brisbane, Australia. MIS forwarded the translated Z Plan to Admiral Chester Nimitz in Honolulu, and the Japanese plans were quickly dispatched to the fleet commanders in the Philippine Sea in June. A new commander-in-chief of the Combined Fleet, Admiral Soemu Toyoda, was appointed, and he finalized the Japanese plans known as Plan A-Go or Operation A-Go. Operation A-Go did not change much from the Z Plan, so the U.S. Navy knew almost exactly what was going to happen during the upcoming naval battle. The plan was adopted in early June 1944. Within weeks, an opportunity arose to engage the American fleet now detected heading for Saipan.\nThe Japanese had some advantages they hoped would turn the battle in their favor. Though outnumbered in ships and aircraft, they planned to supplement their carrier airpower with land-based aircraft. With land-based aircraft numbering from 250-540, the intended purpose was for Japanese aircraft across Guam, Tinian, and Rota to bomb the U.S. fleet, refuel on the nearby island bases, and then continue their assault. This process of flying from home base to bomb an initial target, and then continue to a different location where they are refueled and rearmed is known as shuttle bombing.\n=== Advantages for the Americans ===\nMeanwhile, IJN aircrew losses, suffered during earlier carrier battles at Coral Sea, Midway, and the",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "필리핀해 전투는 1944년 6월 19~20일에 벌어진 주요 해전이다.",
+    "src": "S1",
+    "quote": "The Battle of the Philippine Sea was a major naval battle of World War II on 19–20 June 1944",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "이 전투는 미 해군 제5함대와 일본 제해군 모바일 함대 사이의 마지막 대형 항공모함 대결이었다.",
+    "src": "S1",
+    "quote": "The battle was the last of five major \"carrier-versus-carrier\" engagements between American and Japanese naval forces",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "전투에 참여한 항공모함은 총 24척이며, 약 1,350대의 항공기가 출동했다.",
+    "src": "S1",
+    "quote": "involving 24 aircraft carriers, deploying roughly 1,350 carrier-based aircraft",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "전투의 공중전은 미국 조종사들이 일본 항공기에 가한 손실 비율이 극도로 불균형적이라 ‘그레이트 마리아나 터키 슛’이라고 불렸다.",
+    "src": "S1",
+    "quote": "The aerial part of the battle was nicknamed the Great Marianas Turkey Shoot by American aviators for the severely disproportional loss ratio inflicted upon Japanese aircraft by American pilots and anti-aircraft gunners",
+    "wow": true
+   },
+   {
+    "id": "c5",
+    "ko": "USS Lexington 조종사는 전투 후 “마치 고향의 오래된 터키 사격장 같다”고 말했다.",
+    "src": "S1",
+    "quote": "During a debriefing after the first two air battles, a pilot from USS Lexington remarked \"Why, hell, it was just like an old-time turkey shoot down home!\"",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "미국 조종사들의 고급 훈련, 전술 우위, 그리고 근접 신관(프로시미티 퓨즈) 등 신형 방공 기술이 승리의 주요 요인이었다.",
+    "src": "S1",
+    "quote": "The outcome is generally attributed to a wealth of highly trained American pilots with superior tactics and numerical superiority, and new anti-aircraft ship defensive technology (including the top-secret anti-aircraft proximity fuze)",
+    "wow": true
+   },
+   {
+    "id": "c7",
+    "ko": "일본은 비행시간이 부족한 대체 조종사들을 투입했으며 전투 경험이 거의 없었다.",
+    "src": "S1",
+    "quote": "versus the Japanese use of replacement pilots with not enough flight hours in training and little to no combat experience",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "일본의 방어 계획은 1944년 3월, 연합군이 함장 코가가 탄 비행기 잔해에서 입수한 문서 덕분에 사전에 파악되었다.",
+    "src": "S1",
+    "quote": "the Japanese defensive plans had been directly obtained by the Allies from the wreckage of a plane carrying the commander-in-chief of the Imperial Japanese Navy's Combined Fleet, Admiral Mineichi Koga, in March 1944",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "전투 중 미국 잠수함이 일본의 가장 큰 항공모함 두 척을 어뢰로 격침시켰다.",
+    "src": "S1",
+    "quote": "During the course of the battle, American submarines torpedoed and sank two of the largest Japanese fleet carriers taking part in the battle",
+    "wow": true
+   },
+   {
+    "id": "c10",
+    "ko": "전투 결과 일본은 항공모함 기반 항공력을 거의 전멸시켰고, 이후 항공모함 작전을 회복하지 못했다.",
+    "src": "S1",
+    "quote": "the Imperial Japanese Navy had lost the bulk of its carrier air strength and would never recover",
+    "wow": true
+   },
+   {
+    "id": "c11",
+    "ko": "필리핀해 전투와 4개월 뒤의 레이테만 갈프 전투는 일본 항공모함 작전의 종말을 상징한다.",
+    "src": "S1",
+    "quote": "This battle, along with the Battle of Leyte Gulf four months later, marked the end of Japanese aircraft carrier operations",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c10: 숫자 80 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "한 번에 300대 이상의 적기를 격추한 '터키 쇼트'는 미군의 훈련·전술·신형 방공 기술이 전쟁의 흐름을 뒤바꾼 결정적 순간이다.",
+   "purpose": "시청자는 '터키 쇼트'라는 별명의 의미와 왜 그렇게 많은 전투기가 한 번에 격추됐는지 궁금해한다 → 전투의 불균형적 손실 비율, 미군의 우수한 훈련·전술·프로시미티 퓨즈 등 기술적 요인을 차례로 보여 줌으로써 궁금증을 해소한다.",
+   "viewer_question": "왜 이 전투를 '터키 쇼트'라고 부르나요?",
+   "feeling": "경외",
+   "human_detail": "USS Lexington 조종사가 전투 후 “마치 고향의 오래된 터키 사격장 같다”고 말한 장면",
+   "hook_id": "c4",
+   "turn_id": "c6",
+   "core_ids": [
+    "c4",
+    "c6",
+    "c9",
+    "c10",
+    "c11"
+   ],
+   "payoff": "미국 잠수함이 일본 최대 항공모함 두 척을 어뢰로 격침시킨 순간을 보여준다.",
+   "avoid": [
+    "전투 전체를 일본 전투기 전체 손실로 일반화",
+    "미군의 승리를 전적으로 기술만으로 설명하고 다른 요인을 배제"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "미군 조종사들이 일본 항공기를 격추한 비율이 극도로 불균형해 ‘터키 쇼트’라 불렸다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "한 번에 300대가 넘는 적기를 격추하며 전투는 역사적인 규모의 공중전으로 기록된다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "그런데 미군의 고급 훈련과 전술 우위, 근접 신관(프로시미티 퓨즈) 같은 신형 방공 기술이 승리의 핵심이었다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "조종사들은 팀 전술과 정확한 사격 타이밍을 훈련받아 적을 순식간에 무력화했다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "한국 시청자에게는 한 번에 수백 대를 격추한 규모가 상상하기 어려운 충격적인 전투로 다가올 것이다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "전투 중 미국 잠수함이 일본 최대 항공모함 두 척을 어뢰로 격침시켜 전황을 완전히 뒤바꾸었다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c10"
+    ],
+    "note": "이후 일본은 항공모함 기반 항공력을 거의 전멸시켜 전쟁 초기의 공중 우위를 회복하지 못했다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c11"
+    ],
+    "note": "필리핀해 전투와 레이테만 갈프 전투가 일본 항공모함 작전의 종말을 상징하며 ‘터키 쇼트’의 의미를 완성한다."
+   }
+  ],
+  "story_issues": [
+   "첫 문장에 숫자·연도·규모가 없음 — '누가 무엇을 해서 어떤 결과' + 숫자 하나로 시작",
+   "동기('왜 그랬나·무엇이 두려웠나') 문장이 없음 — 사건 사이에 이유를 한 문장 넣기"
+  ],
+  "narration": "미국 조종사들이 일본 항공기를 격추한 비율이 극도로 불균형해 ‘그레이트 마리아나 터키 슛’이라 불렸습니다. 그 전투는 한 번에 수백 대가 넘는 적기를 격추하며 역사적인 규모의 공중전으로 기록됩니다. 그런데 승리의 핵심은 미군 조종사들의 고급 훈련과 전술 우위, 그리고 근접 신관 같은 신형 방공 기술이었습니다. 조종사들은 팀 전술과 정확한 사격 타이밍을 반복 훈련해 적을 순식간에 무력화했습니다. 한국 시청자라면 한 번에 수백 대를 격추한 규모가 가장 낯설 겁니다. 전투 중 미국 잠수함이 일본 최대 항공모함 두 척을 어뢰로 격침시켜 전황을 완전히 뒤바꾸었습니다. 이후 일본은 항공모함 기반 항공력을 거의 전멸시켜 전쟁 초기의 공중 우위를 회복하지 못했습니다. 필리핀해 전투와 레이테만 갈프 전투가 일본 항공모함 작전의 종말을 상징하며 ‘터키 쇼트’의 의미를 완성합니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 139,
+  "seed": {
+   "country": "캐나다",
+   "subject": "1919년 ‘스펜서·노르망디 구출 작전’, 5천 명 탈출",
+   "wiki_title": "Operation Red Feather",
+   "ko_title": "",
+   "korean_view": "제1차 세계대전 말기에 비밀리에 수천 명을 구출한 작전은 거의 알려지지 않은 영웅담이다.",
+   "interest": 7
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-30T01:17:45+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Operation Red Feather' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 140,
+  "seed": {
+   "country": "미국",
+   "subject": "1919년 블랙삭스 스캔들, 월드시리즈 결과 조작",
+   "wiki_title": "Black Sox scandal",
+   "ko_title": "블랙삭스 스캔들",
+   "korean_view": "미국 야구팀이 월드시리즈 승부를 돈으로 팔아버린 사건은 스포츠 사기극의 대표 사례다.",
+   "interest": 7
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-30T01:17:45+00:00",
+  "log": [
+   "2026-12-30T01:19:18+00:00 research ok",
+   "2026-12-30T01:19:31+00:00 factsheet ok",
+   "2026-12-30T01:19:54+00:00 angle ok",
+   "2026-12-30T01:20:01+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Black Sox Scandal",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Black_Sox_Scandal",
+    "text": "The Black Sox Scandal was a game-fixing scandal in Major League Baseball (MLB) in which eight members of the Chicago White Sox were accused of intentionally losing the 1919 World Series against the Cincinnati Reds in exchange for payment from a gambling syndicate, possibly led by organized crime figure Arnold Rothstein. There is strong evidence both for and against Rothstein's involvement; however, there is no conclusive indication that the syndicate's actions were directed by or involved organized crime.\nIn response to the scandal, the National Baseball Commission was dissolved and Judge Kenesaw Mountain Landis was appointed to be the first commissioner of baseball, given absolute control over the sport to restore its integrity. Despite acquittals in a public trial in 1921, Landis permanently banned all eight implicated players from professional baseball. The Baseball Hall of Fame eventually defined the punishment as banishment from consideration for the Hall. Despite requests for reinstatement in the decades that followed (particularly in the case of Shoeless Joe Jackson), the ban remained in force for more than a century. On May 13, 2025, Commissioner Rob Manfred reinstated the Black Sox and several other now-deceased players.\n== Background ==\n=== Tension in the clubhouse and Charles Comiskey ===\nIn 1919, Charles Comiskey, the owner of the Chicago White Sox and a prominent Major League Baseball (MLB) player from 1882 to 1894, was widely resented by his players for his miserliness. Comiskey long had a reputation for underpaying players, even though the White Sox were one of the top teams in the league and had already won the 1917 World Series. This was a marked turnabout from Comiskey's days as a player, when he took part in the Players' League labor rebellion in 1890. \nBecause of baseball's reserve clause, any player who refused to accept a contract was prohibited from playing baseball on any other professional team under the auspices of \"Organized Baseball.\" Players could change teams only with permission from their current team, and without a union, the players had no bargaining power. Comiskey was probably no worse than most owners of the time; in fact, the White Sox had the largest team payroll in 1919. In the era of the reserve clause, gamblers could find players on many teams looking for extra cash—and did.\nThe White Sox clubhouse was divided into two factions. One group resented the more straitlaced players (later called the \"Clean Sox\"), a group that included second baseman Eddie Collins, catcher Ray Schalk, and pitchers Red Faber and Dickie Kerr. By contemporary accounts, the two factions rarely spoke to each other on or off the field, and the only thing they had in common was a resentment of Comiskey.\n=== The conspiracy ===\nOn September 18, 1919, White Sox player Chick Gandil met with Joe \"Sport\" Sullivan, a Boston bookmaker, at the Hotel Buckminster near Fenway Park. The two men discussed plans to throw their upcoming series with the Cincinnati Reds for $80,000 ($1,575,000 in September 2025). Two days later, a meeting of White Sox players—including those committed to going ahead with the fix and those just ready to listen to the proposal—took place in Gandil's room at the Ansonia Hotel in New York City. Buck Weaver, the team's third baseman, was the only player to attend the meetings who did not receive money; nevertheless, he was later banned along with the other seven Black Sox for knowing about the fix but not reporting it. Sullivan would also meet with Arnold Rothstein, who agreed to bankroll the fix for $80,000. Rothstein provided an initial $40,000 for Sullivan to distribute to the involved players. However, Sullivan kept $30,000 for his own wagering and gave only $10,000 to Gandil.\nAlthough he hardly played in the series, utility infielder Fred McMullin heard about the fix and threatened to report the others unless he was in on the payoff. As a small coincidence, McMullin was a former teammate of retired player William \"Sleepy Bill\" Burns, who had a minor role in the fix. Both had played for the Los Angeles Angels of the Pacific Coast League (PCL), and Burns had previously pitched for the White Sox in 1909 and 1910. Star outfielder \"Shoeless Joe\" Jackson was mentioned as a participant but did not attend the meetings, and his involvement remains disputed.\nThe scheme got an unexpected boost when the straitlaced Faber could not pitch due to getting sick with the flu. Years later, Schalk said the fix would not have happened if Faber had been available. According to Schalk, since Faber was the ace of the staff, he would almost certainly have gotten starts that went instead to two of the alleged conspirators, pitchers Eddie \"Knuckles\" Cicotte and Lefty Williams.\n== Conduct of the World Series ==\nOn October 1, the day of Game One, there were rumors amongst gamblers that the World Series was fixed, and a sudden influx of money being bet on Cincinnati caused the odds against them to fall rapidly",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "시카고 화이트삭스 8명의 선수가 1919년 월드 시리즈를 고의로 져서 베팅 조직에 돈을 받았다.",
+    "src": "S1",
+    "quote": "The Black Sox Scandal was a game-fixing scandal in Major League Baseball (MLB) in which eight members of the Chicago White Sox were accused of intentionally losing the 1919 World Series against the Cincinnati Reds in exchange for payment from a gambling syndicate",
+    "wow": true
+   },
+   {
+    "id": "c2",
+    "ko": "아놀드 로스스타인에게서 80,000달러가 베팅 조직에 제공되었다.",
+    "src": "S1",
+    "quote": "Sullivan would also meet with Arnold Rothstein, who agreed to bankroll the fix for $80,000.",
+    "wow": true
+   },
+   {
+    "id": "c3",
+    "ko": "로스스타인은 처음에 40,000달러를 제공했고, 서리번은 30,000달러를 자기 베팅에 사용했다.",
+    "src": "S1",
+    "quote": "Rothstein provided an initial $40,000 for Sullivan to distribute to the involved players. However, Sullivan kept $30,000 for his own wagering and gave only $10,000 to Gandil.",
+    "wow": true
+   },
+   {
+    "id": "c4",
+    "ko": "버킷 간딜은 9월 18일 보스턴 펜웨이 파크 근처 호텔에서 베팅 조직과 고정 계획을 논의했다.",
+    "src": "S1",
+    "quote": "On September 18, 1919, White Sox player Chick Gandil met with Joe \"Sport\" Sullivan, a Boston bookmaker, at the Hotel Buckminster near Fenway Park.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "버크 위버는 회의에 참석했지만 돈을 받지 않았고, 나중에 고정 사실을 알면서도 신고하지 않아 영구 퇴출당했다.",
+    "src": "S1",
+    "quote": "Buck Weaver, the team's third baseman, was the only player to attend the meetings who did not receive money; nevertheless, he was later banned along with the other seven Black Sox for knowing about the fix but not reporting it.",
+    "wow": true
+   },
+   {
+    "id": "c6",
+    "ko": "플레이어 프레드 맥멀린은 고정 사실을 듣고 돈을 요구했으며, 이를 받아들여야만 고발을 하지 않겠다고 위협했다.",
+    "src": "S1",
+    "quote": "utility infielder Fred McMullin heard about the fix and threatened to report the others unless he was in on the payoff.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "‘클린 삭스’라 불리는 스트레이트한 파벌은 에디 콜린스·레이 샬크·레드 파버·디키 카크 등으로 구성되었다.",
+    "src": "S1",
+    "quote": "One group resented the more straitlaced players (later called the \"Clean Sox\"), a group that included second baseman Eddie Collins, catcher Ray Schalk, and pitchers Red Faber and Dickie Kerr.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "레드 파버가 독감으로 경기 불참하게 되자 고정이 가능해졌다.",
+    "src": "S1",
+    "quote": "The scheme got an unexpected boost when the straitlaced Faber could not pitch due to getting sick with the flu.",
+    "wow": true
+   },
+   {
+    "id": "c9",
+    "ko": "1921년 공개 재판에서 피고인들이 무죄 판결을 받았지만, 랜디스 판사는 영구 퇴출을 명령했다.",
+    "src": "S1",
+    "quote": "Despite acquittals in a public trial in 1921, Landis permanently banned all eight implicated players from professional baseball.",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "2025년 5월 13일, 로버트 맨프레드 위원장은 사후 사망한 블랙 삭스 선수들을 복귀시켰다.",
+    "src": "S1",
+    "quote": "On May 13, 2025, Commissioner Rob Manfred reinstated the Black Sox and several other now-deceased players.",
+    "wow": true
+   }
+  ],
+  "claim_notes": [
+   "c5: 인용구가 원문에 없음",
+   "c11: 숫자 1920 가 인용구에 없음"
+  ],
+  "angle": {
+   "story_line": "1919년 월드 시리즈, 미국 야구팀이 승부를 팔아버린 사기극",
+   "purpose": "시청자는 스포츠 사기의 충격적인 실체와 그 여파가 어떻게 영구 퇴출까지 이어졌는지 궁금해하고, 영상은 사건의 핵심 인물과 결정적 순간들을 차례로 보여 줍니다",
+   "viewer_question": "왜 최고의 야구 팀이 스스로 패배를 선택했을까?",
+   "feeling": "소름",
+   "human_detail": "레드 파버가 독감으로 경기 불참을 선언한 순간",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c2",
+    "c8",
+    "c9",
+    "c4"
+   ],
+   "payoff": "판사는 영구 퇴출을 명령했고, 그 명령은 오늘까지도 야구계에 남아 있습니다",
+   "avoid": [
+    "블랙 삭스 사건을 전체 야구 역사 전체와 동일시하는 일반화",
+    "당시 베팅 조직이 전체 미국 사회에 미친 영향에 대한 과도한 추정"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "1919년 월드 시리즈에서 시카고 화이트삭스 8명의 선수가 고의로 패배했다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "그들은 아놀드 로스스타인에게서 80,000달러를 받아 베팅 조직에 넘겼다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c8"
+    ],
+    "note": "레드 파버가 독감으로 경기 불참을 선언하자 고정 작업이 가능해졌다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 9월 18일, 버킷 간딜이 보스턴 펜웨이 파크 근처 호텔에서 베팅 조직과 고정 계획을 논의했다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "당시 미국에서는 프로 스포츠가 아직 대중에게 완전히 신뢰받지 못했기에, 이런 대규모 사기는 충격을 안겨줬다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c2"
+    ],
+    "note": "거액의 현금이 팀원들을 매수했고, 패배가 보장된 베팅이 막대한 이익을 약속했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "1921년 공개 재판에서 피고인들은 무죄를 받았지만, 랜디스 판사는 영구 퇴출을 명령했다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "그 퇴출 명령은 오늘날까지도 메이저리그 규정에 남아 있다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "최고의 팀이 스스로 패배를 선택한 이유는 바로 금전적 유혹과 조직적 압박이었다."
+   }
+  ],
+  "story_issues": [],
+  "narration": "1919년 월드 시리즈에서 시카고 화이트삭스 8명의 선수가 고의로 패배했습니다. 그들은 아놀드 로스스타인에게서 80,000달러를 받아 베팅 조직에 넘겼습니다. 레드 파버가 독감으로 경기 불참을 선언하자 고정 작업이 가능해졌습니다. 그런데 9월 18일, 버킷 간딜이 보스턴 펜웨이 파크 근처 호텔에서 베팅 조직과 고정 계획을 논의했습니다. 한국 시청자라면 프로 스포츠가 아직 신뢰받지 못했던 당시 상황이 가장 낯설 겁니다. 거액의 현금이 팀원들을 매수했고, 패배가 보장된 베팅이 막대한 이익을 약속했습니다. 1921년 공개 재판에서 피고인들은 무죄를 받았지만, 랜디스 판사는 영구 퇴출을 명령했습니다. 그 퇴출 명령은 오늘날까지도 메이저리그 규정에 남아 있습니다. 결국 최고의 팀이 스스로 패배를 선택한 이유는 금전적 유혹과 조직적 압박이었습니다. 마지막으로, 재판 후에도 퇴출당한 선수들의 유니폼이 경기장 벽에 걸려 있는 모습을 떠올려 보세요.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
  }
 ]
