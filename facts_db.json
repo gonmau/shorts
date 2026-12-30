@@ -134404,7 +134404,7 @@
     "confidence": "source",
     "created_at": "2026-12-30T08:00:52.194536+00:00",
     "narration": "윔블던 1회전 경기 하나가 3일에 걸쳐 11시간 5분 동안 이어졌습니다. 2010년 6월 22일, 존 이스너와 니콜라 마위가 윔블던 18번 코트에서 맞붙었습니다. 4세트까지 끝난 뒤 어둠 때문에 경기가 중단됐습니다. 윔블던은 마지막 5세트에 타이브레이크가 없어서 두 게임 차이가 날 때까지 계속해야 했습니다. 5세트는 이튿날에도 끝나지 않았고 또다시 어둠 때문에 중단됐습니다. 두 선수 모두 서브를 지켜 내면서 이 경기에서 서브가 깨진 것은 단 세 번뿐이었습니다. 3일째인 6월 24일, 이스너가 마지막 백핸드 위너로 70대 68, 5세트 8시간 11분 만에 승부를 냈습니다. 총 183게임으로, 한 경기에서 가장 많은 게임이 나온 기록입니다. 다음 경기에서 이스너는 74분 만에 졌습니다. 사건 파일, 서른네 번째 기록이었습니다. 다음 기록은 “고무 링 하나가 챌린저를 무너뜨렸다”입니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -134493,7 +134493,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1119_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "ai_prompts_done": null,
+    "ai_prompts_done": [],
     "image_credits": [
       {
         "scene": 1,
@@ -134503,40 +134503,38 @@
         "id": 2983451
       },
       {
-        "source": "commons",
-        "id": "c:15461122",
-        "user": "Marc Di Luzio",
-        "license": "CC BY 2.0",
-        "title": "Court One 2010.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Court_One_2010.jpg",
-        "scene": 2
+        "scene": 2,
+        "source": "pixabay",
+        "user": "anncapictures",
+        "page": "https://pixabay.com/photos/badminton-sport-shuttlecocks-racket-1428046/",
+        "id": 1428046
       },
       {
+        "scene": 3,
         "source": "commons",
-        "id": "c:11319218",
-        "user": "Bo Mertz",
-        "license": "CC BY-SA 2.0",
-        "title": "Boards Wimbledon 2010.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Boards_Wimbledon_2010.jpg",
-        "scene": 3
+        "user": "Diliff",
+        "license": "CC BY 3.0",
+        "title": "John Isner 3, Aegon Championships, London, UK - Diliff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Isner_3,_Aegon_Championships,_London,_UK_-_Diliff.jpg",
+        "id": "c:41033978"
       },
       {
         "scene": 4,
+        "source": "commons",
+        "user": "si.robi",
+        "license": "CC BY-SA 2.0",
+        "title": "Mahut RG16 (2) (27331778371).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mahut_RG16_(2)_(27331778371).jpg",
+        "id": "c:49195581"
+      },
+      {
+        "scene": 5,
         "source": "commons",
         "user": "Voo de Mar",
         "license": "CC BY-SA 2.0",
         "title": "Isner-Mahut match WIM2010.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Isner-Mahut_match_WIM2010.jpg",
         "id": "c:15369078"
-      },
-      {
-        "scene": 5,
-        "source": "commons",
-        "user": "Pahcal123",
-        "license": "CC BY-SA 4.0",
-        "title": "Wimbledon Isner Mahut Longest Match.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Wimbledon_Isner_Mahut_Longest_Match.jpg",
-        "id": "c:88883537"
       },
       {
         "scene": 6,
@@ -134548,11 +134546,11 @@
       {
         "scene": 7,
         "source": "commons",
-        "user": "Voo de Mar",
-        "license": "CC BY-SA 2.0",
-        "title": "Time- Isner-Mahut match WIM2010.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Time-_Isner-Mahut_match_WIM2010.jpg",
-        "id": "c:15369077"
+        "user": "Pahcal123",
+        "license": "CC BY-SA 4.0",
+        "title": "Wimbledon Isner Mahut Longest Match.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wimbledon_Isner_Mahut_Longest_Match.jpg",
+        "id": "c:88883537"
       },
       {
         "scene": 8,
@@ -134569,25 +134567,44 @@
         "id": 3104413
       },
       {
-        "source": "commons",
-        "id": "c:11321177",
-        "user": "Marc Di Luzio",
-        "license": "CC BY 2.0",
-        "title": "Ball-boys.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Ball-boys.jpg",
-        "scene": 10
+        "scene": 10,
+        "source": "pixabay",
+        "user": "hansmarkutt",
+        "page": "https://pixabay.com/photos/tennis-play-tennis-court-ball-5782695/",
+        "id": 5782695
       },
       {
-        "source": "commons",
-        "id": "c:11323762",
-        "user": "Bo Mertz",
-        "license": "CC BY-SA 2.0",
-        "title": "Ballboy sending a ball.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Ballboy_sending_a_ball.jpg",
-        "scene": 11
+        "scene": 11,
+        "source": "pixabay",
+        "user": "ollivves",
+        "page": "https://pixabay.com/photos/tennis-man-background-young-summer-3417780/",
+        "id": 3417780
       },
       {
         "scene": 12,
+        "source": "commons",
+        "user": "Voo de Mar",
+        "license": "CC BY-SA 2.0",
+        "title": "Time- Isner-Mahut match WIM2010.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Time-_Isner-Mahut_match_WIM2010.jpg",
+        "id": "c:15369077"
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "tonysell",
+        "page": "https://pixabay.com/photos/transport-subway-architecture-4834813/",
+        "id": 4834813
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "ThorstenF",
+        "page": "https://pixabay.com/photos/tennis-tennis-player-sports-4755926/",
+        "id": 4755926
+      },
+      {
+        "scene": 15,
         "source": "commons",
         "user": "Voo de Mar",
         "license": "CC BY-SA 2.0",
@@ -134596,40 +134613,13 @@
         "id": "c:15369191"
       },
       {
-        "source": "commons",
-        "id": "c:11319106",
-        "user": "Bo Mertz",
-        "license": "CC BY-SA 2.0",
-        "title": "Challenge (out).jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Challenge_(out).jpg",
-        "scene": 13
-      },
-      {
-        "source": "commons",
-        "id": "c:15566822",
-        "user": "Marc Di Luzio from Bournemouth, England",
-        "license": "CC BY 2.0",
-        "title": "Centre Court (2).jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Centre_Court_(2).jpg",
-        "scene": 14
-      },
-      {
-        "scene": 15,
+        "scene": 16,
         "source": "commons",
         "user": "Voo de Mar",
         "license": "CC BY-SA 2.0",
         "title": "Court 18 Isner-Mahut match.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Court_18_Isner-Mahut_match.jpg",
         "id": "c:15369197"
-      },
-      {
-        "scene": 16,
-        "source": "commons",
-        "user": "Mohamed Lahyani (chair umpire)",
-        "license": "Public domain",
-        "title": "Isner-Mahut score card.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Isner-Mahut_score_card.jpg",
-        "id": "c:11325190"
       }
     ],
     "image_queries_done": [
@@ -134650,7 +134640,39 @@
       "Wimbledon 2010",
       "tennis rackets"
     ],
-    "image_source": "pixabay"
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Charlie Cowins",
+        "license": "CC BY 2.0",
+        "title": "John Isner at the 2009 US Open 01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Isner_at_the_2009_US_Open_01.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Carine06 from UK",
+        "license": "CC BY-SA 2.0",
+        "title": "Flickr - Carine06 - The umpire (1) (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Carine06_-_The_umpire_(1)_(cropped).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Voo de Mar",
+        "license": "CC BY-SA 2.0",
+        "title": "Isner-Mahut-Lahyani next to scoreboard.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Isner-Mahut-Lahyani_next_to_scoreboard.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1119_영국.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1119_영국.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "미국",
@@ -134667,7 +134689,7 @@
     "confidence": "source",
     "created_at": "2026-12-30T08:00:52.194536+00:00",
     "narration": "발사 73초 만에 공중분해된 우주왕복선 챌린저호의 원인은 고무 링 하나였습니다. 1986년 1월 28일 아침, 발사 시각 기온은 섭씨 2도 안팎으로 이전 어떤 발사보다 훨씬 낮았습니다. 문제의 부품은 고체 로켓 부스터 연결부를 막는 고무 O링이었고, 날이 추우면 탄력을 잃었습니다. 부스터 제작사 모턴 사이오콜의 엔지니어들은 낮은 기온을 걱정하며 발사 연기를 권고했습니다. 그러나 발사는 그대로 진행됐습니다. 이륙 직후 부스터 연결부에서 회색 연기가 새어 나왔고, 73초 뒤 기체는 분해됐습니다. 승무원 7명 전원이 숨졌고, 우주왕복선 비행은 32개월 동안 중단됐습니다. 조사위원회에 참여한 물리학자 리처드 파인먼은 청문회에서 O링 조각을 얼음물에 담가 보였습니다. 눌린 고무가 곧바로 되돌아오지 않는 모습이 문제의 핵심을 보여 주었습니다. 사건 파일, 서른다섯 번째 기록이었습니다. 다음 기록은 “어뢰 한 발, 18분 만에 침몰”입니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -134766,22 +134788,18 @@
         "id": 67646
       },
       {
-        "source": "commons",
-        "id": "c:133806386",
-        "user": "NASA",
-        "license": "Public domain",
-        "title": "STS-51-L - Space Shuttle Challenger on the Crawler-Transporter (cropped).jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:STS-51-L_-_Space_Shuttle_Challenger_on_the_Crawler-Transporter_(cropped).jpg",
-        "scene": 2
+        "scene": 2,
+        "source": "pixabay",
+        "user": "SpaceX-Imagery",
+        "page": "https://pixabay.com/photos/rocket-launch-night-trajectory-693215/",
+        "id": 693215
       },
       {
-        "source": "commons",
-        "id": "c:59211933",
-        "user": "NASA",
-        "license": "Public domain",
-        "title": "STS-51-L - Space Shuttle Challenger on the Crawler-Transporter.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:STS-51-L_-_Space_Shuttle_Challenger_on_the_Crawler-Transporter.jpg",
-        "scene": 3
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Icons8_team",
+        "page": "https://pixabay.com/photos/time-clock-alarm-clock-3435879/",
+        "id": 3435879
       },
       {
         "scene": 4,
@@ -134791,50 +134809,37 @@
         "id": 67643
       },
       {
-        "source": "commons",
-        "id": "c:102160118",
-        "user": "AK-Bino",
-        "license": "CC BY-SA 4.0",
-        "title": "Aufnäher STS-51-L Mission.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Aufn%C3%A4her_STS-51-L_Mission.jpg",
-        "scene": 5
-      },
-      {
-        "scene": 6,
+        "scene": 5,
         "source": "pixabay",
         "user": "WikiImages",
         "page": "https://pixabay.com/photos/rocket-launch-rocket-space-shuttle-67649/",
         "id": 67649
       },
       {
-        "source": "commons",
-        "id": "c:3499472",
-        "user": "NASA",
-        "license": "Public domain",
-        "title": "STS-51-L mcc 01.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:STS-51-L_mcc_01.jpg",
-        "scene": 7
+        "scene": 6,
+        "source": "pixabay",
+        "user": "NASA-Imagery",
+        "page": "https://pixabay.com/photos/space-shuttle-rocket-lift-off-774/",
+        "id": 774
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "doctor-a",
+        "page": "https://pixabay.com/photos/volcano-hawaii-lava-cloud-ash-2262295/",
+        "id": 2262295
       },
       {
         "scene": 8,
         "source": "commons",
-        "user": "NASA",
+        "user": "Kennedy Space Center",
         "license": "Public domain",
-        "title": "Rogers-report-front-page.png",
-        "page": "https://commons.wikimedia.org/wiki/File:Rogers-report-front-page.png",
-        "id": "c:9928017"
+        "title": "Challenger explosion.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg",
+        "id": "c:530754"
       },
       {
         "scene": 9,
-        "source": "commons",
-        "user": "Unknown author Unknown author",
-        "license": "Public domain",
-        "title": "Richard Feynman 1959.png",
-        "page": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1959.png",
-        "id": "c:77858838"
-      },
-      {
-        "scene": 10,
         "source": "commons",
         "user": "NASA",
         "license": "Public domain",
@@ -134843,29 +134848,36 @@
         "id": "c:181762"
       },
       {
+        "scene": 10,
         "source": "commons",
-        "id": "c:94806132",
-        "user": "Nasa",
+        "user": "NASA",
         "license": "Public domain",
-        "title": "722342main challenger full full.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:722342main_challenger_full_full.jpg",
-        "scene": 11
+        "title": "STS-51-L.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:STS-51-L.jpg",
+        "id": "c:2103612"
+      },
+      {
+        "scene": 11,
+        "source": "commons",
+        "user": "NASA",
+        "license": "Public domain",
+        "title": "STS007-32-1702.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:STS007-32-1702.jpg",
+        "id": "c:26789813"
       },
       {
         "scene": 12,
         "source": "pixabay",
-        "user": "NASA-Imagery",
-        "page": "https://pixabay.com/photos/space-shuttle-rocket-lift-off-774/",
-        "id": 774
+        "user": "Tarcísio_",
+        "page": "https://pixabay.com/photos/rocket-space-ship-spacecraft-sky-5438053/",
+        "id": 5438053
       },
       {
-        "source": "commons",
-        "id": "c:38563816",
-        "user": "Henderson, Edward M., Nguyen, Tri X.",
-        "license": "Public domain",
-        "title": "ShuttleAbortPost51L.png",
-        "page": "https://commons.wikimedia.org/wiki/File:ShuttleAbortPost51L.png",
-        "scene": 13
+        "scene": 13,
+        "source": "pixabay",
+        "user": "profq1123",
+        "page": "https://pixabay.com/photos/drink-glass-pouring-bar-pub-ice-1870139/",
+        "id": 1870139
       },
       {
         "scene": 14,
@@ -134875,22 +134887,18 @@
         "id": 228046
       },
       {
-        "source": "commons",
-        "id": "c:39996703",
-        "user": "Glenn Research Center",
-        "license": "Public domain",
-        "title": "Challenger Tribute DVIDS724582.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Challenger_Tribute_DVIDS724582.jpg",
-        "scene": 15
+        "scene": 15,
+        "source": "pixabay",
+        "user": "PIRO4D",
+        "page": "https://pixabay.com/photos/spacesuit-astronaut-isolated-nasa-1848839/",
+        "id": 1848839
       },
       {
-        "source": "commons",
-        "id": "c:30584529",
-        "user": "NASA",
-        "license": "Public domain",
-        "title": "Teacher in Space logo.png",
-        "page": "https://commons.wikimedia.org/wiki/File:Teacher_in_Space_logo.png",
-        "scene": 16
+        "scene": 16,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/astronaut-space-suit-space-universe-11080/",
+        "id": 11080
       }
     ],
     "image_queries_done": [
@@ -134911,7 +134919,39 @@
       "NASA Mission Control 1986",
       "Space Shuttle orbiter"
     ],
-    "image_source": "pixabay"
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Kennedy Space Center",
+        "license": "Public domain",
+        "title": "Challenger explosion.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NASA",
+        "license": "Public domain",
+        "title": "Booster Rocket Breach - GPN-2000-001425.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Booster_Rocket_Breach_-_GPN-2000-001425.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Public domain / CC0",
+        "license": "CC0",
+        "title": "ChallengerPlaque-20231125.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ChallengerPlaque-20231125.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1120_미국.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1120_미국.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "영국",
@@ -134928,7 +134968,7 @@
     "confidence": "source",
     "created_at": "2026-12-30T08:00:52.194536+00:00",
     "narration": "대서양 횡단 여객선 루시타니아호는 어뢰 한 발을 맞고 단 18분 만에 가라앉았습니다. 1915년 5월 7일 오후, 아일랜드 남쪽 해안 근처에서 독일 잠수함 U-20이 어뢰를 쏘았습니다. 배에는 승객과 승무원 약 1,960명이 타고 있었습니다. 독일 대사관은 출항 당일 뉴욕 신문에 전쟁 지역 항해의 위험을 알리는 경고 안내를 실었습니다. 어뢰가 선체를 때린 직후 배 안에서 두 번째 폭발이 일어났고, 그 원인은 지금도 분명하지 않습니다. 배가 한쪽으로 크게 기울면서 구명보트 대부분을 내리지 못했습니다. 약 1,200명이 숨졌고 미국인 희생자는 128명이었습니다. 미국을 비롯한 여러 나라의 여론이 독일에 등을 돌렸습니다. 독일은 그해 9월 무제한 잠수함전을 중단했습니다. 사건 파일, 서른여섯 번째 기록이었습니다. 다음 기록은 “예산 14배 넘긴 시드니 오페라하우스”입니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -135164,7 +135204,39 @@
       "Lusitania medal",
       "Irish coast cliffs"
     ],
-    "image_source": "pixabay"
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "George Grantham Bain",
+        "license": "Public domain",
+        "title": "RMS Lusitania coming into port, possibly in New York, 1907-13-crop.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:RMS_Lusitania_coming_into_port,_possibly_in_New_York,_1907-13-crop.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "The New York Times (newspaper)",
+        "license": "Public domain",
+        "title": "19150508 Lusitania Sunk By a Submarine - The New York Times.png",
+        "page": "https://commons.wikimedia.org/wiki/File:19150508_Lusitania_Sunk_By_a_Submarine_-_The_New_York_Times.png",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Unknown Unknown",
+        "license": "CC BY-SA 3.0 de",
+        "title": "Bundesarchiv DVM 10 Bild-23-61-17, Untergang der \"Lusitania\".jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-61-17,_Untergang_der_%22Lusitania%22.jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1121_영국.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1121_영국.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "호주",
@@ -135181,7 +135253,7 @@
     "confidence": "source",
     "created_at": "2026-12-30T08:00:52.194536+00:00",
     "narration": "시드니 오페라하우스는 700만 호주 달러 예산으로 시작해 최종 1억 200만 달러가 들어 예산의 14배가 넘었습니다. 1957년 덴마크 건축가 예른 웃손의 설계가 국제 공모전에서 뽑혔습니다. 공사는 1959년에 시작됐고 4년 안에 끝낼 계획이었습니다. 하지만 곡면 지붕을 실제로 짓는 방법은 1961년에야 찾아냈습니다. 비용이 계속 불어나자 정부와 갈등이 커졌고, 웃손은 1966년 공사 도중에 사임했습니다. 공사비는 대부분 복권 판매 수익으로 충당됐습니다. 1973년 10월 20일, 영국 여왕 엘리자베스 2세가 개관식을 열었습니다. 웃손은 1966년 호주를 떠난 뒤 다시 돌아와 완성된 건물을 보지 못했습니다. 공사는 예정보다 10년 늦은 14년이 걸렸습니다. 2007년 유네스코 세계유산에 올랐습니다. 사건 파일, 서른일곱 번째 기록이었습니다. 다음 기록은 “말실수 한마디가 장벽을 열었다”입니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -135269,7 +135341,177 @@
     "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1122_호주_v2.mp3",
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1122_호주_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "pattyjansen",
+        "page": "https://pixabay.com/photos/sydney-opera-house-building-363244/",
+        "id": 363244
+      },
+      {
+        "scene": 2,
+        "source": "commons",
+        "user": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "title": "Sydney Opera House - Dec 2008.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+        "id": "c:5420726"
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "falco",
+        "page": "https://pixabay.com/photos/sidney-australia-city-skyscraper-234719/",
+        "id": 234719
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "ugn7",
+        "page": "https://pixabay.com/photos/bird-seagull-ornithology-species-7886820/",
+        "id": 7886820
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "owendenge",
+        "page": "https://pixabay.com/photos/sydney-australia-sun-9295243/",
+        "id": 9295243
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "PeCre",
+        "page": "https://pixabay.com/photos/sydney-beach-skyline-city-526448/",
+        "id": 526448
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "RobertDychto",
+        "page": "https://pixabay.com/photos/opera-house-australia-architecture-3381786/",
+        "id": 3381786
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "title": "Sydney (AU), Opera House -- 2019 -- 3054.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_3054.jpg",
+        "id": "c:84651699"
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "pattyjansen",
+        "page": "https://pixabay.com/photos/sydney-opera-house-sydney-australia-275014/",
+        "id": 275014
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/architecture-roof-sydney-1841530/",
+        "id": 1841530
+      },
+      {
+        "scene": 11,
+        "source": "pixabay",
+        "user": "moremilu",
+        "page": "https://pixabay.com/photos/bridge-opera-house-sydney-opera-4337422/",
+        "id": 4337422
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "Darelle",
+        "page": "https://pixabay.com/photos/queen-elizabeth-royal-hat-leader-6819620/",
+        "id": 6819620
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "tomchill",
+        "page": "https://pixabay.com/photos/fireworks-harbour-night-celebration-4021214/",
+        "id": 4021214
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "ChiemSeherin",
+        "page": "https://pixabay.com/photos/petra-ad-deir-world-heritage-6294051/",
+        "id": 6294051
+      },
+      {
+        "scene": 15,
+        "source": "pixabay",
+        "user": "pattyjansen",
+        "page": "https://pixabay.com/photos/sydney-opera-house-sydney-354375/",
+        "id": 354375
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "Hans",
+        "page": "https://pixabay.com/photos/sydney-skyline-tower-sunset-4034244/",
+        "id": 4034244
+      }
+    ],
+    "image_queries_done": [
+      "Sydney Opera House",
+      "Jørn Utzon",
+      "Sydney Opera House construction",
+      "Sydney Harbour",
+      "Opera House sails roof",
+      "Circular Quay",
+      "Sydney Opera House concrete shells",
+      "Ove Arup",
+      "Bennelong Point",
+      "Sydney Opera House roof tiles",
+      "Sydney Opera House night",
+      "Queen Elizabeth II 1973 Sydney",
+      "Sydney Harbour Bridge",
+      "UNESCO World Heritage plaque",
+      "Sydney Opera House stairs",
+      "Sydney skyline"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Mfield , Matthew Field, http://www.photography.mattfield.com",
+        "license": "CC BY-SA 3.0",
+        "title": "Sydney opera house side view.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "NSW Government",
+        "license": "CC BY 4.0",
+        "title": "2024 Royal Visit Sydney (2).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2024_Royal_Visit_Sydney_(2).jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Phamthuathienvan ( thảo luận )",
+        "license": "CC BY-SA 3.0",
+        "title": "ANZ Stadium Sydney July 2015 (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ANZ_Stadium_Sydney_July_2015_(cropped).jpg",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1122_호주.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1122_호주.mp4",
+    "status_v6": "video_done"
   },
   {
     "country": "독일",
@@ -135286,7 +135528,7 @@
     "confidence": "source",
     "created_at": "2026-12-30T08:00:52.194536+00:00",
     "narration": "1989년 11월 9일 저녁, 기자회견에서 나온 한마디가 베를린 장벽을 열었습니다. 동독 대변인 귄터 샤보프스키가 새 여행 규정을 발표하고 있었습니다. 그는 쪽지를 받은 지 얼마 안 된 상태에서 내용을 그대로 읽어 내려갔습니다. 한 기자가 언제부터 시행되느냐고 묻자, 그는 서류를 넘기며 제가 아는 한 지금 당장, 지체 없이라고 답했습니다. 실제로는 여행 허가 신청 절차가 그대로 남아 있었습니다. 서독 방송은 곧바로 장벽이 열렸다고 보도했습니다. 그날 밤 수많은 동베를린 시민이 국경 검문소로 몰려들었습니다. 밤 9시 20분, 보른홀머 거리 검문소 경비대가 사람들을 서베를린으로 내보내기 시작했습니다. 1961년 8월 13일 세워진 장벽이 28년 만에 열린 순간이었습니다. 사건 파일, 서른여덟 번째 기록이었습니다. 다음 기록도 이어집니다.",
-    "status": "scripted",
+    "status": "video_done",
     "review_ok": true,
     "purpose": "전쟁·사고 이야기를 즐기는 시청자에게 사건의 규모와 반전을 전달한다",
     "feeling": "경외",
@@ -135373,6 +135615,172 @@
     "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1123_독일_v2.mp3",
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1123_독일_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "PeterDargatz",
+        "page": "https://pixabay.com/photos/berlin-wall-car-graffiti-wall-art-50727/",
+        "id": 50727
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "Makalu",
+        "page": "https://pixabay.com/photos/tajikistan-khorugh-4593845/",
+        "id": 4593845
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Eukalyptus",
+        "page": "https://pixabay.com/photos/street-name-street-sign-sign-216041/",
+        "id": 216041
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "ArtTower",
+        "page": "https://pixabay.com/photos/brandenburger-tor-dusk-dawn-201939/",
+        "id": 201939
+      },
+      {
+        "scene": 5,
+        "source": "pixabay",
+        "user": "Ildigo",
+        "page": "https://pixabay.com/photos/fall-of-the-wall-berlin-wall-art-2743844/",
+        "id": 2743844
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "PeterDargatz",
+        "page": "https://pixabay.com/photos/berlin-wall-graffiti-road-street-50730/",
+        "id": 50730
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "Haer_breizh",
+        "page": "https://pixabay.com/photos/war-military-story-soldier-berlin-3624063/",
+        "id": 3624063
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "schaerfsystem",
+        "page": "https://pixabay.com/photos/graffiti-berlin-wall-wall-trabi-745071/",
+        "id": 745071
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "DimitroSevastopol",
+        "page": "https://pixabay.com/photos/putin-politics-kremlin-russia-2847423/",
+        "id": 2847423
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "LoboStudioHamburg",
+        "page": "https://pixabay.com/photos/bernauer-stra%C3%9Fe-113173/",
+        "id": 113173
+      },
+      {
+        "scene": 11,
+        "source": "pixabay",
+        "user": "GreenCardShow",
+        "page": "https://pixabay.com/photos/checkpoint-charlie-berlin-germany-2581679/",
+        "id": 2581679
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "adil-photos",
+        "page": "https://pixabay.com/photos/berlin-reichstag-the-german-volke-4788732/",
+        "id": 4788732
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "wal_172619",
+        "page": "https://pixabay.com/photos/wall-berlin-wall-jog-runner-4960488/",
+        "id": 4960488
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "Anthony-X",
+        "page": "https://pixabay.com/photos/graffiti-wall-berlin-escaped-643065/",
+        "id": 643065
+      },
+      {
+        "scene": 15,
+        "source": "pixabay",
+        "user": "_daskameraauge_",
+        "page": "https://pixabay.com/photos/berlin-checkpoint-charlie-souvenirs-4683446/",
+        "id": 4683446
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "betexion",
+        "page": "https://pixabay.com/photos/kiss-men-east-side-gallery-berlin-2779519/",
+        "id": 2779519
+      }
+    ],
+    "image_queries_done": [
+      "Berlin Wall",
+      "Günter Schabowski",
+      "Bornholmer Straße",
+      "Brandenburg Gate 1989",
+      "East Berlin 1989",
+      "Berlin Wall fall crowd",
+      "Berlin Wall checkpoint",
+      "Trabant Berlin 1989",
+      "press conference 1989 microphones",
+      "Berlin Wall graffiti",
+      "border guards Berlin",
+      "West Berlin night 1989",
+      "Berlin Wall celebration",
+      "Berlin Wall 1961",
+      "Checkpoint Charlie",
+      "Berlin Wall pieces"
+    ],
+    "image_source": "pixabay",
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Noir",
+        "license": "CC BY-SA 3.0",
+        "title": "Berlinermauer.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Thomas Lehmann",
+        "license": "CC BY-SA 3.0 de",
+        "title": "Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Mutter Erde",
+        "license": "CC BY-SA 4.0",
+        "title": "Günter Schabowski - Mutter Erde fec.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCnter_Schabowski_-_Mutter_Erde_fec.JPG",
+        "note": "key photo"
+      }
+    ],
+    "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1123_독일.srt",
+    "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1123_독일.mp4",
+    "status_v6": "video_done"
   }
 ]
