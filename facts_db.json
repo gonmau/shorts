@@ -134493,7 +134493,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1119_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "ai_prompts_done": null,
+    "ai_prompts_done": [],
     "image_credits": [
       {
         "scene": 1,
@@ -134503,18 +134503,22 @@
         "id": 2983451
       },
       {
-        "scene": 2,
-        "source": "pixabay",
-        "user": "anncapictures",
-        "page": "https://pixabay.com/photos/badminton-sport-shuttlecocks-racket-1428046/",
-        "id": 1428046
+        "source": "commons",
+        "id": "c:15461122",
+        "user": "Marc Di Luzio",
+        "license": "CC BY 2.0",
+        "title": "Court One 2010.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Court_One_2010.jpg",
+        "scene": 2
       },
       {
-        "scene": 3,
-        "source": "pixabay",
-        "user": "Didgeman",
-        "page": "https://pixabay.com/photos/church-window-baptism-sacrament-1016443/",
-        "id": 1016443
+        "source": "commons",
+        "id": "c:11319218",
+        "user": "Bo Mertz",
+        "license": "CC BY-SA 2.0",
+        "title": "Boards Wimbledon 2010.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Boards_Wimbledon_2010.jpg",
+        "scene": 3
       },
       {
         "scene": 4,
@@ -134565,18 +134569,22 @@
         "id": 3104413
       },
       {
-        "scene": 10,
-        "source": "pixabay",
-        "user": "hansmarkutt",
-        "page": "https://pixabay.com/photos/tennis-play-tennis-court-ball-5782695/",
-        "id": 5782695
+        "source": "commons",
+        "id": "c:11321177",
+        "user": "Marc Di Luzio",
+        "license": "CC BY 2.0",
+        "title": "Ball-boys.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ball-boys.jpg",
+        "scene": 10
       },
       {
-        "scene": 11,
-        "source": "pixabay",
-        "user": "ollivves",
-        "page": "https://pixabay.com/photos/tennis-man-background-young-summer-3417780/",
-        "id": 3417780
+        "source": "commons",
+        "id": "c:11323762",
+        "user": "Bo Mertz",
+        "license": "CC BY-SA 2.0",
+        "title": "Ballboy sending a ball.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ballboy_sending_a_ball.jpg",
+        "scene": 11
       },
       {
         "scene": 12,
@@ -134588,18 +134596,22 @@
         "id": "c:15369191"
       },
       {
-        "scene": 13,
-        "source": "pixabay",
-        "user": "tonysell",
-        "page": "https://pixabay.com/photos/transport-subway-architecture-4834813/",
-        "id": 4834813
+        "source": "commons",
+        "id": "c:11319106",
+        "user": "Bo Mertz",
+        "license": "CC BY-SA 2.0",
+        "title": "Challenge (out).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Challenge_(out).jpg",
+        "scene": 13
       },
       {
-        "scene": 14,
-        "source": "pixabay",
-        "user": "ThorstenF",
-        "page": "https://pixabay.com/photos/tennis-tennis-player-sports-4755926/",
-        "id": 4755926
+        "source": "commons",
+        "id": "c:15566822",
+        "user": "Marc Di Luzio from Bournemouth, England",
+        "license": "CC BY 2.0",
+        "title": "Centre Court (2).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Centre_Court_(2).jpg",
+        "scene": 14
       },
       {
         "scene": 15,
