@@ -134493,7 +134493,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1119_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "ai_prompts_done": null,
+    "ai_prompts_done": [],
     "image_credits": [
       {
         "scene": 1,
@@ -134672,7 +134672,10 @@
     ],
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1119_영국.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1119_영국.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "youtube_id": "F7a7ULVf3tY",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-30T18:24:13.774771+09:00"
   },
   {
     "country": "미국",
@@ -134951,7 +134954,10 @@
     ],
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1120_미국.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1120_미국.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "youtube_id": "7KTcH5dqS-8",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-30T18:26:01.205240+09:00"
   },
   {
     "country": "영국",
@@ -135236,7 +135242,10 @@
     ],
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1121_영국.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1121_영국.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "youtube_id": "uhlsaKJc2zU",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-30T18:27:53.936599+09:00"
   },
   {
     "country": "호주",
@@ -135511,7 +135520,10 @@
     ],
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1122_호주.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1122_호주.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "youtube_id": "DDMmJCmhjKw",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-30T18:29:43.302658+09:00"
   },
   {
     "country": "독일",
@@ -135616,7 +135628,7 @@
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1123_독일_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
     "status_tts_v2": "done",
-    "ai_prompts_done": null,
+    "ai_prompts_done": [],
     "image_credits": [
       {
         "scene": 1,
@@ -135781,6 +135793,9 @@
     ],
     "srt_path": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1123_독일.srt",
     "video_path_v6": "C:\\Users\\seokg\\Downloads\\latest-cloud\\videos\\1123_독일.mp4",
-    "status_v6": "video_done"
+    "status_v6": "video_done",
+    "youtube_id": "evDymDVSA10",
+    "thumb_ok": true,
+    "uploaded_at": "2026-12-30T18:31:33.280538+09:00"
   }
 ]
