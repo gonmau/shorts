@@ -134492,7 +134492,153 @@
     "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1119_영국_v2.mp3",
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1119_영국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "davidkenny91",
+        "page": "https://pixabay.com/photos/wimbledon-final-tennis-centre-court-2983451/",
+        "id": 2983451
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "anncapictures",
+        "page": "https://pixabay.com/photos/badminton-sport-shuttlecocks-racket-1428046/",
+        "id": 1428046
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Didgeman",
+        "page": "https://pixabay.com/photos/church-window-baptism-sacrament-1016443/",
+        "id": 1016443
+      },
+      {
+        "scene": 4,
+        "source": "commons",
+        "user": "Voo de Mar",
+        "license": "CC BY-SA 2.0",
+        "title": "Isner-Mahut match WIM2010.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Isner-Mahut_match_WIM2010.jpg",
+        "id": "c:15369078"
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "Pahcal123",
+        "license": "CC BY-SA 4.0",
+        "title": "Wimbledon Isner Mahut Longest Match.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wimbledon_Isner_Mahut_Longest_Match.jpg",
+        "id": "c:88883537"
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "PcUserAc",
+        "page": "https://pixabay.com/photos/wimbeldon-london-stadium-audience-1138866/",
+        "id": 1138866
+      },
+      {
+        "scene": 7,
+        "source": "commons",
+        "user": "Voo de Mar",
+        "license": "CC BY-SA 2.0",
+        "title": "Time- Isner-Mahut match WIM2010.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Time-_Isner-Mahut_match_WIM2010.jpg",
+        "id": "c:15369077"
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "jackmac34",
+        "page": "https://pixabay.com/photos/tennis-ball-racket-tennis-sport-1162631/",
+        "id": 1162631
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "RitaE",
+        "page": "https://pixabay.com/photos/background-panorama-sunset-dawn-3104413/",
+        "id": 3104413
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "hansmarkutt",
+        "page": "https://pixabay.com/photos/tennis-play-tennis-court-ball-5782695/",
+        "id": 5782695
+      },
+      {
+        "scene": 11,
+        "source": "pixabay",
+        "user": "ollivves",
+        "page": "https://pixabay.com/photos/tennis-man-background-young-summer-3417780/",
+        "id": 3417780
+      },
+      {
+        "scene": 12,
+        "source": "commons",
+        "user": "Voo de Mar",
+        "license": "CC BY-SA 2.0",
+        "title": "People watching Isner-Mahut match.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:People_watching_Isner-Mahut_match.jpg",
+        "id": "c:15369191"
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "tonysell",
+        "page": "https://pixabay.com/photos/transport-subway-architecture-4834813/",
+        "id": 4834813
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "ThorstenF",
+        "page": "https://pixabay.com/photos/tennis-tennis-player-sports-4755926/",
+        "id": 4755926
+      },
+      {
+        "scene": 15,
+        "source": "commons",
+        "user": "Voo de Mar",
+        "license": "CC BY-SA 2.0",
+        "title": "Court 18 Isner-Mahut match.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Court_18_Isner-Mahut_match.jpg",
+        "id": "c:15369197"
+      },
+      {
+        "scene": 16,
+        "source": "commons",
+        "user": "Mohamed Lahyani (chair umpire)",
+        "license": "Public domain",
+        "title": "Isner-Mahut score card.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Isner-Mahut_score_card.jpg",
+        "id": "c:11325190"
+      }
+    ],
+    "image_queries_done": [
+      "Wimbledon Court 18",
+      "Wimbledon Championships grass court",
+      "John Isner",
+      "Nicolas Mahut",
+      "Wimbledon scoreboard",
+      "tennis umpire chair Wimbledon",
+      "Wimbledon crowd 2010",
+      "tennis ball grass court",
+      "Wimbledon evening sunset",
+      "tennis serve",
+      "tennis handshake net",
+      "Wimbledon Centre Court",
+      "All England Club entrance",
+      "tennis players exhausted",
+      "Wimbledon 2010",
+      "tennis rackets"
+    ],
+    "image_source": "pixabay"
   },
   {
     "country": "미국",
