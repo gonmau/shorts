@@ -1,6 +1,6 @@
 # 작업 이력 (KO 채널)
 
-- 갱신: 2026-12-30 16:53:09 (KST) · 기록 2930건 · 소재 1118개 (소재별 상태는 history_items.csv)
+- 갱신: 2026-12-30 17:12:01 (KST) · 기록 2938건 · 소재 1124개 (소재별 상태는 history_items.csv)
 
 ## 종류별 요약
 
@@ -10,7 +10,7 @@
 | DB커밋 | 129 | 0 | 0초 |
 | ai_images | 9 | 5 | 3분 0초 |
 | ai_prompts | 7 | 0 | 6초 |
-| apply_review | 244 | 0 | 1분 6초 |
+| apply_review | 245 | 0 | 1분 6초 |
 | approve | 92 | 0 | 23초 |
 | audience | 3 | 0 | 10분 47초 |
 | build_video | 149 | 0 | 22시간 42분 |
@@ -25,12 +25,12 @@
 | fetch_images | 275 | 9 | 3시간 19분 |
 | generate_culture_facts | 23 | 0 | 51분 45초 |
 | generate_script | 316 | 0 | 3시간 44분 |
-| generate_tts | 156 | 0 | 45분 52초 |
+| generate_tts | 161 | 0 | 46분 55초 |
 | grounding | 4 | 0 | 3분 38초 |
 | image_check | 53 | 4 | 9분 38초 |
 | infographic | 3 | 0 | 8초 |
 | make_thumbnail | 158 | 0 | 4분 25초 |
-| promote_ready | 244 | 0 | 58초 |
+| promote_ready | 245 | 0 | 59초 |
 | rap_short | 137 | 4 | 46분 38초 |
 | redo_videos | 43 | 0 | 15초 |
 | resync_meta | 6 | 0 | 38분 28초 |
@@ -41,7 +41,7 @@
 | yt_report | 2 | 0 | 23초 |
 | 롱폼 | 102 | 30 | 10시간 15분 |
 | 쇼츠 | 208 | 13 | 12시간 17분 |
-| 코드업데이트 | 173 | 0 | 0초 |
+| 코드업데이트 | 174 | 0 | 0초 |
 
 ## 날짜별 작업 (최근 30일)
 
@@ -49,6 +49,14 @@
 
 | 시각 | 곳 | 종류 | 작업 | 결과 | 소요 | 비고 |
 |---|---|---|---|---|---|---|
+| 17:11 | PC | generate_tts | generate_tts.py --index 1123 | ✅ | 7초 |  |
+| 17:11 | PC | generate_tts | generate_tts.py --index 1122 | ✅ | 12초 |  |
+| 17:11 | PC | generate_tts | generate_tts.py --index 1121 | ✅ | 7초 |  |
+| 17:11 | PC | generate_tts | generate_tts.py --index 1120 | ✅ | 20초 |  |
+| 17:11 | PC | generate_tts | generate_tts.py --index 1119 | ✅ | 14초 |  |
+| 17:10 | PC | promote_ready | promote_ready.py --start 0 | ✅ | 0초 |  |
+| 17:10 | PC | apply_review | apply_review.py | ✅ | 0초 |  |
+| 16:53 | PC | 코드업데이트 | gonmau/shorts: 3개 (build_longform.py, longform_render.py, make_mco_deep.py) | ✅ |  |  |
 | 12:38 | Actions | 롱폼 | culture-longform #54 | ✅ |  | https://github.com/gonmau/shorts/actions/runs/52668198892 |
 | 02:58 | Actions | 롱폼 | culture-longform #53 | ❌ failure |  | https://github.com/gonmau/shorts/actions/runs/52574376922 |
 | 00:06 | PC | upload_to_youtube | upload_to_youtube.py --indexes 1030 --daily-max 20 | ✅ | 2분 0초 |  |
