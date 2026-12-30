@@ -861,7 +861,7 @@ def run_rich(args, db, lf_db, members):
         print("오프닝 멘트: 직접 고친 문구 사용", flush=True)
     # 목차형 인트로: 이야기 2~10개면 기본. 처음에 무엇을 보여줄지 항목별(번호·대표 이미지·이름)로 짧게 알려 이탈을 줄인다 (plan의 intro_style="classic"이면 예전 방식)
     agenda_ = []
-    if 2 <= total <= 10 and str(custom_.get("intro_style") or "agenda") != "classic" and not LS.IS_EN:
+    if 2 <= total <= 10 and str(custom_.get("intro_style") or "agenda") not in ("classic", "slow") and not LS.IS_EN:
         _num = ["하나", "둘", "셋", "넷", "다섯", "여섯", "일곱", "여덟", "아홉", "열"]
         for k_, idx_ in enumerate(members):
             _p = B.get_visual_paths(idx_, db[idx_])
@@ -893,7 +893,7 @@ def run_rich(args, db, lf_db, members):
             print(f"  인트로용 썸네일 실패: {type(_e).__name__}: {_e}", flush=True)
         intro_len = R.intro_agenda([title.split("|")[0].strip()], agenda_, intro_txt, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path, timing_path=(intro_rec or {}).get("timing"), lead_img=_lead_img, sent_map=custom_.get("intro_sent_map"), hook=custom_.get("intro_hook"))
     else:
-        intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path)
+        intro_len = R.intro([title.split("|")[0].strip()], total, imgs, (intro_rec or {}).get("audio"), args.channel, args.handle, args.avatar, intro_path, slow=(str(custom_.get("intro_style") or "") == "slow"), badge=custom_.get("intro_badge"))
     parts.append(intro_path)
 
     # 3) 챕터 카드 + 본편
@@ -1065,7 +1065,7 @@ def run_deep(args, db, lf_db):
         args.deep_src = src
         args.deep_plan = {"intro_text": data.get("intro_text") or D.intro_text(item, len(new), IS_EN, dstyle),
                           "outro_text": data.get("outro_text") or D.outro_text([s.get("recap", "") for s in data["sections"]], IS_EN, dstyle, cards=(data.get("recap_cards", True) is not False and getattr(args, "no_recap_cards", False) is False)),
-                          **{k: data[k] for k in ("recap", "recap_cards", "thumb") if k in data}}
+                          **{k: data[k] for k in ("recap", "recap_cards", "thumb", "intro_style", "intro_badge", "outro_key") if k in data}}
         args.title = args.title or data.get("video_title") or D.title(item, minutes, IS_EN, dstyle)
         args.min = 1
         args.mode = "manual"

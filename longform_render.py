@@ -871,14 +871,14 @@ def intro_agenda(title_lines, agenda, text, audio_path, channel, handle, av_path
     return dur
 
 
-def intro(title_lines, n, imgs, audio_path, channel, handle, av_path, out_path):
+def intro(title_lines, n, imgs, audio_path, channel, handle, av_path, out_path, slow=False, badge=None):
     from moviepy.editor import AudioFileClip, CompositeVideoClip, ImageClip
     audio = AudioFileClip(exact_audio(audio_path)) if audio_path and Path(audio_path).exists() else None
-    dur = max(10.0, (audio.duration if audio else 0) + 1.5)
-    k = max(1, min(len(imgs), int(dur // 1.4)))
+    dur = max(10.0, (audio.duration if audio else 0) + (2.5 if slow else 1.5))
+    k = max(1, min(len(imgs), int(dur // (5.5 if slow else 1.4))))
     cut = dur / k
     srcs = [imgs[i % len(imgs)] for i in range(k)]
-    bg = motion_clip(srcs, dur, starts=[i * cut for i in range(k)], zoom=0.14, xfade=0.35)
+    bg = motion_clip(srcs, dur, starts=[i * cut for i in range(k)], zoom=(0.07 if slow else 0.14), xfade=(0.9 if slow else 0.35))
     shade = np.zeros((H, W, 4), np.uint8)
     shade[..., 3] = 150
     layer = Image.fromarray(shade, "RGBA")
@@ -895,7 +895,7 @@ def intro(title_lines, n, imgs, audio_path, channel, handle, av_path, out_path):
             text_c(d, W // 2, y, x, f, "white" if j == 0 else YELLOW, 5)
             y += f.getmetrics()[0] + f.getmetrics()[1] + 10
     rrect(layer, (W // 2 - 190, y + 40, W // 2 + 190, y + 130), 40, PURPLE + (255,))
-    text_c(d, W // 2, y + 56, L["stories"](n), font(52), "white")
+    text_c(d, W // 2, y + 56, (badge or L["stories"](n)), font(52), "white")
     title_clip = ImageClip(arr(layer)).set_duration(dur - 0.6).set_start(0.6).crossfadein(0.5)
     final = CompositeVideoClip([bg, title_clip], size=(W, H)).set_duration(dur)
     final = final.set_audio(padded_audio(audio, dur, 0.5) if audio else silent(dur))

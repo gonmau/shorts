@@ -592,33 +592,30 @@
   ]
  },
  "1047": {
+  "manual": true,
   "style": "story",
   "n": 8,
   "minutes": 7.0,
   "created": "2026-12-29 17:32",
-  "instruction": "",
+  "instruction": "수작업 대본(화성 기후 궤도선 단위 심화편)",
   "sections": [
    {
-    "title": "실패의 한 순간",
-    "narration": "1999년 9월, 화성 궤도에 들어가던 탐사선이 갑자기 사라집니다. 화면엔 불빛이 흔들리다 사라지는 작은 점이 남고, 우리는 ‘왜 이렇게 급작스럽게 사라졌을까?’라는 물음에 빠집니다. 그 순간을 만든 숨은 실수는 무엇이었을까요? 바로 두 팀이 서로 다른 단위를 사용했다는 사실. 이 작은 차이가 어떻게 거대한 우주선의 운명을 바꿨는지, 그리고 그 교훈이 오늘 우리에게 주는 의미는 무엇인지 궁금하지 않으신가요? 다음 장에서는 그 차이가 만든 정확한 오류와 그 파장이 어떻게 이어졌는지 살펴보겠습니다.",
+    "title": "49초 일찍 끊긴 신호",
+    "narration": "1999년 9월 23일 새벽 2시, 미국 캘리포니아의 제트추진연구소 관제실에는 아홉 달 반을 기다려 온 순간이 다가오고 있었습니다. 화성 기후 궤도선이 엔진에 불을 붙여 화성 궤도로 들어가는 날이었습니다. 탐사선은 화성 뒤편으로 돌아 들어가며 잠시 교신이 끊기게 되어 있었고, 관제사들은 그 뒤에 신호가 다시 잡히기를 기다렸습니다. 그런데 신호는 예정보다 49초 일찍 끊겼고, 끝내 돌아오지 않았습니다. 화면에는 아무 데이터도 들어오지 않았고 관제실은 조용해졌습니다. 원인은 엔진 고장도, 우주 먼지도 아니었습니다. 지구에서 쓰던 계산 프로그램 하나가 숫자를 엉뚱한 단위로 내놓았다는 것, 그것이 전부였습니다.",
     "keywords": [
      {
-      "sentence": 1,
-      "text": "화성 궤도 진입",
-      "en": "Mars orbit entry"
+      "sentence": 4,
+      "text": "49초 일찍",
+      "en": "49 seconds early"
      },
      {
-      "sentence": 2,
-      "text": "단위 차이",
-      "en": "Unit mismatch"
-     },
-     {
-      "sentence": 3,
-      "text": "교신 끊김",
-      "en": "Communication loss"
+      "sentence": 7,
+      "text": "단위 하나의 실수",
+      "en": "One unit mistake"
      }
     ],
-    "recap": "단위 차이가 화성 탐사를 좌절시킨 순간을 파헤친다.",
+    "kw_manual": true,
+    "recap": "아홉 달 반을 날아온 탐사선이 궤도에 들기 직전 신호가 끊겼다.",
     "image_queries": [
      "Mars orbit insertion illustration",
      "spacecraft disappearing into space",
@@ -627,31 +624,42 @@
      "satellite engine thrust visualization",
      "Mars surface with ice caps"
     ],
-    "angle": "장면과 궁금증",
-    "locked": false,
-    "title_en": "A Moment of Failure"
-   },
-   {
-    "title": "시작의 실수",
-    "narration": "이전 장에서 보던 신비로운 물 탐사가 사라진 뒤, 왜 이런 일이 일어났는지 궁금해졌어요. 1999년 가을, NASA는 화성 기후 궤도선을 발사했고 목표는 물의 분포를 정확히 파악하는 것이었어요. 하지만 설계 단계에서 두 팀이 서로 다른 단위를 사용했다는 사실을 아무도 눈치채지 못했죠. 로키드 마틴은 파운드와 피트로 무게와 거리를 계산했고, NASA는 미터와 킬로그램을 고수했어요. 이 작은 차이가 궤도 삽입 시점에 엔진 추력을 과소·과대 계산하게 만들었고, 결국 통신이 끊기며 탐사선이 사라졌어요. 그때의 실수는 오늘도 우주 임무의 교훈이 되고 있죠. 다음 장에서는 이 오류가 어떻게 드러났는지 살펴볼게요.",
-    "keywords": [
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "mystery",
+    "terms": [
      {
       "sentence": 1,
-      "text": "화성 기후 궤도선 발사",
-      "en": "Mars Climate Orbiter launch"
-     },
-     {
-      "sentence": 3,
-      "text": "단위 혼용 오류",
-      "en": "Unit mismatch error"
-     },
-     {
-      "sentence": 6,
-      "text": "통신 차단",
-      "en": "Communication loss"
+      "term": "제트추진연구소",
+      "desc": "NASA의 무인 탐사선을 설계하고 관제하는 연구소. 흔히 JPL이라고 부릅니다",
+      "term_en": "Jet Propulsion Laboratory",
+      "desc_en": "NASA's lab that designs and operates robotic spacecraft (JPL)"
      }
     ],
-    "recap": "단위 차이가 궤도 삽입 실패를 초래했다.",
+    "title_en": "Signal lost 49 seconds early"
+   },
+   {
+    "title": "화성의 날씨를 보러 가다",
+    "narration": "화성 기후 궤도선은 이름 그대로 화성의 날씨를 지켜보려고 만든 탐사선이었습니다. 무게는 638킬로그램으로 승용차 한 대보다 가벼웠고, 1998년 12월 11일 델타 II 로켓에 실려 지구를 떠났습니다. 맡은 일은 두 가지였습니다. 하나는 화성의 대기와 먼지, 얼음의 변화를 날마다 기록하는 것이었고, 다른 하나는 뒤따라 도착할 화성 극지 착륙선과 지구 사이의 통신을 이어 주는 것이었습니다. 그래서 이 탐사선이 무사히 궤도에 오르는 일은 자기 임무뿐 아니라 착륙선의 운명과도 이어져 있었습니다. 지구에서 화성까지는 약 아홉 달 반이 걸렸습니다. 그 긴 항해 동안 탐사선은 자세를 바로잡으려고 작은 추진기를 여러 번 짧게 쏘았고, 그 기록은 지구의 컴퓨터로 전해져 항로 계산에 쓰였습니다. 바로 이 기록 속에 아무도 보지 못한 문제가 숨어 있었습니다.",
+    "keywords": [
+     {
+      "sentence": 2,
+      "text": "638킬로그램",
+      "en": "638 kg"
+     },
+     {
+      "sentence": 4,
+      "text": "날씨 기록 + 통신 중계",
+      "en": "Weather data + comms relay"
+     },
+     {
+      "sentence": 8,
+      "text": "기록 속의 함정",
+      "en": "A trap in the logs"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "화성의 날씨를 기록하고 착륙선 통신을 이어 줄 작은 탐사선이었다.",
     "image_queries": [
      "NASA launch pad night",
      "engine thrust diagram illustration",
@@ -660,31 +668,51 @@
      "spacecraft lost signal icon",
      "engineers reviewing blueprints"
     ],
-    "angle": "그 시작",
-    "locked": false,
-    "title_en": "The Beginning Mistake"
-   },
-   {
-    "title": "단위 충돌",
-    "narration": "이전 장에서 물을 찾던 탐사선이 사라진 뒤, 왜 급작스럽게 궤도 삽입이 실패했는지 궁금합니다. NASA는 국제 단위계를, 로키드 마틴은 미국 관습 단위를 사용했어요. 두 팀의 계산 차이로 엔진 추력과 연료량이 맞지 않았습니다. 638kg(1,407파운드) 무게가 반영되지 않아 작은 각도 차이가 큰 궤도 이탈을 만들었죠. 결국 통신은 끊겼고, 이 실수가 앞으로의 우주 프로젝트에 교훈이 될까요?",
-    "keywords": [
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
      {
-      "sentence": 1,
-      "text": "단위 충돌",
-      "en": "Unit Clash"
-     },
-     {
-      "sentence": 3,
-      "text": "궤도 이탈",
-      "en": "Orbit Miss"
-     },
-     {
-      "sentence": 5,
-      "text": "교훈",
-      "en": "Lesson"
+      "kind": "timeline",
+      "s": 2,
+      "e": 6,
+      "title": "발사에서 도착까지",
+      "events": [
+       {
+        "when": "1998년 12월 11일",
+        "text": "델타 II 로켓으로 발사"
+       },
+       {
+        "when": "약 아홉 달 반",
+        "text": "화성까지의 항해"
+       }
+      ]
      }
     ],
-    "recap": "단위 차이로 궤도 삽입이 무너진 순간을 보여준다.",
+    "mood": "mystery",
+    "title_en": "Sent to watch Mars's weather"
+   },
+   {
+    "title": "엉뚱한 단위로 적힌 숫자",
+    "narration": "탐사선은 자세를 유지하는 동안 회전하려는 힘이 조금씩 쌓였고, 그때마다 작은 추진기를 쏘아 그 힘을 덜어 냈습니다. 이 작업이 있을 때마다 추진기가 낸 힘의 크기가 파일로 정리되어 지구로 내려왔습니다. 그 파일을 만드는 프로그램은 탐사선을 제작한 록히드 마틴 쪽에서 짠 것이었습니다. 이 프로그램은 힘의 크기를 파운드힘초라는 단위로 내놓았습니다. 미국에서 오래 써 온 야드파운드법의 단위입니다. 반면 NASA 항법팀의 계산 프로그램은 약속대로 이 값을 뉴턴초, 곧 미터법 단위로 읽었습니다. 두 단위 사이에는 약 4.45배의 차이가 있습니다. 숫자는 그대로인데 단위만 달랐으니, 항법팀은 추진기의 힘을 실제보다 훨씬 작게 받아들인 셈이었습니다. 두 팀이 따르기로 한 설계 문서에는 분명히 미터법으로 적혀 있었지만, 그 약속은 지켜지지 않았습니다.",
+    "keywords": [
+     {
+      "sentence": 4,
+      "text": "파운드힘초",
+      "en": "Pound-force seconds"
+     },
+     {
+      "sentence": 6,
+      "text": "뉴턴초",
+      "en": "Newton-seconds"
+     },
+     {
+      "sentence": 7,
+      "text": "4.45배 차이",
+      "en": "A factor of 4.45"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "야드파운드법으로 나온 값을 미터법으로 읽어, 힘이 4.45배 작게 계산됐다.",
     "image_queries": [
      "NASA mission control room",
      "rocket engine thrust diagram",
@@ -693,31 +721,64 @@
      "lost spacecraft signal graphic",
      "engineers reviewing calculations"
     ],
-    "angle": "엇갈림과 긴장",
-    "locked": false,
-    "title_en": "Unit Clash"
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
+     {
+      "kind": "counter",
+      "s": 7,
+      "e": 8,
+      "title": "두 단위의 차이",
+      "rows": [
+       {
+        "label": "단위 환산 배율",
+        "value": 4.45,
+        "unit": "배"
+       }
+      ]
+     }
+    ],
+    "mood": "tension",
+    "terms": [
+     {
+      "sentence": 4,
+      "term": "파운드힘초",
+      "desc": "힘을 시간에 곱한 충격량의 야드파운드법 단위",
+      "term_en": "Pound-force second",
+      "desc_en": "US customary unit of impulse"
+     },
+     {
+      "sentence": 6,
+      "term": "뉴턴초",
+      "desc": "같은 충격량을 나타내는 미터법 단위. 1파운드힘초는 약 4.45뉴턴초",
+      "term_en": "Newton-second",
+      "desc_en": "Metric unit of impulse; 1 lbf·s is about 4.45 N·s"
+     }
+    ],
+    "title_en": "Numbers in the wrong units"
    },
    {
-    "title": "단위의 함정",
-    "narration": "앞 장에서 로키드 마틴이 만든 궤도 삽입 명령이 전송됐지만, 실제 연료량을 계산한 사람은 다른 단위를 쓰고 있었다는 사실이 밝혀졌어요. 엔진은 640뉴턴의 힘을 내도록 설계됐지만, 실제는 파운드 단위로 적은 양을 쏘아 올렸죠. 결국 궤도 진입 직전, 추진력이 부족해 궤도를 벗어나며 통신이 끊겼습니다. 이 작은 실수가 어떻게 전체 미션을 무너뜨렸는지, 그리고 그 교훈이 오늘날 우주 탐사에 어떤 영향을 미치는지 살펴볼게요.",
+    "title": "눈덩이처럼 불어난 오차",
+    "narration": "문제는 이 오차가 한 번으로 끝나지 않았다는 점입니다. 추진기를 쏠 때마다 실제보다 작게 계산된 힘이 항로 계산에 더해졌고, 아홉 달이 지나는 동안 그 차이는 눈덩이처럼 불어났습니다. 지구에서 보는 탐사선은 계산상의 위치에서 점점 벗어나 있었지만, 계산하는 쪽은 그 사실을 알지 못했습니다. 화성 근처에서 탐사선이 지나갈 가장 낮은 높이는 지표 위 226킬로미터로 계획되어 있었습니다. 그러나 실제 항로는 그보다 훨씬 낮은 쪽으로 기울고 있었습니다. 엔진 점화를 한 시간쯤 앞두고 나온 추적 자료는 약 110킬로미터를 가리켰습니다. 탐사선이 대기에 부서지지 않고 버틸 수 있는 한계는 80킬로미터 안팎이었으니, 그 시점에는 아직 살아 있는 높이였습니다. 그러나 나중에 이루어진 분석에서 실제 높이는 약 57킬로미터까지 내려가 있었던 것으로 추정되었습니다.",
     "keywords": [
      {
       "sentence": 2,
-      "text": "640뉴턴",
-      "en": "640 N"
-     },
-     {
-      "sentence": 3,
-      "text": "파운드 단위",
-      "en": "pound units"
+      "text": "아홉 달의 누적",
+      "en": "Nine months of drift"
      },
      {
       "sentence": 4,
-      "text": "통신이 끊겼습니다",
-      "en": "lost contact"
+      "text": "계획 226km",
+      "en": "Planned: 226 km"
+     },
+     {
+      "sentence": 8,
+      "text": "실제 약 57km",
+      "en": "Actual: about 57 km"
      }
     ],
-    "recap": "단위 차이로 추진력이 부족해 궤도 삽입에 실패했다.",
+    "kw_manual": true,
+    "recap": "작은 오차가 아홉 달 동안 쌓여 계획보다 170킬로미터 가까이 낮은 항로가 됐다.",
     "image_queries": [
      "spacecraft engine thrust diagram",
      "NASA mission control room",
@@ -726,31 +787,72 @@
      "unit conversion chart engineering",
      "lost signal space background"
     ],
-    "angle": "뜻밖의 전환",
-    "locked": false,
-    "title_en": "The Unit Trap"
-   },
-   {
-    "title": "단위 검증의 교훈",
-    "narration": "앞 장에서 로키드 마틴이 쓴 파운드 단위가 문제였다고 했죠. 그때 NASA 엔지니어들은 궤도 삽입 명령을 그대로 실행했어요. 엔진은 640뉴턴 힘을 내지만, 연료량은 파운드 기준으로 적게 계산돼 실제 추력이 부족했습니다. 결국 탐사선은 대기권에 스쳐 지나가며 통신이 끊겼고, 오늘도 그 자리엔 아무 흔적이 남지 않아요. 하지만 이 사건은 오늘날 우주 프로젝트에 ‘단위 검증’이라는 필수 절차를 만들게 했습니다. 다음엔 그 절차가 어떻게 적용됐는지 보겠습니다.",
-    "keywords": [
+    "angle": "직접 입력",
+    "locked": true,
+    "anim": [
      {
-      "sentence": 1,
-      "text": "파운드 단위",
-      "en": "pound units"
-     },
-     {
-      "sentence": 2,
-      "text": "640뉴턴 엔진",
-      "en": "640‑newton engine"
-     },
-     {
-      "sentence": 4,
-      "text": "단위 검증",
-      "en": "unit verification"
+      "kind": "bars",
+      "s": 4,
+      "e": 8,
+      "title": "화성 근접 높이",
+      "rows": [
+       {
+        "label": "계획",
+        "value": 226,
+        "unit": "km"
+       },
+       {
+        "label": "점화 직전 추적",
+        "value": 110,
+        "unit": "km"
+       },
+       {
+        "label": "버틸 수 있는 한계",
+        "value": 80,
+        "unit": "km"
+       },
+       {
+        "label": "실제 추정",
+        "value": 57,
+        "unit": "km"
+       }
+      ]
      }
     ],
-    "recap": "단위 오류가 절차 개선을 이끌었다.",
+    "mood": "tension_high",
+    "terms": [
+     {
+      "sentence": 4,
+      "term": "근접 높이",
+      "desc": "탐사선이 화성에 가장 가까이 지나가는 지점의 지표 위 높이",
+      "term_en": "Periapsis altitude",
+      "desc_en": "Height above the surface at the closest point of the pass"
+     }
+    ],
+    "title_en": "An error that snowballed"
+   },
+   {
+    "title": "들리지 않은 걱정",
+    "narration": "사실 항법팀 일부는 항해 중에도 무언가 이상하다는 느낌을 받고 있었습니다. 예측한 위치와 실제 추적 결과가 자꾸 어긋났기 때문입니다. 하지만 그 걱정은 공식 문제로 올라가지 못하고 비공식적인 대화 속에서 흘러가 버렸습니다. 마지막으로 항로를 한 번 더 고치는 방안도 논의되었지만 실행되지는 않았습니다. 당시 자료로는 항로가 아직 안전한 범위에 있다고 보였기 때문입니다. 게다가 같은 운영팀이 세 탐사선을 한꺼번에 맡고 있어 일손도 빠듯했습니다. 그리고 9월 23일, 엔진이 점화되었습니다. 탐사선은 계획보다 훨씬 낮은 높이로 화성에 다가갔고, 예정보다 일찍 신호가 끊긴 것은 화성 뒤편으로 숨어서가 아니라 대기 속으로 너무 깊이 들어갔기 때문이었을 것으로 봅니다. 탐사선은 대기에서 부서졌거나, 대기를 스치고 우주로 튕겨 나갔을 것으로 추정됩니다.",
+    "keywords": [
+     {
+      "sentence": 3,
+      "text": "공식 보고가 안 됨",
+      "en": "Never formally raised"
+     },
+     {
+      "sentence": 6,
+      "text": "세 탐사선을 한 팀이",
+      "en": "One team, three missions"
+     },
+     {
+      "sentence": 8,
+      "text": "너무 낮은 진입",
+      "en": "Entry far too low"
+     }
+    ],
+    "kw_manual": true,
+    "recap": "이상을 느낀 사람은 있었지만 걱정은 공식 경로에 닿지 못했다.",
     "image_queries": [
      "NASA control room 1990s",
      "Mars Climate Orbiter model",
@@ -759,31 +861,33 @@
      "engineers reviewing technical drawings",
      "modern spacecraft unit verification process"
     ],
-    "angle": "지금의 모습",
-    "locked": false,
-    "title_en": "Lesson of Unit Verification"
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "suspense",
+    "title_en": "The worry nobody heard"
    },
    {
-    "title": "다른 시선",
-    "narration": "앞 장에서 NASA와 록히드 마틴 사이의 단위 차이를 알게 되니, 이제 전 세계가 이 실수를 어떻게 바라보는지 궁금해집니다. 유럽 엔지니어들은 미국식 파운드가 아닌 SI 단위가 국제 표준이라며 비판했고, 러시아 과학자들은 같은 실수를 반복하지 않겠다고 다짐했습니다. 일본에서는 이 사건을 교훈 삼아 우주 프로젝트 초기에 단위 검증 프로세스를 강화했죠. 이렇게 각국이 교훈을 얻으며 서로 다른 접근법을 시도하지만, 결국 모두가 같은 목표—화성의 물을 찾는 일—에 집중한다는 점이 아이러니합니다. 과연 그 목표는 다음 단계에서 어떻게 이어질까요?",
+    "title": "조사위원회의 결론",
+    "narration": "NASA는 곧바로 조사위원회를 꾸렸고, 1999년 11월 10일 첫 보고서가 나왔습니다. 직접적인 원인은 분명했습니다. 지상 항법 소프트웨어가 야드파운드법 단위를 미터법으로 바꾸지 못했다는 것이었습니다. 하지만 위원회가 더 깊이 들여다본 것은 왜 그 실수가 어느 관문에서도 걸러지지 않았느냐였습니다. 설계 문서에 적힌 단위 규칙을 프로그램을 만들고 시험하는 과정에서 제대로 확인하지 않았고, 처음부터 끝까지 이어서 점검하는 시험도 부족했습니다. 항법팀은 인원이 적었고 교육도 충분하지 않았으며, 팀 사이에서 위험 신호를 나누는 통로도 약했습니다. 한 사람의 실수가 아니라 여러 겹의 안전장치가 하나씩 비어 있었던 셈입니다.",
     "keywords": [
      {
-      "sentence": 2,
-      "text": "유럽 엔지니어 비판",
-      "en": "European critique"
-     },
-     {
       "sentence": 3,
-      "text": "러시아 교훈",
-      "en": "Russian lesson"
+      "text": "단위 변환 실패",
+      "en": "Failed unit conversion"
      },
      {
       "sentence": 4,
-      "text": "일본 검증 강화",
-      "en": "Japanese verification"
+      "text": "왜 못 걸렀나",
+      "en": "Why was it missed?"
+     },
+     {
+      "sentence": 7,
+      "text": "비어 있던 안전장치",
+      "en": "Missing safeguards"
      }
     ],
-    "recap": "각국이 단위 오류를 교훈 삼아 화성 물 탐사에 새로운 접근을 모색한다.",
+    "kw_manual": true,
+    "recap": "단위 실수가 직접 원인이었지만, 걸러 내지 못한 구조가 더 큰 문제였다.",
     "image_queries": [
      "international engineers discussion",
      "European space agency meeting",
@@ -792,31 +896,33 @@
      "global satellite control room",
      "Mars water research concept"
     ],
-    "angle": "다른 시선",
-    "locked": false,
-    "title_en": "A Foreign View"
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "relief",
+    "title_en": "What the board concluded"
    },
    {
-    "title": "남는 질문",
-    "narration": "앞 장에서 파운드와 미터가 충돌한 걸 알았으니, 이제 그 실수가 우리에게 남긴 질문을 마주합니다. 같은 실수가 다시 일어나지 않을까 하는 두려움이 떠오릅니다. 과연 우리는 어떻게 단위를 통일하고 신뢰를 회복할 수 있을까요? 국제 협업의 기준을 다시 잡아야 한다는 교훈이 여기 있습니다. 다음엔 그 교훈이 실제 미션 설계에 어떻게 적용됐는지 살펴봅니다. NASA는 이후 검증 절차를 강화하고, 모든 파트너에게 SI 단위 사용을 의무화했습니다. 엔지니어들은 자동 변환 시스템을 도입해 인간 실수를 최소화했죠. 그러나 비용과 일정 압박 속에서 새로운 오류가 숨어 있을지도 모릅니다. 다음 장에서는 그 숨은 위험이 실제로 어떤 형태로 나타났는지 확인합니다.",
+    "title": "빠르고 싸게의 대가",
+    "narration": "이 사고는 당시 NASA의 분위기와도 떼어 놓고 보기 어렵습니다. 1990년대의 NASA는 더 빠르게, 더 좋게, 더 싸게라는 구호 아래 작고 값싼 탐사선을 자주 보내는 방식을 밀고 있었습니다. 비용과 일정이 빠듯해지면 가장 먼저 줄어드는 것이 확인하고 되묻는 시간입니다. 조사위원회는 두 번째 보고서에서 프로젝트 관리 전반을 따로 다루었습니다. 더 뼈아픈 일은 같은 해 12월에 일어났습니다. 같은 계획의 짝이던 화성 극지 착륙선이 착륙 도중 교신이 끊긴 것입니다. 이쪽은 단위 문제가 아니라 하강 소프트웨어의 다른 결함이 원인으로 꼽혔습니다. 원인은 달랐어도 연이은 두 번의 실패 뒤에 NASA는 탐사 계획의 관리 방식을 크게 되짚어야 했습니다.",
     "keywords": [
      {
+      "sentence": 2,
+      "text": "더 빠르게, 더 싸게",
+      "en": "Faster, better, cheaper"
+     },
+     {
       "sentence": 3,
-      "text": "단위 통일",
-      "en": "unit unification"
+      "text": "줄어드는 확인 시간",
+      "en": "Less time to double-check"
      },
      {
       "sentence": 6,
-      "text": "검증 강화",
-      "en": "enhanced verification"
-     },
-     {
-      "sentence": 8,
-      "text": "숨은 위험",
-      "en": "hidden risk"
+      "text": "착륙선도 실패",
+      "en": "The lander failed too"
      }
     ],
-    "recap": "실수 뒤 남은 질문과 미래 대비 방안을 탐구한다.",
+    "kw_manual": true,
+    "recap": "빠듯한 일정과 비용 속에서 확인 시간이 줄었고, 같은 해 착륙선도 실패했다.",
     "image_queries": [
      "spacecraft engineering team",
      "mission control room",
@@ -825,31 +931,33 @@
      "NASA verification process",
      "budget pressure illustration"
     ],
-    "angle": "남는 질문",
-    "locked": false,
-    "title_en": "Lingering Questions"
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "suspense",
+    "title_en": "The price of faster and cheaper"
    },
    {
-    "title": "여운 남은 마무리",
-    "narration": "앞 장에서 단위 차이가 궤도 삽입을 무너뜨렸다는 사실을 알게 되니, 이제 그 실수가 남긴 교훈이 궁금해집니다. NASA와 로키드 마틴은 이후 모든 계산에 SI 단위를 강제했고, 소프트웨어 검증 절차를 두 번씩 검토하게 되었습니다. 그 결과 오늘날 화성 탐사는 수십 번의 성공적인 궤도 진입을 기록하고 있습니다. 하지만 그때 사라진 궤도선이 남긴 작은 흔적, 바로 ‘우주에서도 작은 실수가 큰 손실을 만든다’는 경고는 여전히 우리에게 속삭입니다. 다음 이야기에서는 그 경고가 어떻게 새로운 탐사 전략을 바꾸었는지 살펴보겠습니다.",
+    "title": "작은 약속이 남긴 것",
+    "narration": "NASA는 이 사고를 번역 과정에서 길을 잃은 단위라는 안전 교훈으로 정리해 지금도 공개하고 있습니다. 교훈의 핵심은 계산을 더 잘하라는 말이 아니었습니다. 숫자는 맞았습니다. 틀린 것은 그 숫자가 무엇을 뜻하는지에 대한 약속이 두 팀 사이에서 어긋난 것이었습니다. 그리고 그 어긋남을 의심한 사람이 있었는데도 목소리가 공식 경로에 닿지 못했습니다. 화성 기후 궤도선은 화성의 날씨를 한 장도 기록하지 못했습니다. 대신 확인하지 않은 가정 하나가 얼마나 멀리 갈 수 있는지를 보여 주는 가장 유명한 사례로, 지금도 공학 교육과 안전 교육에 남아 있습니다.",
     "keywords": [
      {
       "sentence": 1,
-      "text": "단위 차이",
-      "en": "unit mismatch"
+      "text": "교훈으로 남다",
+      "en": "Kept as a lesson"
      },
      {
-      "sentence": 3,
-      "text": "SI 단위 강제",
-      "en": "SI enforcement"
+      "sentence": 4,
+      "text": "숫자가 아닌 약속의 문제",
+      "en": "A broken agreement, not bad math"
      },
      {
-      "sentence": 5,
-      "text": "경고의 의미",
-      "en": "lesson reminder"
+      "sentence": 7,
+      "text": "가장 유명한 사례",
+      "en": "The classic case"
      }
     ],
-    "recap": "단위 실수는 교훈이 되고, 미래 탐사의 기준이 된다.",
+    "kw_manual": true,
+    "recap": "숫자는 맞았지만 단위에 대한 약속이 어긋났고, 그 교훈이 지금도 남아 있다.",
     "image_queries": [
      "NASA mission control room",
      "engineers reviewing software code",
@@ -858,10 +966,24 @@
      "astronauts calibrating instruments",
      "Mars surface with orbiting satellite"
     ],
-    "angle": "여운",
-    "locked": false,
-    "title_en": "A lingering closure"
+    "angle": "직접 입력",
+    "locked": true,
+    "mood": "relief",
+    "title_en": "What a small agreement left behind"
    }
-  ]
+  ],
+  "video_title": "화성 기후 궤도선 | 숫자는 맞았는데 단위가 달랐다",
+  "intro_style": "slow",
+  "intro_badge": "심화편",
+  "intro_text": "1999년 9월, 화성 앞까지 아홉 달 반을 날아온 탐사선이 엔진에 불을 붙인 지 몇 분 만에 사라졌습니다. 고장도, 충돌도 아니었습니다. 원인은 계산 프로그램이 내놓은 숫자 옆의 단위 하나였습니다. 어떻게 그런 일이 가능했는지, 처음부터 차근차근 따라가 보겠습니다.",
+  "outro_text": "화성 기후 궤도선이 남긴 것은 화성의 날씨 사진이 아니라 확인에 관한 교훈이었습니다. 숫자 옆에 붙은 단위를 끝까지 맞춰 본 사람이 한 명만 더 있었다면, 아홉 달의 항해는 다른 결말을 맞았을지 모릅니다. 가장 큰 사고는 가장 작은 가정에서 시작되었습니다.",
+  "thumb": {
+   "banner": "숫자는 맞았다",
+   "big": "단위가 달랐다",
+   "count": "1999 화성 탐사선 실종",
+   "mode": "image",
+   "image": "deep_img/1047/1/scene_01.jpg",
+   "title": "숫자는 맞았는데 단위가 달랐다"
+  }
  }
 }
