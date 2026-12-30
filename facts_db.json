@@ -134743,7 +134743,151 @@
     "audio_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1120_미국_v2.mp3",
     "timing_path_v2": "C:\\Users\\seokg\\Downloads\\latest-cloud\\audio\\1120_미국_v2_timing.json",
     "tts_voice_v2": "ko-KR-InJoonNeural",
-    "status_tts_v2": "done"
+    "status_tts_v2": "done",
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/rocket-launch-rocket-take-off-67646/",
+        "id": 67646
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "SpaceX-Imagery",
+        "page": "https://pixabay.com/photos/rocket-launch-night-trajectory-693215/",
+        "id": 693215
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "Icons8_team",
+        "page": "https://pixabay.com/photos/time-clock-alarm-clock-3435879/",
+        "id": 3435879
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/rocket-launch-rocket-take-off-67643/",
+        "id": 67643
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "Portable Antiquities Scheme from London, England",
+        "license": "CC BY 2.0",
+        "title": "Baldehilde seal from ring B.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Baldehilde_seal_from_ring_B.jpg",
+        "id": "c:20374545"
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/rocket-launch-rocket-space-shuttle-67649/",
+        "id": 67649
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "doctor-a",
+        "page": "https://pixabay.com/photos/volcano-hawaii-lava-cloud-ash-2262295/",
+        "id": 2262295
+      },
+      {
+        "scene": 8,
+        "source": "commons",
+        "user": "NASA",
+        "license": "Public domain",
+        "title": "Rogers-report-front-page.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Rogers-report-front-page.png",
+        "id": "c:9928017"
+      },
+      {
+        "scene": 9,
+        "source": "commons",
+        "user": "Unknown author Unknown author",
+        "license": "Public domain",
+        "title": "Richard Feynman 1959.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1959.png",
+        "id": "c:77858838"
+      },
+      {
+        "scene": 10,
+        "source": "commons",
+        "user": "NASA",
+        "license": "Public domain",
+        "title": "Challenger flight 51-l crew.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Challenger_flight_51-l_crew.jpg",
+        "id": "c:181762"
+      },
+      {
+        "scene": 11,
+        "source": "openverse",
+        "user": "NASA Goddard Photo and Video",
+        "license": "CC BY",
+        "title": "WFF-2021-054-003",
+        "page": "https://www.flickr.com/photos/24662369@N07/51362078132",
+        "id": "o:9b4ae49f-47da-4d2d-bfe3-6efce601d687"
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "NASA-Imagery",
+        "page": "https://pixabay.com/photos/space-shuttle-rocket-lift-off-774/",
+        "id": 774
+      },
+      {
+        "scene": 13,
+        "source": "pixabay",
+        "user": "profq1123",
+        "page": "https://pixabay.com/photos/drink-glass-pouring-bar-pub-ice-1870139/",
+        "id": 1870139
+      },
+      {
+        "scene": 14,
+        "source": "pixabay",
+        "user": "Hans",
+        "page": "https://pixabay.com/photos/rubber-bands-rubber-rings-rubber-228046/",
+        "id": 228046
+      },
+      {
+        "scene": 15,
+        "source": "pixabay",
+        "user": "PIRO4D",
+        "page": "https://pixabay.com/photos/spacesuit-astronaut-isolated-nasa-1848839/",
+        "id": 1848839
+      },
+      {
+        "scene": 16,
+        "source": "pixabay",
+        "user": "WikiImages",
+        "page": "https://pixabay.com/photos/astronaut-space-suit-space-universe-11080/",
+        "id": 11080
+      }
+    ],
+    "image_queries_done": [
+      "Space Shuttle Challenger",
+      "Challenger launch pad",
+      "Kennedy Space Center cold morning",
+      "solid rocket booster",
+      "O-ring seal",
+      "Space Shuttle liftoff",
+      "Challenger smoke plume",
+      "Rogers Commission",
+      "Richard Feynman",
+      "STS-51-L",
+      "Morton Thiokol",
+      "Space Shuttle launch pad 39B",
+      "ice water glass",
+      "rubber O-ring",
+      "NASA Mission Control 1986",
+      "Space Shuttle orbiter"
+    ],
+    "image_source": "pixabay"
   },
   {
     "country": "영국",
