@@ -209,6 +209,16 @@ jobs:
             thumbnails/*.png
           retention-days: 14
           if-no-files-found: warn
+      - name: 미리보기용 rap-out 브랜치에 영상 올리기
+        if: ${{ always() }}
+        run: |
+          mkdir -p /tmp/rap_out && cp videos/*_rap.mp4 /tmp/rap_out/ 2>/dev/null || true
+          cp thumbnails/*.png /tmp/rap_out/ 2>/dev/null || true
+          if ls /tmp/rap_out/* >/dev/null 2>&1; then
+            cd /tmp/rap_out && git init -q -b rap-out && git config user.name github-actions && git config user.email actions@github.com
+            git add -A && git commit -q -m "rap preview ${NEW:-}" && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            git push -q -f origin rap-out || true
+          fi
       - name: 디스코드 알림
         if: ${{ always() && env.DISCORD_WEBHOOK_URL != '' }}
         run: |
