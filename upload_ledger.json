@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 04:53",
- "channel_videos": 334,
+ "updated": "2027-01-01 05:12",
+ "channel_videos": 340,
  "normal": 269,
  "rap": 33,
  "both": 29,
@@ -835,7 +835,7 @@
     "privacy": "public",
     "date": "2026-10-20",
     "views": 3,
-    "missing": false
+    "missing": true
    }
   },
   {
@@ -1959,7 +1959,7 @@
     "privacy": "public",
     "date": "2026-11-28",
     "views": 45,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -3091,7 +3091,7 @@
     "privacy": "public",
     "date": "2026-12-17",
     "views": null,
-    "missing": true
+    "missing": false
    }
   },
   {
@@ -3521,18 +3521,47 @@
  ],
  "anomalies": {
   "채널에 없는 연결(삭제됨)": [
+   256,
    550,
-   614,
    782,
    919,
    1022,
    1026,
-   1058,
    1065,
    1070
   ],
   "한 영상이 여러 소재에 연결": {},
   "연결 안 된 채널 영상": [
+   {
+    "id": "sylgBwvFAD8",
+    "title": "🐈 Reading Her Cats' Minds During Playtim",
+    "privacy": "public"
+   },
+   {
+    "id": "HDvJVguNGdM",
+    "title": "그리스 팡갈로스, \"떠돌이 개가 불러온 전쟁\"",
+    "privacy": "public"
+   },
+   {
+    "id": "yBknnbXVVas",
+    "title": "회사가 다스린 나라 \"나이지리아\"",
+    "privacy": "public"
+   },
+   {
+    "id": "GdhTym_OvDw",
+    "title": "테스니 역대 가장 긴 1경기의 기록",
+    "privacy": "public"
+   },
+   {
+    "id": "hypzFf4qrK4",
+    "title": "시드니 오페라하우스 \"총 예산이 초기 대비 14배가 넘어가 겨우 완성된 ",
+    "privacy": "public"
+   },
+   {
+    "id": "-3rTDxh4eFY",
+    "title": "우주발사선 챌린저 호 \"고무링 하나\"가 무너뜨렸다",
+    "privacy": "public"
+   },
    {
     "id": "OrzVOT8I2PE",
     "title": "화성 기후 궤도선 | 숫자는 맞았는데 단위가 달랐다",
