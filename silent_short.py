@@ -69,7 +69,22 @@ def rumble(d, vol=0.5):
     n = int(d * SR); sw = np.linspace(0.15, 1, n) ** 1.5
     return _bp(rng.standard_normal(n), 30, 220) * sw * vol * 1.4 + _bp(rng.standard_normal(n), 800, 3000) * sw ** 3 * vol * 0.3
 
-AMB = dict(wind=wind, rumble=rumble, crowd=crowd, rally=rally, clock=clock, drone=drone, applause=applause)
+def drums(d, vol=0.5):
+    n = int(d * SR); y = crowd(d, 0.3); beat = 60 / 112; t = 0.0; k = 0
+    while t < d - 0.2:
+        L = int(0.25 * SR); tt = np.arange(L) / SR
+        f = 70 if k % 4 in (0, 2) else 110
+        h = np.sin(2 * np.pi * (f + 60 * np.exp(-tt * 30)) * tt) * np.exp(-tt * (14 if f == 70 else 22)) * 0.9
+        i0 = int(t * SR)
+        if i0 + L < n: y[i0:i0 + L] += h
+        if k % 2 == 1:
+            Ls = int(0.12 * SR); ts = np.arange(Ls) / SR
+            i1 = int((t + beat / 2) * SR)
+            if i1 + Ls < n: y[i1:i1 + Ls] += _bp(rng.standard_normal(Ls), 1500, 5000) * np.exp(-ts * 50) * 0.35
+        t += beat / 2 * (1 if k % 2 == 0 else 1); k += 1
+    return y * vol
+
+AMB = dict(drums=drums, wind=wind, rumble=rumble, crowd=crowd, rally=rally, clock=clock, drone=drone, applause=applause)
 
 # ---------------- 인포그래픽 카드 (1000x1000) ----------------
 NAVY, GOLD, PUR = (14, 30, 60), (255, 214, 10), (92, 36, 130)
@@ -167,6 +182,37 @@ def card_years(p):
         d.rounded_rectangle((70, 670, 70 + int(860 * 14 / 14 * k2), 720), 10, fill=GOLD)
     return im
 
+FEST = (70, 20, 60)
+def card_name(p):
+    im = Image.new("RGB", (BW, BH), FEST); d = ImageDraw.Draw(im)
+    _c(d, "Sinulog", 40, 80, (255, 220, 120))
+    if p > 0.3: _c(d, "= 물살 (세부어 sulog)", 150, 54, (255, 255, 255))
+    # 물결
+    for r in range(3):
+        pts = [(x, 620 + r * 70 + int(24 * np.sin((x + p * 500 + r * 90) / 70))) for x in range(0, BW, 8)]
+        d.line(pts, fill=(120, 190, 240), width=10)
+    return im
+
+def card_steps(p):
+    im = Image.new("RGB", (BW, BH), FEST); d = ImageDraw.Draw(im)
+    _c(d, "신루궁 춤 스텝", 40, 54, (255, 220, 120))
+    seq = [(1, (255, 220, 120)), (1, (255, 220, 120)), (-1, (120, 190, 240))]
+    for k, (sd, col) in enumerate(seq):
+        if p > 0.12 + k * 0.22:
+            cx = 250 + k * 250; cy = 700
+            pts = [(cx - 90 * sd, cy - 90), (cx + 90 * sd, cy), (cx - 90 * sd, cy + 90)]
+            d.polygon(pts, fill=col)
+    if p > 0.8:
+        _c(d, "앞 · 앞 · 뒤", 840, 60, (255, 255, 255))
+    return im
+
+def card_mix(p):
+    im = Image.new("RGB", (BW, BH), FEST); d = ImageDraw.Draw(im)
+    _c(d, "토착 신을 향한 춤", 60, 60, (255, 255, 255))
+    if p > 0.3: _c(d, "+", 160, 90, (255, 220, 120)); _c(d, "1521 성니뇨 신앙", 270, 60, (255, 255, 255))
+    if p > 0.6: _c(d, "= 신루궁", 640, 130, (255, 220, 120))
+    return im
+
 # ---------------- 구성 ----------------
 import glob
 def V(idx, n):
@@ -203,7 +249,17 @@ SPEC_1122 = [
     (4.5, ("img", V(1122, 7), 1.12, 1.0), "설계자는 1966년 사임", "wind"),
     (4.5, ("img", V(1122, 11), 1.0, 1.1), "1973년 개관 · 복권으로 충당", "crowd"),
 ]
-TOPICS = {"1122": (SPEC_1122, "예산 14배 넘긴", "시드니 오페라하우스"),
+SPEC_564 = [
+    (4.0, ("img", V(564, 1), 1.0, 1.12), "필리핀 세부 · 1월", "crowd"),
+    (4.5, ("card", card_name), "신루궁은 물살이라는 뜻", "wind"),
+    (5.0, ("img", V(564, 3), 1.12, 1.0), "북소리에 맞춰 춤을 춘다", "drums"),
+    (5.0, ("card", card_steps), "두 걸음 앞으로, 한 걸음 뒤로", "drums"),
+    (4.5, ("img", V(564, 4), 1.0, 1.12), "1521년 마젤란이 성니뇨상을 전했다", "crowd"),
+    (4.5, ("card", card_mix), "옛 의식이 새 신앙과 만났다", "drone"),
+    (4.5, ("img", V(564, 6), 1.0, 1.1), "매년 1월 셋째 일요일", "drums"),
+]
+TOPICS = {"564": (SPEC_564, "두 걸음 앞으로", "한 걸음 뒤로"),
+          "1122": (SPEC_1122, "예산 14배 넘긴", "시드니 오페라하우스"),
           "1119": (SPEC_1119, "11시간 5분짜리", "1회전 한 경기"),
           "1120": (SPEC_1120, "고무 링 하나가", "챌린저를 무너뜨렸다")}
 CAP_CENTER_Y = int((IMG_BOX[1] + IMG_BOX[3]) / 2 - subtitles.CAP_H + 6 + 55)
@@ -264,17 +320,24 @@ def build(out, topic="1119"):
     au = au / (np.abs(au).max() or 1) * 0.8
     au[:int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR)); au[-int(1.0 * SR):] *= np.linspace(1, 0, int(1.0 * SR))
     if os.environ.get("TYPE_SFX", "1") != "0":      # 자막 타이핑 소리: 글자가 나오는 순간마다 짧은 '톡'
-        L = int(0.06 * SR); tt = np.arange(L) / SR
+        L = int(0.07 * SR); tt = np.arange(L) / SR
         for a, b, _, cap, _ in segs:
             nn = chars(cap)
             for j in range(1, nn + 1):
                 t_j = max(a + (b - a) * 0.55 * (j - 1) / nn, a + 0.15) + 0.02
-                f = rng.uniform(750, 1050)       # 낮고 둥근 '톡' (키보드 소리보다 부드럽게)
-                thump = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 75)
-                tick = _bp(rng.standard_normal(L), 1500, 3500) * np.exp(-tt * 160) * 0.25
-                click = (thump * 0.8 + tick) * rng.uniform(0.17, 0.23)
+                # 타자기: 딱! (날카로운 충격음 + 금속 울림) — 글자마다 세기 조금씩 다르게
+                hit = _bp(rng.standard_normal(L), 1200, 6500) * np.exp(-tt * 260)
+                ring = np.sin(2 * np.pi * rng.uniform(2300, 2700) * tt) * np.exp(-tt * 120) * 0.35
+                body = np.sin(2 * np.pi * 180 * tt) * np.exp(-tt * 90) * 0.5
+                click = (hit + ring + body) * rng.uniform(0.40, 0.52)
                 i0 = int(t_j * SR)
                 if i0 + L < n: au[i0:i0 + L] += click
+            # 문구가 다 쳐지면 캐리지 리턴 '띵'
+            t_e = a + (b - a) * 0.55 + 0.12
+            Lb = int(0.5 * SR); tb = np.arange(Lb) / SR
+            bell = (np.sin(2 * np.pi * 2637 * tb) + 0.4 * np.sin(2 * np.pi * 5274 * tb)) * np.exp(-tb * 7) * 0.12
+            i0 = int(t_e * SR)
+            if i0 + Lb < n: au[i0:i0 + Lb] += bell
         au = np.clip(au, -0.98, 0.98)
     wav = "/tmp/silent_amb.wav"
     with wave.open(wav, "wb") as w:

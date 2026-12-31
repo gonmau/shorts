@@ -43,6 +43,10 @@ jobs:
           for n in $(echo "${{ github.event.inputs.ai_scenes }}" | tr ',' ' '); do
             python ai_images.py --index "$IDX" --scene "$n" --force || echo "장면 $n AI 실패"
           done
+      - name: 장면 이미지 확인 시트
+        run: |
+          mkdir -p /tmp/silent_out
+          python image_sheet.py --index "$IDX" --out /tmp/silent_out || true
       - name: 영상 만들기
         run: |
           mkdir -p /tmp/silent_out
