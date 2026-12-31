@@ -79,7 +79,7 @@ TTS_CFG.setdefault("voice", "M1" if EN else "F1")
 TTS_CFG.setdefault("rate", 8 if EN else -3)
 TTS_CFG.setdefault("edge", EDGE_VOICES[0])
 TTS_CFG.setdefault("caption", "script")
-TTS_CFG.setdefault("reveal", "karaoke")
+TTS_CFG.setdefault("reveal", "type")
 TTS_CFG.setdefault("camera", "smart")
 REVEAL_LABELS = {"karaoke": "읽은 만큼 노랗게 (기본)", "word": "단어가 한 개씩 쌓임 (랩 방식)", "type": "타자기 (글자 단위)", "off": "효과 없음"}
 TTS_CFG.setdefault("engine", "auto")
@@ -192,7 +192,7 @@ if TTS_CFG.get("gh_auto") and _gh_token() and "hist_boot" not in st.session_stat
 
 def tts_env():
     return {f"SUPERTONIC_VOICE_{LANG.upper()}": TTS_CFG["voice"], "TTS_RATE": f"{int(TTS_CFG['rate']):+d}%",
-            "TTS_EDGE_VOICE": TTS_CFG["edge"], "CAPTION_MODE": TTS_CFG["caption"], "CAPTION_REVEAL": TTS_CFG.get("reveal", "karaoke"), "CAMERA": TTS_CFG.get("camera", "smart"),
+            "TTS_EDGE_VOICE": TTS_CFG["edge"], "CAPTION_MODE": TTS_CFG["caption"], "CAPTION_REVEAL": TTS_CFG.get("reveal", "type"), "CAMERA": TTS_CFG.get("camera", "smart"),
             "TTS_ORDER": ENGINE_ORDER.get(TTS_CFG["engine"], ENGINE_ORDER["auto"]),
             "SCENE_COUNT": str(int(TTS_CFG.get("scenes") or 10)),
             "CROSS_CHECK": "1" if TTS_CFG.get("cross") else "0",

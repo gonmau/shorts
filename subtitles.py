@@ -23,6 +23,9 @@ MIN_SHOW = 0.85         # 한 조각 최소 표시 시간(초)
 _FONT_CACHE = {}
 
 
+HILITE = (255, 214, 10, 255) if os.environ.get("SUB_YELLOW") == "1" else (255, 255, 255, 255)   # 기본: 노란 강조 없음(흰색)
+
+
 def _font(size=FONT_SIZE):
     import fonts as _F
     _rp = _F.role_path("sub")
@@ -128,8 +131,8 @@ def reveal_style():
     """일반(비랩) 영상의 자막 효과. CAPTION_REVEAL: karaoke(기본: 줄 전체를 보여주고 읽은 부분이 노랗게 물듦, 무음 시청자도 미리 읽을 수 있음) /
     word(랩처럼 단어가 나올 때마다 한 단어씩 쌓임) / type(타자기: 음절 단위로 한 글자씩) / off(예전 방식: 조각 통째로)"""
     import os
-    m = (os.environ.get("CAPTION_REVEAL") or "karaoke").strip().lower()
-    return m if m in ("karaoke", "word", "type", "off") else "karaoke"
+    m = (os.environ.get("CAPTION_REVEAL") or "type").strip().lower()
+    return m if m in ("karaoke", "word", "type", "off") else "type"
 
 
 def estimate_words(timings):
@@ -282,7 +285,7 @@ def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0, style="word", 
                 if ch != " ":
                     n += 1
                     if n <= shown:
-                        d.text((x, y), ch, font=font, fill=(255, 214, 10, 255) if n == shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+                        d.text((x, y), ch, font=font, fill=HILITE if n == shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
                 x += _w(ch, font)
             y += lh
         return np.asarray(img, dtype=np.uint8).copy()
@@ -292,7 +295,7 @@ def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0, style="word", 
             x = (BOX_W - _w(l, font)) / 2
             for wd in l.split():
                 n += 1
-                d.text((x, y), wd, font=font, fill=(255, 214, 10, 255) if n <= shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+                d.text((x, y), wd, font=font, fill=HILITE if n <= shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
                 x += _w(wd + " ", font)
             y += lh
         return np.asarray(img, dtype=np.uint8).copy()
@@ -307,14 +310,14 @@ def render_caption(text, luma=90.0, std=30.0, full=None, pop=1.0, style="word", 
                     if n == shown and pop > 1.001:       # 방금 나온 단어: 크게 튀었다가 제자리로 (팡!)
                         pop_item = (x, y, wd)
                     else:
-                        d.text((x, y), wd, font=font, fill=(255, 214, 10, 255) if n == shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+                        d.text((x, y), wd, font=font, fill=HILITE if n == shown else (255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
                 x += _w(wd + " ", font)
             y += lh
         if pop_item:
             px, py, wd = pop_item
             ww = int(_w(wd, font)) + 24; hh = int(lh) + 24
             lay = Image.new("RGBA", (ww, hh), (0, 0, 0, 0))
-            ImageDraw.Draw(lay).text((12, 12), wd, font=font, fill=(255, 214, 10, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+            ImageDraw.Draw(lay).text((12, 12), wd, font=font, fill=HILITE, stroke_width=4, stroke_fill=(0, 0, 0, 255))
             nw, nh = int(ww * pop), int(hh * pop)
             lay = lay.resize((nw, nh), Image.Resampling.BICUBIC)
             cx, cy = px - 12 + ww / 2, py - 12 + hh / 2

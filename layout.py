@@ -118,15 +118,21 @@ def make_template(title1, title2, credit, out_path=None, *, channel_name="채널
     d = ImageDraw.Draw(img)
 
     # --- 상단 헤더: 아바타 + 채널명/핸들 ---
-    av = _circle_avatar(130, avatar_path, channel_name[:1])
-    img.paste(av, (110, 55), av)
-    d.text((265, 62), channel_name, font=_font(52, True, font_path), fill=(20, 20, 20))
-    d.text((265, 128), handle, font=_font(44, False, font_path), fill=(90, 90, 90))
+    if os.environ.get("SHOW_HEADER", "0") == "1":      # 기본: 아바타/채널명/주소 표시 안 함(제목을 위로 올려 크게)
+        av = _circle_avatar(130, avatar_path, channel_name[:1])
+        img.paste(av, (110, 55), av)
+        d.text((265, 62), channel_name, font=_font(52, True, font_path), fill=(20, 20, 20))
+        d.text((265, 128), handle, font=_font(44, False, font_path), fill=(90, 90, 90))
+        _y1, _y2, _fs = 205, 322, 104
+    else:
+        _fs = int(os.environ.get("TITLE_MAX") or 132)
+        _y1 = 70
+        _y2 = _y1 + int(_fs * 1.28)
 
     # --- 제목 2줄 ---
-    max_w = W - 100
-    f1 = _fit_font(d, title1, max_w, 104, font_path=title_font)     # 핸드폰에서 첫 화면 제목이 작아 보이지 않게 88 → 104
-    f2 = _fit_font(d, title2, max_w, 104, font_path=title_font)
+    max_w = W - (100 if os.environ.get("SHOW_HEADER", "0") == "1" else 60)
+    f1 = _fit_font(d, title1, max_w, _fs, font_path=title_font)     # 핸드폰에서 첫 화면 제목이 작아 보이지 않게 88 → 104
+    f2 = _fit_font(d, title2, max_w, _fs, font_path=title_font)
     if f1.size != f2.size:                                              # 두 줄 글씨 크기를 맞춤(작은 쪽 기준)
         _m = min(f1.size, f2.size)
         f1 = _fit_font(d, title1, max_w, _m, font_path=title_font)
@@ -134,12 +140,12 @@ def make_template(title1, title2, credit, out_path=None, *, channel_name="채널
     to = title_opts or {}
     c1 = _hex_rgb(to.get("color1"), TITLE_COLOR_1) if to.get("color1") else TITLE_COLOR_1
     c2 = _hex_rgb(to.get("color2"), title_color_2) if to.get("color2") else title_color_2
-    _centered_words(d, title1, 205, f1, c1, to.get("colors1"))
-    _centered_words(d, title2, 322, f2, c2, to.get("colors2"))
+    _centered_words(d, title1, _y1, f1, c1, to.get("colors1"))
+    _centered_words(d, title2, _y2, f2, c2, to.get("colors2"))
 
     # --- 이미지 영역(자리표시) ---
     x0, y0, x1, y1 = IMG_BOX
-    d.rounded_rectangle(IMG_BOX, radius=IMG_RADIUS, fill=(225, 225, 228))
+    d.rounded_rectangle(IMG_BOX, radius=IMG_RADIUS, fill=BG)    # 자리표시 색을 배경과 같게: 이미지 가장자리에 옅은 회색 외곽선이 비치지 않게
 
     # --- 크레딧 ---
     _centered(d, credit, y1 + 30, _font(42, True, font_path), (70, 70, 70))

@@ -1112,7 +1112,9 @@ def build_one(idx, item):
         # 대본 자막: 음성 속도에 맞춰 2줄 이내 조각으로 나눠 보여주고, 사진 밝기에 따라 패널 진하기를 조절
         stats = [subtitles.region_stats(im) for im in srcs]
         cap_y = IMG_BOX[3] - subtitles.CAP_H - 18
-        if CAP_TOP:
+        if os.environ.get("CAP_POS", "center") == "center":      # 기본: 화면(이미지 상자) 한가운데
+            cap_y = int((IMG_BOX[1] + IMG_BOX[3]) / 2 - subtitles.CAP_H + 6 + 55)
+        elif CAP_TOP:
             cap_y = IMG_BOX[1] - 12          # 패널은 상자 아래 기준 정렬: 2줄 패널의 윗선이 이미지 상단 안쪽에 오도록
         for start, end, text in (all_cues if subtitles.burn_in(caption_mode) else []):
             idxs = [k for k in range(n_scenes)
