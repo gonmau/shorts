@@ -107619,7 +107619,20 @@
     "curate_why": "무혈 쿠데타 흥미",
     "rap_score": 4,
     "curate_top": false,
-    "review_needed": true
+    "review_needed": true,
+    "ai_prompts": [
+      "1920s Athens street scene, newspaper boys and soldiers, muted sepia illustration, flat vector style",
+      "Greek army officers in 1920s uniforms gathered in a dim office around a map, tense mood, illustration",
+      "A stray dog running across a grassy mountain border field with a Greek soldier chasing it, wooden border post in background, 1925 Balkans, illustration",
+      "A Bulgarian border guard post high in mountains, a sentry raising a rifle, tense dusk light, illustration",
+      "Greek infantry soldiers marching through a mountain pass in 1925, dust and long column, illustration",
+      "Delegates seated in the League of Nations council hall in Geneva in the 1920s, formal meeting, illustration",
+      "A lone general in a 1920s Greek uniform standing at a window at dusk, Athens skyline, illustration",
+      "Old Greek drachma banknotes and coins on a wooden table, 1920s, illustration",
+      "Greek flag over an Athens government building in the 1920s, illustration",
+      "A quiet Balkan village road with a dog resting in the sun, peaceful, illustration"
+    ],
+    "ai_key_scenes": 10
   },
   {
     "topic": "알렉산더 네프스키, 빙판 위 전투와 골든 호드에 조공",
