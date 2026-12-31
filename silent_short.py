@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """음성 없는 자막 전용 쇼츠(실험). TTS 없이 짧은 문구 + 인포그래픽 + 장면별 합성 현장음(저작권 무관).
 사용: python silent_short.py [out.mp4]   (스펙은 SPEC 에서 수정)"""
-import sys, wave
+import os, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 from moviepy.editor import VideoClip, AudioFileClip
@@ -217,6 +217,18 @@ def build(out, topic="1119"):
         lo = max(0, s); au[lo:min(n, s + len(y))] += y[lo - s: lo - s + min(n, s + len(y)) - lo]
     au = au / (np.abs(au).max() or 1) * 0.8
     au[:int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR)); au[-int(1.0 * SR):] *= np.linspace(1, 0, int(1.0 * SR))
+    if os.environ.get("TYPE_SFX", "1") != "0":      # 자막 타이핑 소리: 글자가 나오는 순간마다 짧은 '톡'
+        L = int(0.035 * SR); tt = np.arange(L) / SR
+        for a, b, _, cap, _ in segs:
+            nn = chars(cap); k = 0
+            for j in range(1, nn + 1):
+                t_j = a + (b - a) * 0.55 * (j - 1) / nn
+                t_j = max(t_j, a + 0.15) + 0.02
+                f = rng.uniform(2200, 3200)
+                click = (np.sin(2 * np.pi * f * tt) * 0.5 + rng.standard_normal(L) * 0.5) * np.exp(-tt * 140) * 0.30
+                i0 = int(t_j * SR)
+                if i0 + L < n: au[i0:i0 + L] += click
+        au = np.clip(au, -0.98, 0.98)
     wav = "/tmp/silent_amb.wav"
     with wave.open(wav, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((au * 32767).astype(np.int16).tobytes())
