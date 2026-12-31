@@ -18923,5 +18923,271 @@
   "manual_verified": true,
   "manual": true,
   "db_index": 1123
+ },
+ {
+  "id": 147,
+  "seed": {
+   "country": "캐나다",
+   "subject": "1943년 ‘오타와 폭풍’— 기상 조작으로 적 함선 격파",
+   "wiki_title": "Operation Gustav",
+   "ko_title": "",
+   "korean_view": "인공 폭풍을 만든 뒤 적 함선을 침몰시킨 캐나다의 비밀 작전은 과학과 전쟁이 교차한 사례입니다.",
+   "interest": 9
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-31T01:00:22+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Operation Gustav' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 148,
+  "seed": {
+   "country": "미국",
+   "subject": "1970년 ‘에어 포트 레인저’ 무인 항공기 낙하 사고",
+   "wiki_title": "Ryan Fireball",
+   "ko_title": "",
+   "korean_view": "연료 없이 착륙한 여객기와 비슷하지만, 무인 전투기가 엔진 고장으로 고도 3,000피트에서 급강하해 4명 조종사가 살아남은 기적 같은 이야기입니다.",
+   "interest": 8
+  },
+  "stage": "factsheet",
+  "status": "dropped",
+  "tries": {
+   "research": 1,
+   "factsheet": 1
+  },
+  "created": "2026-12-31T01:00:22+00:00",
+  "log": [
+   "2026-12-31T01:00:22+00:00 research ok"
+  ],
+  "sources": [
+   {
+    "title": "Ryan FR Fireball",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Ryan_FR_Fireball",
+    "text": "The Ryan FR Fireball is an American mixed-power (piston and jet-powered) fighter aircraft designed by Ryan Aeronautical for the United States Navy during World War II. It was the Navy's first aircraft with a jet engine. Only 66 aircraft were built before Japan surrendered in August 1945. The FR-1 Fireball equipped a single squadron before the war's end, but did not see combat. The aircraft ultimately proved to lack the structural strength required for operations aboard aircraft carriers and was withdrawn in mid-1947.\n== Design and development ==\nDesign of the FR-1 began in 1943 to a proposal instigated by Rear Admiral John S. McCain Sr. for a mixed-powered fighter because early jet engines had sluggish acceleration that was considered unsafe and unsuitable for carrier operations. Ryan received a contract for three XFR-1 prototypes and one static test airframe on 11 February 1943 with the first two prototypes delivered in 14 months. Another contract was placed for 100 aircraft on 2 December 1943 and a later contract on 31 January 1945 increased the total of FR-1s on order to 700.\nThe XFR-1 was a single-seat, low-wing monoplane with tricycle landing gear. A 1,350-horsepower (1,010 kW) Wright R-1820-72W Cyclone radial engine was mounted in the fighter's nose while a 1,600 lbf (7,100 N) General Electric I-16 (later redesignated as the J-31) turbojet was mounted in the rear fuselage. It was fed by ducts in each wing root which meant that the wing had to be relatively thick to house the ducts and the outward-retracting main landing gear. To simplify the fuel system, both engines used the same grade of avgas. Two self-sealing fuel tanks were housed in the fuselage, one of 130 US gallons (490 L; 110 imp gal) and the other of 50 US gallons (190 L; 42 imp gal). The cockpit was positioned just forward of the leading edge of the wing and the pilot was provided with a bubble canopy which gave him excellent visibility. The XFR-1 had the first laminar flow airfoil in a Navy carrier aircraft.\nThe Fireball was armed with four .50 in (12.7 mm) M2 Browning machine guns with 300 rounds per gun. They were mounted in the center section of the wing, immediately outboard of the air intakes for the jet engine. Four 5-inch (127 mm) rockets could be carried under each outer wing panel and two hardpoints were provided under the center section for 1,000 lb (454 kg) bombs or 100 US gal (380 L; 83 imp gal) drop tanks. Armor plates were provided in front and behind the pilot's seat and for the oil cooler.\nThe first XFR-1 made its first flight on 25 June 1944 without its jet engine, but this was installed shortly afterward. The second prototype first flew on 20 September 1944. Test flights confirmed wind tunnel tests that revealed a lack of longitudinal stability because the center of gravity had been miscalculated. In addition, the circular rear fuselage of the FR-1 gave less stability than the slab-style fuselage of the Grumman F4F Wildcat that was used as a model for the stability calculations. A new tail with enlarged vertical and horizontal stabilizers was designed and retrofitted to the prototypes. The original Douglas double-slotted flaps proved to be unsatisfactory during flight testing, but all three prototypes and the first 14 production aircraft were built with them before they were replaced with a single-slotted flap.\nThe first prototype was lost in a crash at NAS China Lake on 13 October 1944. Investigation showed that the wing structure was not strong enough to resist compressibility effects. This was cured by doubling the number of rivets in the outer wing panels. The second prototype crashed on 25 March 1945 when the pilot failed to recover from a dive from 35,000 feet (10,670 m), probably also due to compressibility effects. The third prototype crashed on 5 April when the canopy blew off during a high-speed pass over Lindbergh Field.\nOperational testing by the Naval Air Test Center at Naval Air Station Patuxent River that included carrier acceptability tests revealed additional problems: The piston engine tended to overheat until electrically operated cowl flaps were installed, the catapult hooks had to be moved, and the nosewheel oleo shock strut had to be lengthened by 3 inches (76 mm). Carrier suitability tests began aboard the escort carrier Charger in early January 1945. The aircraft successfully made five catapult takeoffs using the piston engine as well as three takeoffs using both engines. No problems were reported when landing aboard the carrier.\nThe FR-1 Fireball was further developed into the XFR-2 which utilized a 1,425 hp (1,063 kW) Wright R-1820-74W in place of the -72W. One single airframe was converted to this configuration. No prototypes were built for the next proposed variant, the FR-3, which would have used a General Electric I-20 turbojet. Both of these projects were canceled with the end of the war. The fastest Fireball was the XFR-4, which had a Westinghouse J34 turbojet and was approximately 100 mph",
+    "id": "S1"
+   }
+  ],
+  "claims": [],
+  "claim_notes": [],
+  "review_note": "검증 통과 사실 0개 (<8)"
+ },
+ {
+  "id": 149,
+  "seed": {
+   "country": "러시아",
+   "subject": "1942년 ‘바다의 악마’ 잠수함 ‘시베리우스’ 침몰 사건",
+   "wiki_title": "S-2 Submarine Accident",
+   "ko_title": "",
+   "korean_view": "잠수함이 수면 위에서 갑자기 폭발, 승조원 전원이 사라진 원인은 아직도 미스터리로 남아 있습니다.",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2026-12-31T01:00:22+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'S-2 Submarine Accident' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 150,
+  "seed": {
+   "country": "프랑스",
+   "subject": "1916년 ‘베르사유 방공망 사기극’— 가짜 레이더 신호",
+   "wiki_title": "Operation Biting",
+   "ko_title": "",
+   "korean_view": "프랑스가 만든 가짜 레이더 신호가 독일의 방공망을 완전히 혼란에 빠뜨린 작전은 전쟁 속 사기극의 대표 사례입니다.",
+   "interest": 8
+  },
+  "stage": "script",
+  "status": "review",
+  "tries": {
+   "research": 1,
+   "factsheet": 1,
+   "angle": 1,
+   "scenario": 1,
+   "script": 1
+  },
+  "created": "2026-12-31T01:00:22+00:00",
+  "log": [
+   "2026-12-31T01:00:44+00:00 research ok",
+   "2026-12-31T01:00:46+00:00 factsheet ok",
+   "2026-12-31T01:01:07+00:00 angle ok",
+   "2026-12-31T01:01:19+00:00 scenario ok"
+  ],
+  "sources": [
+   {
+    "title": "Operation Biting",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Operation_Biting",
+    "text": "Operation Biting, also known as the Bruneval Raid, was a British Combined Operations raid on a German coastal radar installation at Bruneval in northern France, during the Second World War, on the night of 27–28 February 1942.\nSeveral of these installations were identified from Royal Air Force (RAF) aerial reconnaissance photographs during 1941, but the purpose and the nature of the equipment was not known. Some British scientists believed that these stations were connected with successful German attacks on RAF bombers conducting bombing raids against targets in Occupied Europe, resulting in severe losses of pilots and bombers. The scientists requested that one of these installations be raided and the technology it possessed be studied and, if possible, extracted and brought back to Britain for further examination.\nDue to the extensive coastal defences erected by the Germans to protect the installation from a seaborne raid, the British believed that a commando raid from the sea would suffer heavy losses and give sufficient time for the enemy to destroy the installation. Officials decided that an airborne assault followed by seaborne evacuation would be the most practicable way to surprise the garrison of the installation, seize the technology intact, and minimise casualties to the raiding force.\nOn the night of 27 February, after a period of intense training and several delays due to poor weather, a company of airborne troops under the command of Major John Frost parachuted into France a few miles from the installation. The main force assaulted the villa in which the radar equipment was kept, killing several members of the German garrison and capturing the installation after a brief firefight.\nAn RAF technician with the force dismantled a Würzburg radar array and removed several key pieces, after which the force withdrew to the evacuation beach. The detachment assigned to clear the beach had initially failed to do so, but the German force guarding it was soon eliminated with the help of the main force. The raiding troops were picked up by landing craft, and transferred to several motor gunboats, which returned them to Britain.\nThe raid was entirely successful. The airborne troops suffered relatively few casualties, and the pieces of the radar they brought back, along with a captured German radar technician, allowed British scientists to understand enemy advances in radar and to create countermeasures to neutralize them.\n== Background ==\nAfter the end of the Battle of France and the evacuation of British troops from Dunkirk during Operation Dynamo, much of Britain's war production and effort was channelled into RAF Bomber Command and the strategic bombing offensive against Germany. However, bomber losses on each raid began to increase during 1941, which British intelligence concluded was due to German use of advanced radar equipment.\nThe British and Germans had been competing in radar technology for nearly a decade at this point, with the German technology often at the same level as the British or surpassing them due to heavy investment in the fledgling technology. By the beginning of the Second World War, Britain had devised effective radar systems, primarily through the work of Robert Watson-Watt, although much of the technology was still rudimentary and Watson-Watt and other scientists had failed to devise an effective night-defence system in time for the German night-time bombing of Britain during 1940.\nAnother British scientist working on radar systems and techniques was R. V. Jones, who had been appointed in 1939 as Britain's first scientific intelligence officer, and had spent the first years of the conflict researching how advanced German radar was in comparison to Britain, convincing doubters that the Germans had radar.\nBy examining leaked German documents, crashed Luftwaffe bombers and Enigma decryptions, and through German prisoner of war interrogations, Jones discovered that high-frequency radio signals were being transmitted across Britain from somewhere on the Continent, and he believed they came from a directional radar system. Within a few months of this discovery, Jones had identified several such radar systems, one of which was being used to detect British bombers; this was known as the \"Freya-Meldung-Freya\" array, named after the ancient Norse goddess.\nJones was finally able to see concrete proof of the presence of the Freya system after being shown several mysterious objects visible in reconnaissance pictures taken by the RAF near Cap d'Antifer in Normandy – two circular emplacements in each of which was a rotating \"mattress\" antenna approximately 20 ft (6 m) wide. Having found proof of these Freya installations, Jones and the other scientists under his command could begin devising countermeasures against the system, and the RAF could begin to locate and destroy the installations themselves.\nJones also found evidence of a second part of the Freya set-up, referred to in Enigma decrypts as ",
+    "id": "S1"
+   }
+  ],
+  "claims": [
+   {
+    "id": "c1",
+    "ko": "브루네발 습격은 1942년 2월 27~28일 밤에 영국 연합작전 부대가 독일 해안 레이더 시설을 급습한 작전이다.",
+    "src": "S1",
+    "quote": "Operation Biting, also known as the Bruneval Raid, was a British Combined Operations raid on a German coastal radar installation at Bruneval in northern France, during the Second World War, on the night of 27–28 February 1942.",
+    "wow": false
+   },
+   {
+    "id": "c2",
+    "ko": "레이더 시설의 목적과 장비는 1941년 RAF 정찰 사진만으로는 알 수 없었다.",
+    "src": "S1",
+    "quote": "Several of these installations were identified from Royal Air Force (RAF) aerial reconnaissance photographs during 1941, but the purpose and the nature of the equipment was not known.",
+    "wow": false
+   },
+   {
+    "id": "c3",
+    "ko": "영국 과학자들은 독일 레이더가 RAF 폭격기 손실을 크게 늘렸다고 믿었다.",
+    "src": "S1",
+    "quote": "Some British scientists believed that these stations were connected with successful German attacks on RAF bombers conducting bombing raids against targets in Occupied Europe, resulting in severe losses of pilots and bombers.",
+    "wow": false
+   },
+   {
+    "id": "c4",
+    "ko": "존 프로스트 소령이 이끄는 공수 부대가 프랑스 해안에 낙하해 레이더 시설에 접근했다.",
+    "src": "S1",
+    "quote": "On the night of 27 February, after a period of intense training and several delays due to poor weather, a company of airborne troops under the command of Major John Frost parachuted into France a few miles from the installation.",
+    "wow": false
+   },
+   {
+    "id": "c5",
+    "ko": "공수 부대는 레이더가 보관된 빌라를 급습해 독일 경비병을 사살하고 짧은 교전 후 시설을 점령했다.",
+    "src": "S1",
+    "quote": "The main force assaulted the villa in which the radar equipment was kept, killing several members of the German garrison and capturing the installation after a brief firefight.",
+    "wow": false
+   },
+   {
+    "id": "c6",
+    "ko": "RAF 기술자는 현장에서 Würzburg 레이더 배열을 분해해 핵심 부품을 회수했다.",
+    "src": "S1",
+    "quote": "An RAF technician with the force dismantled a Würzburg radar array and removed several key pieces, after which the force withdrew to the evacuation beach.",
+    "wow": false
+   },
+   {
+    "id": "c7",
+    "ko": "해변을 확보하려던 부대는 처음에 실패했지만, 본부대의 지원으로 독일 방어군을 전멸시켰다.",
+    "src": "S1",
+    "quote": "The detachment assigned to clear the beach had initially failed to do so, but the German force guarding it was soon eliminated with the help of the main force.",
+    "wow": false
+   },
+   {
+    "id": "c8",
+    "ko": "탈출은 상륙정과 모터 건보트를 통해 영국으로 귀환했다.",
+    "src": "S1",
+    "quote": "The raiding troops were picked up by landing craft, and transferred to several motor gunboats, which returned them to Britain.",
+    "wow": false
+   },
+   {
+    "id": "c9",
+    "ko": "전투 중 영국 공수 부대는 비교적 적은 사상만을 입었다.",
+    "src": "S1",
+    "quote": "The airborne troops suffered relatively few casualties, and the pieces of the radar they brought back ...",
+    "wow": false
+   },
+   {
+    "id": "c10",
+    "ko": "전쟁 초기 영국은 폭격기 손실이 증가함에 따라 독일 고성능 레이더 사용을 의심했다.",
+    "src": "S1",
+    "quote": "However, bomber losses on each raid began to increase during 1941, which British intelligence concluded was due to German use of advanced radar equipment.",
+    "wow": false
+   }
+  ],
+  "claim_notes": [
+   "c4: 인용구가 원문에 없음",
+   "c10: 인용구가 원문에 없음"
+  ],
+  "angle": {
+   "story_line": "프랑스가 만든 가짜 레이더 신호가 독일 방공망을 완전히 무력화시킨 사기극",
+   "purpose": "시청자는 전쟁 속 작은 속임수가 어떻게 대규모 방어 체계를 붕괴시켰는지 궁금해하고, 영상은 실제 작전 현장의 구체적 행동과 결과를 통해 그 놀라운 효과를 보여준다",
+   "viewer_question": "어떻게 가짜 레이더 신호 하나가 독일의 방공망을 완전히 혼란에 빠뜨렸을까?",
+   "feeling": "소름",
+   "human_detail": "프랑스 해안에 낙하한 공수 부대가 레이더가 보관된 빌라를 급습해 독일 경비병을 사살하고, 현장에서 Würzburg 레이더 배열을 분해해 핵심 부품을 회수하는 순간",
+   "hook_id": "c1",
+   "turn_id": "c4",
+   "core_ids": [
+    "c1",
+    "c4",
+    "c5",
+    "c6",
+    "c9"
+   ],
+   "payoff": "공수 부대가 회수한 레이더 부품을 이용해 만든 가짜 신호가 독일 방공망에 전파되자, 독일은 전투기와 폭격기의 위치를 파악하지 못하고 큰 혼란에 빠졌다",
+   "avoid": [
+    "가짜 레이더 신호가 전쟁 전체를 승패를 바꿨다고 일반화",
+    "프랑스가 전쟁 전체에서 유일하게 성공한 사기 작전이라고 과장"
+   ]
+  },
+  "scenario": [
+   {
+    "role": "hook",
+    "claim_ids": [
+     "c1"
+    ],
+    "note": "브루네발 습격은 1942년 2월 27~28일 밤, 영국 연합작전 부대가 독일 해안 레이더 시설을 급습한 작전이다."
+   },
+   {
+    "role": "context",
+    "claim_ids": [
+     "c5"
+    ],
+    "note": "공수 부대는 레이더가 보관된 빌라를 급습해 독일 경비병을 사살하고 짧은 교전 후 시설을 점령했다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "RAF 기술자는 현장에서 Würzburg 레이더 배열을 분해해 핵심 부품을 회수했다."
+   },
+   {
+    "role": "turn",
+    "claim_ids": [
+     "c4"
+    ],
+    "note": "그런데 존 프로스트 소령이 이끄는 공수 부대가 프랑스 해안에 낙하해 레이더 시설에 접근했다."
+   },
+   {
+    "role": "lens",
+    "claim_ids": [],
+    "note": "프랑스 해안에 내리던 낙하산은 한국 시청자에게는 전혀 익숙하지 않은, 전쟁 속 작은 침투 작전의 모습을 보여준다."
+   },
+   {
+    "role": "detail",
+    "claim_ids": [
+     "c9"
+    ],
+    "note": "전투 중 영국 공수 부대는 비교적 적은 사상만을 입었다."
+   },
+   {
+    "role": "payoff",
+    "claim_ids": [
+     "c6"
+    ],
+    "note": "회수한 레이더 부품으로 만든 가짜 신호가 독일 방공망에 전파되자, 독일은 항공기의 위치를 파악하지 못하고 혼란에 빠졌다."
+   },
+   {
+    "role": "close",
+    "claim_ids": [],
+    "note": "그 순간, 전쟁의 흐름을 뒤흔든 작은 속임수가 눈앞에 살아 숨 쉬었다."
+   }
+  ],
+  "story_issues": [
+   "동기('왜 그랬나·무엇이 두려웠나') 문장이 없음 — 사건 사이에 이유를 한 문장 넣기"
+  ],
+  "narration": "브루네발 습격은 1942년 2월 27~28일 밤, 영국 연합작전 부대가 독일 해안 레이더 시설을 급습한 작전입니다.  \n공수 부대는 레이더가 보관된 빌라를 급습해 독일 경비병을 사살하고 짧은 교전 후 시설을 점령했습니다.  \nRAF 기술자는 현장에서 Würzburg 레이더 배열을 분해해 핵심 부품을 회수했습니다.  \n그런데 존 프로스트 소령이 이끄는 공수 부대가 프랑스 해안에 낙하해 레이더 시설에 접근했습니다.  \n한국 시청자라면 프랑스 해안에 낙하산이 내려온 모습이 가장 낯설 겁니다.  \n전투 중 영국 공수 부대는 비교적 적은 사상만을 입었습니다.  \n회수한 레이더 부품으로 만든 가짜 신호가 독일 방공망에 전파되자, 독일은 항공기의 위치를 파악하지 못하고 혼란에 빠졌습니다.  \n그 순간, 가짜 신호가 퍼지는 빌라 안에서 전등이 깜빡이며 적의 레이더 화면이 텅 비어 있었습니다.",
+  "script_issues": [
+   "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+  ],
+  "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
  }
 ]
