@@ -62,7 +62,14 @@ def applause(d, vol=0.5):
     env = np.minimum(1, np.arange(n) / (0.5 * SR))
     return _bp(y, 500, 6000) * env * vol * 1.2 + crowd(d, 0.2)
 
-AMB = dict(crowd=crowd, rally=rally, clock=clock, drone=drone, applause=applause)
+def wind(d, vol=0.5):
+    n = int(d * SR); return _bp(rng.standard_normal(n), 80, 700) * _lfo(n, 0.2, 0.5) * vol
+
+def rumble(d, vol=0.5):
+    n = int(d * SR); sw = np.linspace(0.15, 1, n) ** 1.5
+    return _bp(rng.standard_normal(n), 30, 220) * sw * vol * 1.4 + _bp(rng.standard_normal(n), 800, 3000) * sw ** 3 * vol * 0.3
+
+AMB = dict(wind=wind, rumble=rumble, crowd=crowd, rally=rally, clock=clock, drone=drone, applause=applause)
 
 # ---------------- 인포그래픽 카드 (1000x1000) ----------------
 NAVY, GOLD, PUR = (14, 30, 60), (255, 214, 10), (92, 36, 130)
@@ -98,9 +105,43 @@ def card_counter(p):
         _c(d, "183게임", 610, 120, GOLD); _c(d, "한 경기 역대 최다", 770, 52, (255, 255, 255))
     return im
 
+COLD = (10, 40, 70)
+def card_temp(p):
+    im = Image.new("RGB", (BW, BH), COLD); d = ImageDraw.Draw(im)
+    _c(d, "발사 당일 아침 기온", 40, 50, (170, 210, 240))
+    _c(d, f"{2 * min(1, p / 0.5):.0f}°C", 80, 220, (255, 255, 255))
+    if p > 0.5:
+        _c(d, "이전 발사 최저 약 12°C", 620, 56, (170, 210, 240)); _c(d, "훨씬 더 추웠다", 710, 70, GOLD)
+    return im
+
+def card_oring(p):
+    im = Image.new("RGB", (BW, BH), COLD); d = ImageDraw.Draw(im)
+    _c(d, "부스터 연결부의 고무 O링", 40, 52, (170, 210, 240))
+    r = 150 - int(45 * min(1, p / 0.6) * 0) ; cx, cy = BW // 2, 270
+    d.ellipse((cx - 110, cy - 110, cx + 110, cy + 110), outline=(230, 230, 235), width=30)
+    if p > 0.45:
+        _c(d, "추우면 탄력을 잃는다", 600, 80, GOLD)
+    return im
+
+def card_73(p):
+    im = Image.new("RGB", (BW, BH), (60, 20, 20)); d = ImageDraw.Draw(im)
+    _c(d, "이륙 후", 50, 56, (240, 200, 200))
+    k = min(1, p / 0.75)
+    _c(d, f"{int(73 * k)}초", 80, 220, (255, 255, 255))
+    if p > 0.8: _c(d, "기체 분해", 620, 110, GOLD)
+    return im
+
+def card_32(p):
+    im = Image.new("RGB", (BW, BH), COLD); d = ImageDraw.Draw(im)
+    _c(d, "우주왕복선 비행 중단", 50, 52, (170, 210, 240))
+    _c(d, f"{int(32 * min(1, p / 0.6))}개월", 80, 220, (255, 255, 255))
+    if p > 0.6: _c(d, "파인먼 · O링을 얼음물에", 620, 60, GOLD); _c(d, "눌린 고무는 되돌아오지 않았다", 710, 50, (255, 255, 255))
+    return im
+
 # ---------------- 구성 ----------------
 M = "my_images/1119_%s.jpg"
-SPEC = [  # (길이, 시각, 자막, 현장음)
+M2 = "my_images/1120_%s.jpg"
+SPEC_1119 = [  # (길이, 시각, 자막, 현장음)
     (4.0, ("img", M % "02", 1.0, 1.12), "2010년 윔블던 1회전", "crowd"),
     (4.0, ("card", card_vs), "이스너 vs 마위", "crowd"),
     (5.0, ("img", M % "14", 1.1, 1.0), "4세트 뒤 어둠에 중단", "rally"),
@@ -109,13 +150,25 @@ SPEC = [  # (길이, 시각, 자막, 현장음)
     (5.5, ("card", card_counter), "11시간 5분", "clock"),
     (4.5, ("img", M % "11", 1.12, 1.0), "70-68 이스너 승", "applause"),
 ]
+SPEC_1120 = [
+    (4.5, ("img", M2 % "02", 1.0, 1.12), "1986년 1월 28일", "wind"),
+    (5.0, ("card", card_temp), "발사 당일 아침 2°C", "wind"),
+    (4.5, ("card", card_oring), "문제는 고무 링 하나", "drone"),
+    (4.5, ("img", M2 % "07", 1.12, 1.0), "엔지니어들은 연기를 권고했다", "clock"),
+    (5.0, ("card", card_73), "발사는 그대로 진행됐다", "rumble"),
+    (4.0, ("img", M2 % "11", 1.0, 1.1), "승무원 7명", "drone"),
+    (5.0, ("card", card_32), "비행은 32개월 멈췄다", "wind"),
+]
+TOPICS = {"1119": (SPEC_1119, "11시간 5분짜리", "1회전 한 경기"),
+          "1120": (SPEC_1120, "고무 링 하나가", "챌린저를 무너뜨렸다")}
 CAP_CENTER_Y = int((IMG_BOX[1] + IMG_BOX[3]) / 2 - subtitles.CAP_H + 6 + 55)
 
 def _img(path):
     return ImageOps.fit(Image.open(path).convert("RGB"), (int(BW * 1.15), int(BH * 1.15)), Image.LANCZOS)
 
-def build(out):
-    tpl = np.asarray(layout.make_template("11시간 5분짜리", "1회전 한 경기", ""))
+def build(out, topic="1119"):
+    SPEC, t1, t2 = TOPICS[topic]
+    tpl = np.asarray(layout.make_template(t1, t2, ""))
     ov = layout.make_corner_overlay(); ova = np.asarray(ov)
     segs, t0 = [], 0.0
     for dur, vis, cap, amb in SPEC:
@@ -172,4 +225,5 @@ def build(out):
     return out
 
 if __name__ == "__main__":
-    print(build(sys.argv[1] if len(sys.argv) > 1 else "/tmp/out/silent_1119.mp4"))
+    tp = sys.argv[1] if len(sys.argv) > 1 else "1119"
+    print(build(sys.argv[2] if len(sys.argv) > 2 else f"/tmp/out/silent_{tp}.mp4", tp))
