@@ -51,6 +51,10 @@ on:
       existing:
         description: "이미 만든 랩 복제 소재 번호 (예: 873). 넣으면 가사를 새로 쓰지 않고 그 소재를 다시 만들어(음성·영상·비트) 업로드까지 함"
         default: ""
+      ai_all:
+        description: "모든 장면을 AI 이미지로 새로 만들기 (existing 소재용)"
+        type: boolean
+        default: false
       upload:
         description: "유튜브 비공개 업로드"
         type: boolean
@@ -134,6 +138,10 @@ jobs:
       - name: 장면 이미지 (원본/이전 실행 이미지가 있으면 재사용, 없을 때만 새로 받음)
         run: |
           python fetch_images.py --index "$NEW"
+          if [ "${{ github.event.inputs.ai_all }}" = "true" ]; then
+            N=$(python -c "import common;print(common.load_db()[$NEW].get('scene_count') or 10)")
+            for n in $(seq 1 "$N"); do python ai_images.py --index "$NEW" --scene "$n" --force || echo "장면 $n AI 실패"; done
+          fi
           python rap_short.py fill-gaps --index "$NEW"
           python img_cache.py save
       - name: 음성 - 단어별 랩 플로우 (16분음표 격자)
