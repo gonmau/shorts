@@ -5,6 +5,9 @@ on:
       index:
         description: "소재 번호 (silent_short.py 의 TOPICS 에 등록된 번호)"
         default: "1122"
+      phase:
+        description: "images = 이미지 받기+확인 시트(저장) / render = 저장된 이미지로 영상만 제작"
+        default: "images"
       ai_scenes:
         description: "AI로 새로 만들 장면 번호 (예: 3,6)"
         default: ""
@@ -35,23 +38,31 @@ jobs:
       - run: pip install -r requirements.txt scipy
       - name: 공유 설정 적용
         run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"
+      - name: 저장된 이미지 복원 (render 단계)
+        if: ${{ github.event.inputs.phase == 'render' }}
+        run: |
+          git clone -q --depth 1 -b silent-out "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" /tmp/prev
+          mkdir -p "visuals/$(printf '%04d' $IDX)_saved" && cp /tmp/prev/vis_"$IDX"/* "visuals/$(printf '%04d' $IDX)_saved/"
       - name: 이미지 받기 (검색 사진)
+        if: ${{ github.event.inputs.phase != 'render' }}
         run: python fetch_images.py --index "$IDX" --any || echo "검색 사진 일부 실패"
       - name: AI 장면 만들기
-        if: ${{ github.event.inputs.ai_scenes != '' }}
+        if: ${{ github.event.inputs.ai_scenes != '' && github.event.inputs.phase != 'render' }}
         run: |
           for n in $(echo "${{ github.event.inputs.ai_scenes }}" | tr ',' ' '); do
             python ai_images.py --index "$IDX" --scene "$n" --force || echo "장면 $n AI 실패"
           done
       - name: 장면 이미지 확인 시트
+        if: ${{ github.event.inputs.phase != 'render' }}
         run: |
           mkdir -p /tmp/silent_out
           python image_sheet.py --index "$IDX" --out /tmp/silent_out || true
       - name: 영상 만들기
         run: |
           mkdir -p /tmp/silent_out
+          if [ "${{ github.event.inputs.phase }}" != "render" ]; then mkdir -p /tmp/silent_out/vis_"$IDX" && cp visuals/$(printf '%04d' $IDX)_*/scene_* /tmp/silent_out/vis_"$IDX"/; fi
           python silent_short.py "$IDX" "/tmp/silent_out/silent_${IDX}.mp4"
-          ls -la visuals/*/ | head -40 > /tmp/silent_out/visuals.txt || true
+          [ "${{ github.event.inputs.phase }}" = "render" ] && cp -r /tmp/prev/vis_"$IDX" /tmp/silent_out/vis_"$IDX" && cp /tmp/prev/sheet_*.png /tmp/silent_out/ 2>/dev/null || true
       - name: silent-out 브랜치에 올리기
         run: |
           cd /tmp/silent_out && git init -q -b silent-out && git config user.name github-actions && git config user.email actions@github.com
