@@ -135737,7 +135737,7 @@
     "confidence": "source",
     "created_at": "2026-12-30T08:00:52.194536+00:00",
     "narration": "2027년 정미년이 밝았다.\n붉은 양이 우리를 맞았다.\n불의 기운 품고 뿔을 세워 달려가자.\n앞만 보고 같이 힘차게 나아가자.\n예순 해 만에 돌아온 이 새해.\n묵은 걱정은 불태워 이제 다 보내.\n설날 아침 온 가족이 떡국을 먹으며.\n서로 덕담 건네며 활짝 웃으며.\n양은 무리 지어 서로 곁을 지키며 걸어.\n우리도 함께라면 길이 안 멀어.\n올해 소원 하나만큼은 꼭 이루자.\n붉은 양의 해, 다 같이 힘차게 달리자.",
-    "status": "scripted",
+    "status": "video_done",
     "curate_top": false,
     "infographic": {
       "on": false
@@ -135804,6 +135804,118 @@
     "rap_of": null,
     "review_ok": true,
     "review_needed": false,
-    "key_photo": "off"
+    "key_photo": "off",
+    "ai_prompts_done": [],
+    "image_credits": [
+      {
+        "scene": 1,
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/buildings-skyline-city-cityscape-1850129/",
+        "id": 1850129
+      },
+      {
+        "scene": 2,
+        "source": "pixabay",
+        "user": "airtank",
+        "page": "https://pixabay.com/photos/lantern-festival-decoration-6939870/",
+        "id": 6939870
+      },
+      {
+        "scene": 3,
+        "source": "pixabay",
+        "user": "RonaldPlett",
+        "page": "https://pixabay.com/photos/fire-flames-red-hot-burn-orange-2821775/",
+        "id": 2821775
+      },
+      {
+        "scene": 4,
+        "source": "pixabay",
+        "user": "Drphotographer",
+        "page": "https://pixabay.com/photos/young-man-portrait-nature-outdoor-10079959/",
+        "id": 10079959
+      },
+      {
+        "scene": 5,
+        "source": "commons",
+        "user": "Jakub Hałun",
+        "license": "CC BY-SA 4.0",
+        "title": "Chinese Zodiac carvings on ceiling of Kushida Shrine, Fukuoka.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chinese_Zodiac_carvings_on_ceiling_of_Kushida_Shrine,_Fukuoka.jpg",
+        "id": "c:64844306"
+      },
+      {
+        "scene": 6,
+        "source": "pixabay",
+        "user": "tathanhtuan",
+        "page": "https://pixabay.com/photos/lantern-tradition-couple-love-4670043/",
+        "id": 4670043
+      },
+      {
+        "scene": 7,
+        "source": "pixabay",
+        "user": "TheOtherKev",
+        "page": "https://pixabay.com/photos/long-tailed-macaque-4501437/",
+        "id": 4501437
+      },
+      {
+        "scene": 8,
+        "source": "pixabay",
+        "user": "1035352",
+        "page": "https://pixabay.com/photos/traditional-clothing-baby-han-bok-775512/",
+        "id": 775512
+      },
+      {
+        "scene": 9,
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/ireland-sheep-lambs-livestock-1985088/",
+        "id": 1985088
+      },
+      {
+        "scene": 10,
+        "source": "pixabay",
+        "user": "cherylholt",
+        "page": "https://pixabay.com/photos/girls-children-friends-kids-young-462072/",
+        "id": 462072
+      },
+      {
+        "scene": 11,
+        "source": "pixabay",
+        "user": "viarami",
+        "page": "https://pixabay.com/photos/happy-new-year-new-year-5277727/",
+        "id": 5277727
+      },
+      {
+        "scene": 12,
+        "source": "pixabay",
+        "user": "Kanenori",
+        "page": "https://pixabay.com/photos/mount-fuji-volcano-japan-2305606/",
+        "id": 2305606
+      }
+    ],
+    "image_queries_done": [
+      "new year sunrise over city skyline",
+      "red sheep lunar new year decoration",
+      "red fire flames abstract background",
+      "sheep standing on a hill at sunrise",
+      "hourglass turning sixty years",
+      "burning paper lantern night sky",
+      "family eating tteokguk new year morning",
+      "family bowing seollal hanbok",
+      "flock of sheep walking together",
+      "friends walking together on a road sunrise",
+      "person writing new year wish on card",
+      "red sunrise over mountain ridge"
+    ],
+    "image_source": "pixabay",
+    "audio_path_v2": "audio/1124_rap_v2.mp3",
+    "timing_path_v2": "audio/1124_rap_v2_timing.json",
+    "status_tts_v2": "done",
+    "tts_voice_v2": "supertonic-rapflow",
+    "srt_path": "/home/runner/work/shorts/shorts/videos/1124_한국.srt",
+    "video_path_v6": "/home/runner/work/shorts/shorts/videos/1124_한국_rap.mp4",
+    "status_v6": "video_done",
+    "video_path_beatless": "/home/runner/work/shorts/shorts/videos/1124_한국.mp4"
   }
 ]
