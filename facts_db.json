@@ -135858,75 +135858,89 @@
     "image_credits": [
       {
         "scene": 1,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A bright New Year sunrise over a modern Seoul skyline, golden light, festive moo"
+        "source": "pixabay",
+        "user": "Pexels",
+        "page": "https://pixabay.com/photos/buildings-skyline-city-cityscape-1850129/",
+        "id": 1850129
       },
       {
         "scene": 2,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A cute red sheep with curled horns standing in front of a glowing red sun, Lunar"
+        "source": "pixabay",
+        "user": "airtank",
+        "page": "https://pixabay.com/photos/lantern-festival-decoration-6939870/",
+        "id": 6939870
       },
       {
         "scene": 3,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Stylized red and orange flames swirling in a circle, warm glow, abstract festive"
+        "source": "pixabay",
+        "user": "RonaldPlett",
+        "page": "https://pixabay.com/photos/fire-flames-red-hot-burn-orange-2821775/",
+        "id": 2821775
       },
       {
         "scene": 4,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A strong sheep with curved horns standing on a hilltop at sunrise looking forwar"
+        "source": "pixabay",
+        "user": "Drphotographer",
+        "page": "https://pixabay.com/photos/young-man-portrait-nature-outdoor-10079959/",
+        "id": 10079959
       },
       {
         "scene": 5,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A glowing antique hourglass with red sand and a sheep silhouette, 60-year cycle,"
+        "source": "commons",
+        "user": "Jakub Hałun",
+        "license": "CC BY-SA 4.0",
+        "title": "Chinese Zodiac carvings on ceiling of Kushida Shrine, Fukuoka.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chinese_Zodiac_carvings_on_ceiling_of_Kushida_Shrine,_Fukuoka.jpg",
+        "id": "c:64844306"
       },
       {
         "scene": 6,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Red paper lanterns floating up into the night sky carrying worries away, illustr"
+        "source": "pixabay",
+        "user": "tathanhtuan",
+        "page": "https://pixabay.com/photos/lantern-tradition-couple-love-4670043/",
+        "id": 4670043
       },
       {
         "scene": 7,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A Korean family gathered around a table eating tteokguk soup on New Year morning"
+        "source": "pixabay",
+        "user": "TheOtherKev",
+        "page": "https://pixabay.com/photos/long-tailed-macaque-4501437/",
+        "id": 4501437
       },
       {
         "scene": 8,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A family in hanbok bowing to elders on Seollal morning in a cozy Korean home, il"
+        "source": "pixabay",
+        "user": "1035352",
+        "page": "https://pixabay.com/photos/traditional-clothing-baby-han-bok-775512/",
+        "id": 775512
       },
       {
         "scene": 9,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A flock of fluffy sheep walking together across a green meadow at dawn, illustra"
+        "source": "pixabay",
+        "user": "12019",
+        "page": "https://pixabay.com/photos/ireland-sheep-lambs-livestock-1985088/",
+        "id": 1985088
       },
       {
         "scene": 10,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "Friends walking together along a sunlit road toward the horizon, optimistic mood"
+        "source": "pixabay",
+        "user": "cherylholt",
+        "page": "https://pixabay.com/photos/girls-children-friends-kids-young-462072/",
+        "id": 462072
       },
       {
         "scene": 11,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A hand writing a New Year wish on a red card with brush pen, warm light, illustr"
+        "source": "pixabay",
+        "user": "viarami",
+        "page": "https://pixabay.com/photos/happy-new-year-new-year-5277727/",
+        "id": 5277727
       },
       {
         "scene": 12,
-        "source": "ai",
-        "license": "AI-generated",
-        "title": "A red sun rising over mountains with a sheep silhouette leaping, dynamic festive"
+        "source": "pixabay",
+        "user": "Kanenori",
+        "page": "https://pixabay.com/photos/mount-fuji-volcano-japan-2305606/",
+        "id": 2305606
       }
     ],
     "image_queries_done": [
@@ -135943,7 +135957,7 @@
       "person writing new year wish on card",
       "red sunrise over mountain ridge"
     ],
-    "image_source": "commons",
+    "image_source": "pixabay",
     "audio_path_v2": "audio/1124_rap_v2.mp3",
     "timing_path_v2": "audio/1124_rap_v2_timing.json",
     "status_tts_v2": "done",
