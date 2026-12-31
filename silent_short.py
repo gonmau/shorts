@@ -138,7 +138,42 @@ def card_32(p):
     if p > 0.6: _c(d, "파인먼 · O링을 얼음물에", 620, 60, GOLD); _c(d, "눌린 고무는 되돌아오지 않았다", 710, 50, (255, 255, 255))
     return im
 
+def card_blank(p):
+    return Image.new("RGB", (BW, BH), NAVY)
+
+OPERA = (20, 50, 70)
+def card_budget(p):
+    im = Image.new("RGB", (BW, BH), OPERA); d = ImageDraw.Draw(im)
+    _c(d, "공사 예산", 40, 50, (170, 210, 230))
+    k = min(1, p / 0.5)
+    _c(d, "700만 달러", 110, 110, (255, 255, 255))
+    _c(d, "↓", 235, 80, GOLD)
+    if p > 0.3:
+        k = min(1, (p - 0.3) / 0.4); v = int(700 + (10200 - 700) * k)
+        _c(d, "1억 200만 달러" if k >= 1 else f"{v:,}만 달러", 590, 96, GOLD)
+    if p > 0.75:
+        _c(d, "14배 초과", 730, 110, (255, 255, 255))
+    return im
+
+def card_years(p):
+    im = Image.new("RGB", (BW, BH), OPERA); d = ImageDraw.Draw(im)
+    _c(d, "공사 기간", 40, 50, (170, 210, 230))
+    k = min(1, p / 0.6)
+    d.text((70, 130), "계획 4년", font=_font(54, True), fill=(255, 255, 255))
+    d.rounded_rectangle((70, 200, 70 + int(860 * 4 / 14), 250), 10, fill=(120, 190, 230))
+    if p > 0.25:
+        k2 = min(1, (p - 0.25) / 0.5)
+        d.text((70, 600), f"실제 {int(14 * k2)}년", font=_font(54, True), fill=GOLD)
+        d.rounded_rectangle((70, 670, 70 + int(860 * 14 / 14 * k2), 720), 10, fill=GOLD)
+    return im
+
 # ---------------- 구성 ----------------
+import glob
+def V(idx, n):
+    """Actions 에서 받은 장면 이미지(visuals/<번호>_*/scene_NN.*). 없으면 None → 대체 카드."""
+    c = sorted(glob.glob(f"visuals/{int(idx):04d}_*/scene_{n:02d}.*"))
+    return max(c, key=os.path.getmtime) if c else None      # AI 로 새로 만든 장면이 검색 사진보다 나중이라 우선
+
 M = "my_images/1119_%s.jpg"
 M2 = "my_images/1120_%s.jpg"
 SPEC_1119 = [  # (길이, 시각, 자막, 현장음)
@@ -159,7 +194,17 @@ SPEC_1120 = [
     (4.0, ("img", M2 % "11", 1.0, 1.1), "승무원 7명", "drone"),
     (5.0, ("card", card_32), "비행은 32개월 멈췄다", "wind"),
 ]
-TOPICS = {"1119": (SPEC_1119, "11시간 5분짜리", "1회전 한 경기"),
+SPEC_1122 = [
+    (4.0, ("img", V(1122, 1), 1.0, 1.12), "시드니 오페라하우스", "wind"),
+    (5.5, ("card", card_budget), "예산은 14배로 불어났다", "drone"),
+    (4.5, ("img", V(1122, 3), 1.12, 1.0), "1959년 공사 시작 · 4년 계획", "clock"),
+    (5.0, ("card", card_years), "실제로는 14년이 걸렸다", "clock"),
+    (4.5, ("img", V(1122, 6), 1.0, 1.12), "곡면 지붕 해법은 1961년에야", "drone"),
+    (4.5, ("img", V(1122, 7), 1.12, 1.0), "설계자는 1966년 사임", "wind"),
+    (4.5, ("img", V(1122, 11), 1.0, 1.1), "1973년 개관 · 복권으로 충당", "crowd"),
+]
+TOPICS = {"1122": (SPEC_1122, "예산 14배 넘긴", "시드니 오페라하우스"),
+          "1119": (SPEC_1119, "11시간 5분짜리", "1회전 한 경기"),
           "1120": (SPEC_1120, "고무 링 하나가", "챌린저를 무너뜨렸다")}
 CAP_CENTER_Y = int((IMG_BOX[1] + IMG_BOX[3]) / 2 - subtitles.CAP_H + 6 + 55)
 
@@ -174,6 +219,7 @@ def build(out, topic="1119"):
     for dur, vis, cap, amb in SPEC:
         segs.append((t0, t0 + dur, vis, cap, amb)); t0 += dur
     total = t0
+    segs = [(a, b, ("card", card_blank) if v[0] == "img" and not (v[1] and os.path.exists(v[1])) else v, c, m) for a, b, v, c, m in segs]
     imgs = {s[2][1]: _img(s[2][1]) for s in segs if s[2][0] == "img"}
     capcache = {}
     chars = lambda s: len(s.replace(" ", ""))
@@ -218,14 +264,15 @@ def build(out, topic="1119"):
     au = au / (np.abs(au).max() or 1) * 0.8
     au[:int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR)); au[-int(1.0 * SR):] *= np.linspace(1, 0, int(1.0 * SR))
     if os.environ.get("TYPE_SFX", "1") != "0":      # 자막 타이핑 소리: 글자가 나오는 순간마다 짧은 '톡'
-        L = int(0.035 * SR); tt = np.arange(L) / SR
+        L = int(0.06 * SR); tt = np.arange(L) / SR
         for a, b, _, cap, _ in segs:
-            nn = chars(cap); k = 0
+            nn = chars(cap)
             for j in range(1, nn + 1):
-                t_j = a + (b - a) * 0.55 * (j - 1) / nn
-                t_j = max(t_j, a + 0.15) + 0.02
-                f = rng.uniform(2200, 3200)
-                click = (np.sin(2 * np.pi * f * tt) * 0.5 + rng.standard_normal(L) * 0.5) * np.exp(-tt * 140) * 0.30
+                t_j = max(a + (b - a) * 0.55 * (j - 1) / nn, a + 0.15) + 0.02
+                f = rng.uniform(750, 1050)       # 낮고 둥근 '톡' (키보드 소리보다 부드럽게)
+                thump = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 75)
+                tick = _bp(rng.standard_normal(L), 1500, 3500) * np.exp(-tt * 160) * 0.25
+                click = (thump * 0.8 + tick) * rng.uniform(0.17, 0.23)
                 i0 = int(t_j * SR)
                 if i0 + L < n: au[i0:i0 + L] += click
         au = np.clip(au, -0.98, 0.98)

@@ -1,0 +1,55 @@
+name: silent-short
+on:
+  workflow_dispatch:
+    inputs:
+      index:
+        description: "소재 번호 (silent_short.py 의 TOPICS 에 등록된 번호)"
+        default: "1122"
+      ai_scenes:
+        description: "AI로 새로 만들 장면 번호 (예: 3,6)"
+        default: ""
+concurrency:
+  group: culture-shorts-pipeline
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PYTHONUNBUFFERED: "1"
+      IDX: ${{ github.event.inputs.index }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: 한글 폰트 / ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg
+      - run: pip install -r requirements.txt scipy
+      - name: 공유 설정 적용
+        run: python pipeline_settings.py --github-env >> "$GITHUB_ENV"
+      - name: 이미지 받기 (검색 사진)
+        run: python fetch_images.py --index "$IDX" --any || echo "검색 사진 일부 실패"
+      - name: AI 장면 만들기
+        if: ${{ github.event.inputs.ai_scenes != '' }}
+        run: |
+          for n in $(echo "${{ github.event.inputs.ai_scenes }}" | tr ',' ' '); do
+            python ai_images.py --index "$IDX" --scene "$n" --force || echo "장면 $n AI 실패"
+          done
+      - name: 영상 만들기
+        run: |
+          mkdir -p /tmp/silent_out
+          python silent_short.py "$IDX" "/tmp/silent_out/silent_${IDX}.mp4"
+          ls -la visuals/*/ | head -40 > /tmp/silent_out/visuals.txt || true
+      - name: silent-out 브랜치에 올리기
+        run: |
+          cd /tmp/silent_out && git init -q -b silent-out && git config user.name github-actions && git config user.email actions@github.com
+          git add -A && git commit -q -m "silent short" && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git push -q -f origin silent-out
