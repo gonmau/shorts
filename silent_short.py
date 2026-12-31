@@ -84,6 +84,38 @@ def drums(d, vol=0.5):
         t += beat / 2 * (1 if k % 2 == 0 else 1); k += 1
     return y * vol
 
+# ---------------- 합성 선율 (피아노 풍 아르페지오 + 패드) ----------------
+def _note(f, d, amp=1.0):
+    n = int(d * SR); t = np.arange(n) / SR
+    y = (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 3) + 0.15 * np.sin(2 * np.pi * 3 * f * t) * np.exp(-t * 5))
+    env = np.minimum(1, t / 0.008) * np.exp(-t * 2.8)
+    return y * env * amp
+
+MOODS = {   # (근음 MIDI, 음계 간격, 템포 BPM, 코드 진행(음계 도수), 음량)
+    "calm":   (57, [0, 3, 5, 7, 10], 66, [0, 3, 2, 4], 0.9),     # 단조 펜타토닉, 느리고 잔잔
+    "tense":  (50, [0, 1, 3, 5, 7], 58, [0, 1, 0, 3], 0.9),      # 반음이 섞인 긴장
+    "bright": (60, [0, 2, 4, 7, 9], 96, [0, 2, 3, 1], 0.8),      # 장조 펜타토닉, 경쾌
+}
+AMB_MOOD = dict(wind="calm", clock="calm", drone="tense", rumble="tense", crowd="bright", drums="bright", applause="bright", rally="bright")
+_mf = lambda m: 440.0 * 2 ** ((m - 69) / 12)
+
+def melody(d, mood="calm", seed=0):
+    root, sc, bpm, prog, vol = MOODS[mood]; n = int(d * SR); y = np.zeros(n)
+    r = np.random.default_rng(seed); beat = 60 / bpm / 2; t = 0.0; k = 0
+    while t < d:
+        ch = prog[(k // 8) % len(prog)]
+        # 8분음표 아르페지오: 코드 위 음계 음을 오르내림
+        idx = [0, 2, 4, 2, 1, 3, 4, 3][k % 8]
+        m = root + sc[(ch + idx) % len(sc)] + 12 * ((ch + idx) // len(sc))
+        nd = _note(_mf(m), 1.6, 0.5 * (1.15 if k % 4 == 0 else 0.8) * r.uniform(0.9, 1.1))
+        i0 = int(t * SR); e = min(n, i0 + len(nd)); y[i0:e] += nd[:e - i0]
+        if k % 8 == 0:   # 코드 첫 박에 낮은 베이스 + 멜로디 한 음
+            bn = _note(_mf(root - 12 + sc[ch % len(sc)]), 3.0, 0.55); e = min(n, i0 + len(bn)); y[i0:e] += bn[:e - i0]
+            if mood != "tense":
+                mm = _note(_mf(root + 12 + sc[(ch + 4) % len(sc)]), 2.2, 0.35); e = min(n, i0 + int(0.25 * SR) + len(mm)); y[i0 + int(0.25 * SR):e] += mm[:e - i0 - int(0.25 * SR)]
+        t += beat; k += 1
+    return y / (np.abs(y).max() or 1) * vol
+
 AMB = dict(drums=drums, wind=wind, rumble=rumble, crowd=crowd, rally=rally, clock=clock, drone=drone, applause=applause)
 
 # ---------------- 인포그래픽 카드 (1000x1000) ----------------
@@ -347,6 +379,12 @@ def build(out, topic="1119"):
         y[:X] *= np.linspace(0, 1, X); y[-X:] *= np.linspace(1, 0, X)
         s = int((a - 0.7) * SR)
         lo = max(0, s); au[lo:min(n, s + len(y))] += y[lo - s: lo - s + min(n, s + len(y)) - lo]
+    if os.environ.get("MUSIC", "1") != "0":      # 장면 분위기에 맞는 선율 (현장음 아래에 깔림)
+        for gi, (a, b, _, _, amb) in enumerate(segs):
+            d = (b - a) + 1.4; m = melody(d, AMB_MOOD.get(amb, "calm"), seed=gi) * 0.9
+            m[:X] *= np.linspace(0, 1, X); m[-X:] *= np.linspace(1, 0, X)
+            s0 = int((a - 0.7) * SR); lo = max(0, s0)
+            au[lo:min(n, s0 + len(m))] += m[lo - s0: lo - s0 + min(n, s0 + len(m)) - lo]
     au = au / (np.abs(au).max() or 1) * 0.8
     au[:int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR)); au[-int(1.0 * SR):] *= np.linspace(1, 0, int(1.0 * SR))
     if os.environ.get("TYPE_SFX", "1") != "0":      # 자막 타이핑 소리: 글자가 나오는 순간마다 짧은 '톡'
