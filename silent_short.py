@@ -312,8 +312,8 @@ def card_time(p):
     rows = [("9월 1일 낮", "태양 폭발 관측", (255, 190, 90)), ("하루도 안 돼", "폭풍이 지구에 닿았다", (255, 255, 255)), ("9월 2일 새벽", "전신선이 불꽃을 튀겼다", (255, 120, 90))]
     for i, (t, m, col) in enumerate(rows):
         if p > 0.08 + i * 0.27:
-            d.text((80, 40 + i * 118), t, font=_font(56, True), fill=col)
-            d.text((80, 112 + i * 118), m, font=_font(40, False), fill=(235, 225, 215))
+            d.text((70, 30 + i * 135), t, font=_font(70, True), fill=col)
+            d.text((70, 112 + i * 135), m, font=_font(46, False), fill=(235, 225, 215))
     return im
 
 # ---------------- 구성 ----------------
