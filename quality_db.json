@@ -19189,5 +19189,76 @@
    "빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
   ],
   "review_note": "자동 규칙 검사를 통과하지 못함: 빈말·시청자 호칭 표현 '한국 시청자' (구체적 사실이나 장면으로 대체)"
+ },
+ {
+  "id": 151,
+  "seed": {
+   "country": "일본",
+   "subject": "1978년 나가사키 ‘무인 항공기 착륙 시험’",
+   "wiki_title": "Nagasaki Airport",
+   "ko_title": "",
+   "korean_view": "파일럿 없이 착륙한 최초의 여객기가 일본에서 시도돼 충격을 줬다.",
+   "interest": 9
+  },
+  "stage": "factsheet",
+  "status": "dropped",
+  "tries": {
+   "research": 1,
+   "factsheet": 1
+  },
+  "created": "2027-01-01T01:21:28+00:00",
+  "log": [
+   "2027-01-01T01:21:28+00:00 research ok"
+  ],
+  "sources": [
+   {
+    "title": "Nagasaki Airport",
+    "lang": "en",
+    "url": "https://en.wikipedia.org/wiki/Nagasaki_Airport",
+    "text": "Nagasaki Airport (長崎空港, Nagasaki Kūkō) (IATA: NGS, ICAO: RJFU) is an airport located off the coast of Ōmura, Nagasaki Prefecture, Japan. The airport was the first airport in the world to be built on the ocean, using an existing small island located in the center of Ōmura Bay, with land areas that were fully reclaimed.\nNagasaki Airport was built to replace the former airport called Omura Airport, which was located on the mainland and had a shorter runway of 1,200 metres (3,900 ft). The former airport was transferred to the Japan Self-Defense Force in 2011, and was renamed into Omura Air Base.\nOriental Air Bridge, a regional airline is based at the airport.\n== History ==\nThe mainland portion of the airport opened as an Imperial Japanese Navy airfield in 1923, and served as the main base for the now defunct 21st Naval Air Base. During World War II, several aircraft factories were constructed near the airfield and the base was used extensively for manufacturing and repairing many aircraft. After the war, the airfield was converted into a civilian airport and was named Omura Airport (大村空港) in 1955. The terminal building was completed four years later in 1959.\nAll Nippon Airways began flying to Nagasaki from Fukuoka in May 1959.\nIn the 1960s, Nagasaki Prefecture was considering building a new airport due to the shift in jet-powered aircraft and due to the number of flights increasing at the airport. Initially, the prefecture planned to expand the former airport, but the plan was abandoned, due to geographical issues.\nThe Prefecture decided to construct the new airport on Mishima Island (Japanese: 箕島), an island located off the coast of the mainland in Ōmura Bay. Before the construction began, 66 residents in 13 households lived on the island and after several years of persuasion from prefecture officials, all of them agreed to move out so that the new airport could be built.\nConstruction of the new airport began in 1972 and took three years to complete. Constructing the airport required flattening parts of the island's hills and reclaiming land around its shore, expanding it from 0.9 to 1.54 km2 (0.35 to 0.59 sq mi). Around the same time, the Mishima Ohashi Bridge (Japanese: 箕島大橋), a 970 meter long bridge, which connects the island from the mainland was built. Construction of the new airport cost around 18 billion yen.\nThe current island runway and terminal opened on May 1, 1975, and became Japan's first full-scale airport built over water. It was also the first airport in the world to be built on the ocean.\nNagasaki's first international service, to Shanghai, commenced in September 1979 and the main runway was extended from 2,500 m to its current length on the following year.\nOn September 2, 1990, when the Nagasaki Travel Expo was being held in the city of Nagasaki, an Air France Concorde landed at Nagasaki Airport for the first time. An estimated 15,000 to 20,000 onlookers gathered at the airport, causing severe traffic jams.\nThe mainland portion of the airport was abolished in 2011 and was transferred to the Japan Self-Defense Forces, where it was renamed into Omura Air Base.\nBefore the start of the COVID-19 pandemic, Hong Kong Express and China Eastern Airlines operated international flights to and from Hong Kong and Shanghai respectively. In February 2020, the two airlines suspended operations, and international flights at the airport temporarily ceased to exist. In October 2023, China Eastern Airlines resumed flights between Nagasaki and Shanghai after three years and eight months of absence. However, the twice-weekly service was suspended in December 2025 amid political tensions between Japan and China, and remains cancelled through the summer of 2026.\nKorean Air reactivated its Seoul-Nagasaki route in October 2024 after an 11-year hiatus. Jeju Air commenced a scheduled service between Muan and Nagasaki in December 2024, but cancelled it after only nine round trips in the wake of the Jeju Air Flight 2216 disaster. Air Busan operated a scheduled service between Busan and Nagasaki from January to April 2026, when the route was suspended due to operational issues despite having a load factor around 90 percent.\n== Airlines and destinations ==\n== Statistics ==\n== Ground and water transportation ==\n=== Bus ===\nSeveral bus companies connect the airport from the cities of Nagasaki, Isahaya, Sasebo, Shimabara, and their surrounding stations.\n=== Ferry ===\nThe airport ferry, which is operated by Yasuda Sangyo Kisen connects the town of Togitsu and the Huis Ten Bosch theme park.\n== Accidents and incidents ==\nOn July 26, 2008 at 5:25 PM, a privately owned small plane (SOKATA TB-10 manufactured by Aérospatiale) crashed into Ōmura Bay 300 meters from the airport shortly after takeoff. All three passengers were rescued, but one suffered severe injuries and died two days later.\nOn June 29, 2017 at around 10:30 AM, a small plane used for pilot training owned by Sojo University (Beechcraft Baron 58) landed at the airport wi",
+    "id": "S1"
+   }
+  ],
+  "claims": [],
+  "claim_notes": [],
+  "review_note": "검증 통과 사실 0개 (<8)"
+ },
+ {
+  "id": 152,
+  "seed": {
+   "country": "러시아",
+   "subject": "1942년 쿠릴 열도 ‘이동식 비행장’ 실험",
+   "wiki_title": "Severny Island airfield",
+   "ko_title": "",
+   "korean_view": "극지대 섬에 비행장을 급히 건설해 적의 정찰기를 방해한 비밀 작전이다.",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2027-01-01T01:21:28+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Severny Island airfield' 문서가 없음 (지어낸 소재일 수 있음)"
+ },
+ {
+  "id": 153,
+  "seed": {
+   "country": "멕시코",
+   "subject": "1992년 멕시코시티 ‘시계탑 폭파 작전’",
+   "wiki_title": "Mexico City attacks",
+   "ko_title": "",
+   "korean_view": "도시 중심의 시계탑을 폭파해 혼란을 일으킨 비밀 조직의 작전이다.",
+   "interest": 8
+  },
+  "stage": "research",
+  "status": "dropped",
+  "tries": {
+   "research": 1
+  },
+  "created": "2027-01-01T01:21:28+00:00",
+  "log": [],
+  "review_note": "영어 위키백과에 'Mexico City attacks' 문서가 없음 (지어낸 소재일 수 있음)"
  }
 ]
