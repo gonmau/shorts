@@ -136027,5 +136027,111 @@
       "A modern power grid, transmission towers and satellites under a glowing solar storm sky, illustration",
       "The sun with a bright corona against a dark sky, minimal illustration"
     ]
+  },
+  {
+    "country": "전 세계",
+    "topic": "1816년 여름 없는 해, 탐보라 화산",
+    "theme": "과학",
+    "hook": "1989년 11월 9일 저녁, 기자회견에서 나온 한마디가 베를린 장벽을 열었습니다.",
+    "twist": "한 기자가 언제부터 시행되느냐고 묻자, 그는 서류를 넘기며 제가 아는 한 지금 당장, 지체 없이라고 답했습니다.",
+    "body": "1989년 11월 9일 저녁, 기자회견에서 나온 한마디가 베를린 장벽을 열었습니다. 동독 대변인 귄터 샤보프스키가 새 여행 규정을 발표하고 있었습니다. 그는 쪽지를 받은 지 얼마 안 된 상태에서 내용을 그대로 읽어 내려갔습니다. 한 기자가 언제부터 시행되느냐고 묻자, 그는 서류를 넘기며 제가 아는 한 지금 당장, 지체 없이라고 답했습니다. 실제로는 여행 허가 신청 절차가 그대로 남아 있었습니다. 서독 방송은 곧바로 장벽이 열렸다고 보도했습니다.",
+    "caveat": "정치 평가는 하지 않고 사건 경위만 전할 것",
+    "wiki_title": "Year Without a Summer",
+    "source_url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+    "source_excerpt": "Year Without a Summer 1816 Tambora",
+    "verify_note": "품질 파이프라인: 손수 대조한 사실 9개 / 자료 Wikipedia 및 미 해군·정부 자료",
+    "confidence": "source",
+    "created_at": "2026-12-30T08:00:52.194536+00:00",
+    "narration": "1815년 4월 인도네시아 탐보라 화산이 폭발했습니다. 이듬해 1816년, 북반구에는 여름이 오지 않았습니다. 6월에 뉴욕과 메인에 눈이 내렸습니다.",
+    "status": "scripted",
+    "curate_top": false,
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "1816년",
+    "title_line2": "여름이 오지 않았다",
+    "highlights": [
+      {
+        "s": 4,
+        "text": "*지체 없이* 라는 답"
+      },
+      {
+        "s": 5,
+        "text": "허가 *절차는 그대로*"
+      },
+      {
+        "s": 8,
+        "text": "밤 *9시 20분* 개방"
+      }
+    ],
+    "hashtags": [
+      "여름없는해",
+      "탐보라",
+      "1816",
+      "역사",
+      "프랑켄슈타인"
+    ],
+    "scene_count": 10,
+    "ai_key_scenes": 10,
+    "ai_prompts_done": [],
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Noir",
+        "license": "CC BY-SA 3.0",
+        "title": "Berlinermauer.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Thomas Lehmann",
+        "license": "CC BY-SA 3.0 de",
+        "title": "Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Mutter Erde",
+        "license": "CC BY-SA 4.0",
+        "title": "Günter Schabowski - Mutter Erde fec.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCnter_Schabowski_-_Mutter_Erde_fec.JPG",
+        "note": "key photo"
+      }
+    ],
+    "image_queries": [
+      "Mount Tambora eruption",
+      "volcanic ash cloud sky",
+      "snow in June farm",
+      "frost crops wheat field",
+      "rainy village Europe",
+      "Lake Geneva storm villa",
+      "candlelight fireplace book",
+      "thermometer snow meadow",
+      "bread queue old town",
+      "sunrise green field"
+    ],
+    "ai_prompts": [
+      "Mount Tambora erupting at night in April 1815, a huge column of glowing ash and lava over the sea, dramatic illustration",
+      "A vast dark ash cloud covering the sky with a dim red sun over an 1816 landscape, gloomy illustration",
+      "A New England farm in June 1816 covered in unexpected snow, farmer looking at frozen green fields, illustration",
+      "Frost-killed wheat field in summer 1816, withered crops and a worried farmer, cold blue light, illustration",
+      "A rainy gloomy European village street in 1816, endless rain, grey sky, people under umbrellas, illustration",
+      "Villa Diodati on Lake Geneva in 1816 in a storm, candles lit in the windows, lightning over the lake, illustration",
+      "Mary Shelley and friends reading ghost stories by candlelight around a fireplace in 1816, romantic gothic illustration",
+      "A thermometer dropping in an old landscape with snow falling on a summer meadow, illustration",
+      "Hungry villagers queueing for bread in a cold 1816 European town, somber illustration",
+      "A calm sun rising over green fields in 1817, recovery, hopeful illustration"
+    ]
   }
 ]
