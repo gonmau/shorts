@@ -135921,5 +135921,111 @@
     "video_path_v6": "/home/runner/work/shorts/shorts/videos/1124_한국_rap.mp4",
     "status_v6": "video_done",
     "video_path_beatless": "/home/runner/work/shorts/shorts/videos/1124_한국.mp4"
+  },
+  {
+    "country": "영국",
+    "topic": "1859 캐링턴 사건, 하늘이 전신선을 움직인 날",
+    "theme": "과학",
+    "hook": "1989년 11월 9일 저녁, 기자회견에서 나온 한마디가 베를린 장벽을 열었습니다.",
+    "twist": "한 기자가 언제부터 시행되느냐고 묻자, 그는 서류를 넘기며 제가 아는 한 지금 당장, 지체 없이라고 답했습니다.",
+    "body": "1989년 11월 9일 저녁, 기자회견에서 나온 한마디가 베를린 장벽을 열었습니다. 동독 대변인 귄터 샤보프스키가 새 여행 규정을 발표하고 있었습니다. 그는 쪽지를 받은 지 얼마 안 된 상태에서 내용을 그대로 읽어 내려갔습니다. 한 기자가 언제부터 시행되느냐고 묻자, 그는 서류를 넘기며 제가 아는 한 지금 당장, 지체 없이라고 답했습니다. 실제로는 여행 허가 신청 절차가 그대로 남아 있었습니다. 서독 방송은 곧바로 장벽이 열렸다고 보도했습니다.",
+    "caveat": "정치 평가는 하지 않고 사건 경위만 전할 것",
+    "wiki_title": "Carrington Event",
+    "source_url": "https://en.wikipedia.org/wiki/Carrington_Event",
+    "source_excerpt": "Carrington Event 1859 geomagnetic storm",
+    "verify_note": "품질 파이프라인: 손수 대조한 사실 9개 / 자료 Wikipedia 및 미 해군·정부 자료",
+    "confidence": "source",
+    "created_at": "2026-12-30T08:00:52.194536+00:00",
+    "narration": "1859년 9월 1일, 영국의 천문학자 캐링턴이 태양 표면의 폭발을 관측했습니다. 이튿날 전신선에서 불꽃이 튀었습니다. 오로라는 쿠바까지 내려왔습니다.",
+    "status": "scripted",
+    "curate_top": false,
+    "hook_check": {
+      "ok": true,
+      "issues": [],
+      "advice": [],
+      "auto_ok": "quality"
+    },
+    "infographic": {
+      "on": false
+    },
+    "title_line1": "하늘이 전신선을",
+    "title_line2": "움직인 날",
+    "highlights": [
+      {
+        "s": 4,
+        "text": "*지체 없이* 라는 답"
+      },
+      {
+        "s": 5,
+        "text": "허가 *절차는 그대로*"
+      },
+      {
+        "s": 8,
+        "text": "밤 *9시 20분* 개방"
+      }
+    ],
+    "hashtags": [
+      "캐링턴사건",
+      "태양폭풍",
+      "오로라",
+      "전신",
+      "역사"
+    ],
+    "scene_count": 10,
+    "ai_key_scenes": 10,
+    "ai_prompts_done": [],
+    "edit_credits": [
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Noir",
+        "license": "CC BY-SA 3.0",
+        "title": "Berlinermauer.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Thomas Lehmann",
+        "license": "CC BY-SA 3.0 de",
+        "title": "Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg",
+        "note": "key photo"
+      },
+      {
+        "scene": 0,
+        "source": "commons",
+        "user": "Mutter Erde",
+        "license": "CC BY-SA 4.0",
+        "title": "Günter Schabowski - Mutter Erde fec.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCnter_Schabowski_-_Mutter_Erde_fec.JPG",
+        "note": "key photo"
+      }
+    ],
+    "image_queries": [
+      "Carrington sunspot drawing 1859",
+      "solar flare sun",
+      "antique telegraph key",
+      "telegraph paper tape",
+      "aurora red sky night",
+      "aurora borealis city street",
+      "Morse telegraph operator",
+      "telegraph wires poles sunset",
+      "power grid transmission tower night",
+      "sun corona eclipse"
+    ],
+    "ai_prompts": [
+      "A Victorian amateur astronomer at a brass telescope in a private observatory in 1859, sketching sunspots, warm lamplight, illustration",
+      "A giant dramatic solar flare erupting from the sun, glowing orange and white, illustration",
+      "A startled 1859 telegraph operator with sparks flying from a brass telegraph key in a dim office, illustration",
+      "Telegraph paper tape smoldering with small flames and sparks on a wooden desk, 1859 telegraph office, illustration",
+      "Red and green aurora curtains over a tropical Caribbean coastline with palm trees at night, 19th century, illustration",
+      "A crowd in an 1859 American city street looking up at a blood-red aurora sky, a man reading a newspaper by the glow, illustration",
+      "Two telegraph operators in separate 1859 offices exchanging Morse messages with the batteries unplugged, wires glowing faintly, illustration",
+      "Telegraph poles and wires stretching across a field under a glowing aurora sky, illustration",
+      "A modern power grid, transmission towers and satellites under a glowing solar storm sky, illustration",
+      "The sun with a bright corona against a dark sky, minimal illustration"
+    ]
   }
 ]
